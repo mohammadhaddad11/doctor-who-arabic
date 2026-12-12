@@ -1,0 +1,271 @@
+{
+  "backupId": "2026-12-06-arabic-pronouns-series-07-01",
+  "mappingHashes": {
+    "arabicImprovedSubtitles.json": "422124496b0f47e39f678bfd986834e9dbaf7a608b8cc33ff347ff3e8be2168e",
+    "arabicSubtitles.json": "31afd8d81275c26a5edb1d29ffbaae52efa54655c96ac8ec1c0b4a16e8e6341e",
+    "arabicSubtitleAlternatives.json": "8868a90489d8cb14080537e5902de586b452ef04aad1da4078f827345203b0da",
+    "contentLibrary.js": "03c5a907b0a075db3563017c99a77f33414bb06a8c51142467b99c3359499ce4",
+    "subtitleRegistry.js": "0b7b5da7136f48535b309b458b42143e979a1b4a678b474897aeddfa38c640ff",
+    "torchwoodArabicSubtitles.json": "57a69d5d0fa46748b7af93992bc38425c60b42ca8d7023d9d08b244f9395982f"
+  },
+  "originalHashes": {
+    "ar-improved/S07E03_a_town_called_mercy.improved.ar.srt": "a71b8b0620e04ac34dbc071a4f7862427f57bab1cf9f31d8ddfcedb5f40c30c0",
+    "ar-improved/S07E04_the_power_of_three.improved.ar.srt": "4f4b2912ec931a02711013603257a63c8fa261d2ad0555ec77f4d016e3e82ca0",
+    "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt": "5c7b4e3f173b9b5b7fe2f9f92e481d91fcd45e063b5664e191e8a238215e10b3"
+  },
+  "approved": [
+    {
+      "id": "S07E07-I-71",
+      "episodeId": "S07E07",
+      "file": "ar-improved/S07E03_a_town_called_mercy.improved.ar.srt",
+      "cue": 71,
+      "start": "00:06:05,040",
+      "end": "00:06:06,600",
+      "before": "ستتركونه يرحل هكذا؟",
+      "after": "ستتركه يرحل هكذا؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E07-I-240",
+      "episodeId": "S07E07",
+      "file": "ar-improved/S07E03_a_town_called_mercy.improved.ar.srt",
+      "cue": 240,
+      "start": "00:18:11,520",
+      "end": "00:18:14,200",
+      "before": "نحن؟ أنا آتي معك؟",
+      "after": "نحن؟ أنا آتية معك؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E07-I-342",
+      "episodeId": "S07E07",
+      "file": "ar-improved/S07E03_a_town_called_mercy.improved.ar.srt",
+      "cue": 342,
+      "start": "00:23:35,920",
+      "end": "00:23:38,960",
+      "before": "انظري، هذا ما يحدث\nحين تسافر وحدك طويلًا جدًا.",
+      "after": "انظر، هذا ما يحدث\nحين تسافر وحدك طويلًا جدًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E08-I-50",
+      "episodeId": "S07E08",
+      "file": "ar-improved/S07E04_the_power_of_three.improved.ar.srt",
+      "cue": 50,
+      "start": "00:03:21,600",
+      "end": "00:03:24,480",
+      "before": "ابق هنا، راقب هذه.\nاصرخوا إذا حدث أي شيء.",
+      "after": "ابق هنا، راقب هذه.\nاصرخ إذا حدث أي شيء.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E08-I-54",
+      "episodeId": "S07E08",
+      "file": "ar-improved/S07E04_the_power_of_three.improved.ar.srt",
+      "cue": 54,
+      "start": "00:03:36,720",
+      "end": "00:03:39,120",
+      "before": "حسنًا! أحتاج إلى استخدام\nمطبخك مختبرًا.",
+      "after": "حسنًا! أحتاج إلى استخدام\nمطبخكما مختبرًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E08-I-75",
+      "episodeId": "S07E08",
+      "file": "ar-improved/S07E04_the_power_of_three.improved.ar.srt",
+      "cue": 75,
+      "start": "00:04:34,960",
+      "end": "00:04:36,120",
+      "before": "انظر إليك الآن.",
+      "after": "انظرا إليكما الآن.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E08-I-76",
+      "episodeId": "S07E08",
+      "file": "ar-improved/S07E04_the_power_of_three.improved.ar.srt",
+      "cue": 76,
+      "start": "00:04:39,280",
+      "end": "00:04:40,760",
+      "before": "كبرت تمامًا.",
+      "after": "كبرتما تمامًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E08-I-125",
+      "episodeId": "S07E08",
+      "file": "ar-improved/S07E04_the_power_of_three.improved.ar.srt",
+      "cue": 125,
+      "start": "00:07:02,120",
+      "end": "00:07:05,040",
+      "before": "أربعة أيام وما زلت في غرفة جلوسك!",
+      "after": "أربعة أيام وما زلت في غرفة جلوسكما!",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E08-I-229",
+      "episodeId": "S07E08",
+      "file": "ar-improved/S07E04_the_power_of_three.improved.ar.srt",
+      "cue": 229,
+      "start": "00:13:38,560",
+      "end": "00:13:39,600",
+      "before": "آسفة.",
+      "after": "آسف.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E08-I-261",
+      "episodeId": "S07E08",
+      "file": "ar-improved/S07E04_the_power_of_three.improved.ar.srt",
+      "cue": 261,
+      "start": "00:15:49,880",
+      "end": "00:15:52,240",
+      "before": "من تظن أنه اخترع\nبودنغ يوركشاير؟",
+      "after": "من تظنين أنه اخترع\nبودنغ يوركشاير؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E09-I-53",
+      "episodeId": "S07E09",
+      "file": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 53,
+      "start": "00:07:15,680",
+      "end": "00:07:19,360",
+      "before": "أرتدي نظارة قراءة الآن، على أنفي.\nأترين؟ ها هي.",
+      "after": "أرتدي نظارة قراءة الآن، على أنفي.\nأترى؟ ها هي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E09-I-55",
+      "episodeId": "S07E09",
+      "file": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 55,
+      "start": "00:07:22,840",
+      "end": "00:07:26,600",
+      "before": "لا، في الواقع. آسفة. إنها جيدة.\nتابع.",
+      "after": "لا، في الواقع. آسف. إنها جيدة.\nتابعي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E09-I-86",
+      "episodeId": "S07E09",
+      "file": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 86,
+      "start": "00:09:33,000",
+      "end": "00:09:37,040",
+      "before": "احذري \"يا سلام\".\nلا تقلي الآن: يا سلام.",
+      "after": "احذر \"يا سلام\".\nلا تقل الآن: يا سلام.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E09-I-137",
+      "episodeId": "S07E09",
+      "file": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 137,
+      "start": "00:12:22,920",
+      "end": "00:12:24,680",
+      "before": "الصفحة 43،\nستكسرين شيئًا.",
+      "after": "الصفحة 43،\nستكسر شيئًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E09-I-150",
+      "episodeId": "S07E09",
+      "file": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 150,
+      "start": "00:13:00,240",
+      "end": "00:13:01,280",
+      "before": "ليس بعد أن تقرأه.",
+      "after": "ليس بعد أن تقرئيه.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E09-I-235",
+      "episodeId": "S07E09",
+      "file": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 235,
+      "start": "00:20:01,120",
+      "end": "00:20:03,400",
+      "before": "-أترى؟\n-حسنًا، أي كتاب؟",
+      "after": "-أترين؟\n-حسنًا، أي كتاب؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E09-I-271",
+      "episodeId": "S07E09",
+      "file": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 271,
+      "start": "00:22:35,360",
+      "end": "00:22:37,240",
+      "before": "لو كان الأمر سهلًا هكذا،\nلجعلتك تفعلينه.",
+      "after": "لو كان الأمر سهلًا هكذا،\nلجعلتك تفعله.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E09-I-392",
+      "episodeId": "S07E09",
+      "file": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 392,
+      "start": "00:32:41,520",
+      "end": "00:32:42,760",
+      "before": "فقط أبق عينيك عليه.",
+      "after": "فقط أبقي عينيك عليه.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E09-I-407",
+      "episodeId": "S07E09",
+      "file": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 407,
+      "start": "00:33:17,480",
+      "end": "00:33:19,160",
+      "before": "قل لي إنني مخطئ.",
+      "after": "قولي لي إنني مخطئ.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E09-I-410",
+      "episodeId": "S07E09",
+      "file": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 410,
+      "start": "00:33:29,040",
+      "end": "00:33:30,600",
+      "before": "إنها المرة الوحيدة التي لا تستطيع فعلها.",
+      "after": "إنها المرة الوحيدة التي لا تستطيعين فعلها.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E09-I-436",
+      "episodeId": "S07E09",
+      "file": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 436,
+      "start": "00:35:11,120",
+      "end": "00:35:12,560",
+      "before": "ماذا تفعلين بحق الجحيم؟",
+      "after": "ماذا تفعلان بحق الجحيم؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E09-I-478",
+      "episodeId": "S07E09",
+      "file": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 478,
+      "start": "00:37:48,840",
+      "end": "00:37:52,520",
+      "before": "إنه ناج.\nضعيف جدًا، لكن أبقوا أعينكم عليه.",
+      "after": "إنه ناج.\nضعيف جدًا، لكن أبقيا أعينكما عليه.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E09-I-520",
+      "episodeId": "S07E09",
+      "file": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 520,
+      "start": "00:40:50,720",
+      "end": "00:40:53,000",
+      "before": "متى وأينما تشائين.",
+      "after": "متى وأينما تشاء.",
+      "decision": "approved"
+    }
+  ]
+}

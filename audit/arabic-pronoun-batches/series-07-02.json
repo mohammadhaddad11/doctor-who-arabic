@@ -1,0 +1,2490 @@
+{
+  "id": "series-07-02",
+  "date": "2026-12-08",
+  "type": "completed_targeted_correction",
+  "episodes": [
+    {
+      "episodeId": "S07E14",
+      "title": "The Snowmen (Special)",
+      "file": "ar-improved/S07E06_the_snowmen_special.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E14_the_snowmen_special.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/33-6.htm",
+      "transcriptAlignment": {
+        "medium": 317,
+        "high": 592,
+        "unmatched": 32,
+        "low": 56
+      },
+      "automaticCues": 997,
+      "contextualCues": 590,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          3
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          37,
+          38
+        ],
+        [
+          40,
+          40
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          45,
+          45
+        ],
+        [
+          48,
+          51
+        ],
+        [
+          65,
+          68
+        ],
+        [
+          70,
+          74
+        ],
+        [
+          77,
+          80
+        ],
+        [
+          82,
+          86
+        ],
+        [
+          88,
+          88
+        ],
+        [
+          91,
+          93
+        ],
+        [
+          95,
+          96
+        ],
+        [
+          99,
+          99
+        ],
+        [
+          102,
+          106
+        ],
+        [
+          108,
+          111
+        ],
+        [
+          113,
+          116
+        ],
+        [
+          118,
+          118
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          123,
+          125
+        ],
+        [
+          128,
+          129
+        ],
+        [
+          132,
+          132
+        ],
+        [
+          134,
+          140
+        ],
+        [
+          142,
+          144
+        ],
+        [
+          147,
+          155
+        ],
+        [
+          157,
+          158
+        ],
+        [
+          161,
+          171
+        ],
+        [
+          173,
+          191
+        ],
+        [
+          193,
+          198
+        ],
+        [
+          200,
+          200
+        ],
+        [
+          202,
+          203
+        ],
+        [
+          208,
+          208
+        ],
+        [
+          210,
+          216
+        ],
+        [
+          219,
+          219
+        ],
+        [
+          221,
+          223
+        ],
+        [
+          225,
+          225
+        ],
+        [
+          228,
+          228
+        ],
+        [
+          230,
+          230
+        ],
+        [
+          237,
+          237
+        ],
+        [
+          240,
+          240
+        ],
+        [
+          242,
+          245
+        ],
+        [
+          247,
+          248
+        ],
+        [
+          253,
+          253
+        ],
+        [
+          259,
+          260
+        ],
+        [
+          267,
+          267
+        ],
+        [
+          269,
+          269
+        ],
+        [
+          271,
+          271
+        ],
+        [
+          273,
+          273
+        ],
+        [
+          275,
+          275
+        ],
+        [
+          277,
+          277
+        ],
+        [
+          279,
+          280
+        ],
+        [
+          282,
+          284
+        ],
+        [
+          286,
+          287
+        ],
+        [
+          289,
+          289
+        ],
+        [
+          291,
+          292
+        ],
+        [
+          296,
+          305
+        ],
+        [
+          307,
+          310
+        ],
+        [
+          313,
+          314
+        ],
+        [
+          317,
+          320
+        ],
+        [
+          324,
+          325
+        ],
+        [
+          328,
+          329
+        ],
+        [
+          331,
+          333
+        ],
+        [
+          335,
+          339
+        ],
+        [
+          342,
+          345
+        ],
+        [
+          347,
+          347
+        ],
+        [
+          349,
+          352
+        ],
+        [
+          354,
+          357
+        ],
+        [
+          359,
+          359
+        ],
+        [
+          361,
+          361
+        ],
+        [
+          363,
+          363
+        ],
+        [
+          365,
+          365
+        ],
+        [
+          367,
+          368
+        ],
+        [
+          370,
+          370
+        ],
+        [
+          375,
+          376
+        ],
+        [
+          378,
+          378
+        ],
+        [
+          381,
+          386
+        ],
+        [
+          388,
+          392
+        ],
+        [
+          394,
+          397
+        ],
+        [
+          407,
+          407
+        ],
+        [
+          409,
+          416
+        ],
+        [
+          418,
+          418
+        ],
+        [
+          420,
+          421
+        ],
+        [
+          424,
+          425
+        ],
+        [
+          427,
+          427
+        ],
+        [
+          429,
+          429
+        ],
+        [
+          431,
+          431
+        ],
+        [
+          433,
+          435
+        ],
+        [
+          441,
+          443
+        ],
+        [
+          448,
+          453
+        ],
+        [
+          455,
+          456
+        ],
+        [
+          458,
+          460
+        ],
+        [
+          463,
+          470
+        ],
+        [
+          475,
+          476
+        ],
+        [
+          482,
+          483
+        ],
+        [
+          485,
+          487
+        ],
+        [
+          489,
+          489
+        ],
+        [
+          491,
+          491
+        ],
+        [
+          493,
+          495
+        ],
+        [
+          497,
+          497
+        ],
+        [
+          501,
+          501
+        ],
+        [
+          503,
+          505
+        ],
+        [
+          507,
+          510
+        ],
+        [
+          514,
+          514
+        ],
+        [
+          517,
+          518
+        ],
+        [
+          520,
+          520
+        ],
+        [
+          522,
+          522
+        ],
+        [
+          524,
+          524
+        ],
+        [
+          526,
+          527
+        ],
+        [
+          529,
+          534
+        ],
+        [
+          537,
+          541
+        ],
+        [
+          545,
+          548
+        ],
+        [
+          550,
+          551
+        ],
+        [
+          557,
+          563
+        ],
+        [
+          565,
+          566
+        ],
+        [
+          568,
+          569
+        ],
+        [
+          571,
+          573
+        ],
+        [
+          575,
+          581
+        ],
+        [
+          588,
+          588
+        ],
+        [
+          592,
+          593
+        ],
+        [
+          595,
+          596
+        ],
+        [
+          600,
+          600
+        ],
+        [
+          602,
+          604
+        ],
+        [
+          606,
+          609
+        ],
+        [
+          613,
+          616
+        ],
+        [
+          622,
+          623
+        ],
+        [
+          625,
+          625
+        ],
+        [
+          627,
+          627
+        ],
+        [
+          629,
+          630
+        ],
+        [
+          634,
+          634
+        ],
+        [
+          638,
+          643
+        ],
+        [
+          645,
+          648
+        ],
+        [
+          650,
+          650
+        ],
+        [
+          652,
+          655
+        ],
+        [
+          657,
+          657
+        ],
+        [
+          659,
+          659
+        ],
+        [
+          661,
+          666
+        ],
+        [
+          668,
+          670
+        ],
+        [
+          672,
+          673
+        ],
+        [
+          675,
+          675
+        ],
+        [
+          678,
+          682
+        ],
+        [
+          685,
+          689
+        ],
+        [
+          692,
+          694
+        ],
+        [
+          696,
+          696
+        ],
+        [
+          698,
+          704
+        ],
+        [
+          708,
+          718
+        ],
+        [
+          721,
+          721
+        ],
+        [
+          724,
+          726
+        ],
+        [
+          729,
+          730
+        ],
+        [
+          732,
+          740
+        ],
+        [
+          745,
+          748
+        ],
+        [
+          753,
+          753
+        ],
+        [
+          755,
+          756
+        ],
+        [
+          761,
+          767
+        ],
+        [
+          770,
+          775
+        ],
+        [
+          778,
+          781
+        ],
+        [
+          783,
+          786
+        ],
+        [
+          790,
+          791
+        ],
+        [
+          794,
+          797
+        ],
+        [
+          799,
+          799
+        ],
+        [
+          803,
+          803
+        ],
+        [
+          805,
+          805
+        ],
+        [
+          807,
+          808
+        ],
+        [
+          810,
+          813
+        ],
+        [
+          817,
+          819
+        ],
+        [
+          821,
+          822
+        ],
+        [
+          829,
+          829
+        ],
+        [
+          836,
+          836
+        ],
+        [
+          838,
+          848
+        ],
+        [
+          851,
+          854
+        ],
+        [
+          862,
+          862
+        ],
+        [
+          864,
+          864
+        ],
+        [
+          866,
+          867
+        ],
+        [
+          869,
+          871
+        ],
+        [
+          876,
+          877
+        ],
+        [
+          879,
+          881
+        ],
+        [
+          885,
+          885
+        ],
+        [
+          887,
+          890
+        ],
+        [
+          892,
+          892
+        ],
+        [
+          896,
+          898
+        ],
+        [
+          901,
+          904
+        ],
+        [
+          907,
+          909
+        ],
+        [
+          911,
+          911
+        ],
+        [
+          914,
+          914
+        ],
+        [
+          919,
+          919
+        ],
+        [
+          921,
+          921
+        ],
+        [
+          923,
+          925
+        ],
+        [
+          927,
+          927
+        ],
+        [
+          929,
+          929
+        ],
+        [
+          931,
+          931
+        ],
+        [
+          933,
+          934
+        ],
+        [
+          938,
+          939
+        ],
+        [
+          941,
+          941
+        ],
+        [
+          950,
+          950
+        ],
+        [
+          952,
+          953
+        ],
+        [
+          955,
+          959
+        ],
+        [
+          963,
+          963
+        ],
+        [
+          965,
+          967
+        ],
+        [
+          969,
+          974
+        ],
+        [
+          976,
+          976
+        ],
+        [
+          978,
+          978
+        ],
+        [
+          987,
+          991
+        ],
+        [
+          993,
+          993
+        ],
+        [
+          995,
+          995
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 9,
+      "pendingVerificationIds": [
+        "S07E14-I-243",
+        "S07E14-I-655"
+      ],
+      "preCorrectionSha256": "bbd788309b0e52788397eade942146d278b3829b42420976a549ea2d39d03915",
+      "currentSha256": "b47d325240859369ffcbe7005f936f20a10581944160b8c2e1700c46b135eb93"
+    },
+    {
+      "episodeId": "S07E16",
+      "title": "The Bells of Saint John",
+      "file": "ar-improved/S07E07_the_bells_of_saint_john.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E16_the_bells_of_saint_john.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/33-7.htm",
+      "transcriptAlignment": {
+        "medium": 229,
+        "high": 323,
+        "low": 77,
+        "unmatched": 30
+      },
+      "automaticCues": 659,
+      "contextualCues": 439,
+      "contextuallyReviewedCueRanges": [
+        [
+          3,
+          4
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          20,
+          22
+        ],
+        [
+          24,
+          33
+        ],
+        [
+          35,
+          40
+        ],
+        [
+          44,
+          51
+        ],
+        [
+          53,
+          54
+        ],
+        [
+          56,
+          62
+        ],
+        [
+          64,
+          65
+        ],
+        [
+          67,
+          81
+        ],
+        [
+          83,
+          84
+        ],
+        [
+          86,
+          87
+        ],
+        [
+          90,
+          95
+        ],
+        [
+          97,
+          99
+        ],
+        [
+          101,
+          103
+        ],
+        [
+          105,
+          105
+        ],
+        [
+          113,
+          119
+        ],
+        [
+          121,
+          125
+        ],
+        [
+          127,
+          128
+        ],
+        [
+          130,
+          130
+        ],
+        [
+          132,
+          132
+        ],
+        [
+          134,
+          137
+        ],
+        [
+          139,
+          141
+        ],
+        [
+          144,
+          144
+        ],
+        [
+          146,
+          146
+        ],
+        [
+          148,
+          157
+        ],
+        [
+          159,
+          159
+        ],
+        [
+          161,
+          165
+        ],
+        [
+          169,
+          175
+        ],
+        [
+          179,
+          179
+        ],
+        [
+          182,
+          182
+        ],
+        [
+          184,
+          201
+        ],
+        [
+          205,
+          206
+        ],
+        [
+          209,
+          209
+        ],
+        [
+          212,
+          213
+        ],
+        [
+          217,
+          218
+        ],
+        [
+          221,
+          221
+        ],
+        [
+          225,
+          225
+        ],
+        [
+          230,
+          235
+        ],
+        [
+          237,
+          242
+        ],
+        [
+          247,
+          247
+        ],
+        [
+          250,
+          251
+        ],
+        [
+          253,
+          255
+        ],
+        [
+          257,
+          261
+        ],
+        [
+          263,
+          268
+        ],
+        [
+          270,
+          271
+        ],
+        [
+          275,
+          275
+        ],
+        [
+          281,
+          282
+        ],
+        [
+          284,
+          289
+        ],
+        [
+          292,
+          300
+        ],
+        [
+          302,
+          302
+        ],
+        [
+          304,
+          304
+        ],
+        [
+          307,
+          308
+        ],
+        [
+          310,
+          310
+        ],
+        [
+          312,
+          313
+        ],
+        [
+          318,
+          318
+        ],
+        [
+          322,
+          322
+        ],
+        [
+          324,
+          325
+        ],
+        [
+          328,
+          332
+        ],
+        [
+          335,
+          335
+        ],
+        [
+          337,
+          338
+        ],
+        [
+          341,
+          345
+        ],
+        [
+          348,
+          348
+        ],
+        [
+          351,
+          352
+        ],
+        [
+          359,
+          360
+        ],
+        [
+          362,
+          364
+        ],
+        [
+          366,
+          366
+        ],
+        [
+          368,
+          368
+        ],
+        [
+          370,
+          370
+        ],
+        [
+          376,
+          377
+        ],
+        [
+          383,
+          385
+        ],
+        [
+          387,
+          388
+        ],
+        [
+          392,
+          400
+        ],
+        [
+          402,
+          404
+        ],
+        [
+          406,
+          412
+        ],
+        [
+          414,
+          415
+        ],
+        [
+          417,
+          421
+        ],
+        [
+          423,
+          423
+        ],
+        [
+          425,
+          427
+        ],
+        [
+          429,
+          430
+        ],
+        [
+          432,
+          436
+        ],
+        [
+          438,
+          446
+        ],
+        [
+          448,
+          452
+        ],
+        [
+          455,
+          468
+        ],
+        [
+          470,
+          470
+        ],
+        [
+          472,
+          472
+        ],
+        [
+          475,
+          478
+        ],
+        [
+          481,
+          481
+        ],
+        [
+          484,
+          485
+        ],
+        [
+          487,
+          488
+        ],
+        [
+          492,
+          492
+        ],
+        [
+          494,
+          499
+        ],
+        [
+          502,
+          506
+        ],
+        [
+          508,
+          509
+        ],
+        [
+          511,
+          521
+        ],
+        [
+          529,
+          533
+        ],
+        [
+          535,
+          546
+        ],
+        [
+          548,
+          548
+        ],
+        [
+          551,
+          552
+        ],
+        [
+          554,
+          555
+        ],
+        [
+          557,
+          558
+        ],
+        [
+          560,
+          564
+        ],
+        [
+          567,
+          569
+        ],
+        [
+          573,
+          573
+        ],
+        [
+          578,
+          578
+        ],
+        [
+          583,
+          583
+        ],
+        [
+          585,
+          586
+        ],
+        [
+          589,
+          604
+        ],
+        [
+          607,
+          609
+        ],
+        [
+          611,
+          612
+        ],
+        [
+          614,
+          615
+        ],
+        [
+          617,
+          626
+        ],
+        [
+          630,
+          632
+        ],
+        [
+          634,
+          638
+        ],
+        [
+          640,
+          640
+        ],
+        [
+          646,
+          652
+        ],
+        [
+          657,
+          657
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 9,
+      "pendingVerificationIds": [
+        "S07E16-I-475",
+        "S07E16-I-545"
+      ],
+      "preCorrectionSha256": "225c2d877c71e3d3b2bc1bf1726b17029d38faaf9a01061f21f45e21322ae0ae",
+      "currentSha256": "06b41c1f74787293548167c061729235ca8749da358f30f11ffa472a6fa94526"
+    },
+    {
+      "episodeId": "S07E17",
+      "title": "The Rings of Akhaten",
+      "file": "ar-improved/S07E08_the_rings_of_akhaten.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E17_the_rings_of_akhaten.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/33-8.htm",
+      "transcriptAlignment": {
+        "medium": 180,
+        "high": 274,
+        "unmatched": 30,
+        "low": 49
+      },
+      "automaticCues": 533,
+      "contextualCues": 314,
+      "contextuallyReviewedCueRanges": [
+        [
+          2,
+          4
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          24,
+          31
+        ],
+        [
+          33,
+          33
+        ],
+        [
+          35,
+          38
+        ],
+        [
+          40,
+          41
+        ],
+        [
+          43,
+          44
+        ],
+        [
+          48,
+          48
+        ],
+        [
+          52,
+          52
+        ],
+        [
+          55,
+          55
+        ],
+        [
+          59,
+          62
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          69,
+          69
+        ],
+        [
+          71,
+          71
+        ],
+        [
+          73,
+          73
+        ],
+        [
+          80,
+          80
+        ],
+        [
+          82,
+          82
+        ],
+        [
+          84,
+          84
+        ],
+        [
+          86,
+          86
+        ],
+        [
+          88,
+          88
+        ],
+        [
+          92,
+          92
+        ],
+        [
+          96,
+          96
+        ],
+        [
+          99,
+          99
+        ],
+        [
+          102,
+          105
+        ],
+        [
+          108,
+          108
+        ],
+        [
+          110,
+          112
+        ],
+        [
+          118,
+          118
+        ],
+        [
+          122,
+          132
+        ],
+        [
+          134,
+          135
+        ],
+        [
+          137,
+          138
+        ],
+        [
+          140,
+          140
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          148,
+          157
+        ],
+        [
+          159,
+          160
+        ],
+        [
+          164,
+          169
+        ],
+        [
+          171,
+          171
+        ],
+        [
+          174,
+          174
+        ],
+        [
+          176,
+          178
+        ],
+        [
+          180,
+          180
+        ],
+        [
+          182,
+          182
+        ],
+        [
+          185,
+          187
+        ],
+        [
+          189,
+          195
+        ],
+        [
+          197,
+          197
+        ],
+        [
+          199,
+          200
+        ],
+        [
+          203,
+          205
+        ],
+        [
+          207,
+          207
+        ],
+        [
+          220,
+          220
+        ],
+        [
+          226,
+          229
+        ],
+        [
+          232,
+          235
+        ],
+        [
+          238,
+          238
+        ],
+        [
+          241,
+          243
+        ],
+        [
+          245,
+          246
+        ],
+        [
+          248,
+          248
+        ],
+        [
+          252,
+          261
+        ],
+        [
+          263,
+          267
+        ],
+        [
+          270,
+          270
+        ],
+        [
+          274,
+          274
+        ],
+        [
+          276,
+          276
+        ],
+        [
+          278,
+          280
+        ],
+        [
+          283,
+          292
+        ],
+        [
+          294,
+          297
+        ],
+        [
+          299,
+          299
+        ],
+        [
+          301,
+          301
+        ],
+        [
+          304,
+          304
+        ],
+        [
+          307,
+          311
+        ],
+        [
+          313,
+          325
+        ],
+        [
+          327,
+          327
+        ],
+        [
+          329,
+          329
+        ],
+        [
+          331,
+          338
+        ],
+        [
+          343,
+          344
+        ],
+        [
+          346,
+          347
+        ],
+        [
+          349,
+          350
+        ],
+        [
+          354,
+          355
+        ],
+        [
+          358,
+          358
+        ],
+        [
+          360,
+          360
+        ],
+        [
+          362,
+          362
+        ],
+        [
+          364,
+          365
+        ],
+        [
+          369,
+          370
+        ],
+        [
+          372,
+          375
+        ],
+        [
+          377,
+          380
+        ],
+        [
+          385,
+          385
+        ],
+        [
+          389,
+          391
+        ],
+        [
+          396,
+          397
+        ],
+        [
+          400,
+          406
+        ],
+        [
+          412,
+          413
+        ],
+        [
+          418,
+          421
+        ],
+        [
+          423,
+          423
+        ],
+        [
+          425,
+          426
+        ],
+        [
+          428,
+          437
+        ],
+        [
+          439,
+          442
+        ],
+        [
+          448,
+          455
+        ],
+        [
+          457,
+          457
+        ],
+        [
+          461,
+          461
+        ],
+        [
+          465,
+          475
+        ],
+        [
+          479,
+          479
+        ],
+        [
+          481,
+          483
+        ],
+        [
+          485,
+          488
+        ],
+        [
+          492,
+          492
+        ],
+        [
+          494,
+          496
+        ],
+        [
+          503,
+          508
+        ],
+        [
+          510,
+          510
+        ],
+        [
+          512,
+          520
+        ],
+        [
+          522,
+          522
+        ],
+        [
+          524,
+          524
+        ],
+        [
+          526,
+          527
+        ],
+        [
+          531,
+          533
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 3,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "2b331dd91a17731a992052e954bbdbae6e2ac8684fb9f16159975a7f6aef8785",
+      "currentSha256": "5e50dd733ee36725afea6fc0beb61706995080138db8df526e63942ce2afacb1"
+    }
+  ],
+  "approval": "audit/arabic-pronoun-batches/series-07-02-approval.json",
+  "backup": ".recovery-backups/2026-12-06-arabic-pronouns-series-07-02/original",
+  "reviewPacket": ".subtitle-audit-cache/pronoun-hybrid/project-024.json",
+  "targetedPacket": ".subtitle-audit-cache/pronoun-hybrid/project-024-targeted.json",
+  "expandedSceneCues": ".subtitle-audit-cache/pronoun-hybrid/project-024-scene-cues.json",
+  "findings": [
+    {
+      "id": "S07E14-I-120",
+      "episodeId": "S07E14",
+      "title": "The Snowmen (Special)",
+      "subtitleFile": "ar-improved/S07E06_the_snowmen_special.improved.ar.srt",
+      "cue": 120,
+      "start": "00:09:09,200",
+      "end": "00:09:11,000",
+      "currentArabic": "ما الذي تظنين\nأنهم يفعلونه هناك؟",
+      "proposedArabic": "ما الذي تظن\nأنهم يفعلونه هناك؟",
+      "speaker": "Strax",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Strax asks the Doctor what the people inside Simeon's institute are doing. The Doctor replies that the snow is new and may be alien.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_the_snowmen_special.srt",
+        "cue": 125,
+        "text": "What do you suppose\nthey're doing in there?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-6.htm"
+      ]
+    },
+    {
+      "id": "S07E14-I-195",
+      "episodeId": "S07E14",
+      "title": "The Snowmen (Special)",
+      "subtitleFile": "ar-improved/S07E06_the_snowmen_special.improved.ar.srt",
+      "cue": 195,
+      "start": "00:12:13,640",
+      "end": "00:12:15,400",
+      "currentArabic": "دعها تعضك...",
+      "proposedArabic": "دعيها تعضك...",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara Oswald",
+      "explanation": "The Doctor explains to Clara what the memory worm would do if it bit her. He continues addressing Clara in the next cue.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_the_snowmen_special.srt",
+        "cue": 202,
+        "text": "Let it bite you...",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-6.htm"
+      ]
+    },
+    {
+      "id": "S07E14-I-243",
+      "episodeId": "S07E14",
+      "title": "The Snowmen (Special)",
+      "subtitleFile": "ar-improved/S07E06_the_snowmen_special.improved.ar.srt",
+      "cue": 243,
+      "start": "00:18:43,160",
+      "end": "00:18:45,720",
+      "currentArabic": "انظري إلى ذلك.\nلا بد أنه ذاب في الليل.",
+      "proposedArabic": null,
+      "speaker": "Clara Oswald",
+      "recipientOrReferent": "Clara herself or Mr Chilcott",
+      "explanation": "Clara comments on the snow as she leaves. The transcript places Chilcott following her just afterward, so the exclamation has no confirmed addressee.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_the_snowmen_special.srt",
+        "cue": 259,
+        "text": "Look at that.\nMust have thawed in the night.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-6.htm"
+      ]
+    },
+    {
+      "id": "S07E14-I-539",
+      "episodeId": "S07E14",
+      "title": "The Snowmen (Special)",
+      "subtitleFile": "ar-improved/S07E06_the_snowmen_special.improved.ar.srt",
+      "cue": 539,
+      "start": "00:32:39,960",
+      "end": "00:32:41,040",
+      "currentArabic": "نعم يا حبيبتي، هل لاحظت؟",
+      "proposedArabic": "نعم يا حبيبي، هل لاحظت؟",
+      "speaker": "Clara Oswald",
+      "recipientOrReferent": "Digby Latimer",
+      "explanation": "Digby tells Clara she is using her other voice. Clara replies directly to him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_the_snowmen_special.srt",
+        "cue": 559,
+        "text": "Yes, love, did you notice?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-6.htm"
+      ]
+    },
+    {
+      "id": "S07E14-I-606",
+      "episodeId": "S07E14",
+      "title": "The Snowmen (Special)",
+      "subtitleFile": "ar-improved/S07E06_the_snowmen_special.improved.ar.srt",
+      "cue": 606,
+      "start": "00:35:55,320",
+      "end": "00:35:58,240",
+      "currentArabic": "مربيتكم الحالية هي في الحقيقة\nنادلة سابقة تُدعى كلارا.",
+      "proposedArabic": "مربية أطفالك الحالية هي في الحقيقة\nنادلة سابقة تُدعى كلارا.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Captain Latimer",
+      "explanation": "Latimer asks who Clara is. The Doctor answers him about the governess of his children.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_the_snowmen_special.srt",
+        "cue": 628,
+        "text": "Your current governess is in reality\na former barmaid called Clara.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-6.htm"
+      ]
+    },
+    {
+      "id": "S07E14-I-607",
+      "episodeId": "S07E14",
+      "title": "The Snowmen (Special)",
+      "subtitleFile": "ar-improved/S07E06_the_snowmen_special.improved.ar.srt",
+      "cue": 607,
+      "start": "00:35:58,360",
+      "end": "00:36:01,560",
+      "currentArabic": "- هكذا تُفعل!\n- وفي هذه الأثناء، مربيتكم السابقة",
+      "proposedArabic": "- هكذا تُفعل!\n- وفي هذه الأثناء، مربية أطفالك السابقة",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Captain Latimer",
+      "explanation": "The Doctor continues explaining the identity of Latimer's former governess. The first line is a separate speaker.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_the_snowmen_special.srt",
+        "cue": 629,
+        "text": "- That's the way to do it!\n- Meanwhile, your previous governess",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-6.htm"
+      ]
+    },
+    {
+      "id": "S07E14-I-655",
+      "episodeId": "S07E14",
+      "title": "The Snowmen (Special)",
+      "subtitleFile": "ar-improved/S07E06_the_snowmen_special.improved.ar.srt",
+      "cue": 655,
+      "start": "00:38:36,240",
+      "end": "00:38:38,520",
+      "currentArabic": "حسنًا، إذا اعتنيت بكل من هنا،\nفيمكنني أن... كلارا!",
+      "proposedArabic": null,
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara Oswald or someone remaining with the household",
+      "explanation": "The Doctor gives an unfinished instruction during a transition between talking to Latimer and following Clara. The transcript does not identify the recipient.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_the_snowmen_special.srt",
+        "cue": 681,
+        "text": "Right, if you look after everyone here,\nthen I can... Clara!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-6.htm"
+      ]
+    },
+    {
+      "id": "S07E14-I-753",
+      "episodeId": "S07E14",
+      "title": "The Snowmen (Special)",
+      "subtitleFile": "ar-improved/S07E06_the_snowmen_special.improved.ar.srt",
+      "cue": 753,
+      "start": "00:43:20,160",
+      "end": "00:43:22,360",
+      "currentArabic": "- كلارا!\n- اتركني!",
+      "proposedArabic": "- كلارا!\n- اتركيني!",
+      "speaker": "Clara Oswald",
+      "recipientOrReferent": "The ice governess",
+      "explanation": "The ice governess grabs Clara and drags her from the TARDIS. Clara tells her to let go.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_the_snowmen_special.srt",
+        "cue": 779,
+        "text": "- Clara!\n- Get off of me!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-6.htm"
+      ]
+    },
+    {
+      "id": "S07E14-I-755",
+      "episodeId": "S07E14",
+      "title": "The Snowmen (Special)",
+      "subtitleFile": "ar-improved/S07E06_the_snowmen_special.improved.ar.srt",
+      "cue": 755,
+      "start": "00:43:25,000",
+      "end": "00:43:26,680",
+      "currentArabic": "- اتركني!\n- أطلقها. أطلقها الآن!",
+      "proposedArabic": "- اتركيني!\n- أطلقيها. أطلقيها الآن!",
+      "speaker": "Clara Oswald and the Doctor",
+      "recipientOrReferent": "The ice governess",
+      "explanation": "Both speakers direct these commands to the governess, who is holding Clara.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_the_snowmen_special.srt",
+        "cue": 781,
+        "text": "- Get off!\n- Let her go. Let her go now!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-6.htm"
+      ]
+    },
+    {
+      "id": "S07E14-I-756",
+      "episodeId": "S07E14",
+      "title": "The Snowmen (Special)",
+      "subtitleFile": "ar-improved/S07E06_the_snowmen_special.improved.ar.srt",
+      "cue": 756,
+      "start": "00:43:26,800",
+      "end": "00:43:28,120",
+      "currentArabic": "- الآن!\n- اتركني!",
+      "proposedArabic": "- الآن!\n- اتركيني!",
+      "speaker": "Clara Oswald",
+      "recipientOrReferent": "The ice governess",
+      "explanation": "Clara repeats the command to the governess immediately before they fall.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_the_snowmen_special.srt",
+        "cue": 782,
+        "text": "- Now!\n- Get off of me!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-6.htm"
+      ]
+    },
+    {
+      "id": "S07E14-I-927",
+      "episodeId": "S07E14",
+      "title": "The Snowmen (Special)",
+      "subtitleFile": "ar-improved/S07E06_the_snowmen_special.improved.ar.srt",
+      "cue": 927,
+      "start": "00:54:46,640",
+      "end": "00:54:47,560",
+      "currentArabic": "أنا آسفة.",
+      "proposedArabic": "أنا آسف.",
+      "speaker": "Strax",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Strax tells the Doctor that Clara has only moments left to live.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_the_snowmen_special.srt",
+        "cue": 960,
+        "text": "I'm sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-6.htm"
+      ]
+    },
+    {
+      "id": "S07E16-I-59",
+      "episodeId": "S07E16",
+      "title": "The Bells of Saint John",
+      "subtitleFile": "ar-improved/S07E07_the_bells_of_saint_john.improved.ar.srt",
+      "cue": 59,
+      "start": "00:04:35,880",
+      "end": "00:04:38,600",
+      "currentArabic": "الحادي عشر هو الأفضل.\nستبكين عينيك.",
+      "proposedArabic": "الحادي عشر هو الأفضل.\nستبكي كثيرًا.",
+      "speaker": "Clara Oswald",
+      "recipientOrReferent": "Artie",
+      "explanation": "Clara asks Artie what chapter he is reading. He answers that he is on chapter ten, and she tells him how emotional the next one is.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_the_bells_of_saint_john.srt",
+        "cue": 64,
+        "text": "(GASPS) Eleven is the best.\nYou'll cry your eyes out.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-7.htm"
+      ]
+    },
+    {
+      "id": "S07E16-I-141",
+      "episodeId": "S07E16",
+      "title": "The Bells of Saint John",
+      "subtitleFile": "ar-improved/S07E07_the_bells_of_saint_john.improved.ar.srt",
+      "cue": 141,
+      "start": "00:09:39,360",
+      "end": "00:09:41,080",
+      "currentArabic": "ألم تريدي التحدث إليّ؟",
+      "proposedArabic": "ألم تُرد التحدث إليّ؟",
+      "speaker": "Miss Kizlet",
+      "recipientOrReferent": "Mahler",
+      "explanation": "Miss Kizlet asks Mahler whether he wanted to speak to her. Mahler immediately voices his concern about the uploads.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_the_bells_of_saint_john.srt",
+        "cue": 151,
+        "text": "Didn't you want to speak to me?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-7.htm"
+      ]
+    },
+    {
+      "id": "S07E16-I-404",
+      "episodeId": "S07E16",
+      "title": "The Bells of Saint John",
+      "subtitleFile": "ar-improved/S07E07_the_bells_of_saint_john.improved.ar.srt",
+      "cue": 404,
+      "start": "00:28:16,240",
+      "end": "00:28:18,520",
+      "currentArabic": "إذًا، أخبرني، منذ متى\nتعتنين بهذين الطفلين؟",
+      "proposedArabic": "إذًا، أخبريني، منذ متى\nتعتنين بهذين الطفلين؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara Oswald",
+      "explanation": "The Doctor asks Clara how long she has looked after Angie and Artie.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_the_bells_of_saint_john.srt",
+        "cue": 461,
+        "text": "So, tell me, how long have you been\nlooking after those kids?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-7.htm"
+      ]
+    },
+    {
+      "id": "S07E16-I-418",
+      "episodeId": "S07E16",
+      "title": "The Bells of Saint John",
+      "subtitleFile": "ar-improved/S07E07_the_bells_of_saint_john.improved.ar.srt",
+      "cue": 418,
+      "start": "00:28:44,440",
+      "end": "00:28:45,560",
+      "currentArabic": "إذا لم أستطع إيجادهم،\nفأنت قطعًا لن تستطيعين.",
+      "proposedArabic": "إذا لم أستطع إيجادهم،\nفأنت قطعًا لن تستطيعي.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara Oswald",
+      "explanation": "The Doctor tells Clara she cannot locate their pursuers if he cannot. Clara replies that she has computing skills from the upload.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_the_bells_of_saint_john.srt",
+        "cue": 475,
+        "text": "If I can't find them,\nyou definitely can't.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-7.htm"
+      ]
+    },
+    {
+      "id": "S07E16-I-475",
+      "episodeId": "S07E16",
+      "title": "The Bells of Saint John",
+      "subtitleFile": "ar-improved/S07E07_the_bells_of_saint_john.improved.ar.srt",
+      "cue": 475,
+      "start": "00:32:18,040",
+      "end": "00:32:20,200",
+      "currentArabic": "لا أعرف من أنت\nولا لماذا تفعل هذا،",
+      "proposedArabic": null,
+      "speaker": "The Doctor",
+      "recipientOrReferent": "The unknown operator or the person speaking on the operator's behalf",
+      "explanation": "The Doctor says he does not know who is speaking as the operator switches between several people. The intended gender cannot be established from this turn.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_the_bells_of_saint_john.srt",
+        "cue": 543,
+        "text": "I don't know who you are\nor why you are doing this",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-7.htm"
+      ]
+    },
+    {
+      "id": "S07E16-I-487",
+      "episodeId": "S07E16",
+      "title": "The Bells of Saint John",
+      "subtitleFile": "ar-improved/S07E07_the_bells_of_saint_john.improved.ar.srt",
+      "cue": 487,
+      "start": "00:32:52,040",
+      "end": "00:32:54,240",
+      "currentArabic": "أنا متأكدة من ذلك. أحدهم يخترق\nكاميرات الويب، كلها.",
+      "proposedArabic": "أنا متأكد من ذلك. أحدهم يخترق\nكاميرات الويب، كلها.",
+      "speaker": "Alexei",
+      "recipientOrReferent": "Mahler and the office staff",
+      "explanation": "Alexei says he is sure someone is accessing all the webcams. Mahler immediately instructs the staff to check them.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_the_bells_of_saint_john.srt",
+        "cue": 556,
+        "text": "I'm sure of it. Someone's hacking\nthe webcams, all of them.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-7.htm"
+      ]
+    },
+    {
+      "id": "S07E16-I-540",
+      "episodeId": "S07E16",
+      "title": "The Bells of Saint John",
+      "subtitleFile": "ar-improved/S07E07_the_bells_of_saint_john.improved.ar.srt",
+      "cue": 540,
+      "start": "00:37:01,000",
+      "end": "00:37:02,360",
+      "currentArabic": "آسف على تيار الهواء.",
+      "proposedArabic": "آسفة على تيار الهواء.",
+      "speaker": "Miss Kizlet",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Miss Kizlet apologizes for the draught after the Doctor crashes through the window.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_the_bells_of_saint_john.srt",
+        "cue": 622,
+        "text": "Sorry about the draught.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-7.htm"
+      ]
+    },
+    {
+      "id": "S07E16-I-545",
+      "episodeId": "S07E16",
+      "title": "The Bells of Saint John",
+      "subtitleFile": "ar-improved/S07E07_the_bells_of_saint_john.improved.ar.srt",
+      "cue": 545,
+      "start": "00:37:13,880",
+      "end": "00:37:16,440",
+      "currentArabic": "إذًا نزّلوا السحابة كلها،\nكل من حبسْتموهم هناك.",
+      "proposedArabic": null,
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Miss Kizlet or her operation as a group",
+      "explanation": "The Doctor directs Miss Kizlet to release Clara, then asks for the entire cloud to be downloaded. The request can be addressed to Kizlet or to the people responsible for trapping everyone.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_the_bells_of_saint_john.srt",
+        "cue": 627,
+        "text": "Then download the entire cloud,\neveryone you've trapped in there.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-7.htm"
+      ]
+    },
+    {
+      "id": "S07E16-I-596",
+      "episodeId": "S07E16",
+      "title": "The Bells of Saint John",
+      "subtitleFile": "ar-improved/S07E07_the_bells_of_saint_john.improved.ar.srt",
+      "cue": 596,
+      "start": "00:40:52,080",
+      "end": "00:40:54,920",
+      "currentArabic": "أنا آسفة.",
+      "proposedArabic": "أنا آسف.",
+      "speaker": "Alexei",
+      "recipientOrReferent": "The UNIT officers",
+      "explanation": "The scene transcript identifies Alexei as the speaker who apologizes and then asks where he is after the reset.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_the_bells_of_saint_john.srt",
+        "cue": 685,
+        "text": "(PANTING) I'm sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-7.htm"
+      ]
+    },
+    {
+      "id": "S07E16-I-607",
+      "episodeId": "S07E16",
+      "title": "The Bells of Saint John",
+      "subtitleFile": "ar-improved/S07E07_the_bells_of_saint_john.improved.ar.srt",
+      "cue": 607,
+      "start": "00:41:48,200",
+      "end": "00:41:49,240",
+      "currentArabic": "ادخل!",
+      "proposedArabic": "ادخلي!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara Oswald",
+      "explanation": "The Doctor invites Clara inside when she visits the TARDIS.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_the_bells_of_saint_john.srt",
+        "cue": 699,
+        "text": "Come in!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-7.htm"
+      ]
+    },
+    {
+      "id": "S07E16-I-609",
+      "episodeId": "S07E16",
+      "title": "The Bells of Saint John",
+      "subtitleFile": "ar-improved/S07E07_the_bells_of_saint_john.improved.ar.srt",
+      "cue": 609,
+      "start": "00:41:57,640",
+      "end": "00:41:59,920",
+      "currentArabic": "لم تجب عن سؤالي.",
+      "proposedArabic": "لم تجيبي عن سؤالي.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara Oswald",
+      "explanation": "The Doctor tells Clara she has yet to answer his question about why she works as a nanny.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_the_bells_of_saint_john.srt",
+        "cue": 701,
+        "text": "You didn't answer my question.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-7.htm"
+      ]
+    },
+    {
+      "id": "S07E17-I-203",
+      "episodeId": "S07E17",
+      "title": "The Rings of Akhaten",
+      "subtitleFile": "ar-improved/S07E08_the_rings_of_akhaten.improved.ar.srt",
+      "cue": 203,
+      "start": "00:17:36,680",
+      "end": "00:17:38,320",
+      "currentArabic": "آسفة.",
+      "proposedArabic": "آسف.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "The audience in the amphitheatre",
+      "explanation": "The Doctor apologizes after shushing Clara while they find a place to sit.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E17_the_rings_of_akhaten.srt",
+        "cue": 243,
+        "text": "-Sorry.\n-(GROWLING)",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-8.htm"
+      ]
+    },
+    {
+      "id": "S07E17-I-280",
+      "episodeId": "S07E17",
+      "title": "The Rings of Akhaten",
+      "subtitleFile": "ar-improved/S07E08_the_rings_of_akhaten.improved.ar.srt",
+      "cue": 280,
+      "start": "00:24:08,520",
+      "end": "00:24:10,240",
+      "currentArabic": "ارحلوا! ستوقظونه.",
+      "proposedArabic": "ارحلي! ستوقظينه.",
+      "speaker": "Merry Galel",
+      "recipientOrReferent": "Clara Oswald",
+      "explanation": "Clara approaches Merry inside the pyramid while the Doctor is still holding the heavy door. Merry tells Clara to leave.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E17_the_rings_of_akhaten.srt",
+        "cue": 335,
+        "text": "Leave! You'll wake him.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-8.htm"
+      ]
+    },
+    {
+      "id": "S07E17-I-311",
+      "episodeId": "S07E17",
+      "title": "The Rings of Akhaten",
+      "subtitleFile": "ar-improved/S07E08_the_rings_of_akhaten.improved.ar.srt",
+      "cue": 311,
+      "start": "00:25:50,920",
+      "end": "00:25:54,600",
+      "currentArabic": "إنه قادم، سواء كنتم مستعدين أم لا.\nعليك أن تهرب.",
+      "proposedArabic": "إنه قادم، سواء كنت مستعدًا أم لا.\nعليك أن تهرب.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "The Chorister",
+      "explanation": "The Doctor turns from explaining the singing to Clara and addresses the singing man, warning him to run.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E17_the_rings_of_akhaten.srt",
+        "cue": 368,
+        "text": "He's coming, ready or not.\nYou want to run.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-8.htm"
+      ]
+    }
+  ],
+  "validation": {
+    "syntax": "Passed.",
+    "productionCheck": "Passed with zero failures and warnings.",
+    "improvedArabic": "Passed with zero failures and warnings.",
+    "torrent": "Passed, eight accepted with zero warnings. Generated report saved under the batch backup.",
+    "scopedModeration": "2,189 cues, zero failures. The 1,822 existing advisories were identical before and after.",
+    "repositoryModeration": "52,672 Torchwood cues, zero failures and 44,402 existing advisories across 80 files.",
+    "gitWhitespace": "The batch passed the default diff check. The full diff passed the CRLF-aware check. The default full diff flags pre-existing CRLF lines.",
+    "cueVerification": "Production bytes matched staged approvals for all 21 edits. Cue segmentation, numbering, timing, BOM, UTF-8, line endings and BiDi controls verified.",
+    "warningEvidence": "Exactly three Arabic source hashes refreshed, with all existing warning evidence preserved.",
+    "preservation": "Verified production hashes for all 99 previously completed files.",
+    "resume": "Three post-correction cache hits with no reviewed cue selected again."
+  }
+}

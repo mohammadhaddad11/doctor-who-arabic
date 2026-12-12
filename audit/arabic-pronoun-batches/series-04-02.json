@@ -1,0 +1,972 @@
+{
+  "id": "series-04-02",
+  "date": "2026-12-05",
+  "type": "completed_targeted_correction",
+  "episodes": [
+    {
+      "episodeId": "S04E03",
+      "title": "Planet of the Ood",
+      "file": "ar-improved/S04E03_planet_of_the_ood.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E03_planet_of_the_ood.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/30-3.htm",
+      "transcriptAlignment": {
+        "high": 375,
+        "unmatched": 32,
+        "low": 39,
+        "medium": 200
+      },
+      "automaticCues": 646,
+      "contextualCues": 297,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          18
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          32,
+          33
+        ],
+        [
+          35,
+          56
+        ],
+        [
+          58,
+          58
+        ],
+        [
+          78,
+          78
+        ],
+        [
+          87,
+          87
+        ],
+        [
+          92,
+          92
+        ],
+        [
+          95,
+          119
+        ],
+        [
+          137,
+          152
+        ],
+        [
+          165,
+          165
+        ],
+        [
+          167,
+          167
+        ],
+        [
+          170,
+          170
+        ],
+        [
+          183,
+          183
+        ],
+        [
+          207,
+          220
+        ],
+        [
+          227,
+          227
+        ],
+        [
+          233,
+          234
+        ],
+        [
+          252,
+          253
+        ],
+        [
+          266,
+          289
+        ],
+        [
+          303,
+          303
+        ],
+        [
+          313,
+          313
+        ],
+        [
+          318,
+          359
+        ],
+        [
+          362,
+          362
+        ],
+        [
+          387,
+          387
+        ],
+        [
+          395,
+          461
+        ],
+        [
+          464,
+          464
+        ],
+        [
+          484,
+          484
+        ],
+        [
+          493,
+          493
+        ],
+        [
+          499,
+          499
+        ],
+        [
+          501,
+          501
+        ],
+        [
+          503,
+          503
+        ],
+        [
+          520,
+          521
+        ],
+        [
+          581,
+          581
+        ],
+        [
+          591,
+          591
+        ],
+        [
+          610,
+          646
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 3,
+      "pendingVerificationIds": [
+        "S04E03-I-268",
+        "S04E03-I-343",
+        "S04E03-I-344"
+      ],
+      "preCorrectionSha256": "baba64703411df9b1185da90c8672c3c16e3a90f7bba80bd63e35d5cfe06b3dc",
+      "currentSha256": "274481c0154c2a83de29aebc602f21114134be29040c0cc08f1c5cad9b162139"
+    },
+    {
+      "episodeId": "S04E04",
+      "title": "The Sontaran Stratagem",
+      "file": "ar-improved/S04E04_the_sontaran_stratagem.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E04_the_sontaran_stratagem.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/30-4.htm",
+      "transcriptAlignment": {
+        "unmatched": 20,
+        "high": 378,
+        "medium": 221,
+        "low": 50
+      },
+      "automaticCues": 669,
+      "contextualCues": 351,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          43
+        ],
+        [
+          45,
+          59
+        ],
+        [
+          61,
+          84
+        ],
+        [
+          88,
+          88
+        ],
+        [
+          103,
+          103
+        ],
+        [
+          106,
+          106
+        ],
+        [
+          110,
+          110
+        ],
+        [
+          114,
+          114
+        ],
+        [
+          116,
+          131
+        ],
+        [
+          134,
+          134
+        ],
+        [
+          140,
+          159
+        ],
+        [
+          161,
+          161
+        ],
+        [
+          164,
+          164
+        ],
+        [
+          168,
+          168
+        ],
+        [
+          176,
+          176
+        ],
+        [
+          179,
+          179
+        ],
+        [
+          184,
+          184
+        ],
+        [
+          194,
+          195
+        ],
+        [
+          209,
+          209
+        ],
+        [
+          211,
+          211
+        ],
+        [
+          214,
+          214
+        ],
+        [
+          228,
+          243
+        ],
+        [
+          245,
+          255
+        ],
+        [
+          263,
+          263
+        ],
+        [
+          266,
+          266
+        ],
+        [
+          275,
+          275
+        ],
+        [
+          277,
+          278
+        ],
+        [
+          280,
+          297
+        ],
+        [
+          308,
+          331
+        ],
+        [
+          334,
+          334
+        ],
+        [
+          337,
+          337
+        ],
+        [
+          339,
+          339
+        ],
+        [
+          344,
+          344
+        ],
+        [
+          347,
+          347
+        ],
+        [
+          349,
+          350
+        ],
+        [
+          355,
+          355
+        ],
+        [
+          363,
+          363
+        ],
+        [
+          369,
+          369
+        ],
+        [
+          373,
+          373
+        ],
+        [
+          378,
+          378
+        ],
+        [
+          380,
+          380
+        ],
+        [
+          383,
+          383
+        ],
+        [
+          399,
+          442
+        ],
+        [
+          463,
+          480
+        ],
+        [
+          516,
+          516
+        ],
+        [
+          520,
+          520
+        ],
+        [
+          539,
+          539
+        ],
+        [
+          556,
+          557
+        ],
+        [
+          580,
+          598
+        ],
+        [
+          604,
+          604
+        ],
+        [
+          611,
+          611
+        ],
+        [
+          613,
+          616
+        ],
+        [
+          630,
+          630
+        ],
+        [
+          632,
+          632
+        ],
+        [
+          636,
+          669
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 1,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "704557a14bc36ac12a17b788dc45b405e30c6197a381a36c41e65622f143c04a",
+      "currentSha256": "327d95b48a9b8cf92bc86b036d8543952587ef765b2f733b1a7e7944947874b7"
+    },
+    {
+      "episodeId": "S04E05",
+      "title": "The Poison Sky",
+      "file": "ar-improved/S04E05_the_poison_sky.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E05_the_poison_sky.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/30-5.htm",
+      "transcriptAlignment": {
+        "unmatched": 44,
+        "low": 29,
+        "medium": 188,
+        "high": 412
+      },
+      "automaticCues": 673,
+      "contextualCues": 304,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          18
+        ],
+        [
+          21,
+          41
+        ],
+        [
+          51,
+          72
+        ],
+        [
+          75,
+          75
+        ],
+        [
+          77,
+          77
+        ],
+        [
+          95,
+          116
+        ],
+        [
+          119,
+          135
+        ],
+        [
+          142,
+          142
+        ],
+        [
+          147,
+          147
+        ],
+        [
+          166,
+          166
+        ],
+        [
+          183,
+          196
+        ],
+        [
+          199,
+          199
+        ],
+        [
+          202,
+          202
+        ],
+        [
+          208,
+          208
+        ],
+        [
+          210,
+          211
+        ],
+        [
+          214,
+          214
+        ],
+        [
+          227,
+          239
+        ],
+        [
+          251,
+          252
+        ],
+        [
+          262,
+          265
+        ],
+        [
+          271,
+          271
+        ],
+        [
+          289,
+          289
+        ],
+        [
+          336,
+          336
+        ],
+        [
+          358,
+          358
+        ],
+        [
+          381,
+          390
+        ],
+        [
+          393,
+          393
+        ],
+        [
+          395,
+          395
+        ],
+        [
+          402,
+          402
+        ],
+        [
+          406,
+          406
+        ],
+        [
+          408,
+          409
+        ],
+        [
+          411,
+          411
+        ],
+        [
+          413,
+          413
+        ],
+        [
+          417,
+          417
+        ],
+        [
+          419,
+          419
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          431,
+          431
+        ],
+        [
+          439,
+          439
+        ],
+        [
+          456,
+          456
+        ],
+        [
+          464,
+          464
+        ],
+        [
+          468,
+          468
+        ],
+        [
+          470,
+          470
+        ],
+        [
+          474,
+          480
+        ],
+        [
+          482,
+          516
+        ],
+        [
+          528,
+          529
+        ],
+        [
+          531,
+          552
+        ],
+        [
+          555,
+          555
+        ],
+        [
+          584,
+          584
+        ],
+        [
+          593,
+          609
+        ],
+        [
+          621,
+          621
+        ],
+        [
+          623,
+          647
+        ],
+        [
+          656,
+          673
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 5,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "c007eaa426bbb5f4dd49fa2cecc4f046ff5a58d7b354ae4acca30c2ffeac39b3",
+      "currentSha256": "38d354f58c31547068fe3528bd228d782eb7ef9544198ea1e3652de5839c3471"
+    }
+  ],
+  "approval": "audit/arabic-pronoun-batches/series-04-02-approval.json",
+  "backup": ".recovery-backups/2026-12-05-arabic-pronouns-series-04-02/original",
+  "reviewPacket": ".subtitle-audit-cache/pronoun-hybrid/project-007.json",
+  "targetedPacket": ".subtitle-audit-cache/pronoun-hybrid/project-007-targeted.json",
+  "expandedSceneCues": ".subtitle-audit-cache/pronoun-hybrid/project-007-scene-cues.json",
+  "findings": [
+    {
+      "id": "S04E03-I-268",
+      "episodeId": "S04E03",
+      "title": "Planet of the Ood",
+      "subtitleFile": "ar-improved/S04E03_planet_of_the_ood.improved.ar.srt",
+      "cue": 268,
+      "start": "00:16:17,435",
+      "end": "00:16:19,187",
+      "currentArabic": "افحص الإشارة.",
+      "proposedArabic": "سأفحص الإشارة.",
+      "speaker": "Dr Ryder",
+      "recipientOrReferent": "Halpen or an assistant",
+      "explanation": "The timed English SRT uses an imperative, while the scene transcript makes Ryder say he will check the signal. The Arabic follows the timed English, and the conflicting person reading needs direct audio verification.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_planet_of_the_ood.srt",
+        "cue": 280,
+        "text": "Check the signal.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-3.htm"
+      ]
+    },
+    {
+      "id": "S04E03-I-343",
+      "episodeId": "S04E03",
+      "title": "Planet of the Ood",
+      "subtitleFile": "ar-improved/S04E03_planet_of_the_ood.improved.ar.srt",
+      "cue": 343,
+      "start": "00:21:39,882",
+      "end": "00:21:42,301",
+      "currentArabic": "ابق حيث أنت. هذا أمر.",
+      "proposedArabic": "ابقوا حيث أنتم. هذا أمر.",
+      "speaker": "Donna Noble",
+      "recipientOrReferent": "One advancing Ood or the Ood as a group",
+      "explanation": "Donna addresses the Ood collectively just before this cue. The scene text does not establish whether she then singles out one Ood.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_planet_of_the_ood.srt",
+        "cue": 358,
+        "text": "Stay where you are. That's an order.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-3.htm"
+      ]
+    },
+    {
+      "id": "S04E03-I-344",
+      "episodeId": "S04E03",
+      "title": "Planet of the Ood",
+      "subtitleFile": "ar-improved/S04E03_planet_of_the_ood.improved.ar.srt",
+      "cue": 344,
+      "start": "00:21:42,384",
+      "end": "00:21:44,053",
+      "currentArabic": "قلت، ابق.",
+      "proposedArabic": "قلت، ابقوا.",
+      "speaker": "Donna Noble",
+      "recipientOrReferent": "One advancing Ood or the Ood as a group",
+      "explanation": "Donna repeats the preceding order, whose target count is unresolved.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_planet_of_the_ood.srt",
+        "cue": 359,
+        "text": "I said, stay.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-3.htm"
+      ]
+    },
+    {
+      "id": "S04E03-I-410",
+      "episodeId": "S04E03",
+      "title": "Planet of the Ood",
+      "subtitleFile": "ar-improved/S04E03_planet_of_the_ood.improved.ar.srt",
+      "cue": 410,
+      "start": "00:27:08,794",
+      "end": "00:27:10,170",
+      "currentArabic": "أنا آسف.",
+      "proposedArabic": "أنا آسفة.",
+      "speaker": "Donna Noble",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Donna apologizes after asking the Doctor to disconnect her from the Ood’s song.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_planet_of_the_ood.srt",
+        "cue": 428,
+        "text": "I'm sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-3.htm"
+      ]
+    },
+    {
+      "id": "S04E03-I-420",
+      "episodeId": "S04E03",
+      "title": "Planet of the Ood",
+      "subtitleFile": "ar-improved/S04E03_planet_of_the_ood.improved.ar.srt",
+      "cue": 420,
+      "start": "00:27:43,245",
+      "end": "00:27:44,580",
+      "currentArabic": "- أسرعوا!\n- نعم يا سيدي.",
+      "proposedArabic": "- أسرعي!\n- نعم يا سيدي.",
+      "speaker": "Halpen (first line)",
+      "recipientOrReferent": "Solana",
+      "explanation": "Halpen finishes his instructions to Solana to return to the buyers and move them away from the Ood. Solana acknowledges the order.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_planet_of_the_ood.srt",
+        "cue": 438,
+        "text": "-Hurry up!\n-Yes, sir.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-3.htm"
+      ]
+    },
+    {
+      "id": "S04E03-I-637",
+      "episodeId": "S04E03",
+      "title": "Planet of the Ood",
+      "subtitleFile": "ar-improved/S04E03_planet_of_the_ood.improved.ar.srt",
+      "cue": 637,
+      "start": "00:44:35,214",
+      "end": "00:44:37,175",
+      "currentArabic": "وتظنين أن أتموس فضائي؟",
+      "proposedArabic": "وتظنون أن أتموس فضائي؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Colonel Mace, representing UNIT",
+      "explanation": "The preview repeats the Doctor’s question to Mace from The Sontaran Stratagem cue 143. Mace answers on behalf of UNIT. The correction follows the complete scene’s wording.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_planet_of_the_ood.srt",
+        "cue": 672,
+        "text": "And you think ATMOS is alien?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-3.htm",
+        "https://www.chakoteya.net/DoctorWho/30-4.htm"
+      ]
+    },
+    {
+      "id": "S04E04-I-7",
+      "episodeId": "S04E04",
+      "title": "The Sontaran Stratagem",
+      "subtitleFile": "ar-improved/S04E04_the_sontaran_stratagem.improved.ar.srt",
+      "cue": 7,
+      "start": "00:00:28,403",
+      "end": "00:00:30,781",
+      "currentArabic": "إن كنتم ستنشرونها،\nفاكتبوا اسمي صحيحًا.",
+      "proposedArabic": "إن كنت ستنشرينها،\nفاكتبي اسمي صحيحًا.",
+      "speaker": "Luke Rattigan",
+      "recipientOrReferent": "Jo Nakashima",
+      "explanation": "Rattigan taunts Jo about publishing her findings after his men throw her and her papers out. Jo is the only reporter in the exchange.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E04_the_sontaran_stratagem.srt",
+        "cue": 9,
+        "text": "If you're going to go to print,\nspell my name right.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-4.htm"
+      ]
+    },
+    {
+      "id": "S04E05-I-26",
+      "episodeId": "S04E05",
+      "title": "The Poison Sky",
+      "subtitleFile": "ar-improved/S04E05_the_poison_sky.improved.ar.srt",
+      "cue": 26,
+      "start": "00:01:56,033",
+      "end": "00:01:58,952",
+      "currentArabic": "لا تقفوا هناك هكذا.\nأخرجوه.",
+      "proposedArabic": "لا تقفا هناك هكذا.\nأخرجاه.",
+      "speaker": "Sylvia Noble",
+      "recipientOrReferent": "Donna Noble and the Doctor",
+      "explanation": "Sylvia breaks the windscreen and tells the two people standing at the car to pull Wilf out.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_the_poison_sky.srt",
+        "cue": 28,
+        "text": "Well, don't just stand there.\nGet him out.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-5.htm"
+      ]
+    },
+    {
+      "id": "S04E05-I-191",
+      "episodeId": "S04E05",
+      "title": "The Poison Sky",
+      "subtitleFile": "ar-improved/S04E05_the_poison_sky.improved.ar.srt",
+      "cue": 191,
+      "start": "00:11:44,454",
+      "end": "00:11:46,456",
+      "currentArabic": "أوه، ستفاجئين.",
+      "proposedArabic": "أوه، ستتفاجأ.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Colonel Mace",
+      "explanation": "After Mace says the transmission achieved nothing, the Doctor answers him directly before the cut back to Donna.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_the_poison_sky.srt",
+        "cue": 198,
+        "text": "Oh, you'd be surprised.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-5.htm"
+      ]
+    },
+    {
+      "id": "S04E05-I-496",
+      "episodeId": "S04E05",
+      "title": "The Poison Sky",
+      "subtitleFile": "ar-improved/S04E05_the_poison_sky.improved.ar.srt",
+      "cue": 496,
+      "start": "00:31:52,369",
+      "end": "00:31:53,870",
+      "currentArabic": "يا للعجب، أنا مشغولة.",
+      "proposedArabic": "يا للعجب، أنا مشغول.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Martha Jones and Donna Noble",
+      "explanation": "The Doctor remarks on being busy as his mobile rings while Martha is talking, then answers Donna’s call.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_the_poison_sky.srt",
+        "cue": 514,
+        "text": "Blimey, I'm busy.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-5.htm"
+      ]
+    },
+    {
+      "id": "S04E05-I-505",
+      "episodeId": "S04E05",
+      "title": "The Poison Sky",
+      "subtitleFile": "ar-improved/S04E05_the_poison_sky.improved.ar.srt",
+      "cue": 505,
+      "start": "00:32:29,322",
+      "end": "00:32:30,532",
+      "currentArabic": "لا تلمسني.",
+      "proposedArabic": "لا تلمسيني.",
+      "speaker": "Martha’s clone",
+      "recipientOrReferent": "Martha Jones",
+      "explanation": "The Doctor is working on the teleport. The clone tells the real Martha to keep away, and Martha replies directly.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_the_poison_sky.srt",
+        "cue": 523,
+        "text": "Don't touch me.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-5.htm"
+      ]
+    },
+    {
+      "id": "S04E05-I-539",
+      "episodeId": "S04E05",
+      "title": "The Poison Sky",
+      "subtitleFile": "ar-improved/S04E05_the_poison_sky.improved.ar.srt",
+      "cue": 539,
+      "start": "00:34:47,335",
+      "end": "00:34:49,129",
+      "currentArabic": "تمسكي! تمسكي!\nاتركني! اتركني!",
+      "proposedArabic": "تمسكي! تمسكي!\nاتركيني! اتركيني!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Donna Noble",
+      "explanation": "Immediately after Donna teleports back, the Doctor tells her to let go so he can bring the TARDIS down.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_the_poison_sky.srt",
+        "cue": 557,
+        "text": "Hold on! Hold on!\nGet off me! Get off me!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-5.htm"
+      ]
+    }
+  ],
+  "validation": {
+    "syntax": "Passed.",
+    "productionCheck": "Passed with zero failures and warnings.",
+    "improvedArabic": "Passed with zero failures and warnings.",
+    "torrent": "Passed, eight accepted with zero warnings. Generated report saved under the batch backup.",
+    "scopedModeration": "1,988 cues, zero failures. The 1,986 existing advisories were identical before and after.",
+    "repositoryModeration": "52,672 Torchwood cues, zero failures and 44,402 existing advisories across 80 files.",
+    "gitWhitespace": "CRLF-aware full diff check passed. Default diff check flags pre-existing CRLF lines.",
+    "cueVerification": "Production bytes matched staged approvals for all nine edits. Cue segmentation, numbering, timing, BOM, UTF-8, line endings and BiDi controls verified.",
+    "warningEvidence": "Exactly three Arabic source hashes refreshed, with all existing warning evidence preserved.",
+    "preservation": "Verified production hashes for all 48 previously completed files.",
+    "resume": "Three post-correction cache hits with no reviewed cue selected again."
+  }
+}

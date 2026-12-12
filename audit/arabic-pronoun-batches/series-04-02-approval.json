@@ -1,0 +1,117 @@
+{
+  "backupId": "2026-12-05-arabic-pronouns-series-04-02",
+  "mappingHashes": {
+    "arabicImprovedSubtitles.json": "422124496b0f47e39f678bfd986834e9dbaf7a608b8cc33ff347ff3e8be2168e",
+    "arabicSubtitles.json": "31afd8d81275c26a5edb1d29ffbaae52efa54655c96ac8ec1c0b4a16e8e6341e",
+    "arabicSubtitleAlternatives.json": "8868a90489d8cb14080537e5902de586b452ef04aad1da4078f827345203b0da",
+    "contentLibrary.js": "03c5a907b0a075db3563017c99a77f33414bb06a8c51142467b99c3359499ce4",
+    "subtitleRegistry.js": "0b7b5da7136f48535b309b458b42143e979a1b4a678b474897aeddfa38c640ff",
+    "torchwoodArabicSubtitles.json": "57a69d5d0fa46748b7af93992bc38425c60b42ca8d7023d9d08b244f9395982f"
+  },
+  "originalHashes": {
+    "ar-improved/S04E03_planet_of_the_ood.improved.ar.srt": "baba64703411df9b1185da90c8672c3c16e3a90f7bba80bd63e35d5cfe06b3dc",
+    "ar-improved/S04E04_the_sontaran_stratagem.improved.ar.srt": "704557a14bc36ac12a17b788dc45b405e30c6197a381a36c41e65622f143c04a",
+    "ar-improved/S04E05_the_poison_sky.improved.ar.srt": "c007eaa426bbb5f4dd49fa2cecc4f046ff5a58d7b354ae4acca30c2ffeac39b3"
+  },
+  "approved": [
+    {
+      "id": "S04E03-I-410",
+      "episodeId": "S04E03",
+      "file": "ar-improved/S04E03_planet_of_the_ood.improved.ar.srt",
+      "cue": 410,
+      "start": "00:27:08,794",
+      "end": "00:27:10,170",
+      "before": "أنا آسف.",
+      "after": "أنا آسفة.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E03-I-420",
+      "episodeId": "S04E03",
+      "file": "ar-improved/S04E03_planet_of_the_ood.improved.ar.srt",
+      "cue": 420,
+      "start": "00:27:43,245",
+      "end": "00:27:44,580",
+      "before": "- أسرعوا!\n- نعم يا سيدي.",
+      "after": "- أسرعي!\n- نعم يا سيدي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E03-I-637",
+      "episodeId": "S04E03",
+      "file": "ar-improved/S04E03_planet_of_the_ood.improved.ar.srt",
+      "cue": 637,
+      "start": "00:44:35,214",
+      "end": "00:44:37,175",
+      "before": "وتظنين أن أتموس فضائي؟",
+      "after": "وتظنون أن أتموس فضائي؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E04-I-7",
+      "episodeId": "S04E04",
+      "file": "ar-improved/S04E04_the_sontaran_stratagem.improved.ar.srt",
+      "cue": 7,
+      "start": "00:00:28,403",
+      "end": "00:00:30,781",
+      "before": "إن كنتم ستنشرونها،\nفاكتبوا اسمي صحيحًا.",
+      "after": "إن كنت ستنشرينها،\nفاكتبي اسمي صحيحًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E05-I-26",
+      "episodeId": "S04E05",
+      "file": "ar-improved/S04E05_the_poison_sky.improved.ar.srt",
+      "cue": 26,
+      "start": "00:01:56,033",
+      "end": "00:01:58,952",
+      "before": "لا تقفوا هناك هكذا.\nأخرجوه.",
+      "after": "لا تقفا هناك هكذا.\nأخرجاه.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E05-I-191",
+      "episodeId": "S04E05",
+      "file": "ar-improved/S04E05_the_poison_sky.improved.ar.srt",
+      "cue": 191,
+      "start": "00:11:44,454",
+      "end": "00:11:46,456",
+      "before": "أوه، ستفاجئين.",
+      "after": "أوه، ستتفاجأ.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E05-I-496",
+      "episodeId": "S04E05",
+      "file": "ar-improved/S04E05_the_poison_sky.improved.ar.srt",
+      "cue": 496,
+      "start": "00:31:52,369",
+      "end": "00:31:53,870",
+      "before": "يا للعجب، أنا مشغولة.",
+      "after": "يا للعجب، أنا مشغول.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E05-I-505",
+      "episodeId": "S04E05",
+      "file": "ar-improved/S04E05_the_poison_sky.improved.ar.srt",
+      "cue": 505,
+      "start": "00:32:29,322",
+      "end": "00:32:30,532",
+      "before": "لا تلمسني.",
+      "after": "لا تلمسيني.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E05-I-539",
+      "episodeId": "S04E05",
+      "file": "ar-improved/S04E05_the_poison_sky.improved.ar.srt",
+      "cue": 539,
+      "start": "00:34:47,335",
+      "end": "00:34:49,129",
+      "before": "تمسكي! تمسكي!\nاتركني! اتركني!",
+      "after": "تمسكي! تمسكي!\nاتركيني! اتركيني!",
+      "decision": "approved"
+    }
+  ]
+}

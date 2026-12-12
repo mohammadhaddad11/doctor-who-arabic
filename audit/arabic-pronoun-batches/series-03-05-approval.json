@@ -1,0 +1,150 @@
+{
+  "backupId": "2026-12-05-arabic-pronouns-series-03-05",
+  "mappingHashes": {
+    "arabicImprovedSubtitles.json": "422124496b0f47e39f678bfd986834e9dbaf7a608b8cc33ff347ff3e8be2168e",
+    "arabicSubtitles.json": "31afd8d81275c26a5edb1d29ffbaae52efa54655c96ac8ec1c0b4a16e8e6341e",
+    "arabicSubtitleAlternatives.json": "8868a90489d8cb14080537e5902de586b452ef04aad1da4078f827345203b0da",
+    "contentLibrary.js": "03c5a907b0a075db3563017c99a77f33414bb06a8c51142467b99c3359499ce4",
+    "subtitleRegistry.js": "0b7b5da7136f48535b309b458b42143e979a1b4a678b474897aeddfa38c640ff",
+    "torchwoodArabicSubtitles.json": "57a69d5d0fa46748b7af93992bc38425c60b42ca8d7023d9d08b244f9395982f"
+  },
+  "originalHashes": {
+    "ar-improved/S03E13_the_sound_of_drums.improved.ar.srt": "a4d0661e1b6791ab5e630180d8e141a00bae6482de891c80144b01f8ca8848c4",
+    "ar-improved/S03E14_last_of_the_time_lords.improved.ar.srt": "9c9ea147e2dc9b31e2fecf4a26299e5ba4a2d1919bafc662bd02a81b3f6ea1c7",
+    "ar-improved/S03E15_time_crash_minisode.improved.ar.srt": "79b872fcb1c0b0ee4505e5d2a2910133580e7154bfd9ed1361eb412bc0ed03b3"
+  },
+  "approved": [
+    {
+      "id": "S03E13-I-13",
+      "episodeId": "S03E13",
+      "file": "ar-improved/S03E13_the_sound_of_drums.improved.ar.srt",
+      "cue": 13,
+      "start": "00:00:49,841",
+      "end": "00:00:53,554",
+      "before": "- يمكن أن يكون في أي مكان في الزمان والمكان.\n- لا. إنه هنا. ثق بي.",
+      "after": "- يمكن أن يكون في أي مكان في الزمان والمكان.\n- لا. إنه هنا. ثقي بي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E13-I-170",
+      "episodeId": "S03E13",
+      "file": "ar-improved/S03E13_the_sound_of_drums.improved.ar.srt",
+      "cue": 170,
+      "start": "00:10:57,407",
+      "end": "00:10:58,783",
+      "before": "أنا آسف.",
+      "after": "أنا آسفة.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E13-I-264",
+      "episodeId": "S03E13",
+      "file": "ar-improved/S03E13_the_sound_of_drums.improved.ar.srt",
+      "cue": 264,
+      "start": "00:16:29,113",
+      "end": "00:16:30,907",
+      "before": "ابتعد عني!",
+      "after": "ابتعدوا عني!",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E13-I-483",
+      "episodeId": "S03E13",
+      "file": "ar-improved/S03E13_the_sound_of_drums.improved.ar.srt",
+      "cue": 483,
+      "start": "00:30:34,458",
+      "end": "00:30:35,959",
+      "before": "لا تركضوا.",
+      "after": "لا تركضا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E13-I-484",
+      "episodeId": "S03E13",
+      "file": "ar-improved/S03E13_the_sound_of_drums.improved.ar.srt",
+      "cue": 484,
+      "start": "00:30:37,044",
+      "end": "00:30:39,880",
+      "before": "لا تصرخوا، اخفضوا أصواتكم فقط.",
+      "after": "لا تصرخا، اخفضا صوتيكما فقط.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E13-I-485",
+      "episodeId": "S03E13",
+      "file": "ar-improved/S03E13_the_sound_of_drums.improved.ar.srt",
+      "cue": 485,
+      "start": "00:30:40,630",
+      "end": "00:30:43,300",
+      "before": "اجذب الانتباه إلى نفسك\nوسينكسر السحر.",
+      "after": "إن جذبتما الانتباه إلى نفسيكما\nفسينكسر السحر.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E13-I-486",
+      "episodeId": "S03E13",
+      "file": "ar-improved/S03E13_the_sound_of_drums.improved.ar.srt",
+      "cue": 486,
+      "start": "00:30:43,383",
+      "end": "00:30:45,510",
+      "before": "ابقوا في الظلال فقط.",
+      "after": "ابقيا في الظلال فقط.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E13-I-645",
+      "episodeId": "S03E13",
+      "file": "ar-improved/S03E13_the_sound_of_drums.improved.ar.srt",
+      "cue": 645,
+      "start": "00:41:18,810",
+      "end": "00:41:20,395",
+      "before": "اتركه.",
+      "after": "اتركاه.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E14-I-184",
+      "episodeId": "S03E14",
+      "file": "ar-improved/S03E14_last_of_the_time_lords.improved.ar.srt",
+      "cue": 184,
+      "start": "00:14:12,268",
+      "end": "00:14:13,603",
+      "before": "أنا آسفة.",
+      "after": "أنا آسف.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E14-I-212",
+      "episodeId": "S03E14",
+      "file": "ar-improved/S03E14_last_of_the_time_lords.improved.ar.srt",
+      "cue": 212,
+      "start": "00:16:12,555",
+      "end": "00:16:16,225",
+      "before": "- إنه قادم! هل أنت جاهز؟\n- افعلي عملك، وسأفعل عملي!",
+      "after": "- إنه قادم! هل أنتِ جاهزة؟\n- افعلي عملك، وسأفعل عملي!",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E14-I-556",
+      "episodeId": "S03E14",
+      "file": "ar-improved/S03E14_last_of_the_time_lords.improved.ar.srt",
+      "cue": 556,
+      "start": "00:45:18,424",
+      "end": "00:45:21,135",
+      "before": "- والآن نسوكِ جميعاً.\n- جيد.",
+      "after": "- والآن نسوكَ جميعاً.\n- جيد.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E15-I-91",
+      "episodeId": "S03E15",
+      "file": "ar-improved/S03E15_time_crash_minisode.improved.ar.srt",
+      "cue": 91,
+      "start": "00:05:45,720",
+      "end": "00:05:49,280",
+      "before": "تذكرت أنك كنت مكاني،\nتشاهدني أفعل ذلك.",
+      "after": "تذكرت أنك كنت مكاني،\nتشاهد نفسك تفعل ذلك.",
+      "decision": "approved"
+    }
+  ]
+}

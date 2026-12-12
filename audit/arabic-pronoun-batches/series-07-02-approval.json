@@ -1,0 +1,249 @@
+{
+  "backupId": "2026-12-06-arabic-pronouns-series-07-02",
+  "mappingHashes": {
+    "arabicImprovedSubtitles.json": "422124496b0f47e39f678bfd986834e9dbaf7a608b8cc33ff347ff3e8be2168e",
+    "arabicSubtitles.json": "31afd8d81275c26a5edb1d29ffbaae52efa54655c96ac8ec1c0b4a16e8e6341e",
+    "arabicSubtitleAlternatives.json": "8868a90489d8cb14080537e5902de586b452ef04aad1da4078f827345203b0da",
+    "contentLibrary.js": "03c5a907b0a075db3563017c99a77f33414bb06a8c51142467b99c3359499ce4",
+    "subtitleRegistry.js": "0b7b5da7136f48535b309b458b42143e979a1b4a678b474897aeddfa38c640ff",
+    "torchwoodArabicSubtitles.json": "57a69d5d0fa46748b7af93992bc38425c60b42ca8d7023d9d08b244f9395982f"
+  },
+  "originalHashes": {
+    "ar-improved/S07E06_the_snowmen_special.improved.ar.srt": "bbd788309b0e52788397eade942146d278b3829b42420976a549ea2d39d03915",
+    "ar-improved/S07E07_the_bells_of_saint_john.improved.ar.srt": "225c2d877c71e3d3b2bc1bf1726b17029d38faaf9a01061f21f45e21322ae0ae",
+    "ar-improved/S07E08_the_rings_of_akhaten.improved.ar.srt": "2b331dd91a17731a992052e954bbdbae6e2ac8684fb9f16159975a7f6aef8785"
+  },
+  "approved": [
+    {
+      "id": "S07E14-I-120",
+      "episodeId": "S07E14",
+      "file": "ar-improved/S07E06_the_snowmen_special.improved.ar.srt",
+      "cue": 120,
+      "start": "00:09:09,200",
+      "end": "00:09:11,000",
+      "before": "ما الذي تظنين\nأنهم يفعلونه هناك؟",
+      "after": "ما الذي تظن\nأنهم يفعلونه هناك؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E14-I-195",
+      "episodeId": "S07E14",
+      "file": "ar-improved/S07E06_the_snowmen_special.improved.ar.srt",
+      "cue": 195,
+      "start": "00:12:13,640",
+      "end": "00:12:15,400",
+      "before": "دعها تعضك...",
+      "after": "دعيها تعضك...",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E14-I-539",
+      "episodeId": "S07E14",
+      "file": "ar-improved/S07E06_the_snowmen_special.improved.ar.srt",
+      "cue": 539,
+      "start": "00:32:39,960",
+      "end": "00:32:41,040",
+      "before": "نعم يا حبيبتي، هل لاحظت؟",
+      "after": "نعم يا حبيبي، هل لاحظت؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E14-I-606",
+      "episodeId": "S07E14",
+      "file": "ar-improved/S07E06_the_snowmen_special.improved.ar.srt",
+      "cue": 606,
+      "start": "00:35:55,320",
+      "end": "00:35:58,240",
+      "before": "مربيتكم الحالية هي في الحقيقة\nنادلة سابقة تُدعى كلارا.",
+      "after": "مربية أطفالك الحالية هي في الحقيقة\nنادلة سابقة تُدعى كلارا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E14-I-607",
+      "episodeId": "S07E14",
+      "file": "ar-improved/S07E06_the_snowmen_special.improved.ar.srt",
+      "cue": 607,
+      "start": "00:35:58,360",
+      "end": "00:36:01,560",
+      "before": "- هكذا تُفعل!\n- وفي هذه الأثناء، مربيتكم السابقة",
+      "after": "- هكذا تُفعل!\n- وفي هذه الأثناء، مربية أطفالك السابقة",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E14-I-753",
+      "episodeId": "S07E14",
+      "file": "ar-improved/S07E06_the_snowmen_special.improved.ar.srt",
+      "cue": 753,
+      "start": "00:43:20,160",
+      "end": "00:43:22,360",
+      "before": "- كلارا!\n- اتركني!",
+      "after": "- كلارا!\n- اتركيني!",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E14-I-755",
+      "episodeId": "S07E14",
+      "file": "ar-improved/S07E06_the_snowmen_special.improved.ar.srt",
+      "cue": 755,
+      "start": "00:43:25,000",
+      "end": "00:43:26,680",
+      "before": "- اتركني!\n- أطلقها. أطلقها الآن!",
+      "after": "- اتركيني!\n- أطلقيها. أطلقيها الآن!",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E14-I-756",
+      "episodeId": "S07E14",
+      "file": "ar-improved/S07E06_the_snowmen_special.improved.ar.srt",
+      "cue": 756,
+      "start": "00:43:26,800",
+      "end": "00:43:28,120",
+      "before": "- الآن!\n- اتركني!",
+      "after": "- الآن!\n- اتركيني!",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E14-I-927",
+      "episodeId": "S07E14",
+      "file": "ar-improved/S07E06_the_snowmen_special.improved.ar.srt",
+      "cue": 927,
+      "start": "00:54:46,640",
+      "end": "00:54:47,560",
+      "before": "أنا آسفة.",
+      "after": "أنا آسف.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E16-I-59",
+      "episodeId": "S07E16",
+      "file": "ar-improved/S07E07_the_bells_of_saint_john.improved.ar.srt",
+      "cue": 59,
+      "start": "00:04:35,880",
+      "end": "00:04:38,600",
+      "before": "الحادي عشر هو الأفضل.\nستبكين عينيك.",
+      "after": "الحادي عشر هو الأفضل.\nستبكي كثيرًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E16-I-141",
+      "episodeId": "S07E16",
+      "file": "ar-improved/S07E07_the_bells_of_saint_john.improved.ar.srt",
+      "cue": 141,
+      "start": "00:09:39,360",
+      "end": "00:09:41,080",
+      "before": "ألم تريدي التحدث إليّ؟",
+      "after": "ألم تُرد التحدث إليّ؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E16-I-404",
+      "episodeId": "S07E16",
+      "file": "ar-improved/S07E07_the_bells_of_saint_john.improved.ar.srt",
+      "cue": 404,
+      "start": "00:28:16,240",
+      "end": "00:28:18,520",
+      "before": "إذًا، أخبرني، منذ متى\nتعتنين بهذين الطفلين؟",
+      "after": "إذًا، أخبريني، منذ متى\nتعتنين بهذين الطفلين؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E16-I-418",
+      "episodeId": "S07E16",
+      "file": "ar-improved/S07E07_the_bells_of_saint_john.improved.ar.srt",
+      "cue": 418,
+      "start": "00:28:44,440",
+      "end": "00:28:45,560",
+      "before": "إذا لم أستطع إيجادهم،\nفأنت قطعًا لن تستطيعين.",
+      "after": "إذا لم أستطع إيجادهم،\nفأنت قطعًا لن تستطيعي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E16-I-487",
+      "episodeId": "S07E16",
+      "file": "ar-improved/S07E07_the_bells_of_saint_john.improved.ar.srt",
+      "cue": 487,
+      "start": "00:32:52,040",
+      "end": "00:32:54,240",
+      "before": "أنا متأكدة من ذلك. أحدهم يخترق\nكاميرات الويب، كلها.",
+      "after": "أنا متأكد من ذلك. أحدهم يخترق\nكاميرات الويب، كلها.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E16-I-540",
+      "episodeId": "S07E16",
+      "file": "ar-improved/S07E07_the_bells_of_saint_john.improved.ar.srt",
+      "cue": 540,
+      "start": "00:37:01,000",
+      "end": "00:37:02,360",
+      "before": "آسف على تيار الهواء.",
+      "after": "آسفة على تيار الهواء.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E16-I-596",
+      "episodeId": "S07E16",
+      "file": "ar-improved/S07E07_the_bells_of_saint_john.improved.ar.srt",
+      "cue": 596,
+      "start": "00:40:52,080",
+      "end": "00:40:54,920",
+      "before": "أنا آسفة.",
+      "after": "أنا آسف.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E16-I-607",
+      "episodeId": "S07E16",
+      "file": "ar-improved/S07E07_the_bells_of_saint_john.improved.ar.srt",
+      "cue": 607,
+      "start": "00:41:48,200",
+      "end": "00:41:49,240",
+      "before": "ادخل!",
+      "after": "ادخلي!",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E16-I-609",
+      "episodeId": "S07E16",
+      "file": "ar-improved/S07E07_the_bells_of_saint_john.improved.ar.srt",
+      "cue": 609,
+      "start": "00:41:57,640",
+      "end": "00:41:59,920",
+      "before": "لم تجب عن سؤالي.",
+      "after": "لم تجيبي عن سؤالي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E17-I-203",
+      "episodeId": "S07E17",
+      "file": "ar-improved/S07E08_the_rings_of_akhaten.improved.ar.srt",
+      "cue": 203,
+      "start": "00:17:36,680",
+      "end": "00:17:38,320",
+      "before": "آسفة.",
+      "after": "آسف.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E17-I-280",
+      "episodeId": "S07E17",
+      "file": "ar-improved/S07E08_the_rings_of_akhaten.improved.ar.srt",
+      "cue": 280,
+      "start": "00:24:08,520",
+      "end": "00:24:10,240",
+      "before": "ارحلوا! ستوقظونه.",
+      "after": "ارحلي! ستوقظينه.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E17-I-311",
+      "episodeId": "S07E17",
+      "file": "ar-improved/S07E08_the_rings_of_akhaten.improved.ar.srt",
+      "cue": 311,
+      "start": "00:25:50,920",
+      "end": "00:25:54,600",
+      "before": "إنه قادم، سواء كنتم مستعدين أم لا.\nعليك أن تهرب.",
+      "after": "إنه قادم، سواء كنت مستعدًا أم لا.\nعليك أن تهرب.",
+      "decision": "approved"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "backupId": "2026-12-05-arabic-pronouns-series-05-01",
+  "mappingHashes": {
+    "arabicImprovedSubtitles.json": "422124496b0f47e39f678bfd986834e9dbaf7a608b8cc33ff347ff3e8be2168e",
+    "arabicSubtitles.json": "31afd8d81275c26a5edb1d29ffbaae52efa54655c96ac8ec1c0b4a16e8e6341e",
+    "arabicSubtitleAlternatives.json": "8868a90489d8cb14080537e5902de586b452ef04aad1da4078f827345203b0da",
+    "contentLibrary.js": "03c5a907b0a075db3563017c99a77f33414bb06a8c51142467b99c3359499ce4",
+    "subtitleRegistry.js": "0b7b5da7136f48535b309b458b42143e979a1b4a678b474897aeddfa38c640ff",
+    "torchwoodArabicSubtitles.json": "57a69d5d0fa46748b7af93992bc38425c60b42ca8d7023d9d08b244f9395982f"
+  },
+  "originalHashes": {
+    "ar-improved/S05E01_the_eleventh_hour.improved.ar.srt": "e1e4ad22c7bafd6252a911d397fe413ffcab1c91feb5b225c43636567160c783",
+    "ar-improved/S05E02_the_beast_below.improved.ar.srt": "da6d32e86ea8c749849f8aa9d274066065b97df80fe1e460b770ffe1ece7ae30",
+    "ar-improved/S05E03_victory_of_the_daleks.improved.ar.srt": "6961a2edcf8d54cc6fc0e321fe4781803624d6cb754ec6e1099f1f7d34602c98"
+  },
+  "approved": [
+    {
+      "id": "S05E01-I-79",
+      "episodeId": "S05E01",
+      "file": "ar-improved/S05E01_the_eleventh_hour.improved.ar.srt",
+      "cue": 79,
+      "start": "00:08:38,000",
+      "end": "00:08:39,600",
+      "before": "أنت محظوظة.",
+      "after": "أنت محظوظ.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E01-I-261",
+      "episodeId": "S05E01",
+      "file": "ar-improved/S05E01_the_eleventh_hour.improved.ar.srt",
+      "cue": 261,
+      "start": "00:22:38,960",
+      "end": "00:22:41,320",
+      "before": "ما هو؟ ماذا تفعل؟",
+      "after": "ما هو؟ ماذا تفعلين؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E01-I-281",
+      "episodeId": "S05E01",
+      "file": "ar-improved/S05E01_the_eleventh_hour.improved.ar.srt",
+      "cue": 281,
+      "start": "00:24:02,800",
+      "end": "00:24:06,360",
+      "before": "ماذا؟ أنا آسف، لكن ماذا؟!",
+      "after": "ماذا؟ أنا آسفة، لكن ماذا؟!",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E01-I-393",
+      "episodeId": "S05E01",
+      "file": "ar-improved/S05E01_the_eleventh_hour.improved.ar.srt",
+      "cue": 393,
+      "start": "00:30:20,640",
+      "end": "00:30:22,320",
+      "before": "اصمت.",
+      "after": "اصمتي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E01-I-420",
+      "episodeId": "S05E01",
+      "file": "ar-improved/S05E01_the_eleventh_hour.improved.ar.srt",
+      "cue": 420,
+      "start": "00:31:39,560",
+      "end": "00:31:41,400",
+      "before": "إذًا كيف تعرف أنها بركة بط؟",
+      "after": "إذًا كيف تعرفين أنها بركة بط؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E01-I-483",
+      "episodeId": "S05E01",
+      "file": "ar-improved/S05E01_the_eleventh_hour.improved.ar.srt",
+      "cue": 483,
+      "start": "00:36:15,840",
+      "end": "00:36:18,160",
+      "before": "انظروا، تلك السفينة في الأعلى\nتمسح هذه المنطقة",
+      "after": "انظرا، تلك السفينة في الأعلى\nتمسح هذه المنطقة",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E01-I-593",
+      "episodeId": "S05E01",
+      "file": "ar-improved/S05E01_the_eleventh_hour.improved.ar.srt",
+      "cue": 593,
+      "start": "00:43:09,120",
+      "end": "00:43:11,200",
+      "before": "- هل دخلتم؟\n- نعم.",
+      "after": "- هل دخلتما؟\n- نعم.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E01-I-725",
+      "episodeId": "S05E01",
+      "file": "ar-improved/S05E01_the_eleventh_hour.improved.ar.srt",
+      "cue": 725,
+      "start": "00:52:02,200",
+      "end": "00:52:04,680",
+      "before": "ألا تنوي أن تدير ظهرك؟",
+      "after": "ألا تنوين أن تديري ظهرك؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E03-I-198",
+      "episodeId": "S05E03",
+      "file": "ar-improved/S05E02_the_beast_below.improved.ar.srt",
+      "cue": 198,
+      "start": "00:13:29,160",
+      "end": "00:13:32,920",
+      "before": "وصلات الطاقة هذه،\nليست متصلة. انظر.",
+      "after": "وصلات الطاقة هذه،\nليست متصلة. انظري.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E03-I-199",
+      "episodeId": "S05E03",
+      "file": "ar-improved/S05E02_the_beast_below.improved.ar.srt",
+      "cue": 199,
+      "start": "00:13:33,000",
+      "end": "00:13:34,480",
+      "before": "انظر، إنها وهمية، أترى؟",
+      "after": "انظري، إنها وهمية، أترين؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E03-I-369",
+      "episodeId": "S05E03",
+      "file": "ar-improved/S05E02_the_beast_below.improved.ar.srt",
+      "cue": 369,
+      "start": "00:24:13,360",
+      "end": "00:24:15,080",
+      "before": "إليزابيث العاشرة. وانبطحوا!",
+      "after": "إليزابيث العاشرة. وانبطحا!",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E03-I-584",
+      "episodeId": "S05E03",
+      "file": "ar-improved/S05E02_the_beast_below.improved.ar.srt",
+      "cue": 584,
+      "start": "00:37:32,400",
+      "end": "00:37:34,280",
+      "before": "كان بوسعك أن تقتلي حوتًا نجميًا.",
+      "after": "كان بوسعك أن تقتل حوتًا نجميًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E03-I-618",
+      "episodeId": "S05E03",
+      "file": "ar-improved/S05E02_the_beast_below.improved.ar.srt",
+      "cue": 618,
+      "start": "00:39:46,280",
+      "end": "00:39:47,880",
+      "before": "آسف، من؟",
+      "after": "آسفة، من؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E04-I-190",
+      "episodeId": "S05E04",
+      "file": "ar-improved/S05E03_victory_of_the_daleks.improved.ar.srt",
+      "cue": 190,
+      "start": "00:11:28,440",
+      "end": "00:11:30,360",
+      "before": "أوقفوه! رئيس الوزراء، أرجوك!",
+      "after": "أوقفه! رئيس الوزراء، أرجوك!",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E04-I-435",
+      "episodeId": "S05E04",
+      "file": "ar-improved/S05E03_victory_of_the_daleks.improved.ar.srt",
+      "cue": 435,
+      "start": "00:26:51,920",
+      "end": "00:26:55,240",
+      "before": "سأدخل. تمنوا لي الحظ. انتهى.",
+      "after": "سأدخل. تمنّ لي الحظ. انتهى.",
+      "decision": "approved"
+    }
+  ]
+}

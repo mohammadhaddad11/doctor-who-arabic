@@ -1,0 +1,2326 @@
+{
+  "id": "series-07-01",
+  "date": "2026-12-06",
+  "type": "completed_targeted_correction",
+  "episodes": [
+    {
+      "episodeId": "S07E07",
+      "title": "A Town Called Mercy",
+      "file": "ar-improved/S07E03_a_town_called_mercy.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E07_a_town_called_mercy.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/33-3.htm",
+      "transcriptAlignment": {
+        "high": 335,
+        "medium": 145,
+        "unmatched": 32,
+        "low": 28
+      },
+      "automaticCues": 540,
+      "contextualCues": 333,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          33,
+          49
+        ],
+        [
+          51,
+          51
+        ],
+        [
+          54,
+          58
+        ],
+        [
+          62,
+          65
+        ],
+        [
+          67,
+          69
+        ],
+        [
+          71,
+          72
+        ],
+        [
+          74,
+          74
+        ],
+        [
+          76,
+          76
+        ],
+        [
+          81,
+          82
+        ],
+        [
+          85,
+          88
+        ],
+        [
+          90,
+          95
+        ],
+        [
+          97,
+          99
+        ],
+        [
+          101,
+          103
+        ],
+        [
+          105,
+          105
+        ],
+        [
+          107,
+          107
+        ],
+        [
+          109,
+          110
+        ],
+        [
+          113,
+          116
+        ],
+        [
+          119,
+          119
+        ],
+        [
+          121,
+          121
+        ],
+        [
+          123,
+          124
+        ],
+        [
+          126,
+          126
+        ],
+        [
+          128,
+          130
+        ],
+        [
+          132,
+          133
+        ],
+        [
+          135,
+          138
+        ],
+        [
+          142,
+          142
+        ],
+        [
+          144,
+          144
+        ],
+        [
+          148,
+          149
+        ],
+        [
+          153,
+          153
+        ],
+        [
+          155,
+          155
+        ],
+        [
+          157,
+          158
+        ],
+        [
+          161,
+          161
+        ],
+        [
+          163,
+          167
+        ],
+        [
+          169,
+          173
+        ],
+        [
+          175,
+          177
+        ],
+        [
+          180,
+          180
+        ],
+        [
+          183,
+          183
+        ],
+        [
+          185,
+          186
+        ],
+        [
+          191,
+          191
+        ],
+        [
+          193,
+          196
+        ],
+        [
+          198,
+          199
+        ],
+        [
+          201,
+          201
+        ],
+        [
+          203,
+          205
+        ],
+        [
+          209,
+          209
+        ],
+        [
+          211,
+          211
+        ],
+        [
+          214,
+          217
+        ],
+        [
+          222,
+          224
+        ],
+        [
+          226,
+          226
+        ],
+        [
+          228,
+          232
+        ],
+        [
+          234,
+          238
+        ],
+        [
+          240,
+          241
+        ],
+        [
+          243,
+          245
+        ],
+        [
+          247,
+          251
+        ],
+        [
+          253,
+          253
+        ],
+        [
+          255,
+          255
+        ],
+        [
+          257,
+          259
+        ],
+        [
+          265,
+          265
+        ],
+        [
+          267,
+          268
+        ],
+        [
+          272,
+          272
+        ],
+        [
+          277,
+          277
+        ],
+        [
+          281,
+          282
+        ],
+        [
+          284,
+          284
+        ],
+        [
+          287,
+          288
+        ],
+        [
+          291,
+          295
+        ],
+        [
+          297,
+          298
+        ],
+        [
+          300,
+          300
+        ],
+        [
+          304,
+          304
+        ],
+        [
+          310,
+          310
+        ],
+        [
+          313,
+          314
+        ],
+        [
+          316,
+          318
+        ],
+        [
+          320,
+          320
+        ],
+        [
+          322,
+          323
+        ],
+        [
+          326,
+          329
+        ],
+        [
+          331,
+          331
+        ],
+        [
+          333,
+          333
+        ],
+        [
+          335,
+          338
+        ],
+        [
+          340,
+          340
+        ],
+        [
+          342,
+          352
+        ],
+        [
+          354,
+          354
+        ],
+        [
+          356,
+          360
+        ],
+        [
+          362,
+          372
+        ],
+        [
+          375,
+          376
+        ],
+        [
+          379,
+          383
+        ],
+        [
+          389,
+          394
+        ],
+        [
+          396,
+          399
+        ],
+        [
+          402,
+          403
+        ],
+        [
+          405,
+          411
+        ],
+        [
+          413,
+          417
+        ],
+        [
+          423,
+          423
+        ],
+        [
+          425,
+          431
+        ],
+        [
+          433,
+          437
+        ],
+        [
+          440,
+          440
+        ],
+        [
+          442,
+          443
+        ],
+        [
+          445,
+          452
+        ],
+        [
+          455,
+          455
+        ],
+        [
+          458,
+          458
+        ],
+        [
+          461,
+          461
+        ],
+        [
+          464,
+          464
+        ],
+        [
+          469,
+          469
+        ],
+        [
+          472,
+          473
+        ],
+        [
+          476,
+          479
+        ],
+        [
+          481,
+          490
+        ],
+        [
+          492,
+          492
+        ],
+        [
+          494,
+          498
+        ],
+        [
+          501,
+          504
+        ],
+        [
+          506,
+          514
+        ],
+        [
+          516,
+          516
+        ],
+        [
+          520,
+          525
+        ],
+        [
+          531,
+          531
+        ],
+        [
+          535,
+          535
+        ],
+        [
+          537,
+          537
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 1,
+      "fullyContextuallyReviewed": false,
+      "applied": 3,
+      "pendingVerificationIds": [
+        "S07E07-I-133"
+      ],
+      "preCorrectionSha256": "a71b8b0620e04ac34dbc071a4f7862427f57bab1cf9f31d8ddfcedb5f40c30c0",
+      "currentSha256": "44419a6a02e3354aa2f3cfa3402fb31a644b45fdd3e49f857c81822414b359b5"
+    },
+    {
+      "episodeId": "S07E08",
+      "title": "The Power of Three",
+      "file": "ar-improved/S07E04_the_power_of_three.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E08_the_power_of_three.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/33-4.htm",
+      "transcriptAlignment": {
+        "high": 417,
+        "unmatched": 31,
+        "medium": 166,
+        "low": 34
+      },
+      "automaticCues": 648,
+      "contextualCues": 342,
+      "contextuallyReviewedCueRanges": [
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          14,
+          17
+        ],
+        [
+          20,
+          22
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          39,
+          39
+        ],
+        [
+          41,
+          41
+        ],
+        [
+          48,
+          50
+        ],
+        [
+          52,
+          52
+        ],
+        [
+          54,
+          54
+        ],
+        [
+          57,
+          60
+        ],
+        [
+          62,
+          64
+        ],
+        [
+          66,
+          66
+        ],
+        [
+          69,
+          69
+        ],
+        [
+          72,
+          73
+        ],
+        [
+          75,
+          76
+        ],
+        [
+          78,
+          78
+        ],
+        [
+          80,
+          83
+        ],
+        [
+          85,
+          85
+        ],
+        [
+          88,
+          90
+        ],
+        [
+          96,
+          96
+        ],
+        [
+          103,
+          103
+        ],
+        [
+          106,
+          110
+        ],
+        [
+          116,
+          116
+        ],
+        [
+          119,
+          120
+        ],
+        [
+          122,
+          122
+        ],
+        [
+          125,
+          126
+        ],
+        [
+          129,
+          136
+        ],
+        [
+          140,
+          147
+        ],
+        [
+          149,
+          153
+        ],
+        [
+          160,
+          172
+        ],
+        [
+          174,
+          177
+        ],
+        [
+          180,
+          181
+        ],
+        [
+          183,
+          183
+        ],
+        [
+          186,
+          187
+        ],
+        [
+          189,
+          189
+        ],
+        [
+          191,
+          193
+        ],
+        [
+          195,
+          202
+        ],
+        [
+          207,
+          207
+        ],
+        [
+          209,
+          213
+        ],
+        [
+          215,
+          217
+        ],
+        [
+          220,
+          220
+        ],
+        [
+          222,
+          223
+        ],
+        [
+          225,
+          226
+        ],
+        [
+          228,
+          229
+        ],
+        [
+          231,
+          231
+        ],
+        [
+          234,
+          234
+        ],
+        [
+          236,
+          236
+        ],
+        [
+          239,
+          239
+        ],
+        [
+          244,
+          246
+        ],
+        [
+          248,
+          262
+        ],
+        [
+          265,
+          265
+        ],
+        [
+          267,
+          273
+        ],
+        [
+          277,
+          277
+        ],
+        [
+          280,
+          280
+        ],
+        [
+          282,
+          282
+        ],
+        [
+          284,
+          285
+        ],
+        [
+          288,
+          288
+        ],
+        [
+          290,
+          292
+        ],
+        [
+          295,
+          300
+        ],
+        [
+          303,
+          305
+        ],
+        [
+          307,
+          311
+        ],
+        [
+          315,
+          315
+        ],
+        [
+          317,
+          318
+        ],
+        [
+          320,
+          320
+        ],
+        [
+          322,
+          322
+        ],
+        [
+          324,
+          325
+        ],
+        [
+          327,
+          328
+        ],
+        [
+          330,
+          330
+        ],
+        [
+          332,
+          332
+        ],
+        [
+          334,
+          334
+        ],
+        [
+          342,
+          344
+        ],
+        [
+          347,
+          347
+        ],
+        [
+          350,
+          353
+        ],
+        [
+          356,
+          359
+        ],
+        [
+          363,
+          364
+        ],
+        [
+          366,
+          366
+        ],
+        [
+          371,
+          376
+        ],
+        [
+          378,
+          379
+        ],
+        [
+          381,
+          383
+        ],
+        [
+          385,
+          385
+        ],
+        [
+          388,
+          388
+        ],
+        [
+          398,
+          398
+        ],
+        [
+          400,
+          400
+        ],
+        [
+          403,
+          403
+        ],
+        [
+          406,
+          406
+        ],
+        [
+          409,
+          410
+        ],
+        [
+          413,
+          413
+        ],
+        [
+          418,
+          418
+        ],
+        [
+          420,
+          420
+        ],
+        [
+          422,
+          423
+        ],
+        [
+          425,
+          426
+        ],
+        [
+          428,
+          429
+        ],
+        [
+          431,
+          432
+        ],
+        [
+          434,
+          435
+        ],
+        [
+          437,
+          437
+        ],
+        [
+          447,
+          449
+        ],
+        [
+          452,
+          453
+        ],
+        [
+          455,
+          459
+        ],
+        [
+          464,
+          471
+        ],
+        [
+          473,
+          473
+        ],
+        [
+          475,
+          476
+        ],
+        [
+          478,
+          478
+        ],
+        [
+          480,
+          480
+        ],
+        [
+          484,
+          484
+        ],
+        [
+          486,
+          486
+        ],
+        [
+          490,
+          491
+        ],
+        [
+          493,
+          493
+        ],
+        [
+          495,
+          498
+        ],
+        [
+          500,
+          501
+        ],
+        [
+          504,
+          504
+        ],
+        [
+          507,
+          507
+        ],
+        [
+          510,
+          510
+        ],
+        [
+          512,
+          515
+        ],
+        [
+          517,
+          518
+        ],
+        [
+          520,
+          521
+        ],
+        [
+          523,
+          524
+        ],
+        [
+          527,
+          529
+        ],
+        [
+          536,
+          537
+        ],
+        [
+          539,
+          539
+        ],
+        [
+          549,
+          549
+        ],
+        [
+          551,
+          553
+        ],
+        [
+          555,
+          555
+        ],
+        [
+          557,
+          557
+        ],
+        [
+          562,
+          562
+        ],
+        [
+          566,
+          566
+        ],
+        [
+          571,
+          573
+        ],
+        [
+          579,
+          579
+        ],
+        [
+          582,
+          582
+        ],
+        [
+          584,
+          584
+        ],
+        [
+          586,
+          594
+        ],
+        [
+          601,
+          602
+        ],
+        [
+          606,
+          606
+        ],
+        [
+          612,
+          614
+        ],
+        [
+          616,
+          616
+        ],
+        [
+          618,
+          625
+        ],
+        [
+          627,
+          628
+        ],
+        [
+          631,
+          631
+        ],
+        [
+          633,
+          633
+        ],
+        [
+          637,
+          640
+        ],
+        [
+          642,
+          644
+        ],
+        [
+          647,
+          647
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 7,
+      "pendingVerificationIds": [
+        "S07E08-I-431",
+        "S07E08-I-480"
+      ],
+      "preCorrectionSha256": "4f4b2912ec931a02711013603257a63c8fa261d2ad0555ec77f4d016e3e82ca0",
+      "currentSha256": "4d099d3cdd2a57116e464aa448f91a037839ff3bba5bbd2cb01bd05596ed007b"
+    },
+    {
+      "episodeId": "S07E09",
+      "title": "The Angels Take Manhattan",
+      "file": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E09_the_angels_take_manhattan.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/33-5.htm",
+      "transcriptAlignment": {
+        "high": 320,
+        "medium": 182,
+        "low": 42,
+        "unmatched": 11
+      },
+      "automaticCues": 555,
+      "contextualCues": 346,
+      "contextuallyReviewedCueRanges": [
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          11
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          27,
+          33
+        ],
+        [
+          35,
+          35
+        ],
+        [
+          37,
+          40
+        ],
+        [
+          42,
+          47
+        ],
+        [
+          49,
+          58
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          62,
+          65
+        ],
+        [
+          67,
+          67
+        ],
+        [
+          70,
+          70
+        ],
+        [
+          73,
+          76
+        ],
+        [
+          78,
+          80
+        ],
+        [
+          82,
+          82
+        ],
+        [
+          84,
+          86
+        ],
+        [
+          88,
+          88
+        ],
+        [
+          90,
+          90
+        ],
+        [
+          93,
+          93
+        ],
+        [
+          95,
+          96
+        ],
+        [
+          98,
+          99
+        ],
+        [
+          102,
+          102
+        ],
+        [
+          104,
+          111
+        ],
+        [
+          113,
+          113
+        ],
+        [
+          115,
+          115
+        ],
+        [
+          118,
+          119
+        ],
+        [
+          122,
+          124
+        ],
+        [
+          127,
+          130
+        ],
+        [
+          133,
+          133
+        ],
+        [
+          136,
+          138
+        ],
+        [
+          140,
+          142
+        ],
+        [
+          145,
+          145
+        ],
+        [
+          148,
+          148
+        ],
+        [
+          150,
+          150
+        ],
+        [
+          152,
+          152
+        ],
+        [
+          154,
+          154
+        ],
+        [
+          156,
+          156
+        ],
+        [
+          158,
+          162
+        ],
+        [
+          164,
+          167
+        ],
+        [
+          169,
+          169
+        ],
+        [
+          171,
+          173
+        ],
+        [
+          176,
+          176
+        ],
+        [
+          179,
+          184
+        ],
+        [
+          186,
+          194
+        ],
+        [
+          196,
+          200
+        ],
+        [
+          203,
+          203
+        ],
+        [
+          205,
+          205
+        ],
+        [
+          207,
+          209
+        ],
+        [
+          214,
+          214
+        ],
+        [
+          216,
+          218
+        ],
+        [
+          221,
+          225
+        ],
+        [
+          227,
+          232
+        ],
+        [
+          234,
+          237
+        ],
+        [
+          242,
+          242
+        ],
+        [
+          246,
+          246
+        ],
+        [
+          248,
+          251
+        ],
+        [
+          253,
+          255
+        ],
+        [
+          258,
+          258
+        ],
+        [
+          260,
+          266
+        ],
+        [
+          268,
+          277
+        ],
+        [
+          279,
+          281
+        ],
+        [
+          288,
+          289
+        ],
+        [
+          291,
+          292
+        ],
+        [
+          295,
+          295
+        ],
+        [
+          297,
+          298
+        ],
+        [
+          300,
+          309
+        ],
+        [
+          312,
+          312
+        ],
+        [
+          314,
+          314
+        ],
+        [
+          316,
+          316
+        ],
+        [
+          318,
+          319
+        ],
+        [
+          321,
+          325
+        ],
+        [
+          327,
+          328
+        ],
+        [
+          330,
+          331
+        ],
+        [
+          334,
+          334
+        ],
+        [
+          337,
+          339
+        ],
+        [
+          343,
+          343
+        ],
+        [
+          345,
+          345
+        ],
+        [
+          348,
+          348
+        ],
+        [
+          352,
+          353
+        ],
+        [
+          355,
+          356
+        ],
+        [
+          358,
+          359
+        ],
+        [
+          363,
+          367
+        ],
+        [
+          369,
+          369
+        ],
+        [
+          372,
+          372
+        ],
+        [
+          374,
+          376
+        ],
+        [
+          378,
+          379
+        ],
+        [
+          381,
+          383
+        ],
+        [
+          386,
+          387
+        ],
+        [
+          390,
+          390
+        ],
+        [
+          392,
+          393
+        ],
+        [
+          396,
+          398
+        ],
+        [
+          400,
+          400
+        ],
+        [
+          403,
+          403
+        ],
+        [
+          406,
+          408
+        ],
+        [
+          410,
+          410
+        ],
+        [
+          412,
+          413
+        ],
+        [
+          416,
+          416
+        ],
+        [
+          419,
+          419
+        ],
+        [
+          422,
+          428
+        ],
+        [
+          430,
+          433
+        ],
+        [
+          436,
+          437
+        ],
+        [
+          440,
+          441
+        ],
+        [
+          444,
+          448
+        ],
+        [
+          453,
+          453
+        ],
+        [
+          455,
+          456
+        ],
+        [
+          458,
+          458
+        ],
+        [
+          461,
+          464
+        ],
+        [
+          467,
+          469
+        ],
+        [
+          471,
+          472
+        ],
+        [
+          478,
+          482
+        ],
+        [
+          485,
+          486
+        ],
+        [
+          488,
+          491
+        ],
+        [
+          494,
+          495
+        ],
+        [
+          497,
+          499
+        ],
+        [
+          501,
+          507
+        ],
+        [
+          509,
+          509
+        ],
+        [
+          514,
+          515
+        ],
+        [
+          517,
+          520
+        ],
+        [
+          522,
+          522
+        ],
+        [
+          524,
+          524
+        ],
+        [
+          528,
+          530
+        ],
+        [
+          533,
+          533
+        ],
+        [
+          535,
+          535
+        ],
+        [
+          537,
+          543
+        ],
+        [
+          545,
+          547
+        ],
+        [
+          549,
+          549
+        ],
+        [
+          551,
+          552
+        ],
+        [
+          554,
+          554
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 1,
+      "fullyContextuallyReviewed": false,
+      "applied": 13,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "5c7b4e3f173b9b5b7fe2f9f92e481d91fcd45e063b5664e191e8a238215e10b3",
+      "currentSha256": "9be3f1539f9cfbb0ca4da0298c1671039496f4202f4179af831ac9381d6d1dcc"
+    }
+  ],
+  "approval": "audit/arabic-pronoun-batches/series-07-01-approval.json",
+  "backup": ".recovery-backups/2026-12-06-arabic-pronouns-series-07-01/original",
+  "reviewPacket": ".subtitle-audit-cache/pronoun-hybrid/project-023.json",
+  "targetedPacket": ".subtitle-audit-cache/pronoun-hybrid/project-023-targeted.json",
+  "expandedSceneCues": ".subtitle-audit-cache/pronoun-hybrid/project-023-scene-cues.json",
+  "findings": [
+    {
+      "id": "S07E07-I-71",
+      "episodeId": "S07E07",
+      "title": "A Town Called Mercy",
+      "subtitleFile": "ar-improved/S07E03_a_town_called_mercy.improved.ar.srt",
+      "cue": 71,
+      "start": "00:06:05,040",
+      "end": "00:06:06,600",
+      "currentArabic": "ستتركونه يرحل هكذا؟",
+      "proposedArabic": "ستتركه يرحل هكذا؟",
+      "speaker": "Walter",
+      "recipientOrReferent": "Isaac",
+      "explanation": "Walter questions Marshal Isaac as Isaac walks away after letting the Doctor back into town.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E07_a_town_called_mercy.srt",
+        "cue": 85,
+        "text": "MAN: Just let him go like that?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-3.htm"
+      ]
+    },
+    {
+      "id": "S07E07-I-133",
+      "episodeId": "S07E07",
+      "title": "A Town Called Mercy",
+      "subtitleFile": "ar-improved/S07E03_a_town_called_mercy.improved.ar.srt",
+      "cue": 133,
+      "start": "00:08:59,480",
+      "end": "00:09:03,320",
+      "currentArabic": "لا، لا، لا، ماذا تسمونها،\nالكهرباء؟",
+      "proposedArabic": null,
+      "speaker": "Isaac",
+      "recipientOrReferent": "Kahler-Jex or the people present",
+      "explanation": "Isaac asks what the electrics are called. Jex answers, but the exchange in the Marshal's office includes the visitors as well.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E07_a_town_called_mercy.srt",
+        "cue": 147,
+        "text": "No, no, no, what do you call them,\nthe electrics?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-3.htm"
+      ]
+    },
+    {
+      "id": "S07E07-I-240",
+      "episodeId": "S07E07",
+      "title": "A Town Called Mercy",
+      "subtitleFile": "ar-improved/S07E03_a_town_called_mercy.improved.ar.srt",
+      "cue": 240,
+      "start": "00:18:11,520",
+      "end": "00:18:14,200",
+      "currentArabic": "نحن؟ أنا آتي معك؟",
+      "proposedArabic": "نحن؟ أنا آتية معك؟",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Kahler-Jex",
+      "explanation": "Amy asks Jex whether he expects her to go with him. Jex replies that the Gunslinger is unlikely to shoot if he stays with her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E07_a_town_called_mercy.srt",
+        "cue": 269,
+        "text": "We? (STAMMERS) I'm coming with you?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-3.htm"
+      ]
+    },
+    {
+      "id": "S07E07-I-342",
+      "episodeId": "S07E07",
+      "title": "A Town Called Mercy",
+      "subtitleFile": "ar-improved/S07E03_a_town_called_mercy.improved.ar.srt",
+      "cue": 342,
+      "start": "00:23:35,920",
+      "end": "00:23:38,960",
+      "currentArabic": "انظري، هذا ما يحدث\nحين تسافر وحدك طويلًا جدًا.",
+      "proposedArabic": "انظر، هذا ما يحدث\nحين تسافر وحدك طويلًا جدًا.",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Amy confronts the Doctor about travelling alone for too long. She addresses him by name immediately afterward.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E07_a_town_called_mercy.srt",
+        "cue": 377,
+        "text": "See, this is what happens\nwhen you travel alone for too long.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-3.htm"
+      ]
+    },
+    {
+      "id": "S07E08-I-50",
+      "episodeId": "S07E08",
+      "title": "The Power of Three",
+      "subtitleFile": "ar-improved/S07E04_the_power_of_three.improved.ar.srt",
+      "cue": 50,
+      "start": "00:03:21,600",
+      "end": "00:03:24,480",
+      "currentArabic": "ابق هنا، راقب هذه.\nاصرخوا إذا حدث أي شيء.",
+      "proposedArabic": "ابق هنا، راقب هذه.\nاصرخ إذا حدث أي شيء.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Brian Williams",
+      "explanation": "The Doctor praises Brian by name for his thoroughness, then tells him to stay and watch the cubes.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_the_power_of_three.srt",
+        "cue": 54,
+        "text": "Stay here, watch these.\nYell if anything happens.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-4.htm"
+      ]
+    },
+    {
+      "id": "S07E08-I-54",
+      "episodeId": "S07E08",
+      "title": "The Power of Three",
+      "subtitleFile": "ar-improved/S07E04_the_power_of_three.improved.ar.srt",
+      "cue": 54,
+      "start": "00:03:36,720",
+      "end": "00:03:39,120",
+      "currentArabic": "حسنًا! أحتاج إلى استخدام\nمطبخك مختبرًا.",
+      "proposedArabic": "حسنًا! أحتاج إلى استخدام\nمطبخكما مختبرًا.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "The Doctor announces that he wants to use the kitchen in Amy and Rory's home. Both are with him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_the_power_of_three.srt",
+        "cue": 58,
+        "text": "Right! I need to use\nyour kitchen as a lab.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-4.htm"
+      ]
+    },
+    {
+      "id": "S07E08-I-75",
+      "episodeId": "S07E08",
+      "title": "The Power of Three",
+      "subtitleFile": "ar-improved/S07E04_the_power_of_three.improved.ar.srt",
+      "cue": 75,
+      "start": "00:04:34,960",
+      "end": "00:04:36,120",
+      "currentArabic": "انظر إليك الآن.",
+      "proposedArabic": "انظرا إليكما الآن.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "The Doctor responds to Amy's account of how much time has passed for both her and Rory after commenting on their home and jobs.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_the_power_of_three.srt",
+        "cue": 80,
+        "text": "Look at you now.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-4.htm"
+      ]
+    },
+    {
+      "id": "S07E08-I-76",
+      "episodeId": "S07E08",
+      "title": "The Power of Three",
+      "subtitleFile": "ar-improved/S07E04_the_power_of_three.improved.ar.srt",
+      "cue": 76,
+      "start": "00:04:39,280",
+      "end": "00:04:40,760",
+      "currentArabic": "كبرت تمامًا.",
+      "proposedArabic": "كبرتما تمامًا.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "The Doctor continues the same reply to Amy and Rory about how much they have grown.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_the_power_of_three.srt",
+        "cue": 81,
+        "text": "All grown up.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-4.htm"
+      ]
+    },
+    {
+      "id": "S07E08-I-125",
+      "episodeId": "S07E08",
+      "title": "The Power of Three",
+      "subtitleFile": "ar-improved/S07E04_the_power_of_three.improved.ar.srt",
+      "cue": 125,
+      "start": "00:07:02,120",
+      "end": "00:07:05,040",
+      "currentArabic": "أربعة أيام وما زلت في غرفة جلوسك!",
+      "proposedArabic": "أربعة أيام وما زلت في غرفة جلوسكما!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "The Doctor complains to Amy and Rory about the four days he has spent in their living room. Both reply to him in this exchange.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_the_power_of_three.srt",
+        "cue": 133,
+        "text": "Four days and I am still in your lounge!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-4.htm"
+      ]
+    },
+    {
+      "id": "S07E08-I-229",
+      "episodeId": "S07E08",
+      "title": "The Power of Three",
+      "subtitleFile": "ar-improved/S07E04_the_power_of_three.improved.ar.srt",
+      "cue": 229,
+      "start": "00:13:38,560",
+      "end": "00:13:39,600",
+      "currentArabic": "آسفة.",
+      "proposedArabic": "آسف.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Henry VIII",
+      "explanation": "The Doctor sneezes when Henry VIII walks in and apologizes.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_the_power_of_three.srt",
+        "cue": 246,
+        "text": "Sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-4.htm"
+      ]
+    },
+    {
+      "id": "S07E08-I-261",
+      "episodeId": "S07E08",
+      "title": "The Power of Three",
+      "subtitleFile": "ar-improved/S07E04_the_power_of_three.improved.ar.srt",
+      "cue": 261,
+      "start": "00:15:49,880",
+      "end": "00:15:52,240",
+      "currentArabic": "من تظن أنه اخترع\nبودنغ يوركشاير؟",
+      "proposedArabic": "من تظنين أنه اخترع\nبودنغ يوركشاير؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The Doctor asks Amy directly after she scoffs at the idea of him running a restaurant.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_the_power_of_three.srt",
+        "cue": 280,
+        "text": "Who do you think invented\nthe Yorkshire pudding?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-4.htm"
+      ]
+    },
+    {
+      "id": "S07E08-I-431",
+      "episodeId": "S07E08",
+      "title": "The Power of Three",
+      "subtitleFile": "ar-improved/S07E04_the_power_of_three.improved.ar.srt",
+      "cue": 431,
+      "start": "00:26:32,440",
+      "end": "00:26:34,520",
+      "currentArabic": "-عفوًا، هل رأيت أبي؟\n-لا، آسف.",
+      "proposedArabic": null,
+      "speaker": "Hospital employee",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "The second line is the response to Rory's question about his father. The transcript identifies a nurse without specifying the nurse's gender.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_the_power_of_three.srt",
+        "cue": 460,
+        "text": "-Look, have you seen my dad?\n-No, sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-4.htm"
+      ]
+    },
+    {
+      "id": "S07E08-I-480",
+      "episodeId": "S07E08",
+      "title": "The Power of Three",
+      "subtitleFile": "ar-improved/S07E04_the_power_of_three.improved.ar.srt",
+      "cue": 480,
+      "start": "00:30:17,680",
+      "end": "00:30:21,120",
+      "currentArabic": "أوه، انظري إليها كلها،\nتنبض، واضحة كالشمس.",
+      "proposedArabic": null,
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Kate Stewart or the people present",
+      "explanation": "Kate draws the Doctor's attention to the scan, and Amy also participates. The Doctor's remark about the transmitters can be directed at Kate or the group.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_the_power_of_three.srt",
+        "cue": 511,
+        "text": "Oh, look at them all,\npulsing, bold as brass.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-4.htm"
+      ]
+    },
+    {
+      "id": "S07E09-I-53",
+      "episodeId": "S07E09",
+      "title": "The Angels Take Manhattan",
+      "subtitleFile": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 53,
+      "start": "00:07:15,680",
+      "end": "00:07:19,360",
+      "currentArabic": "أرتدي نظارة قراءة الآن، على أنفي.\nأترين؟ ها هي.",
+      "proposedArabic": "أرتدي نظارة قراءة الآن، على أنفي.\nأترى؟ ها هي.",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Amy shows the Doctor her reading glasses after he asks what looks different about her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_angels_take_manhattan.srt",
+        "cue": 64,
+        "text": "I wear reading glasses now, on my nose.\nSee? There you go.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-5.htm"
+      ]
+    },
+    {
+      "id": "S07E09-I-55",
+      "episodeId": "S07E09",
+      "title": "The Angels Take Manhattan",
+      "subtitleFile": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 55,
+      "start": "00:07:22,840",
+      "end": "00:07:26,600",
+      "currentArabic": "لا، في الواقع. آسفة. إنها جيدة.\nتابع.",
+      "proposedArabic": "لا، في الواقع. آسف. إنها جيدة.\nتابعي.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The Doctor withdraws his criticism of Amy's reading glasses and tells her to continue.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_angels_take_manhattan.srt",
+        "cue": 66,
+        "text": "No, actually. Sorry. They're fine.\nCarry on.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-5.htm"
+      ]
+    },
+    {
+      "id": "S07E09-I-86",
+      "episodeId": "S07E09",
+      "title": "The Angels Take Manhattan",
+      "subtitleFile": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 86,
+      "start": "00:09:33,000",
+      "end": "00:09:37,040",
+      "currentArabic": "احذري \"يا سلام\".\nلا تقلي الآن: يا سلام.",
+      "proposedArabic": "احذر \"يا سلام\".\nلا تقل الآن: يا سلام.",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Amy teases the Doctor about his reaction to the book and then asks him what the skinny man said.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_angels_take_manhattan.srt",
+        "cue": 101,
+        "text": "Beware the yowzah.\nDo not, at this point, yowz.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-5.htm"
+      ]
+    },
+    {
+      "id": "S07E09-I-137",
+      "episodeId": "S07E09",
+      "title": "The Angels Take Manhattan",
+      "subtitleFile": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 137,
+      "start": "00:12:22,920",
+      "end": "00:12:24,680",
+      "currentArabic": "الصفحة 43،\nستكسرين شيئًا.",
+      "proposedArabic": "الصفحة 43،\nستكسر شيئًا.",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Amy reads ahead and tells the Doctor he is about to break something. He replies in surprise.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_angels_take_manhattan.srt",
+        "cue": 155,
+        "text": "Page 43,\nyou're going to break something.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-5.htm"
+      ]
+    },
+    {
+      "id": "S07E09-I-150",
+      "episodeId": "S07E09",
+      "title": "The Angels Take Manhattan",
+      "subtitleFile": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 150,
+      "start": "00:13:00,240",
+      "end": "00:13:01,280",
+      "currentArabic": "ليس بعد أن تقرأه.",
+      "proposedArabic": "ليس بعد أن تقرئيه.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The Doctor answers Amy's suggestion that time can be rewritten after she has read ahead.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_angels_take_manhattan.srt",
+        "cue": 168,
+        "text": "Not once you've read it.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-5.htm"
+      ]
+    },
+    {
+      "id": "S07E09-I-235",
+      "episodeId": "S07E09",
+      "title": "The Angels Take Manhattan",
+      "subtitleFile": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 235,
+      "start": "00:20:01,120",
+      "end": "00:20:03,400",
+      "currentArabic": "-أترى؟\n-حسنًا، أي كتاب؟",
+      "proposedArabic": "-أترين؟\n-حسنًا، أي كتاب؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "River Song",
+      "explanation": "The Doctor points out Amy to River after mentioning the book. River responds by asking what book he means.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_angels_take_manhattan.srt",
+        "cue": 272,
+        "text": "-You see?\n-Well, what book?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-5.htm"
+      ]
+    },
+    {
+      "id": "S07E09-I-271",
+      "episodeId": "S07E09",
+      "title": "The Angels Take Manhattan",
+      "subtitleFile": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 271,
+      "start": "00:22:35,360",
+      "end": "00:22:37,240",
+      "currentArabic": "لو كان الأمر سهلًا هكذا،\nلجعلتك تفعلينه.",
+      "proposedArabic": "لو كان الأمر سهلًا هكذا،\nلجعلتك تفعله.",
+      "speaker": "River Song",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "River replies to the Doctor as they try to locate Rory, saying she would ask him to do it if it were that easy.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_angels_take_manhattan.srt",
+        "cue": 312,
+        "text": "If it was that easy,\nI'd get you to do it.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-5.htm"
+      ]
+    },
+    {
+      "id": "S07E09-I-392",
+      "episodeId": "S07E09",
+      "title": "The Angels Take Manhattan",
+      "subtitleFile": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 392,
+      "start": "00:32:41,520",
+      "end": "00:32:42,760",
+      "currentArabic": "فقط أبق عينيك عليه.",
+      "proposedArabic": "فقط أبقي عينيك عليه.",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "Rory asks Amy to keep looking at the statue while he moves behind her to the other side of the roof.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_angels_take_manhattan.srt",
+        "cue": 450,
+        "text": "Just keep your eyes on that.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-5.htm"
+      ]
+    },
+    {
+      "id": "S07E09-I-407",
+      "episodeId": "S07E09",
+      "title": "The Angels Take Manhattan",
+      "subtitleFile": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 407,
+      "start": "00:33:17,480",
+      "end": "00:33:19,160",
+      "currentArabic": "قل لي إنني مخطئ.",
+      "proposedArabic": "قولي لي إنني مخطئ.",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "Rory asks Amy to tell him that his plan is wrong while the two are alone by the edge of the roof.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_angels_take_manhattan.srt",
+        "cue": 465,
+        "text": "Tell me I'm wrong.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-5.htm"
+      ]
+    },
+    {
+      "id": "S07E09-I-410",
+      "episodeId": "S07E09",
+      "title": "The Angels Take Manhattan",
+      "subtitleFile": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 410,
+      "start": "00:33:29,040",
+      "end": "00:33:30,600",
+      "currentArabic": "إنها المرة الوحيدة التي لا تستطيع فعلها.",
+      "proposedArabic": "إنها المرة الوحيدة التي لا تستطيعين فعلها.",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "Rory continues speaking to Amy when she cannot tell him his plan is wrong.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_angels_take_manhattan.srt",
+        "cue": 468,
+        "text": "It's the one time you can't manage it.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-5.htm"
+      ]
+    },
+    {
+      "id": "S07E09-I-436",
+      "episodeId": "S07E09",
+      "title": "The Angels Take Manhattan",
+      "subtitleFile": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 436,
+      "start": "00:35:11,120",
+      "end": "00:35:12,560",
+      "currentArabic": "ماذا تفعلين بحق الجحيم؟",
+      "proposedArabic": "ماذا تفعلان بحق الجحيم؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "The Doctor and River reach the roof as Amy and Rory prepare to jump together. The Doctor calls out to the pair.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_angels_take_manhattan.srt",
+        "cue": 495,
+        "text": "What the hell are you doing?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-5.htm"
+      ]
+    },
+    {
+      "id": "S07E09-I-478",
+      "episodeId": "S07E09",
+      "title": "The Angels Take Manhattan",
+      "subtitleFile": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 478,
+      "start": "00:37:48,840",
+      "end": "00:37:52,520",
+      "currentArabic": "إنه ناج.\nضعيف جدًا، لكن أبقوا أعينكم عليه.",
+      "proposedArabic": "إنه ناج.\nضعيف جدًا، لكن أبقيا أعينكما عليه.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond and River Song",
+      "explanation": "After Rory disappears, the Doctor tells the two remaining companions to watch the surviving Angel.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_angels_take_manhattan.srt",
+        "cue": 541,
+        "text": "It's a survivor.\nVery weak, but keep your eyes on it.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-5.htm"
+      ]
+    },
+    {
+      "id": "S07E09-I-520",
+      "episodeId": "S07E09",
+      "title": "The Angels Take Manhattan",
+      "subtitleFile": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
+      "cue": 520,
+      "start": "00:40:50,720",
+      "end": "00:40:53,000",
+      "currentArabic": "متى وأينما تشائين.",
+      "proposedArabic": "متى وأينما تشاء.",
+      "speaker": "River Song",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "River answers when the Doctor invites her to travel with him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_angels_take_manhattan.srt",
+        "cue": 587,
+        "text": "Whenever and wherever you want.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-5.htm"
+      ]
+    }
+  ],
+  "validation": {
+    "syntax": "Passed.",
+    "productionCheck": "Passed with zero failures and warnings.",
+    "improvedArabic": "Passed with zero failures and warnings.",
+    "torrent": "Passed, eight accepted with zero warnings. Generated report saved under the batch backup.",
+    "scopedModeration": "1,743 cues, zero failures. The 1,504 existing advisories were identical before and after.",
+    "repositoryModeration": "52,672 Torchwood cues, zero failures and 44,402 existing advisories across 80 files.",
+    "gitWhitespace": "The batch passed the default diff check. The full diff passed the CRLF-aware check. The default full diff flags pre-existing CRLF lines.",
+    "cueVerification": "Production bytes matched staged approvals for all 23 edits. Cue segmentation, numbering, timing, BOM, UTF-8, line endings and BiDi controls verified.",
+    "warningEvidence": "Exactly three Arabic source hashes refreshed, with all existing warning evidence preserved.",
+    "preservation": "Verified production hashes for all 96 previously completed files.",
+    "resume": "Three post-correction cache hits with no reviewed cue selected again."
+  }
+}

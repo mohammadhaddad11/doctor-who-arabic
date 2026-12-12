@@ -1,0 +1,359 @@
+{
+  "backupId": "2026-12-06-arabic-pronouns-series-06-02",
+  "mappingHashes": {
+    "arabicImprovedSubtitles.json": "422124496b0f47e39f678bfd986834e9dbaf7a608b8cc33ff347ff3e8be2168e",
+    "arabicSubtitles.json": "31afd8d81275c26a5edb1d29ffbaae52efa54655c96ac8ec1c0b4a16e8e6341e",
+    "arabicSubtitleAlternatives.json": "8868a90489d8cb14080537e5902de586b452ef04aad1da4078f827345203b0da",
+    "contentLibrary.js": "03c5a907b0a075db3563017c99a77f33414bb06a8c51142467b99c3359499ce4",
+    "subtitleRegistry.js": "0b7b5da7136f48535b309b458b42143e979a1b4a678b474897aeddfa38c640ff",
+    "torchwoodArabicSubtitles.json": "57a69d5d0fa46748b7af93992bc38425c60b42ca8d7023d9d08b244f9395982f"
+  },
+  "originalHashes": {
+    "ar-improved/S06E05_the_rebel_flesh.improved.ar.srt": "0a476450f0b1d54986f6d3dbd9191715fa65ef25427ee87f677c6d017470872d",
+    "ar-improved/S06E06_the_almost_people.improved.ar.srt": "969587a15f7e9e39294974954643370539efc0c91df568631b42ffa5c02264fc",
+    "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt": "52520a3f7b606d7722cbff5a18b9fc4c4936e603cf0ddb8a52844babd77fc50b"
+  },
+  "approved": [
+    {
+      "id": "S06E11-I-58",
+      "episodeId": "S06E11",
+      "file": "ar-improved/S06E05_the_rebel_flesh.improved.ar.srt",
+      "cue": 58,
+      "start": "00:05:22,320",
+      "end": "00:05:25,680",
+      "before": "-لست متأكدة من ذلك.\n-حقًا؟ أأنت خبيرة بالعصور الوسطى؟",
+      "after": "-لست متأكدًا من ذلك.\n-حقًا؟ أأنت خبير بالعصور الوسطى؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E11-I-278",
+      "episodeId": "S06E11",
+      "file": "ar-improved/S06E05_the_rebel_flesh.improved.ar.srt",
+      "cue": 278,
+      "start": "00:20:26,920",
+      "end": "00:20:30,160",
+      "before": "القاعدة الأولى معه في الواقع،\nلا تبتعدوا.",
+      "after": "القاعدة الأولى معه في الواقع،\nلا تبتعدي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E11-I-287",
+      "episodeId": "S06E11",
+      "file": "ar-improved/S06E05_the_rebel_flesh.improved.ar.srt",
+      "cue": 287,
+      "start": "00:21:16,480",
+      "end": "00:21:21,120",
+      "before": "دعونا نعيش فقط!",
+      "after": "دعنا نعيش فقط!",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E11-I-344",
+      "episodeId": "S06E11",
+      "file": "ar-improved/S06E05_the_rebel_flesh.improved.ar.srt",
+      "cue": 344,
+      "start": "00:25:45,880",
+      "end": "00:25:48,480",
+      "before": "-المخرج؟\n-تابعوا السير مباشرة. لن تفوتوه.",
+      "after": "-المخرج؟\n-تابع السير مباشرة. لن تفوّته.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E11-I-351",
+      "episodeId": "S06E11",
+      "file": "ar-improved/S06E05_the_rebel_flesh.improved.ar.srt",
+      "cue": 351,
+      "start": "00:26:06,880",
+      "end": "00:26:08,640",
+      "before": "وماذا تستطيعين أن تفعلي؟",
+      "after": "وماذا تستطيع أن تفعل؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E12-I-28",
+      "episodeId": "S06E12",
+      "file": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 28,
+      "start": "00:01:17,040",
+      "end": "00:01:19,480",
+      "before": "اللحم يكافح للتعامل\nمع تجدداتنا السابقة. تماسكا!",
+      "after": "اللحم يكافح للتعامل\nمع تجدداتنا السابقة. تماسك!",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E12-I-70",
+      "episodeId": "S06E12",
+      "file": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 70,
+      "start": "00:04:09,960",
+      "end": "00:04:11,040",
+      "before": "-تنفسا.\n-ماذا؟",
+      "after": "-تنفسي.\n-ماذا؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E12-I-72",
+      "episodeId": "S06E12",
+      "file": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 72,
+      "start": "00:04:12,880",
+      "end": "00:04:14,720",
+      "before": "آسف. هل تريدين مذكرة\nمن الاجتماع السابق؟",
+      "after": "آسفة. هل تريد مذكرة\nمن الاجتماع السابق؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E12-I-83",
+      "episodeId": "S06E12",
+      "file": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 83,
+      "start": "00:04:40,080",
+      "end": "00:04:43,400",
+      "before": "-هل تميل إلى قول \"يا للروعة\"؟\n-كفى. دعي الأمر، حسنًا؟",
+      "after": "-هل تميل إلى قول \"يا للروعة\"؟\n-كفى. دع الأمر، حسنًا؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E12-I-136",
+      "episodeId": "S06E12",
+      "file": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 136,
+      "start": "00:08:22,400",
+      "end": "00:08:25,040",
+      "before": "ألا تتذكر كل المرات\nالتي أُخرجت فيها من الخدمة؟",
+      "after": "ألا تتذكرين كل المرات\nالتي أُخرجت فيها من الخدمة؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E12-I-313",
+      "episodeId": "S06E12",
+      "file": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 313,
+      "start": "00:18:06,960",
+      "end": "00:18:08,440",
+      "before": "لماذا لا تخبرينني بالحقيقة فحسب؟",
+      "after": "لماذا لا تخبرانني بالحقيقة فحسب؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E12-I-314",
+      "episodeId": "S06E12",
+      "file": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 314,
+      "start": "00:18:09,440",
+      "end": "00:18:12,000",
+      "before": "الدكتور يريدكم أن تعيشوا،\nوأنا معه تمامًا.",
+      "after": "الدكتور يريدكما أن تعيشا،\nوأنا معه تمامًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E12-I-417",
+      "episodeId": "S06E12",
+      "file": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 417,
+      "start": "00:23:50,960",
+      "end": "00:23:53,240",
+      "before": "رُمي فحسب. انظروا إليهم.",
+      "after": "رُمي فحسب. انظر إليهم.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E12-I-438",
+      "episodeId": "S06E12",
+      "file": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 438,
+      "start": "00:24:59,360",
+      "end": "00:25:01,840",
+      "before": "جينيفر، أنا آسفة جدًا.",
+      "after": "جينيفر، أنا آسف جدًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E12-I-490",
+      "episodeId": "S06E12",
+      "file": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 490,
+      "start": "00:28:25,240",
+      "end": "00:28:26,960",
+      "before": "هل أنت متأكد من هذا؟",
+      "after": "هل أنت متأكدة من هذا؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E12-I-503",
+      "episodeId": "S06E12",
+      "file": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 503,
+      "start": "00:28:59,480",
+      "end": "00:29:00,560",
+      "before": "أنا آسفة!",
+      "after": "أنا آسف!",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E12-I-535",
+      "episodeId": "S06E12",
+      "file": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 535,
+      "start": "00:31:01,120",
+      "end": "00:31:03,400",
+      "before": "-ابقي!\n-حسنًا.",
+      "after": "-ابقَ!\n-حسنًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E12-I-665",
+      "episodeId": "S06E12",
+      "file": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 665,
+      "start": "00:41:08,400",
+      "end": "00:41:10,440",
+      "before": "اجعلوهم يفهمون ما\nيفعلونه باللحم.",
+      "after": "اجعلاهم يفهمون ما\nيفعلونه باللحم.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E12-I-666",
+      "episodeId": "S06E12",
+      "file": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 666,
+      "start": "00:41:10,520",
+      "end": "00:41:12,080",
+      "before": "اجعلوهم يتوقفون.",
+      "after": "اجعلاهم يتوقفون.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E14-I-139",
+      "episodeId": "S06E14",
+      "file": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 139,
+      "start": "00:09:29,800",
+      "end": "00:09:32,200",
+      "before": "-شكرا يا ممرضة.\n-بكل سرور.",
+      "after": "-شكرا يا ممرض.\n-بكل سرور.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E14-I-140",
+      "episodeId": "S06E14",
+      "file": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 140,
+      "start": "00:09:35,760",
+      "end": "00:09:40,720",
+      "before": "أيها القائد ستراكس،\nلا بد أن أسأل، ممرضة من السونتاران؟",
+      "after": "أيها القائد ستراكس،\nلا بد أن أسأل، ممرض من السونتاران؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E14-I-156",
+      "episodeId": "S06E14",
+      "file": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 156,
+      "start": "00:10:52,880",
+      "end": "00:10:54,240",
+      "before": "آسفة، هل التقينا بعد؟",
+      "after": "آسف، هل التقينا بعد؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E14-I-157",
+      "episodeId": "S06E14",
+      "file": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 157,
+      "start": "00:10:54,320",
+      "end": "00:10:56,720",
+      "before": "مجاري الزمن، لست واثقة تمامًا أين نحن.",
+      "after": "مجاري الزمن، لست واثقًا تمامًا أين نحن.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E14-I-167",
+      "episodeId": "S06E14",
+      "file": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 167,
+      "start": "00:11:29,400",
+      "end": "00:11:30,800",
+      "before": "أنا آتية من عند الدكتور أيضًا.",
+      "after": "أنا آتٍ من عند الدكتور أيضًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E14-I-205",
+      "episodeId": "S06E14",
+      "file": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 205,
+      "start": "00:13:49,040",
+      "end": "00:13:50,040",
+      "before": "أتظنين أنه لا يفعل؟",
+      "after": "أتظن أنه لا يفعل؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E14-I-347",
+      "episodeId": "S06E14",
+      "file": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 347,
+      "start": "00:23:56,480",
+      "end": "00:23:59,000",
+      "before": "كيف تتوقعون أن تسيطروا على سفينتي؟",
+      "after": "كيف تتوقع أن تسيطر على سفينتي؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E14-I-388",
+      "episodeId": "S06E14",
+      "file": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 388,
+      "start": "00:26:51,000",
+      "end": "00:26:52,480",
+      "before": "تعالي إلى هنا، أنت.",
+      "after": "تعال إلى هنا، أنت.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E14-I-510",
+      "episodeId": "S06E14",
+      "file": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 510,
+      "start": "00:33:04,320",
+      "end": "00:33:06,760",
+      "before": "أحاول أن أكون لبقًا. أعرف أنكما قد تحمران خجلًا.",
+      "after": "أحاول أن أكون لبقة. أعرف أنك قد تحمر خجلًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E14-I-659",
+      "episodeId": "S06E14",
+      "file": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 659,
+      "start": "00:42:44,400",
+      "end": "00:42:48,080",
+      "before": "حسنا إذن، أيتها الجندية،\nكيف يمضي اليوم؟",
+      "after": "حسنا إذن، أيها الجندي،\nكيف يمضي اليوم؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E14-I-663",
+      "episodeId": "S06E14",
+      "file": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 663,
+      "start": "00:43:01,680",
+      "end": "00:43:04,640",
+      "before": "-ما كنت لأستطيع منع هذا.\n-كان يمكنك أن تحاول.",
+      "after": "-ما كنت لأستطيع منع هذا.\n-كان يمكنك أن تحاولي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E14-I-700",
+      "episodeId": "S06E14",
+      "file": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 700,
+      "start": "00:45:43,080",
+      "end": "00:45:45,000",
+      "before": "-من الأفضل أن أكون كذلك.\n-نعم، من الأفضل أن تكوني كذلك.",
+      "after": "-من الأفضل أن أكون كذلك.\n-نعم، من الأفضل أن تكون كذلك.",
+      "decision": "approved"
+    }
+  ]
+}

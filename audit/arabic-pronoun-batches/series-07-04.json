@@ -1,0 +1,3435 @@
+{
+  "id": "series-07-04",
+  "date": "2026-12-08",
+  "type": "completed_targeted_correction",
+  "episodes": [
+    {
+      "episodeId": "S07E23",
+      "title": "The Crimson Horror",
+      "file": "ar-improved/S07E12_the_crimson_horror.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E23_the_crimson_horror.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/33-12.htm",
+      "transcriptAlignment": {
+        "high": 328,
+        "medium": 205,
+        "low": 37,
+        "unmatched": 29
+      },
+      "automaticCues": 599,
+      "contextualCues": 205,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          19,
+          23
+        ],
+        [
+          25,
+          27
+        ],
+        [
+          29,
+          33
+        ],
+        [
+          39,
+          39
+        ],
+        [
+          50,
+          50
+        ],
+        [
+          59,
+          59
+        ],
+        [
+          62,
+          62
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          78,
+          78
+        ],
+        [
+          80,
+          80
+        ],
+        [
+          88,
+          88
+        ],
+        [
+          90,
+          91
+        ],
+        [
+          99,
+          99
+        ],
+        [
+          103,
+          110
+        ],
+        [
+          112,
+          112
+        ],
+        [
+          114,
+          122
+        ],
+        [
+          124,
+          125
+        ],
+        [
+          131,
+          131
+        ],
+        [
+          133,
+          133
+        ],
+        [
+          138,
+          138
+        ],
+        [
+          142,
+          142
+        ],
+        [
+          147,
+          147
+        ],
+        [
+          151,
+          151
+        ],
+        [
+          153,
+          154
+        ],
+        [
+          156,
+          157
+        ],
+        [
+          163,
+          163
+        ],
+        [
+          168,
+          168
+        ],
+        [
+          172,
+          174
+        ],
+        [
+          179,
+          181
+        ],
+        [
+          184,
+          184
+        ],
+        [
+          191,
+          191
+        ],
+        [
+          196,
+          197
+        ],
+        [
+          211,
+          211
+        ],
+        [
+          225,
+          226
+        ],
+        [
+          230,
+          230
+        ],
+        [
+          234,
+          234
+        ],
+        [
+          247,
+          247
+        ],
+        [
+          258,
+          258
+        ],
+        [
+          270,
+          270
+        ],
+        [
+          272,
+          272
+        ],
+        [
+          274,
+          274
+        ],
+        [
+          276,
+          276
+        ],
+        [
+          278,
+          278
+        ],
+        [
+          280,
+          281
+        ],
+        [
+          284,
+          284
+        ],
+        [
+          288,
+          288
+        ],
+        [
+          296,
+          297
+        ],
+        [
+          305,
+          305
+        ],
+        [
+          307,
+          308
+        ],
+        [
+          311,
+          313
+        ],
+        [
+          315,
+          315
+        ],
+        [
+          318,
+          318
+        ],
+        [
+          329,
+          329
+        ],
+        [
+          334,
+          335
+        ],
+        [
+          337,
+          343
+        ],
+        [
+          350,
+          352
+        ],
+        [
+          365,
+          365
+        ],
+        [
+          376,
+          376
+        ],
+        [
+          385,
+          386
+        ],
+        [
+          390,
+          390
+        ],
+        [
+          392,
+          394
+        ],
+        [
+          398,
+          399
+        ],
+        [
+          401,
+          402
+        ],
+        [
+          407,
+          407
+        ],
+        [
+          411,
+          411
+        ],
+        [
+          414,
+          416
+        ],
+        [
+          420,
+          422
+        ],
+        [
+          424,
+          424
+        ],
+        [
+          427,
+          427
+        ],
+        [
+          429,
+          429
+        ],
+        [
+          436,
+          436
+        ],
+        [
+          441,
+          441
+        ],
+        [
+          444,
+          444
+        ],
+        [
+          453,
+          455
+        ],
+        [
+          457,
+          457
+        ],
+        [
+          460,
+          461
+        ],
+        [
+          464,
+          464
+        ],
+        [
+          469,
+          474
+        ],
+        [
+          476,
+          478
+        ],
+        [
+          482,
+          482
+        ],
+        [
+          485,
+          485
+        ],
+        [
+          492,
+          492
+        ],
+        [
+          495,
+          495
+        ],
+        [
+          498,
+          498
+        ],
+        [
+          500,
+          500
+        ],
+        [
+          503,
+          504
+        ],
+        [
+          506,
+          507
+        ],
+        [
+          511,
+          511
+        ],
+        [
+          515,
+          515
+        ],
+        [
+          518,
+          518
+        ],
+        [
+          524,
+          524
+        ],
+        [
+          529,
+          529
+        ],
+        [
+          538,
+          539
+        ],
+        [
+          541,
+          542
+        ],
+        [
+          544,
+          544
+        ],
+        [
+          548,
+          553
+        ],
+        [
+          556,
+          556
+        ],
+        [
+          558,
+          561
+        ],
+        [
+          564,
+          566
+        ],
+        [
+          568,
+          577
+        ],
+        [
+          581,
+          581
+        ],
+        [
+          583,
+          583
+        ],
+        [
+          585,
+          586
+        ],
+        [
+          596,
+          596
+        ],
+        [
+          598,
+          599
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 1,
+      "fullyContextuallyReviewed": false,
+      "applied": 9,
+      "pendingVerificationIds": [
+        "S07E23-I-566"
+      ],
+      "preCorrectionSha256": "4d582fbdaf7f7e6ff41bc5e67f296f53f62f3ecc8158419f7c5a1b9a8e3648d4",
+      "currentSha256": "c95e658bda994e776a0f6e702196f101ae21d1349511a66648075b4f5146e936"
+    },
+    {
+      "episodeId": "S07E24",
+      "title": "Nightmare in Silver",
+      "file": "ar-improved/S07E13_nightmare_in_silver.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E24_nightmare_in_silver.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/33-13.htm",
+      "transcriptAlignment": {
+        "high": 452,
+        "medium": 214,
+        "low": 33,
+        "unmatched": 29
+      },
+      "automaticCues": 728,
+      "contextualCues": 231,
+      "contextuallyReviewedCueRanges": [
+        [
+          5,
+          5
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          30,
+          30
+        ],
+        [
+          36,
+          37
+        ],
+        [
+          40,
+          40
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          44,
+          45
+        ],
+        [
+          50,
+          51
+        ],
+        [
+          53,
+          53
+        ],
+        [
+          56,
+          56
+        ],
+        [
+          59,
+          59
+        ],
+        [
+          68,
+          68
+        ],
+        [
+          70,
+          70
+        ],
+        [
+          74,
+          75
+        ],
+        [
+          77,
+          79
+        ],
+        [
+          81,
+          81
+        ],
+        [
+          83,
+          83
+        ],
+        [
+          86,
+          86
+        ],
+        [
+          88,
+          88
+        ],
+        [
+          94,
+          94
+        ],
+        [
+          103,
+          103
+        ],
+        [
+          106,
+          108
+        ],
+        [
+          112,
+          112
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          135,
+          135
+        ],
+        [
+          139,
+          139
+        ],
+        [
+          146,
+          146
+        ],
+        [
+          149,
+          149
+        ],
+        [
+          151,
+          151
+        ],
+        [
+          161,
+          161
+        ],
+        [
+          163,
+          168
+        ],
+        [
+          170,
+          170
+        ],
+        [
+          173,
+          173
+        ],
+        [
+          175,
+          176
+        ],
+        [
+          179,
+          183
+        ],
+        [
+          186,
+          186
+        ],
+        [
+          188,
+          191
+        ],
+        [
+          193,
+          194
+        ],
+        [
+          202,
+          202
+        ],
+        [
+          204,
+          204
+        ],
+        [
+          206,
+          206
+        ],
+        [
+          210,
+          210
+        ],
+        [
+          215,
+          215
+        ],
+        [
+          218,
+          219
+        ],
+        [
+          223,
+          224
+        ],
+        [
+          234,
+          234
+        ],
+        [
+          239,
+          239
+        ],
+        [
+          244,
+          244
+        ],
+        [
+          249,
+          249
+        ],
+        [
+          252,
+          252
+        ],
+        [
+          257,
+          257
+        ],
+        [
+          259,
+          259
+        ],
+        [
+          261,
+          261
+        ],
+        [
+          266,
+          268
+        ],
+        [
+          278,
+          278
+        ],
+        [
+          281,
+          282
+        ],
+        [
+          284,
+          284
+        ],
+        [
+          298,
+          298
+        ],
+        [
+          308,
+          308
+        ],
+        [
+          312,
+          312
+        ],
+        [
+          317,
+          317
+        ],
+        [
+          323,
+          323
+        ],
+        [
+          327,
+          327
+        ],
+        [
+          329,
+          329
+        ],
+        [
+          339,
+          339
+        ],
+        [
+          346,
+          346
+        ],
+        [
+          349,
+          349
+        ],
+        [
+          357,
+          357
+        ],
+        [
+          373,
+          374
+        ],
+        [
+          376,
+          377
+        ],
+        [
+          380,
+          380
+        ],
+        [
+          387,
+          388
+        ],
+        [
+          391,
+          391
+        ],
+        [
+          393,
+          393
+        ],
+        [
+          396,
+          396
+        ],
+        [
+          398,
+          398
+        ],
+        [
+          401,
+          402
+        ],
+        [
+          404,
+          404
+        ],
+        [
+          407,
+          408
+        ],
+        [
+          411,
+          413
+        ],
+        [
+          415,
+          416
+        ],
+        [
+          419,
+          426
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          430,
+          430
+        ],
+        [
+          434,
+          434
+        ],
+        [
+          436,
+          436
+        ],
+        [
+          438,
+          438
+        ],
+        [
+          447,
+          448
+        ],
+        [
+          451,
+          452
+        ],
+        [
+          460,
+          460
+        ],
+        [
+          467,
+          467
+        ],
+        [
+          471,
+          471
+        ],
+        [
+          474,
+          474
+        ],
+        [
+          478,
+          478
+        ],
+        [
+          480,
+          481
+        ],
+        [
+          483,
+          483
+        ],
+        [
+          486,
+          487
+        ],
+        [
+          491,
+          492
+        ],
+        [
+          496,
+          496
+        ],
+        [
+          499,
+          499
+        ],
+        [
+          505,
+          507
+        ],
+        [
+          523,
+          523
+        ],
+        [
+          527,
+          527
+        ],
+        [
+          534,
+          535
+        ],
+        [
+          538,
+          538
+        ],
+        [
+          542,
+          543
+        ],
+        [
+          545,
+          545
+        ],
+        [
+          547,
+          547
+        ],
+        [
+          549,
+          550
+        ],
+        [
+          555,
+          555
+        ],
+        [
+          562,
+          562
+        ],
+        [
+          568,
+          568
+        ],
+        [
+          572,
+          575
+        ],
+        [
+          580,
+          580
+        ],
+        [
+          584,
+          584
+        ],
+        [
+          587,
+          587
+        ],
+        [
+          595,
+          597
+        ],
+        [
+          602,
+          602
+        ],
+        [
+          604,
+          604
+        ],
+        [
+          606,
+          608
+        ],
+        [
+          610,
+          610
+        ],
+        [
+          612,
+          612
+        ],
+        [
+          614,
+          614
+        ],
+        [
+          617,
+          618
+        ],
+        [
+          622,
+          622
+        ],
+        [
+          624,
+          624
+        ],
+        [
+          628,
+          629
+        ],
+        [
+          635,
+          636
+        ],
+        [
+          638,
+          638
+        ],
+        [
+          640,
+          643
+        ],
+        [
+          667,
+          667
+        ],
+        [
+          670,
+          670
+        ],
+        [
+          672,
+          672
+        ],
+        [
+          676,
+          678
+        ],
+        [
+          680,
+          681
+        ],
+        [
+          684,
+          688
+        ],
+        [
+          690,
+          694
+        ],
+        [
+          697,
+          697
+        ],
+        [
+          699,
+          699
+        ],
+        [
+          701,
+          701
+        ],
+        [
+          703,
+          703
+        ],
+        [
+          705,
+          705
+        ],
+        [
+          707,
+          707
+        ],
+        [
+          710,
+          710
+        ],
+        [
+          713,
+          713
+        ],
+        [
+          716,
+          716
+        ],
+        [
+          720,
+          723
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 6,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "da7b9dba174a3dc958bf3eff7ae0cf77ab6441f52277b894f872dc5ea3212fcf",
+      "currentSha256": "e504c194348dc591559fc9ed229dd61af2b79fb30461816274c8b2515417c35a"
+    },
+    {
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "file": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/33-14.htm",
+      "transcriptAlignment": {
+        "medium": 199,
+        "high": 410,
+        "low": 57,
+        "unmatched": 27
+      },
+      "automaticCues": 693,
+      "contextualCues": 332,
+      "contextuallyReviewedCueRanges": [
+        [
+          5,
+          6
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          13,
+          15
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          28,
+          33
+        ],
+        [
+          35,
+          35
+        ],
+        [
+          37,
+          37
+        ],
+        [
+          39,
+          39
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          45,
+          47
+        ],
+        [
+          56,
+          56
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          62,
+          62
+        ],
+        [
+          64,
+          65
+        ],
+        [
+          68,
+          68
+        ],
+        [
+          72,
+          72
+        ],
+        [
+          74,
+          74
+        ],
+        [
+          77,
+          78
+        ],
+        [
+          82,
+          83
+        ],
+        [
+          85,
+          87
+        ],
+        [
+          89,
+          90
+        ],
+        [
+          92,
+          92
+        ],
+        [
+          94,
+          95
+        ],
+        [
+          97,
+          97
+        ],
+        [
+          101,
+          103
+        ],
+        [
+          105,
+          106
+        ],
+        [
+          113,
+          113
+        ],
+        [
+          115,
+          117
+        ],
+        [
+          119,
+          122
+        ],
+        [
+          126,
+          128
+        ],
+        [
+          130,
+          143
+        ],
+        [
+          145,
+          147
+        ],
+        [
+          149,
+          151
+        ],
+        [
+          153,
+          154
+        ],
+        [
+          156,
+          156
+        ],
+        [
+          160,
+          164
+        ],
+        [
+          166,
+          174
+        ],
+        [
+          176,
+          176
+        ],
+        [
+          178,
+          179
+        ],
+        [
+          181,
+          182
+        ],
+        [
+          184,
+          186
+        ],
+        [
+          188,
+          188
+        ],
+        [
+          190,
+          190
+        ],
+        [
+          195,
+          195
+        ],
+        [
+          202,
+          202
+        ],
+        [
+          206,
+          206
+        ],
+        [
+          208,
+          214
+        ],
+        [
+          218,
+          218
+        ],
+        [
+          220,
+          221
+        ],
+        [
+          224,
+          225
+        ],
+        [
+          230,
+          230
+        ],
+        [
+          233,
+          234
+        ],
+        [
+          238,
+          239
+        ],
+        [
+          245,
+          249
+        ],
+        [
+          251,
+          252
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          268,
+          269
+        ],
+        [
+          276,
+          276
+        ],
+        [
+          289,
+          293
+        ],
+        [
+          296,
+          299
+        ],
+        [
+          301,
+          301
+        ],
+        [
+          306,
+          306
+        ],
+        [
+          312,
+          312
+        ],
+        [
+          316,
+          316
+        ],
+        [
+          319,
+          319
+        ],
+        [
+          323,
+          324
+        ],
+        [
+          328,
+          328
+        ],
+        [
+          331,
+          332
+        ],
+        [
+          337,
+          337
+        ],
+        [
+          345,
+          348
+        ],
+        [
+          350,
+          350
+        ],
+        [
+          364,
+          364
+        ],
+        [
+          368,
+          369
+        ],
+        [
+          383,
+          383
+        ],
+        [
+          386,
+          386
+        ],
+        [
+          389,
+          389
+        ],
+        [
+          392,
+          392
+        ],
+        [
+          395,
+          396
+        ],
+        [
+          398,
+          399
+        ],
+        [
+          401,
+          414
+        ],
+        [
+          417,
+          417
+        ],
+        [
+          423,
+          423
+        ],
+        [
+          427,
+          427
+        ],
+        [
+          429,
+          429
+        ],
+        [
+          433,
+          435
+        ],
+        [
+          441,
+          441
+        ],
+        [
+          448,
+          450
+        ],
+        [
+          452,
+          456
+        ],
+        [
+          458,
+          460
+        ],
+        [
+          464,
+          464
+        ],
+        [
+          485,
+          485
+        ],
+        [
+          490,
+          491
+        ],
+        [
+          493,
+          498
+        ],
+        [
+          500,
+          500
+        ],
+        [
+          502,
+          508
+        ],
+        [
+          511,
+          511
+        ],
+        [
+          515,
+          517
+        ],
+        [
+          521,
+          521
+        ],
+        [
+          525,
+          525
+        ],
+        [
+          531,
+          532
+        ],
+        [
+          534,
+          534
+        ],
+        [
+          537,
+          537
+        ],
+        [
+          539,
+          539
+        ],
+        [
+          541,
+          544
+        ],
+        [
+          547,
+          549
+        ],
+        [
+          551,
+          552
+        ],
+        [
+          554,
+          555
+        ],
+        [
+          557,
+          557
+        ],
+        [
+          561,
+          561
+        ],
+        [
+          564,
+          565
+        ],
+        [
+          571,
+          572
+        ],
+        [
+          574,
+          574
+        ],
+        [
+          578,
+          585
+        ],
+        [
+          588,
+          588
+        ],
+        [
+          590,
+          591
+        ],
+        [
+          597,
+          597
+        ],
+        [
+          599,
+          600
+        ],
+        [
+          602,
+          609
+        ],
+        [
+          611,
+          614
+        ],
+        [
+          616,
+          616
+        ],
+        [
+          618,
+          621
+        ],
+        [
+          623,
+          631
+        ],
+        [
+          633,
+          633
+        ],
+        [
+          637,
+          637
+        ],
+        [
+          645,
+          649
+        ],
+        [
+          652,
+          655
+        ],
+        [
+          657,
+          663
+        ],
+        [
+          665,
+          667
+        ],
+        [
+          669,
+          673
+        ],
+        [
+          676,
+          677
+        ],
+        [
+          680,
+          683
+        ],
+        [
+          685,
+          688
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 54,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "19fc0233d645881837ff39dca0c12d5013357de356b39c061963812747664af9",
+      "currentSha256": "b4905cf5072ad07262ded4d6853f80358b299b9fff6f046b39366bd2959bf830"
+    }
+  ],
+  "approval": "audit/arabic-pronoun-batches/series-07-04-approval.json",
+  "backup": ".recovery-backups/2026-12-08-arabic-pronouns-series-07-04/original",
+  "reviewPacket": ".subtitle-audit-cache/pronoun-hybrid/project-026.json",
+  "targetedPacket": ".subtitle-audit-cache/pronoun-hybrid/project-026-targeted.json",
+  "expandedSceneCues": ".subtitle-audit-cache/pronoun-hybrid/project-026-scene-cues.json",
+  "findings": [
+    {
+      "id": "S07E23-I-19",
+      "episodeId": "S07E23",
+      "title": "The Crimson Horror",
+      "subtitleFile": "ar-improved/S07E12_the_crimson_horror.improved.ar.srt",
+      "cue": 19,
+      "start": "00:01:26,680",
+      "end": "00:01:28,760",
+      "currentArabic": "أخاطر كثيراً كما ترين.",
+      "proposedArabic": "أخاطر كثيراً كما ترى.",
+      "speaker": "Amos",
+      "recipientOrReferent": "Mr Thursday",
+      "explanation": "Amos asks Mr Thursday for payment before letting him see his brother’s body.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E23_the_crimson_horror.srt",
+        "cue": 22,
+        "text": "Taking a big risk, you see, I am.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-12.htm"
+      ]
+    },
+    {
+      "id": "S07E23-I-21",
+      "episodeId": "S07E23",
+      "title": "The Crimson Horror",
+      "subtitleFile": "ar-improved/S07E12_the_crimson_horror.improved.ar.srt",
+      "cue": 21,
+      "start": "00:01:30,920",
+      "end": "00:01:35,240",
+      "currentArabic": "لو عرفوا أنني سمحت لك بالدخول\nلتري إحدى جثثهم الثمينة.",
+      "proposedArabic": "لو عرفوا أنني سمحت لك بالدخول\nلترى إحدى جثثهم الثمينة.",
+      "speaker": "Amos",
+      "recipientOrReferent": "Mr Thursday",
+      "explanation": "Amos asks Mr Thursday for payment before letting him see his brother’s body.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E23_the_crimson_horror.srt",
+        "cue": 24,
+        "text": "if they knew I'd let you come to\nlook at one of their precious stiffs.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-12.htm"
+      ]
+    },
+    {
+      "id": "S07E23-I-105",
+      "episodeId": "S07E23",
+      "title": "The Crimson Horror",
+      "subtitleFile": "ar-improved/S07E12_the_crimson_horror.improved.ar.srt",
+      "cue": 105,
+      "start": "00:08:25,240",
+      "end": "00:08:26,960",
+      "currentArabic": "أنا متوترة جداً، أليست كذلك؟",
+      "proposedArabic": "أنا متوترة جداً، ألستِ كذلك؟",
+      "speaker": "Abigail",
+      "recipientOrReferent": "Jenny",
+      "explanation": "Abigail says she is nervous and asks Jenny whether she is too.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E23_the_crimson_horror.srt",
+        "cue": 116,
+        "text": "I'm dead nervous, aren't you?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-12.htm"
+      ]
+    },
+    {
+      "id": "S07E23-I-341",
+      "episodeId": "S07E23",
+      "title": "The Crimson Horror",
+      "subtitleFile": "ar-improved/S07E12_the_crimson_horror.improved.ar.srt",
+      "cue": 341,
+      "start": "00:27:07,360",
+      "end": "00:27:10,200",
+      "currentArabic": "أعرف من تظنها،\nلكنها ليست هي.",
+      "proposedArabic": "أعرف من تظنينها،\nلكنها ليست هي.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Vastra",
+      "explanation": "Vastra answers the Doctor that he and Clara have unfinished business.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E23_the_crimson_horror.srt",
+        "cue": 401,
+        "text": "I know who you think she is,\nbut she isn't.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-12.htm"
+      ]
+    },
+    {
+      "id": "S07E23-I-477",
+      "episodeId": "S07E23",
+      "title": "The Crimson Horror",
+      "subtitleFile": "ar-improved/S07E12_the_crimson_horror.improved.ar.srt",
+      "cue": 477,
+      "start": "00:35:19,520",
+      "end": "00:35:21,600",
+      "currentArabic": "انتظر، انتظر،\nلدي مفك صوتي.",
+      "proposedArabic": "انتظري، انتظري،\nلدي مفك صوتي.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "Clara rushes to the panel and answers the Doctor’s suggestion to use his screwdriver.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E23_the_crimson_horror.srt",
+        "cue": 542,
+        "text": "Hang on, hang on,\nI've got a sonic screwdriver.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-12.htm"
+      ]
+    },
+    {
+      "id": "S07E23-I-548",
+      "episodeId": "S07E23",
+      "title": "The Crimson Horror",
+      "subtitleFile": "ar-improved/S07E12_the_crimson_horror.improved.ar.srt",
+      "cue": 548,
+      "start": "00:40:35,160",
+      "end": "00:40:37,840",
+      "currentArabic": "- أنت الرئيس.\n- هل أنا؟",
+      "proposedArabic": "- أنت الرئيسة.\n- هل أنا؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "The Doctor calls Clara the boss before telling her to get in.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E23_the_crimson_horror.srt",
+        "cue": 629,
+        "text": "-You're the boss.\n-Am I?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-12.htm"
+      ]
+    },
+    {
+      "id": "S07E23-I-571",
+      "episodeId": "S07E23",
+      "title": "The Crimson Horror",
+      "subtitleFile": "ar-improved/S07E12_the_crimson_horror.improved.ar.srt",
+      "cue": 571,
+      "start": "00:42:16,760",
+      "end": "00:42:17,840",
+      "currentArabic": "الرئيس.",
+      "proposedArabic": "الرئيسة.",
+      "speaker": "Clara",
+      "recipientOrReferent": "Herself",
+      "explanation": "Alone at the Maitland home, Clara repeats the Doctor’s line and calls herself the boss.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E23_the_crimson_horror.srt",
+        "cue": 654,
+        "text": "The boss.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-12.htm"
+      ]
+    },
+    {
+      "id": "S07E23-I-572",
+      "episodeId": "S07E23",
+      "title": "The Crimson Horror",
+      "subtitleFile": "ar-improved/S07E12_the_crimson_horror.improved.ar.srt",
+      "cue": 572,
+      "start": "00:42:18,480",
+      "end": "00:42:19,880",
+      "currentArabic": "نعم، هذا أنا.",
+      "proposedArabic": "نعم، هذه أنا.",
+      "speaker": "Clara",
+      "recipientOrReferent": "Herself",
+      "explanation": "Alone at the Maitland home, Clara repeats the Doctor’s line and calls herself the boss.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E23_the_crimson_horror.srt",
+        "cue": 655,
+        "text": "Yep, that's me.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-12.htm"
+      ]
+    },
+    {
+      "id": "S07E23-I-573",
+      "episodeId": "S07E23",
+      "title": "The Crimson Horror",
+      "subtitleFile": "ar-improved/S07E12_the_crimson_horror.improved.ar.srt",
+      "cue": 573,
+      "start": "00:42:27,720",
+      "end": "00:42:29,400",
+      "currentArabic": "أنا الرئيس.",
+      "proposedArabic": "أنا الرئيسة.",
+      "speaker": "Clara",
+      "recipientOrReferent": "Herself",
+      "explanation": "Alone at the Maitland home, Clara repeats the Doctor’s line and calls herself the boss.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E23_the_crimson_horror.srt",
+        "cue": 656,
+        "text": "\"I am the boss.\"",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-12.htm"
+      ]
+    },
+    {
+      "id": "S07E23-I-566",
+      "episodeId": "S07E23",
+      "title": "The Crimson Horror",
+      "subtitleFile": "ar-improved/S07E12_the_crimson_horror.improved.ar.srt",
+      "cue": 566,
+      "start": "00:41:50,000",
+      "end": "00:41:52,480",
+      "currentArabic": "آه، انظر إلى الوسخ هنا.",
+      "proposedArabic": "آه، انظري إلى الوسخ هنا.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Jenny or the people outside the TARDIS",
+      "explanation": "The Doctor comments on the TARDIS while leaving Jenny and the others. His aside may be addressed to Jenny or to the group.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E23_the_crimson_horror.srt",
+        "cue": 648,
+        "text": "Ah, look at the muck in here.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-12.htm"
+      ]
+    },
+    {
+      "id": "S07E24-I-83",
+      "episodeId": "S07E24",
+      "title": "Nightmare in Silver",
+      "subtitleFile": "ar-improved/S07E13_nightmare_in_silver.improved.ar.srt",
+      "cue": 83,
+      "start": "00:04:44,120",
+      "end": "00:04:46,240",
+      "currentArabic": "- أنا الدماغ.\n- مرحباً. ساعدونا قليلاً.",
+      "proposedArabic": "- أنا الدماغ.\n- مرحباً. ساعدني قليلاً.",
+      "speaker": "Porridge",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Porridge asks the Doctor to help him out of the chess automaton. The Doctor gives him a hand.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E24_nightmare_in_silver.srt",
+        "cue": 86,
+        "text": "-I'm the brains.\n-Hello. Give us a hand.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-13.htm"
+      ]
+    },
+    {
+      "id": "S07E24-I-166",
+      "episodeId": "S07E24",
+      "title": "Nightmare in Silver",
+      "subtitleFile": "ar-improved/S07E13_nightmare_in_silver.improved.ar.srt",
+      "cue": 166,
+      "start": "00:09:02,080",
+      "end": "00:09:03,920",
+      "currentArabic": "تعرفين أنني لم أفعل.",
+      "proposedArabic": "تعرف أنني لم أفعل.",
+      "speaker": "Clara",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "The Doctor asks Clara whether she gave Angie permission. Clara answers him directly.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E24_nightmare_in_silver.srt",
+        "cue": 172,
+        "text": "You know I didn't.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-13.htm"
+      ]
+    },
+    {
+      "id": "S07E24-I-186",
+      "episodeId": "S07E24",
+      "title": "Nightmare in Silver",
+      "subtitleFile": "ar-improved/S07E13_nightmare_in_silver.improved.ar.srt",
+      "cue": 186,
+      "start": "00:09:55,280",
+      "end": "00:09:58,120",
+      "currentArabic": "لست خائفة، إن كنت تتساءل.",
+      "proposedArabic": "لست خائف، إن كنت تتساءل.",
+      "speaker": "Artie",
+      "recipientOrReferent": "Himself",
+      "explanation": "Artie is alone with the waxworks. He insists he is unafraid before going to turn on the lights.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E24_nightmare_in_silver.srt",
+        "cue": 193,
+        "text": "I'm not scared, if you're wondering.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-13.htm"
+      ]
+    },
+    {
+      "id": "S07E24-I-188",
+      "episodeId": "S07E24",
+      "title": "Nightmare in Silver",
+      "subtitleFile": "ar-improved/S07E13_nightmare_in_silver.improved.ar.srt",
+      "cue": 188,
+      "start": "00:10:37,520",
+      "end": "00:10:39,560",
+      "currentArabic": "إذن، أخبرني عن الرجل الصغير.",
+      "proposedArabic": "إذن، أخبريني عن الرجل الصغير.",
+      "speaker": "Captain Ferrin",
+      "recipientOrReferent": "Angie",
+      "explanation": "The Captain asks Angie about Porridge, and Angie answers before the Doctor and Clara enter.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E24_nightmare_in_silver.srt",
+        "cue": 201,
+        "text": "So, tell me about the little bloke.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-13.htm"
+      ]
+    },
+    {
+      "id": "S07E24-I-404",
+      "episodeId": "S07E24",
+      "title": "Nightmare in Silver",
+      "subtitleFile": "ar-improved/S07E13_nightmare_in_silver.improved.ar.srt",
+      "cue": 404,
+      "start": "00:23:00,560",
+      "end": "00:23:02,440",
+      "currentArabic": "كنت تعرف أنه أنا.",
+      "proposedArabic": "كنت تعرفين أنه أنا.",
+      "speaker": "Porridge",
+      "recipientOrReferent": "Captain Ferrin",
+      "explanation": "Porridge asks the Captain about recognizing him. She explains her time in the Imperial Guard.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E24_nightmare_in_silver.srt",
+        "cue": 432,
+        "text": "You knew it was me.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-13.htm"
+      ]
+    },
+    {
+      "id": "S07E24-I-438",
+      "episodeId": "S07E24",
+      "title": "Nightmare in Silver",
+      "subtitleFile": "ar-improved/S07E13_nightmare_in_silver.improved.ar.srt",
+      "cue": 438,
+      "start": "00:25:21,680",
+      "end": "00:25:23,480",
+      "currentArabic": "لست خائفة منكم!",
+      "proposedArabic": "لست خائف منكم!",
+      "speaker": "Ha-Ha",
+      "recipientOrReferent": "Himself",
+      "explanation": "The scene identifies Ha-Ha as a male soldier. He declares that he is unafraid.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E24_nightmare_in_silver.srt",
+        "cue": 467,
+        "text": "I'm not afraid of you!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-13.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-6",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 6,
+      "start": "00:00:34,280",
+      "end": "00:00:38,000",
+      "currentArabic": "آسف. لكنك على وشك القيام بذلك\nخطأ كبير جدا.",
+      "proposedArabic": "آسفة. لكنك على وشك القيام بذلك\nخطأ كبير جدا.",
+      "speaker": "Clara",
+      "recipientOrReferent": "The First Doctor",
+      "explanation": "Clara apologizes before warning the First Doctor about his choice of TARDIS. The line repeats later.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 7,
+        "text": "Sorry. But you're about to make\na very big mistake.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-581",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 581,
+      "start": "00:35:52,840",
+      "end": "00:35:56,360",
+      "currentArabic": "آسف. لكنك على وشك القيام بذلك\nخطأ كبير جدا.",
+      "proposedArabic": "آسفة. لكنك على وشك القيام بذلك\nخطأ كبير جدا.",
+      "speaker": "Clara",
+      "recipientOrReferent": "The First Doctor",
+      "explanation": "Clara apologizes before warning the First Doctor about his choice of TARDIS. The line repeats later.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 649,
+        "text": "Sorry. But you're about to make\na very big mistake.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-83",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 83,
+      "start": "00:05:58,760",
+      "end": "00:06:01,720",
+      "currentArabic": "أوه لا. أنت ستحاول وتصنع\nسوفليه مرة أخرى، أليس كذلك؟",
+      "proposedArabic": "أوه لا. أنت ستحاولين وتصنعين\nسوفليه مرة أخرى، أليس كذلك؟",
+      "speaker": "Angie and Artie",
+      "recipientOrReferent": "Clara",
+      "explanation": "The children ask Clara about making her mother’s soufflé.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 98,
+        "text": "Oh, no. You're going to try and make\na souffle again, aren't you?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-86",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 86,
+      "start": "00:06:07,800",
+      "end": "00:06:10,120",
+      "currentArabic": "كيف يمكن أن يكون سوفليه والدتك\nإذا كنت تفعل ذلك؟",
+      "proposedArabic": "كيف يمكن أن يكون سوفليه والدتك\nإذا كنت تفعلين ذلك؟",
+      "speaker": "Angie and Artie",
+      "recipientOrReferent": "Clara",
+      "explanation": "The children ask Clara about making her mother’s soufflé.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 101,
+        "text": "How can it be your mum's souffle\nIf you're making it?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-103",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 103,
+      "start": "00:07:03,880",
+      "end": "00:07:05,840",
+      "currentArabic": "\"في نسيج الورق\nأنت الآن تحتجز.",
+      "proposedArabic": "\"في نسيج الورق\nتمسكين به الآن.",
+      "speaker": "Vastra",
+      "recipientOrReferent": "Clara",
+      "explanation": "Vastra is speaking to Clara through the letter and then welcomes her to the conference.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 118,
+        "text": "\"into the fabric of the paper\nyou are now holding.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-105",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 105,
+      "start": "00:07:12,160",
+      "end": "00:07:13,640",
+      "currentArabic": "سعيدة للغاية لأنك يمكن أن تفعل ذلك.",
+      "proposedArabic": "سعيدة للغاية لأنك يمكن أن تفعلي ذلك.",
+      "speaker": "Vastra",
+      "recipientOrReferent": "Clara",
+      "explanation": "Vastra is speaking to Clara through the letter and then welcomes her to the conference.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 121,
+        "text": "So glad you could make it.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-121",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 121,
+      "start": "00:08:16,120",
+      "end": "00:08:19,440",
+      "currentArabic": "آسف، هذا مجرد ذلك\nلم أدرك أبدًا أنك امرأة.",
+      "proposedArabic": "آسفة، هذا مجرد ذلك\nلم أدرك أبدًا أنك امرأة.",
+      "speaker": "Clara",
+      "recipientOrReferent": "River Song",
+      "explanation": "Clara apologizes to River after realizing Professor Song is a woman.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 137,
+        "text": "Sorry, it's just that\nI never realised you were a woman.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-132",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 132,
+      "start": "00:08:56,080",
+      "end": "00:08:59,920",
+      "currentArabic": "الدكتور لا يناقش أسراره\nمع أي شخص يا عزيزي.",
+      "proposedArabic": "الدكتور لا يناقش أسراره\nمع أي شخص يا عزيزتي.",
+      "speaker": "Vastra",
+      "recipientOrReferent": "Clara",
+      "explanation": "Vastra challenges Clara to say whether she knows the Doctor’s name.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 148,
+        "text": "The Doctor does not discuss his secrets\nwith anyone, my dear.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-133",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 133,
+      "start": "00:09:00,240",
+      "end": "00:09:04,000",
+      "currentArabic": "إذا كنت لا تزال مستمتعًا بالفكرة\nبأنك استثناء لهذه القاعدة،",
+      "proposedArabic": "إذا كنت لا تزالين مستمتعةً بالفكرة\nبأنك استثناء لهذه القاعدة،",
+      "speaker": "Vastra",
+      "recipientOrReferent": "Clara",
+      "explanation": "Vastra challenges Clara to say whether she knows the Doctor’s name.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 149,
+        "text": "If you're still entertaining the idea\nthat you're an exception to this rule,",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-134",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 134,
+      "start": "00:09:04,080",
+      "end": "00:09:06,200",
+      "currentArabic": "اسأل نفسك سؤالا واحدا.",
+      "proposedArabic": "اسألي نفسك سؤالا واحدا.",
+      "speaker": "Vastra",
+      "recipientOrReferent": "Clara",
+      "explanation": "Vastra challenges Clara to say whether she knows the Doctor’s name.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 150,
+        "text": "ask yourself one question.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-137",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 137,
+      "start": "00:09:18,000",
+      "end": "00:09:19,840",
+      "currentArabic": "هل تعرف اسمه؟ قال لك؟",
+      "proposedArabic": "هل تعرفين اسمه؟ قال لك؟",
+      "speaker": "Clara",
+      "recipientOrReferent": "River Song",
+      "explanation": "Clara asks River about her relationship with the Doctor.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 154,
+        "text": "You know his name? He told you?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-140",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 140,
+      "start": "00:09:23,960",
+      "end": "00:09:26,920",
+      "currentArabic": "إذن... إذن كنت صديقاً له، إذن؟",
+      "proposedArabic": "إذن... إذن كنت صديقةً له، إذن؟",
+      "speaker": "Clara",
+      "recipientOrReferent": "River Song",
+      "explanation": "Clara asks River about her relationship with the Doctor.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 157,
+        "text": "So... So you were a friend of his, then?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-141",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 141,
+      "start": "00:09:27,000",
+      "end": "00:09:29,840",
+      "currentArabic": "أكثر بقليل من صديق،\nمنذ وقت طويل.",
+      "proposedArabic": "أكثر بقليل من صديقة،\nمنذ وقت طويل.",
+      "speaker": "River Song",
+      "recipientOrReferent": "Herself",
+      "explanation": "River answers Clara that she had been more than a friend to the Doctor.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 158,
+        "text": "A little more than a friend,\na long time ago.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-154",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 154,
+      "start": "00:10:08,640",
+      "end": "00:10:11,840",
+      "currentArabic": "سيدتي، آسف، أنا... لقد أدركت للتو\nلقد نسيت أن أقفل الباب.",
+      "proposedArabic": "سيدتي، آسفة، أنا... لقد أدركت للتو\nلقد نسيت أن أقفل الباب.",
+      "speaker": "Jenny",
+      "recipientOrReferent": "Vastra",
+      "explanation": "Jenny apologizes to Vastra for failing to lock the door, then repeats her apology as she fades.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 173,
+        "text": "Ma'am, sorry, I... I just realised\nI forgot to lock the door.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-162",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 162,
+      "start": "00:10:27,760",
+      "end": "00:10:29,600",
+      "currentArabic": "آسف يا سيدتي، آسف جداً.",
+      "proposedArabic": "آسفة يا سيدتي، آسفة جداً.",
+      "speaker": "Jenny",
+      "recipientOrReferent": "Vastra",
+      "explanation": "Jenny apologizes to Vastra for failing to lock the door, then repeats her apology as she fades.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 181,
+        "text": "Sorry, ma'am, so sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-163",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 163,
+      "start": "00:10:30,440",
+      "end": "00:10:32,480",
+      "currentArabic": "آسف جدا، آسف جدا.",
+      "proposedArabic": "آسفة جدا، آسفة جدا.",
+      "speaker": "Jenny",
+      "recipientOrReferent": "Vastra",
+      "explanation": "Jenny apologizes to Vastra for failing to lock the door, then repeats her apology as she fades.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 182,
+        "text": "So sorry, so sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-156",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 156,
+      "start": "00:10:13,280",
+      "end": "00:10:15,160",
+      "currentArabic": "- -ما سوء الفهم؟ أخبرني.\n- - لا سيدتي من فضلك .",
+      "proposedArabic": "- -ما سوء الفهم؟ أخبريني.\n- - لا سيدتي من فضلك .",
+      "speaker": "Vastra",
+      "recipientOrReferent": "River Song",
+      "explanation": "Vastra responds to River’s statement that they misunderstood, asking her to explain.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 175,
+        "text": "-What misunderstanding? Tell me.\n-No, ma'am, please.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-168",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 168,
+      "start": "00:10:45,880",
+      "end": "00:10:48,040",
+      "currentArabic": "أنت تتعرض للهجوم.\nيجب أن تستيقظ الآن.",
+      "proposedArabic": "أنت تتعرضين للهجوم.\nيجب أن تستيقظي الآن.",
+      "speaker": "River Song",
+      "recipientOrReferent": "Vastra",
+      "explanation": "River warns Vastra and then slaps her to wake her. She addresses Strax separately.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 187,
+        "text": "You're under attack.\nYou must wake up now.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-169",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 169,
+      "start": "00:10:48,120",
+      "end": "00:10:49,600",
+      "currentArabic": "فقط استيقظ! افعلها!",
+      "proposedArabic": "فقط استيقظي! افعليها!",
+      "speaker": "River Song",
+      "recipientOrReferent": "Vastra",
+      "explanation": "River warns Vastra and then slaps her to wake her. She addresses Strax separately.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 188,
+        "text": "Just wake up! Do it!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-172",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 172,
+      "start": "00:11:08,360",
+      "end": "00:11:12,320",
+      "currentArabic": "أخبر الدكتور.\nأخبر الدكتور.",
+      "proposedArabic": "أخبري الدكتور.\nأخبري الدكتور.",
+      "speaker": "Whisper Men",
+      "recipientOrReferent": "Clara",
+      "explanation": "The Whisper Men tell Clara to pass on their message. She asks them what to tell him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 195,
+        "text": "WHISPER MEN: Tell the Doctor.\nTell the Doctor.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-173",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 173,
+      "start": "00:11:12,400",
+      "end": "00:11:13,880",
+      "currentArabic": "أخبر الدكتور.",
+      "proposedArabic": "أخبري الدكتور.",
+      "speaker": "Whisper Men",
+      "recipientOrReferent": "Clara",
+      "explanation": "The Whisper Men tell Clara to pass on their message. She asks them what to tell him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 196,
+        "text": "Tell the Doctor.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-184",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 184,
+      "start": "00:11:46,080",
+      "end": "00:11:49,280",
+      "currentArabic": "كيف حالك؟ لا تقلق.\nكل شيء تحت السيطرة.",
+      "proposedArabic": "كيف حالك؟ لا تقلقي.\nكل شيء تحت السيطرة.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "The Doctor recognizes Clara and tells her everything is under control.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 208,
+        "text": "How are you? Don't worry.\nEverything is under control.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-212",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 212,
+      "start": "00:13:35,200",
+      "end": "00:13:37,160",
+      "currentArabic": "يمين. تعال هنا، أعطني يدك.",
+      "proposedArabic": "يمين. تعالي هنا، أعطني يدك.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "He asks Clara for her hand so he can link her to the TARDIS circuit.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 238,
+        "text": "Right. Come here, give me your hand.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-249",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 249,
+      "start": "00:15:43,360",
+      "end": "00:15:45,360",
+      "currentArabic": "انتظر. انتظر!",
+      "proposedArabic": "انتظري. انتظري!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "Clara is with the Doctor when the TARDIS fights his attempt to cross his timeline.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 278,
+        "text": "Hang on. Hang on!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-289",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 289,
+      "start": "00:18:30,640",
+      "end": "00:18:33,160",
+      "currentArabic": "كلارا!\nلا تتكلم، لا تقول اسمي.",
+      "proposedArabic": "كلارا!\nلا تتكلمي، لا تقولي اسمي.",
+      "speaker": "River Song",
+      "recipientOrReferent": "Clara",
+      "explanation": "River names Clara, tells her to stay quiet, and explains only Clara can hear her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 325,
+        "text": "RIVER SONG: Clara!\nDon't speak, don't say my name.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-290",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 290,
+      "start": "00:18:33,560",
+      "end": "00:18:35,600",
+      "currentArabic": "هو لا يستطيع رؤيتي أو سماعي، أنت فقط من تستطيع ذلك.",
+      "proposedArabic": "لا يراني ولا يسمعني، أنت وحدك تستطيعين ذلك.",
+      "speaker": "River Song",
+      "recipientOrReferent": "Clara",
+      "explanation": "River names Clara, tells her to stay quiet, and explains only Clara can hear her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 326,
+        "text": "He can't see or hear me, only you can.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-293",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 293,
+      "start": "00:18:40,760",
+      "end": "00:18:43,120",
+      "currentArabic": "من الذي تتحدث إليه؟\nنحن بحاجة للحصول على...",
+      "proposedArabic": "من الذي تتحدثين إليه؟\nنحن بحاجة للحصول على...",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "The Doctor asks Clara who she is talking to before deducing that it is River.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 329,
+        "text": "Who are you talking to?\nWe need to get...",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-348",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 348,
+      "start": "00:21:58,000",
+      "end": "00:22:00,400",
+      "currentArabic": "أنت تعرف كيف يكون الأمر عندما تخسر\nشخص قريب منك.",
+      "proposedArabic": "أنت تعرفين كيف يكون الأمر عندما تخسرين\nشخص قريب منك.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "He explains to Clara why he made a backup of River, in reply to her question.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 394,
+        "text": "You know how it is when you lose\nsomeone close to you.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-398",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 398,
+      "start": "00:24:40,000",
+      "end": "00:24:42,360",
+      "currentArabic": "لندن الفيكتورية. كانت هناك مربية\nالذي كان حقا ساقية",
+      "proposedArabic": "لندن الفيكتورية. كانت هناك مربية\nالتي كانت حقا ساقية",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Victorian Clara",
+      "explanation": "He describes the Victorian Clara as a governess who worked as a barmaid.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 445,
+        "text": "Victorian London. There was a governess\nwho was really a barmaid",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-401",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 401,
+      "start": "00:24:49,320",
+      "end": "00:24:52,000",
+      "currentArabic": "ماذا تقصد أنك تستمر في مقابلتي؟\nقلت أنني ماتت. كيف يمكن أن أموت؟",
+      "proposedArabic": "ماذا تقصد أنك تستمر في مقابلتي؟\nقلت أنني متّ. كيف يمكن أن أموت؟",
+      "speaker": "Clara",
+      "recipientOrReferent": "Herself",
+      "explanation": "Clara asks the Doctor how she could have died if he has kept meeting her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 449,
+        "text": "What do you mean you keep meeting me?\nYou said I died. How could I die?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-402",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 402,
+      "start": "00:24:52,080",
+      "end": "00:24:53,400",
+      "currentArabic": "هذه ليست محادثة\nيجب عليك حتى أن تتذكر...",
+      "proposedArabic": "هذه ليست محادثة\nيجب عليك حتى أن تتذكري...",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "He tells Clara she should not even remember their conversation in the TARDIS.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 450,
+        "text": "That is not a conversation\nyou should even remember...",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-411",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 411,
+      "start": "00:25:13,400",
+      "end": "00:25:16,040",
+      "currentArabic": "سعيد لأنك يمكن أن تفعل ذلك.",
+      "proposedArabic": "سعيد لأنك يمكن أن تفعلي ذلك.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Jenny",
+      "explanation": "He is glad Jenny has made it to the tomb and addresses her by name in the next cue.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 459,
+        "text": "Glad you could make it.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-458",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 458,
+      "start": "00:28:33,960",
+      "end": "00:28:35,640",
+      "currentArabic": "ماذا كنت تتوقع، جثة؟",
+      "proposedArabic": "ماذا كنت تتوقعين، جثة؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "Clara asks what she sees in the tomb, prompting the Doctor’s question about whether she expected a body.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 513,
+        "text": "What were you expecting, a body?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-495",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 495,
+      "start": "00:30:33,880",
+      "end": "00:30:37,840",
+      "currentArabic": "سوف تكون متناثرة على طول الجدول الزمني الخاص بي\nمثل النثار.",
+      "proposedArabic": "سوف تكون متناثراً على طول الجدول الزمني الخاص بي\nمثل النثار.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Simeon",
+      "explanation": "He warns Simeon that the time stream will scatter him if he steps into it.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 552,
+        "text": "You will be scattered along my timeline\nlike confetti.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-534",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 534,
+      "start": "00:33:16,840",
+      "end": "00:33:18,120",
+      "currentArabic": "يموت، الزواحف!",
+      "proposedArabic": "موتي، أيتها الزاحفة!",
+      "speaker": "Strax",
+      "recipientOrReferent": "Vastra",
+      "explanation": "Strax turns on Vastra as his past is rewritten. She addresses him by name.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 599,
+        "text": "Die, reptile!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-541",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 541,
+      "start": "00:33:46,080",
+      "end": "00:33:48,680",
+      "currentArabic": "مهما كنت تفكر\nمن القيام، لا تفعل ذلك.",
+      "proposedArabic": "مهما كنت تفكرين\nفي فعله، فلا تفعليه.",
+      "speaker": "River Song",
+      "recipientOrReferent": "Clara",
+      "explanation": "River tries to stop Clara from jumping into the time stream and explains what the jump would do to her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 607,
+        "text": "Whatever you're thinking\nof doing, don't.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-549",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 549,
+      "start": "00:34:07,080",
+      "end": "00:34:09,160",
+      "currentArabic": "الحقيقي سوف تموت.",
+      "proposedArabic": "أما أنتِ الحقيقية فستموتين.",
+      "speaker": "River Song",
+      "recipientOrReferent": "Clara",
+      "explanation": "River tries to stop Clara from jumping into the time stream and explains what the jump would do to her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 615,
+        "text": "The real you will die.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-604",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 604,
+      "start": "00:36:55,280",
+      "end": "00:36:58,000",
+      "currentArabic": "انقذوها نعم\nولكن في سبيل الله كن عاقلاً..",
+      "proposedArabic": "أنقذها نعم\nولكن في سبيل الله كن عاقلاً..",
+      "speaker": "River Song",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "River urges the Doctor to save Clara without going into the time stream himself.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 672,
+        "text": "Save her, yes,\nbut for God's sake, be sensible...",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-619",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 619,
+      "start": "00:38:15,360",
+      "end": "00:38:17,400",
+      "currentArabic": "لكن كان يجب أن تتلاشى الآن.",
+      "proposedArabic": "لكن كان يجب أن تتلاشي الآن.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "River Song",
+      "explanation": "The Doctor asks River why she has yet to fade and bids her farewell.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 687,
+        "text": "But you should have faded by now.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-621",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 621,
+      "start": "00:38:20,720",
+      "end": "00:38:23,520",
+      "currentArabic": "ثم أخبرني، لأنني لا أعرف.",
+      "proposedArabic": "ثم أخبريني، لأنني لا أعرف.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "River Song",
+      "explanation": "The Doctor asks River why she has yet to fade and bids her farewell.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 689,
+        "text": "Then tell me, because I don't know.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-627",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 627,
+      "start": "00:38:54,040",
+      "end": "00:38:55,920",
+      "currentArabic": "نراكم في الجوار، أستاذ ريفر سونغ.",
+      "proposedArabic": "أراك لاحقاً، أستاذة ريفر سونغ.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "River Song",
+      "explanation": "The Doctor asks River why she has yet to fade and bids her farewell.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 695,
+        "text": "See you around, Professor River Song.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-629",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 629,
+      "start": "00:38:59,640",
+      "end": "00:39:02,320",
+      "currentArabic": "- -لا تنتظر.\n- -أوه، هناك شيء آخر.",
+      "proposedArabic": "- -لا تنتظري.\n- -أوه، هناك شيء آخر.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "River Song",
+      "explanation": "The Doctor asks River why she has yet to fade and bids her farewell.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 697,
+        "text": "-Don't wait up.\n-Oh, there's one more thing.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-630",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 630,
+      "start": "00:39:04,680",
+      "end": "00:39:08,400",
+      "currentArabic": "- -أليس هناك دائما؟\n- -كنت مرتبطًا عقليًا بكلارا.",
+      "proposedArabic": "- -أليس هناك دائما؟\n- -كنت مرتبطةً عقليًا بكلارا.",
+      "speaker": "River Song",
+      "recipientOrReferent": "Herself",
+      "explanation": "River explains that she was mentally linked to Clara through the conference call.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 698,
+        "text": "-Isn't there always?\n-I was mentally linked with Clara.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-637",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 637,
+      "start": "00:40:01,640",
+      "end": "00:40:03,720",
+      "currentArabic": "لا أعرف إلى أين أنا ذاهب\nأو أين كنت.",
+      "proposedArabic": "لا أعرف إلى أين أنا ذاهبة\nأو أين كنت.",
+      "speaker": "Clara",
+      "recipientOrReferent": "Herself",
+      "explanation": "Clara narrates her disorientation after entering the Doctor’s time stream.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 705,
+        "text": "I don't know where I'm going\nor where I've been.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-652",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 652,
+      "start": "00:41:15,720",
+      "end": "00:41:17,040",
+      "currentArabic": "لست متأكدا مما يحدث.",
+      "proposedArabic": "لست متأكدة مما يحدث.",
+      "speaker": "Clara",
+      "recipientOrReferent": "Herself",
+      "explanation": "Clara narrates her disorientation after entering the Doctor’s time stream.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 729,
+        "text": "I'm not sure what's happening.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-649",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 649,
+      "start": "00:41:04,520",
+      "end": "00:41:06,040",
+      "currentArabic": "كل وجوهكم المختلفة هنا.",
+      "proposedArabic": "كل وجوهك المختلفة هنا.",
+      "speaker": "Clara",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Clara is looking at the different faces of the same Doctor within his time stream.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 723,
+        "text": "All your different faces are here.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-645",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 645,
+      "start": "00:40:44,800",
+      "end": "00:40:47,840",
+      "currentArabic": "يمكنك سماعي. أعلم أنك تستطيع ذلك.",
+      "proposedArabic": "يمكنك سماعي. أعلم أنك تستطيعين ذلك.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "He guides Clara to the leaf and asks her to come to him so he can rescue her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 719,
+        "text": "You can hear me. I know you can.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-659",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 659,
+      "start": "00:41:31,880",
+      "end": "00:41:34,040",
+      "currentArabic": "ابحث عن. ينظر.",
+      "proposedArabic": "انظري إلى الأعلى. انظري.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "He guides Clara to the leaf and asks her to come to him so he can rescue her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 736,
+        "text": "Look up. Look.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-661",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 661,
+      "start": "00:41:39,720",
+      "end": "00:41:41,160",
+      "currentArabic": "خذها",
+      "proposedArabic": "خذيها",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "He guides Clara to the leaf and asks her to come to him so he can rescue her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 738,
+        "text": "Take it",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-663",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 663,
+      "start": "00:41:45,360",
+      "end": "00:41:47,880",
+      "currentArabic": "إنتظر جيداً، سيأخذك إلى المنزل.",
+      "proposedArabic": "تمسّكي بها جيداً، سيأخذك إلى المنزل.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "He guides Clara to the leaf and asks her to come to him so he can rescue her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 740,
+        "text": "Hold tight, it will take you home.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-666",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 666,
+      "start": "00:41:58,680",
+      "end": "00:42:00,240",
+      "currentArabic": "تعال. بالنسبة لي الآن.",
+      "proposedArabic": "تعالي. إليّ الآن.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "He guides Clara to the leaf and asks her to come to him so he can rescue her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 744,
+        "text": "Come on. To me, now.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-667",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 667,
+      "start": "00:42:00,520",
+      "end": "00:42:01,880",
+      "currentArabic": "يمكنك أن تفعل ذلك. أعلم أنك تستطيع ذلك.",
+      "proposedArabic": "يمكنك أن تفعل ذلك. أعلم أنك تستطيعين ذلك.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "He guides Clara to the leaf and asks her to come to him so he can rescue her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 745,
+        "text": "You can do it. I know you can.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-671",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 671,
+      "start": "00:42:09,000",
+      "end": "00:42:13,360",
+      "currentArabic": "فقط هذه المرة، فقط من أجل الجحيم،\nاسمحوا لي أن أنقذك.",
+      "proposedArabic": "فقط هذه المرة، فقط من أجل الجحيم،\nاسمحي لي أن أنقذك.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "He guides Clara to the leaf and asks her to come to him so he can rescue her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 749,
+        "text": "Just this once, just for the hell of it,\nlet me save you.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    },
+    {
+      "id": "S07E27-I-685",
+      "episodeId": "S07E27",
+      "title": "The Name of the Doctor",
+      "subtitleFile": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
+      "cue": 685,
+      "start": "00:42:54,960",
+      "end": "00:42:58,080",
+      "currentArabic": "انظر، اسمي، اسمي الحقيقي...\nهذه ليست النقطة.",
+      "proposedArabic": "انظري، اسمي، اسمي الحقيقي...\nهذه ليست النقطة.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "He guides Clara to the leaf and asks her to come to him so he can rescue her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_name_of_the_doctor.srt",
+        "cue": 764,
+        "text": "Look, my name, my real name...\nThat is not the point.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-14.htm"
+      ]
+    }
+  ],
+  "validation": {
+    "syntax": "Passed.",
+    "productionCheck": "Passed with zero failures and warnings.",
+    "improvedArabic": "Passed with zero failures and warnings.",
+    "torrent": "Passed, eight accepted with zero warnings. Generated report saved under the batch backup.",
+    "scopedModeration": "2,020 cues, zero failures. The 1,729 existing advisories were identical before and after.",
+    "repositoryModeration": "52,672 Torchwood cues, zero failures and 44,402 existing advisories across 80 files.",
+    "gitWhitespace": "The batch passed the default diff check. The full diff passed the CRLF-aware check. The default full diff flags pre-existing CRLF lines.",
+    "cueVerification": "Production bytes matched staged approvals for all 69 edits. Cue segmentation, numbering, timing, BOM, UTF-8, line endings and BiDi controls verified.",
+    "warningEvidence": "Exactly three Arabic source hashes refreshed, with all existing warning evidence preserved.",
+    "preservation": "Verified production hashes for all 105 previously completed files.",
+    "resume": "Three post-correction cache hits with no reviewed cue selected again."
+  }
+}

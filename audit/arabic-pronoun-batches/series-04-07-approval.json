@@ -1,0 +1,304 @@
+{
+  "backupId": "2026-12-05-arabic-pronouns-series-04-07",
+  "mappingHashes": {
+    "arabicImprovedSubtitles.json": "422124496b0f47e39f678bfd986834e9dbaf7a608b8cc33ff347ff3e8be2168e",
+    "arabicSubtitles.json": "31afd8d81275c26a5edb1d29ffbaae52efa54655c96ac8ec1c0b4a16e8e6341e",
+    "arabicSubtitleAlternatives.json": "8868a90489d8cb14080537e5902de586b452ef04aad1da4078f827345203b0da",
+    "contentLibrary.js": "03c5a907b0a075db3563017c99a77f33414bb06a8c51142467b99c3359499ce4",
+    "subtitleRegistry.js": "0b7b5da7136f48535b309b458b42143e979a1b4a678b474897aeddfa38c640ff",
+    "torchwoodArabicSubtitles.json": "57a69d5d0fa46748b7af93992bc38425c60b42ca8d7023d9d08b244f9395982f"
+  },
+  "originalHashes": {
+    "ar-improved/S04E18_dreamland_animated_series.improved.ar.srt": "fd90fb7d09b4c3f5a3f726076a289f9bfd4ec8adf30872228984dd2f74581633",
+    "ar-improved/S04E19_the_end_of_time_part_one_special.improved.ar.srt": "c9cebc419fe3372305b2d69d13ee7d66362b129530401a38739ba1e74cf11753",
+    "ar-improved/S04E20_the_end_of_time_part_two_special.improved.ar.srt": "3c5d4cee143d70db63dab7808e98f18ac3056335badb617ec2aa6e54b85134f9"
+  },
+  "approved": [
+    {
+      "id": "S04E18-I-59",
+      "episodeId": "S04E18",
+      "file": "ar-improved/S04E18_dreamland_animated_series.improved.ar.srt",
+      "cue": 59,
+      "start": "00:04:21,520",
+      "end": "00:04:22,560",
+      "before": "انتبهوا!",
+      "after": "انتبها!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E18-I-60",
+      "episodeId": "S04E18",
+      "file": "ar-improved/S04E18_dreamland_animated_series.improved.ar.srt",
+      "cue": 60,
+      "start": "00:04:24,800",
+      "end": "00:04:27,600",
+      "before": "اركضوا! عودوا إلى الشاحنة!",
+      "after": "اركضا! عودا إلى الشاحنة!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E18-I-61",
+      "episodeId": "S04E18",
+      "file": "ar-improved/S04E18_dreamland_animated_series.improved.ar.srt",
+      "cue": 61,
+      "start": "00:04:31,320",
+      "end": "00:04:32,480",
+      "before": "انبطحوا!",
+      "after": "انبطحا!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E18-I-152",
+      "episodeId": "S04E18",
+      "file": "ar-improved/S04E18_dreamland_animated_series.improved.ar.srt",
+      "cue": 152,
+      "start": "00:09:58,600",
+      "end": "00:10:01,280",
+      "before": "لذا أيًا كان الاتجاه الذي ستركضون فيه،\nفابدؤوا الآن.",
+      "after": "لذا أيًا كان الاتجاه الذي ستركضان فيه،\nفابدآ الآن.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E18-I-168",
+      "episodeId": "S04E18",
+      "file": "ar-improved/S04E18_dreamland_animated_series.improved.ar.srt",
+      "cue": 168,
+      "start": "00:11:39,560",
+      "end": "00:11:41,200",
+      "before": "تمسكوا!",
+      "after": "تمسكا!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E18-I-197",
+      "episodeId": "S04E18",
+      "file": "ar-improved/S04E18_dreamland_animated_series.improved.ar.srt",
+      "cue": 197,
+      "start": "00:14:00,400",
+      "end": "00:14:02,320",
+      "before": "لدينا رفقة! تمسكوا!",
+      "after": "لدينا رفقة! تمسكا!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E18-I-255",
+      "episodeId": "S04E18",
+      "file": "ar-improved/S04E18_dreamland_animated_series.improved.ar.srt",
+      "cue": 255,
+      "start": "00:18:50,520",
+      "end": "00:18:54,920",
+      "before": "ولا أظن أنها مسرورة. لدي\nهذا التأثير على الملوك. اركضوا!",
+      "after": "ولا أظن أنها مسرورة. لدي\nهذا التأثير على الملوك. اركضا!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E18-I-257",
+      "episodeId": "S04E18",
+      "file": "ar-improved/S04E18_dreamland_animated_series.improved.ar.srt",
+      "cue": 257,
+      "start": "00:19:08,520",
+      "end": "00:19:10,440",
+      "before": "إنهم قادمون! اركبوا العربة!",
+      "after": "إنهم قادمون! اركبا العربة!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E18-I-477",
+      "episodeId": "S04E18",
+      "file": "ar-improved/S04E18_dreamland_animated_series.improved.ar.srt",
+      "cue": 477,
+      "start": "00:33:51,840",
+      "end": "00:33:54,840",
+      "before": "لكن انظري، الشمس تكاد تغرب.",
+      "after": "لكن انظر، الشمس تكاد تغرب.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E18-I-520",
+      "episodeId": "S04E18",
+      "file": "ar-improved/S04E18_dreamland_animated_series.improved.ar.srt",
+      "cue": 520,
+      "start": "00:38:55,240",
+      "end": "00:38:59,280",
+      "before": "إذن ما الأمر المهم في\nالصندوق الأزرق؟ انظر.",
+      "after": "إذن ما الأمر المهم في\nالصندوق الأزرق؟ انظري.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E18-I-522",
+      "episodeId": "S04E18",
+      "file": "ar-improved/S04E18_dreamland_animated_series.improved.ar.srt",
+      "cue": 522,
+      "start": "00:39:21,800",
+      "end": "00:39:23,520",
+      "before": "استرح!",
+      "after": "استريحوا!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E19-I-126",
+      "episodeId": "S04E19",
+      "file": "ar-improved/S04E19_the_end_of_time_part_one_special.improved.ar.srt",
+      "cue": 126,
+      "start": "00:11:19,579",
+      "end": "00:11:21,014",
+      "before": "أجبروها على الركوع.",
+      "after": "أجبرنها على الركوع.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E19-I-136",
+      "episodeId": "S04E19",
+      "file": "ar-improved/S04E19_the_end_of_time_part_one_special.improved.ar.srt",
+      "cue": 136,
+      "start": "00:12:16,502",
+      "end": "00:12:21,074",
+      "before": "اسمعي. مهما قال لكم،\nفأنتم لا تعرفون ما تفعلون.",
+      "after": "اسمعي. مهما قال لكنّ،\nفأنتنّ لا تعرفن ما تفعلن.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E19-I-143",
+      "episodeId": "S04E19",
+      "file": "ar-improved/S04E19_the_end_of_time_part_one_special.improved.ar.srt",
+      "cue": 143,
+      "start": "00:12:40,627",
+      "end": "00:12:43,463",
+      "before": "لا يمكنكم إعادته،\nلا يمكنكم!",
+      "after": "لا يمكنكنّ إعادته،\nلا يمكنكنّ!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E19-I-144",
+      "episodeId": "S04E19",
+      "file": "ar-improved/S04E19_the_end_of_time_part_one_special.improved.ar.srt",
+      "cue": 144,
+      "start": "00:12:56,175",
+      "end": "00:13:01,014",
+      "before": "أتوسل إليكم!\nأوقفوا هذا الآن قبل فوات الأوان!",
+      "after": "أتوسل إليكنّ!\nأوقفن هذا الآن قبل فوات الأوان!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E19-I-146",
+      "episodeId": "S04E19",
+      "file": "ar-improved/S04E19_the_end_of_time_part_one_special.improved.ar.srt",
+      "cue": 146,
+      "start": "00:13:10,757",
+      "end": "00:13:15,428",
+      "before": "ألا ترون؟ لقد كذب عليكم!\nاسمه ليس هارولد ساكسون أصلًا!",
+      "after": "ألا ترين؟ لقد كذب عليكنّ!\nاسمه ليس هارولد ساكسون أصلًا!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E19-I-154",
+      "episodeId": "S04E19",
+      "file": "ar-improved/S04E19_the_end_of_time_part_one_special.improved.ar.srt",
+      "cue": 154,
+      "start": "00:13:58,338",
+      "end": "00:13:59,672",
+      "before": "أنت تقتلهم!",
+      "after": "أنت تقتلهنّ!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E19-I-155",
+      "episodeId": "S04E19",
+      "file": "ar-improved/S04E19_the_end_of_time_part_one_special.improved.ar.srt",
+      "cue": 155,
+      "start": "00:13:59,772",
+      "end": "00:14:02,775",
+      "before": "دعيهم يموتون.\nإنهم الأوائل فقط.",
+      "after": "دعيهنّ يمتن.\nإنهنّ الأوائل فقط.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E19-I-211",
+      "episodeId": "S04E19",
+      "file": "ar-improved/S04E19_the_end_of_time_part_one_special.improved.ar.srt",
+      "cue": 211,
+      "start": "00:18:04,850",
+      "end": "00:18:08,854",
+      "before": "نعم، لكن أجبني عن هذا.\nهل تراودكم أحلام سيئة؟",
+      "after": "نعم، لكن أجيبوني عن هذا.\nهل تراودكم أحلام سيئة؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E19-I-558",
+      "episodeId": "S04E19",
+      "file": "ar-improved/S04E19_the_end_of_time_part_one_special.improved.ar.srt",
+      "cue": 558,
+      "start": "00:44:33,538",
+      "end": "00:44:34,639",
+      "before": "أنا آسف.",
+      "after": "أنا آسفة.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E19-I-564",
+      "episodeId": "S04E19",
+      "file": "ar-improved/S04E19_the_end_of_time_part_one_special.improved.ar.srt",
+      "cue": 564,
+      "start": "00:44:56,327",
+      "end": "00:44:59,764",
+      "before": "فكري في الأمر.\nنحن نستولي على هذا المشروع.",
+      "after": "فكر في الأمر.\nنحن نستولي على هذا المشروع.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E19-I-633",
+      "episodeId": "S04E19",
+      "file": "ar-improved/S04E19_the_end_of_time_part_one_special.improved.ar.srt",
+      "cue": 633,
+      "start": "00:49:55,292",
+      "end": "00:49:58,095",
+      "before": "سكليتور، أو أيًا كان ما تسمونه،\nماذا يفعل هناك؟",
+      "after": "سكليتور، أو أيًا كان ما تسميانه،\nماذا يفعل هناك؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E20-I-223",
+      "episodeId": "S04E20",
+      "file": "ar-improved/S04E20_the_end_of_time_part_two_special.improved.ar.srt",
+      "cue": 223,
+      "start": "00:14:19,425",
+      "end": "00:14:21,127",
+      "before": "اسمعني فقط!",
+      "after": "اسمعيني فقط!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E20-I-312",
+      "episodeId": "S04E20",
+      "file": "ar-improved/S04E20_the_end_of_time_part_two_special.improved.ar.srt",
+      "cue": 312,
+      "start": "00:22:07,026",
+      "end": "00:22:10,329",
+      "before": "الألماسة الأكثر استحالة.\nلن تصدقوا هذا.",
+      "after": "الألماسة الأكثر استحالة.\nلن تصدق هذا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E20-I-468",
+      "episodeId": "S04E20",
+      "file": "ar-improved/S04E20_the_end_of_time_part_two_special.improved.ar.srt",
+      "cue": 468,
+      "start": "00:33:37,382",
+      "end": "00:33:41,820",
+      "before": "هناك قول أرضي قديم أيها القبطان،\nعبارة ذات قوة وحكمة عظيمتين",
+      "after": "هناك قول أرضي قديم أيتها القبطانة،\nعبارة ذات قوة وحكمة عظيمتين",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E20-I-707",
+      "episodeId": "S04E20",
+      "file": "ar-improved/S04E20_the_end_of_time_part_two_special.improved.ar.srt",
+      "cue": 707,
+      "start": "00:55:13,644",
+      "end": "00:55:15,379",
+      "before": "كأنها حالة انخفاض حرارة. حاولوا الاتصال بهم مجددًا.",
+      "after": "كأنها حالة انخفاض حرارة. حاولي الاتصال بهم مجددًا.",
+      "decision": "approved"
+    }
+  ]
+}

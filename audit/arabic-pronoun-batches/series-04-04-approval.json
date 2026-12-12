@@ -1,0 +1,249 @@
+{
+  "backupId": "2026-12-05-arabic-pronouns-series-04-04",
+  "mappingHashes": {
+    "arabicImprovedSubtitles.json": "422124496b0f47e39f678bfd986834e9dbaf7a608b8cc33ff347ff3e8be2168e",
+    "arabicSubtitles.json": "31afd8d81275c26a5edb1d29ffbaae52efa54655c96ac8ec1c0b4a16e8e6341e",
+    "arabicSubtitleAlternatives.json": "8868a90489d8cb14080537e5902de586b452ef04aad1da4078f827345203b0da",
+    "contentLibrary.js": "03c5a907b0a075db3563017c99a77f33414bb06a8c51142467b99c3359499ce4",
+    "subtitleRegistry.js": "0b7b5da7136f48535b309b458b42143e979a1b4a678b474897aeddfa38c640ff",
+    "torchwoodArabicSubtitles.json": "57a69d5d0fa46748b7af93992bc38425c60b42ca8d7023d9d08b244f9395982f"
+  },
+  "originalHashes": {
+    "ar-improved/S04E09_forest_of_the_dead.improved.ar.srt": "9083ce85f2f6645221d32641229926a4f347b74dcef10d34265c97fba8727553",
+    "ar-improved/S04E10_midnight.improved.ar.srt": "7c367b37ca5e4c44ca25898ffebc1c77a58a557eb1ace0ac74245176bb52ad32",
+    "ar-improved/S04E11_turn_left.improved.ar.srt": "806604ce956b29985b8643c4a45b4647b980d02990d473884bae231d3283ecfe"
+  },
+  "approved": [
+    {
+      "id": "S04E09-I-67",
+      "episodeId": "S04E09",
+      "file": "ar-improved/S04E09_forest_of_the_dead.improved.ar.srt",
+      "cue": 67,
+      "start": "00:05:25,450",
+      "end": "00:05:27,452",
+      "before": "عفوًا، آسفة.",
+      "after": "عفوًا، آسف.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E09-I-267",
+      "episodeId": "S04E09",
+      "file": "ar-improved/S04E09_forest_of_the_dead.improved.ar.srt",
+      "cue": 267,
+      "start": "00:17:33,219",
+      "end": "00:17:35,221",
+      "before": "آه يا ديف، أنا آسفة جدًا!",
+      "after": "آه يا ديف، أنا آسف جدًا!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E09-I-438",
+      "episodeId": "S04E09",
+      "file": "ar-improved/S04E09_forest_of_the_dead.improved.ar.srt",
+      "cue": 438,
+      "start": "00:28:28,248",
+      "end": "00:28:30,000",
+      "before": "لماذا تقول ذلك؟",
+      "after": "لماذا تقولين ذلك؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E09-I-531",
+      "episodeId": "S04E09",
+      "file": "ar-improved/S04E09_forest_of_the_dead.improved.ar.srt",
+      "cue": 531,
+      "start": "00:34:42,372",
+      "end": "00:34:45,500",
+      "before": "أنا آسفة، إنها ميتة منذ فترة الآن.\nقلت لك أن تذهب.",
+      "after": "أنا آسف، إنها ميتة منذ فترة الآن.\nقلت لك أن تذهبي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E09-I-557",
+      "episodeId": "S04E09",
+      "file": "ar-improved/S04E09_forest_of_the_dead.improved.ar.srt",
+      "cue": 557,
+      "start": "00:36:15,715",
+      "end": "00:36:18,385",
+      "before": "إن متِ هنا،\nفهذا يعني أنني لم أقابلك قط.",
+      "after": "إن متَ هنا،\nفهذا يعني أنني لم أقابلك قط.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E09-I-667",
+      "episodeId": "S04E09",
+      "file": "ar-improved/S04E09_forest_of_the_dead.improved.ar.srt",
+      "cue": 667,
+      "start": "00:46:28,035",
+      "end": "00:46:30,371",
+      "before": "إن كنا سنخرج من هذا،\nفأنت تحتاج إليّ.",
+      "after": "إن كنا سنخرج من هذا،\nفأنتم تحتاجون إليّ.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E09-I-671",
+      "episodeId": "S04E09",
+      "file": "ar-improved/S04E09_forest_of_the_dead.improved.ar.srt",
+      "cue": 671,
+      "start": "00:46:39,880",
+      "end": "00:46:41,007",
+      "before": "اخرج من هناك!",
+      "after": "اخرجي من هناك!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E10-I-14",
+      "episodeId": "S04E10",
+      "file": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "cue": 14,
+      "start": "00:00:54,555",
+      "end": "00:00:58,767",
+      "before": "إنه موعد. حسنًا، ليس موعدًا.\nآه، تعرفين ما أعنيه. اغرب عني.",
+      "after": "إنه موعد. حسنًا، ليس موعدًا.\nآه، تعرف ما أعنيه. اغرب عني.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E10-I-146",
+      "episodeId": "S04E10",
+      "file": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "cue": 146,
+      "start": "00:09:39,287",
+      "end": "00:09:41,998",
+      "before": "-لا، أنا آسف يا سيدتي، أنا...\n-ها أنت. خبير محركات. لحظتان.",
+      "after": "-لا، أنا آسفة يا سيدي، أنا...\n-ها أنت. خبير محركات. لحظتان.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E10-I-149",
+      "episodeId": "S04E10",
+      "file": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "cue": 149,
+      "start": "00:09:45,960",
+      "end": "00:09:47,337",
+      "before": "آسفة. لو عدت إلى مقعدك يا سيدي.",
+      "after": "آسف. لو عدت إلى مقعدك يا سيدي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E10-I-221",
+      "episodeId": "S04E10",
+      "file": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "cue": 221,
+      "start": "00:13:48,411",
+      "end": "00:13:50,121",
+      "before": "-هناك شخص في الخارج.\n-لا تكن سخيفًا.",
+      "after": "-هناك شخص في الخارج.\n-لا تكوني سخيفة.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E10-I-227",
+      "episodeId": "S04E10",
+      "file": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "cue": 227,
+      "start": "00:14:14,103",
+      "end": "00:14:17,398",
+      "before": "أنا آسفة، لكن الضوء\nفي الخارج إكستوني.",
+      "after": "أنا آسف، لكن الضوء\nفي الخارج إكستوني.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E10-I-238",
+      "episodeId": "S04E10",
+      "file": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "cue": 238,
+      "start": "00:15:19,544",
+      "end": "00:15:23,297",
+      "before": "-توقف. لا تشجعهم.\n-حسنًا، ما رأيك أنه يكون؟",
+      "after": "-توقفي. لا تشجعيهم.\n-حسنًا، ما رأيك أنه يكون؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E10-I-259",
+      "episodeId": "S04E10",
+      "file": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "cue": 259,
+      "start": "00:16:39,957",
+      "end": "00:16:41,751",
+      "before": "اخرج من هناك!",
+      "after": "اخرجي من هناك!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E10-I-279",
+      "episodeId": "S04E10",
+      "file": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "cue": 279,
+      "start": "00:18:15,428",
+      "end": "00:18:17,430",
+      "before": "-المقصورة اختفت.\n-لا تكن سخيفًا.",
+      "after": "-المقصورة اختفت.\n-لا تكوني سخيفة.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E10-I-424",
+      "episodeId": "S04E10",
+      "file": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "cue": 424,
+      "start": "00:27:16,051",
+      "end": "00:27:17,928",
+      "before": "-هل يمكننا فعل ذلك؟\n-لا تكن سخيفًا.",
+      "after": "-هل يمكننا فعل ذلك؟\n-لا تكوني سخيفة.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E10-I-611",
+      "episodeId": "S04E10",
+      "file": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "cue": 611,
+      "start": "00:36:43,326",
+      "end": "00:36:45,161",
+      "before": "-أنا آسفة.\n-أنا آسفة.",
+      "after": "-أنا آسفة.\n-أنا آسف.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E10-I-750",
+      "episodeId": "S04E10",
+      "file": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "cue": 750,
+      "start": "00:44:51,939",
+      "end": "00:44:53,608",
+      "before": "استدر! أرني وجهك!",
+      "after": "استديري! أريني وجهك!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E11-I-137",
+      "episodeId": "S04E11",
+      "file": "ar-improved/S04E11_turn_left.improved.ar.srt",
+      "cue": 137,
+      "start": "00:09:58,890",
+      "end": "00:10:00,892",
+      "before": "أنا آسف. هل كنت تعرفينه؟",
+      "after": "أنا آسفة. هل كنت تعرفينه؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E11-I-198",
+      "episodeId": "S04E11",
+      "file": "ar-improved/S04E11_turn_left.improved.ar.srt",
+      "cue": 198,
+      "start": "00:13:23,803",
+      "end": "00:13:26,306",
+      "before": "بصراحة، أنتما الاثنان.\nهناك كائنات فضائية في الأخبار.",
+      "after": "بصراحة، أنتما الاثنتان.\nهناك كائنات فضائية في الأخبار.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E11-I-285",
+      "episodeId": "S04E11",
+      "file": "ar-improved/S04E11_turn_left.improved.ar.srt",
+      "cue": 285,
+      "start": "00:18:30,818",
+      "end": "00:18:33,237",
+      "before": "-لا أفهم ما تقول.\n-دونا، انظري إلى التلفاز.",
+      "after": "-لا أفهم ما تقولين.\n-دونا، انظري إلى التلفاز.",
+      "decision": "approved"
+    }
+  ]
+}

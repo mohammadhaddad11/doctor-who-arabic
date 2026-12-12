@@ -1,0 +1,1287 @@
+{
+  "id": "series-03-03",
+  "date": "2026-12-05",
+  "type": "completed_targeted_correction",
+  "episodes": [
+    {
+      "episodeId": "S03E07",
+      "title": "The Lazarus Experiment",
+      "file": "ar-improved/S03E07_the_lazarus_experiment.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E07_the_lazarus_experiment.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/29-6.htm",
+      "transcriptAlignment": {
+        "high": 343,
+        "medium": 171,
+        "low": 30,
+        "unmatched": 14
+      },
+      "automaticCues": 558,
+      "contextualCues": 174,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          23
+        ],
+        [
+          26,
+          31
+        ],
+        [
+          36,
+          36
+        ],
+        [
+          41,
+          41
+        ],
+        [
+          59,
+          59
+        ],
+        [
+          66,
+          66
+        ],
+        [
+          69,
+          69
+        ],
+        [
+          73,
+          73
+        ],
+        [
+          77,
+          77
+        ],
+        [
+          81,
+          81
+        ],
+        [
+          87,
+          88
+        ],
+        [
+          91,
+          91
+        ],
+        [
+          96,
+          96
+        ],
+        [
+          98,
+          98
+        ],
+        [
+          101,
+          101
+        ],
+        [
+          125,
+          125
+        ],
+        [
+          130,
+          130
+        ],
+        [
+          143,
+          143
+        ],
+        [
+          183,
+          183
+        ],
+        [
+          196,
+          196
+        ],
+        [
+          203,
+          203
+        ],
+        [
+          208,
+          208
+        ],
+        [
+          210,
+          210
+        ],
+        [
+          223,
+          223
+        ],
+        [
+          225,
+          225
+        ],
+        [
+          231,
+          231
+        ],
+        [
+          240,
+          240
+        ],
+        [
+          244,
+          244
+        ],
+        [
+          248,
+          248
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          259,
+          259
+        ],
+        [
+          270,
+          270
+        ],
+        [
+          272,
+          272
+        ],
+        [
+          282,
+          282
+        ],
+        [
+          286,
+          286
+        ],
+        [
+          298,
+          298
+        ],
+        [
+          303,
+          303
+        ],
+        [
+          315,
+          315
+        ],
+        [
+          320,
+          328
+        ],
+        [
+          333,
+          334
+        ],
+        [
+          336,
+          336
+        ],
+        [
+          344,
+          344
+        ],
+        [
+          349,
+          350
+        ],
+        [
+          353,
+          353
+        ],
+        [
+          355,
+          355
+        ],
+        [
+          358,
+          358
+        ],
+        [
+          360,
+          360
+        ],
+        [
+          373,
+          373
+        ],
+        [
+          380,
+          380
+        ],
+        [
+          384,
+          385
+        ],
+        [
+          401,
+          401
+        ],
+        [
+          403,
+          403
+        ],
+        [
+          418,
+          420
+        ],
+        [
+          426,
+          427
+        ],
+        [
+          429,
+          433
+        ],
+        [
+          442,
+          442
+        ],
+        [
+          465,
+          465
+        ],
+        [
+          481,
+          481
+        ],
+        [
+          488,
+          509
+        ],
+        [
+          511,
+          558
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 5,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "28c2633b67b7c00ce8ad1e5eb5c464d4de20cf4633a1bb2d2e4f6fab2ec1b6a2",
+      "currentSha256": "bb8ef7e42dc932ac56dfd6fbd28f5d3732b47dc0518ba0a1fd6de8ddea5a67fe"
+    },
+    {
+      "episodeId": "S03E08",
+      "title": "42",
+      "file": "ar-improved/S03E08_42.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E08_42.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/29-7.htm",
+      "transcriptAlignment": {
+        "medium": 170,
+        "high": 232,
+        "unmatched": 94,
+        "low": 58
+      },
+      "automaticCues": 554,
+      "contextualCues": 217,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          41
+        ],
+        [
+          52,
+          52
+        ],
+        [
+          56,
+          56
+        ],
+        [
+          67,
+          68
+        ],
+        [
+          74,
+          74
+        ],
+        [
+          81,
+          81
+        ],
+        [
+          90,
+          99
+        ],
+        [
+          102,
+          102
+        ],
+        [
+          109,
+          109
+        ],
+        [
+          111,
+          111
+        ],
+        [
+          116,
+          116
+        ],
+        [
+          133,
+          133
+        ],
+        [
+          138,
+          138
+        ],
+        [
+          165,
+          165
+        ],
+        [
+          177,
+          178
+        ],
+        [
+          181,
+          183
+        ],
+        [
+          186,
+          186
+        ],
+        [
+          191,
+          191
+        ],
+        [
+          207,
+          208
+        ],
+        [
+          240,
+          240
+        ],
+        [
+          243,
+          243
+        ],
+        [
+          249,
+          250
+        ],
+        [
+          253,
+          253
+        ],
+        [
+          255,
+          255
+        ],
+        [
+          259,
+          259
+        ],
+        [
+          292,
+          292
+        ],
+        [
+          305,
+          305
+        ],
+        [
+          308,
+          336
+        ],
+        [
+          347,
+          347
+        ],
+        [
+          356,
+          356
+        ],
+        [
+          364,
+          365
+        ],
+        [
+          370,
+          370
+        ],
+        [
+          376,
+          376
+        ],
+        [
+          379,
+          379
+        ],
+        [
+          382,
+          382
+        ],
+        [
+          385,
+          385
+        ],
+        [
+          390,
+          392
+        ],
+        [
+          395,
+          395
+        ],
+        [
+          417,
+          417
+        ],
+        [
+          421,
+          421
+        ],
+        [
+          436,
+          436
+        ],
+        [
+          440,
+          455
+        ],
+        [
+          464,
+          490
+        ],
+        [
+          502,
+          502
+        ],
+        [
+          509,
+          554
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 7,
+      "pendingVerificationIds": [
+        "S03E08-I-16"
+      ],
+      "preCorrectionSha256": "bf6631dad0d6424fcc2fcfd5fef5cf54b37081d6ff13059aa9e9bc2607e2e5cb",
+      "currentSha256": "6ddc59f9a63f7c87452c7ef07cbd67bbfeb85a239ad6b79159df4c952d4f76e6"
+    },
+    {
+      "episodeId": "S03E09",
+      "title": "Human Nature",
+      "file": "ar-improved/S03E09_human_nature.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E09_human_nature.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/29-8.htm",
+      "transcriptAlignment": {
+        "medium": 201,
+        "high": 374,
+        "low": 31,
+        "unmatched": 26
+      },
+      "automaticCues": 632,
+      "contextualCues": 241,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          20
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          26,
+          27
+        ],
+        [
+          29,
+          29
+        ],
+        [
+          51,
+          51
+        ],
+        [
+          55,
+          55
+        ],
+        [
+          57,
+          57
+        ],
+        [
+          61,
+          61
+        ],
+        [
+          65,
+          83
+        ],
+        [
+          85,
+          116
+        ],
+        [
+          139,
+          139
+        ],
+        [
+          148,
+          148
+        ],
+        [
+          151,
+          151
+        ],
+        [
+          154,
+          154
+        ],
+        [
+          157,
+          157
+        ],
+        [
+          167,
+          167
+        ],
+        [
+          170,
+          171
+        ],
+        [
+          176,
+          176
+        ],
+        [
+          192,
+          193
+        ],
+        [
+          204,
+          204
+        ],
+        [
+          208,
+          209
+        ],
+        [
+          225,
+          225
+        ],
+        [
+          228,
+          228
+        ],
+        [
+          233,
+          233
+        ],
+        [
+          238,
+          238
+        ],
+        [
+          242,
+          242
+        ],
+        [
+          244,
+          244
+        ],
+        [
+          246,
+          246
+        ],
+        [
+          269,
+          278
+        ],
+        [
+          280,
+          280
+        ],
+        [
+          291,
+          293
+        ],
+        [
+          304,
+          304
+        ],
+        [
+          307,
+          307
+        ],
+        [
+          312,
+          312
+        ],
+        [
+          315,
+          315
+        ],
+        [
+          327,
+          328
+        ],
+        [
+          332,
+          332
+        ],
+        [
+          358,
+          358
+        ],
+        [
+          365,
+          365
+        ],
+        [
+          375,
+          375
+        ],
+        [
+          385,
+          397
+        ],
+        [
+          412,
+          426
+        ],
+        [
+          448,
+          449
+        ],
+        [
+          467,
+          467
+        ],
+        [
+          489,
+          489
+        ],
+        [
+          492,
+          492
+        ],
+        [
+          508,
+          508
+        ],
+        [
+          510,
+          510
+        ],
+        [
+          516,
+          516
+        ],
+        [
+          523,
+          523
+        ],
+        [
+          525,
+          542
+        ],
+        [
+          550,
+          577
+        ],
+        [
+          590,
+          590
+        ],
+        [
+          600,
+          632
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 9,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "1db18681c184e37f737852e47ad56298d121c8eebb2ff377d88d843400f2612d",
+      "currentSha256": "065e564763a45feb4863c48698ecfaffd02e9fb1bb961f18afc1f4e3ceb5beab"
+    }
+  ],
+  "approval": "audit/arabic-pronoun-batches/series-03-03-approval.json",
+  "backup": ".recovery-backups/2026-12-05-arabic-pronouns-series-03-03/original",
+  "reviewPacket": ".subtitle-audit-cache/pronoun-hybrid/project-003.json",
+  "targetedPacket": ".subtitle-audit-cache/pronoun-hybrid/project-003-targeted.json",
+  "expandedSceneCues": ".subtitle-audit-cache/pronoun-hybrid/project-003-scene-cues.json",
+  "findings": [
+    {
+      "id": "S03E07-I-3",
+      "episodeId": "S03E07",
+      "title": "The Lazarus Experiment",
+      "subtitleFile": "ar-improved/S03E07_the_lazarus_experiment.improved.ar.srt",
+      "cue": 3,
+      "start": "00:00:18,060",
+      "end": "00:00:20,312",
+      "currentArabic": "يفترض أن تكوني قد اعتدتِ\nالأماكن الضيقة الآن.",
+      "proposedArabic": "يفترض أن تكون قد اعتدتَ\nالأماكن الضيقة الآن.",
+      "speaker": "Martha Jones",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Martha replies to the Doctor about his landing.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E07_the_lazarus_experiment.srt",
+        "cue": 3,
+        "text": "You should be used to tight spots\nby now.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-6.htm"
+      ]
+    },
+    {
+      "id": "S03E07-I-16",
+      "episodeId": "S03E07",
+      "title": "The Lazarus Experiment",
+      "subtitleFile": "ar-improved/S03E07_the_lazarus_experiment.improved.ar.srt",
+      "cue": 16,
+      "start": "00:01:08,819",
+      "end": "00:01:10,862",
+      "currentArabic": "أنا آسف.",
+      "proposedArabic": "أنا آسفة.",
+      "speaker": "Martha Jones",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Martha apologizes in the room after her answering machine interrupts their goodbye.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E07_the_lazarus_experiment.srt",
+        "cue": 17,
+        "text": "I'm sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-6.htm"
+      ]
+    },
+    {
+      "id": "S03E07-I-29",
+      "episodeId": "S03E07",
+      "title": "The Lazarus Experiment",
+      "subtitleFile": "ar-improved/S03E07_the_lazarus_experiment.improved.ar.srt",
+      "cue": 29,
+      "start": "00:01:45,647",
+      "end": "00:01:48,358",
+      "currentArabic": "آسف. كنتِ تقولين إن عليك...",
+      "proposedArabic": "آسفة. كنت تقول إن عليك...",
+      "speaker": "Martha Jones",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Martha turns from the television and returns to the Doctor’s unfinished remark.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E07_the_lazarus_experiment.srt",
+        "cue": 30,
+        "text": "Sorry. You were saying you should...",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-6.htm"
+      ]
+    },
+    {
+      "id": "S03E07-I-522",
+      "episodeId": "S03E07",
+      "title": "The Lazarus Experiment",
+      "subtitleFile": "ar-improved/S03E07_the_lazarus_experiment.improved.ar.srt",
+      "cue": 522,
+      "start": "00:41:53,261",
+      "end": "00:41:56,305",
+      "currentArabic": "عليكِ أن تكوني أكثر حذراً\nفي المستقبل. وفي الماضي.",
+      "proposedArabic": "عليك أن تكون أكثر حذراً\nفي المستقبل. وفي الماضي.",
+      "speaker": "Martha Jones",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Martha tells the Doctor to take more care as he unlocks the TARDIS.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E07_the_lazarus_experiment.srt",
+        "cue": 549,
+        "text": "You should take more care\nin the future. And the past.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-6.htm"
+      ]
+    },
+    {
+      "id": "S03E07-I-523",
+      "episodeId": "S03E07",
+      "title": "The Lazarus Experiment",
+      "subtitleFile": "ar-improved/S03E07_the_lazarus_experiment.improved.ar.srt",
+      "cue": 523,
+      "start": "00:41:56,431",
+      "end": "00:41:59,517",
+      "currentArabic": "وأي فترة زمنية أخرى\nتجدين نفسكِ فيها.",
+      "proposedArabic": "وأي فترة زمنية أخرى\nتجد نفسك فيها.",
+      "speaker": "Martha Jones",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Same uninterrupted sentence as cue 522.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E07_the_lazarus_experiment.srt",
+        "cue": 550,
+        "text": "And whatever other time period\nyou find yourself in.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-6.htm"
+      ]
+    },
+    {
+      "id": "S03E08-I-93",
+      "episodeId": "S03E08",
+      "title": "42",
+      "subtitleFile": "ar-improved/S03E08_42.improved.ar.srt",
+      "cue": 93,
+      "start": "00:06:22,841",
+      "end": "00:06:24,843",
+      "currentArabic": "- ماذا تفعلين به؟\n- لا تقتربي كثيراً.",
+      "proposedArabic": "- ماذا تفعل به؟\n- لا تقتربي كثيراً.",
+      "speaker": "Kath McDonnell (first line)",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Kath questions the Doctor while he scans Korwin. He warns Kath away in the second line.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_42.srt",
+        "cue": 96,
+        "text": "-What are you doing to him?\n-Don't get too close.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-7.htm"
+      ]
+    },
+    {
+      "id": "S03E08-I-94",
+      "episodeId": "S03E08",
+      "title": "42",
+      "subtitleFile": "ar-improved/S03E08_42.improved.ar.srt",
+      "cue": 94,
+      "start": "00:06:24,968",
+      "end": "00:06:28,972",
+      "currentArabic": "- لا تكوني غبية. إنه زوجي.\n- وقد خرّب سفينتنا للتو.",
+      "proposedArabic": "- لا تكن غبياً. إنه زوجي.\n- وقد خرّب سفينتنا للتو.",
+      "speaker": "Kath McDonnell (first line)",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Kath replies to the Doctor’s warning by identifying Korwin as her husband. Ashton interjects in the second line.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_42.srt",
+        "cue": 97,
+        "text": "-Don't be stupid. He's my husband.\n-And he's just sabotaged our ship.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-7.htm"
+      ]
+    },
+    {
+      "id": "S03E08-I-327",
+      "episodeId": "S03E08",
+      "title": "42",
+      "subtitleFile": "ar-improved/S03E08_42.improved.ar.srt",
+      "cue": 327,
+      "start": "00:24:04,318",
+      "end": "00:24:05,945",
+      "currentArabic": "آسف.",
+      "proposedArabic": "آسفة.",
+      "speaker": "Martha Jones",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Martha apologizes from the escape pod after saying she cannot hear the Doctor.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_42.srt",
+        "cue": 342,
+        "text": "Sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-7.htm"
+      ]
+    },
+    {
+      "id": "S03E08-I-467",
+      "episodeId": "S03E08",
+      "title": "42",
+      "subtitleFile": "ar-improved/S03E08_42.improved.ar.srt",
+      "cue": 467,
+      "start": "00:37:35,754",
+      "end": "00:37:37,589",
+      "currentArabic": "جزيئات الشمس في الوقود.\nتخلصوا منها.",
+      "proposedArabic": "جزيئات الشمس في الوقود.\nتخلصي منها.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Martha Jones",
+      "explanation": "In the stasis room, the Doctor continues the instructions to Martha that began with the singular imperatives in cue 466.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_42.srt",
+        "cue": 487,
+        "text": "Sun particles in the fuel.\nGet rid of them.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-7.htm"
+      ]
+    },
+    {
+      "id": "S03E08-I-469",
+      "episodeId": "S03E08",
+      "title": "42",
+      "subtitleFile": "ar-improved/S03E08_42.improved.ar.srt",
+      "cue": 469,
+      "start": "00:37:41,259",
+      "end": "00:37:43,136",
+      "currentArabic": "أعيدوا ما أخذوه.",
+      "proposedArabic": "أعيدي ما أخذوه.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Martha Jones",
+      "explanation": "He continues the same instructions to Martha after she says she will stay with him. She later relays them to the crew.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_42.srt",
+        "cue": 489,
+        "text": "Give back what they took.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-7.htm"
+      ]
+    },
+    {
+      "id": "S03E08-I-521",
+      "episodeId": "S03E08",
+      "title": "42",
+      "subtitleFile": "ar-improved/S03E08_42.improved.ar.srt",
+      "cue": 521,
+      "start": "00:43:58,344",
+      "end": "00:44:02,056",
+      "currentArabic": "أحسنتِ. ساخنة جداً.",
+      "proposedArabic": "أحسنتَ. كان ذلك حارّاً جداً.",
+      "speaker": "Martha Jones",
+      "recipientOrReferent": "Riley Vashti",
+      "explanation": "Martha says this immediately after kissing Riley, before entering the TARDIS.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_42.srt",
+        "cue": 543,
+        "text": "Well done. Very hot.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-7.htm"
+      ]
+    },
+    {
+      "id": "S03E08-I-523",
+      "episodeId": "S03E08",
+      "title": "42",
+      "subtitleFile": "ar-improved/S03E08_42.improved.ar.srt",
+      "cue": 523,
+      "start": "00:44:11,357",
+      "end": "00:44:12,692",
+      "currentArabic": "آسف.",
+      "proposedArabic": "آسفة.",
+      "speaker": "Martha Jones",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Martha apologizes to the Doctor after returning to the TARDIS.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_42.srt",
+        "cue": 545,
+        "text": "Sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-7.htm"
+      ]
+    },
+    {
+      "id": "S03E09-I-1",
+      "episodeId": "S03E09",
+      "title": "Human Nature",
+      "subtitleFile": "ar-improved/S03E09_human_nature.improved.ar.srt",
+      "cue": 1,
+      "start": "00:00:01,710",
+      "end": "00:00:03,837",
+      "currentArabic": "انبطحا!",
+      "proposedArabic": "انبطحي!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Martha Jones",
+      "explanation": "Only the Doctor and Martha enter the TARDIS under fire. He gives the command to Martha before shutting the door.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_human_nature.srt",
+        "cue": 1,
+        "text": "DOCTOR: Get down!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-8.htm"
+      ]
+    },
+    {
+      "id": "S03E09-I-70",
+      "episodeId": "S03E09",
+      "title": "Human Nature",
+      "subtitleFile": "ar-improved/S03E09_human_nature.improved.ar.srt",
+      "cue": 70,
+      "start": "00:05:10,894",
+      "end": "00:05:13,396",
+      "currentArabic": "- دعيني أساعدك.\n- لا، لا، توليت الأمر، لا.",
+      "proposedArabic": "- دعني أساعدك.\n- لا، لا، توليت الأمر، لا.",
+      "speaker": "Joan Redfern (first line)",
+      "recipientOrReferent": "John Smith",
+      "explanation": "Joan offers to help Smith with his books. Smith replies in the second line.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_human_nature.srt",
+        "cue": 74,
+        "text": "-Let me help you.\n-No, no, I've got it, no.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-8.htm"
+      ]
+    },
+    {
+      "id": "S03E09-I-79",
+      "episodeId": "S03E09",
+      "title": "Human Nature",
+      "subtitleFile": "ar-improved/S03E09_human_nature.improved.ar.srt",
+      "cue": 79,
+      "start": "00:05:31,873",
+      "end": "00:05:35,836",
+      "currentArabic": "- يبدو أنني أحمل كتبك.\n- نعم، بالفعل، آسفة. آسفة.",
+      "proposedArabic": "- يبدو أنني أحمل كتبك.\n- نعم، بالفعل، آسف. آسف.",
+      "speaker": "John Smith (second line)",
+      "recipientOrReferent": "Joan Redfern",
+      "explanation": "Smith apologizes after Joan points out that she is holding his books.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_human_nature.srt",
+        "cue": 83,
+        "text": "-I appear to be holding your books.\n-Yes, so you are, sorry. Sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-8.htm"
+      ]
+    },
+    {
+      "id": "S03E09-I-80",
+      "episodeId": "S03E09",
+      "title": "Human Nature",
+      "subtitleFile": "ar-improved/S03E09_human_nature.improved.ar.srt",
+      "cue": 80,
+      "start": "00:05:35,919",
+      "end": "00:05:39,172",
+      "currentArabic": "- نعم، دعني فقط...\n- لا، لم لا آخذ نصفها؟",
+      "proposedArabic": "- نعم، دعيني فقط...\n- لا، لم لا آخذ نصفها؟",
+      "speaker": "John Smith (first line)",
+      "recipientOrReferent": "Joan Redfern",
+      "explanation": "Smith starts to ask for the books back. Joan offers to carry half.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_human_nature.srt",
+        "cue": 84,
+        "text": "-Yes, just let me...\n-No, why don't I take half?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-8.htm"
+      ]
+    },
+    {
+      "id": "S03E09-I-110",
+      "episodeId": "S03E09",
+      "title": "Human Nature",
+      "subtitleFile": "ar-improved/S03E09_human_nature.improved.ar.srt",
+      "cue": 110,
+      "start": "00:07:05,008",
+      "end": "00:07:07,177",
+      "currentArabic": "آسفة. أنت محق، نعم.",
+      "proposedArabic": "آسفة. أنتِ محقة، نعم.",
+      "speaker": "Martha Jones",
+      "recipientOrReferent": "Joan Redfern",
+      "explanation": "Martha acknowledges Joan’s reprimand for entering Smith’s study without knocking.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_human_nature.srt",
+        "cue": 115,
+        "text": "Sorry. You're right, yeah.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-8.htm"
+      ]
+    },
+    {
+      "id": "S03E09-I-538",
+      "episodeId": "S03E09",
+      "title": "Human Nature",
+      "subtitleFile": "ar-improved/S03E09_human_nature.improved.ar.srt",
+      "cue": 538,
+      "start": "00:39:28,199",
+      "end": "00:39:29,450",
+      "currentArabic": "آه! آسف!",
+      "proposedArabic": "آه! آسفة!",
+      "speaker": "Martha Jones",
+      "recipientOrReferent": "People she bumps into",
+      "explanation": "Martha apologizes in the corridor after leaving Smith’s study.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_human_nature.srt",
+        "cue": 558,
+        "text": "Oh! Sorry!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-8.htm"
+      ]
+    },
+    {
+      "id": "S03E09-I-539",
+      "episodeId": "S03E09",
+      "title": "Human Nature",
+      "subtitleFile": "ar-improved/S03E09_human_nature.improved.ar.srt",
+      "cue": 539,
+      "start": "00:39:30,660",
+      "end": "00:39:32,161",
+      "currentArabic": "آسف!",
+      "proposedArabic": "آسفة!",
+      "speaker": "Martha Jones",
+      "recipientOrReferent": "People she bumps into",
+      "explanation": "Martha repeats the apology before Timothy calls to her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_human_nature.srt",
+        "cue": 559,
+        "text": "Sorry!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-8.htm"
+      ]
+    },
+    {
+      "id": "S03E09-I-614",
+      "episodeId": "S03E09",
+      "title": "Human Nature",
+      "subtitleFile": "ar-improved/S03E09_human_nature.improved.ar.srt",
+      "cue": 614,
+      "start": "00:44:50,438",
+      "end": "00:44:53,316",
+      "currentArabic": "- ابتعد عني!\n- إنها صديقتك، أليست كذلك؟",
+      "proposedArabic": "- ابتعدي عني!\n- إنها صديقتك، أليست كذلك؟",
+      "speaker": "Martha Jones (first line)",
+      "recipientOrReferent": "Jenny / Mother of Mine",
+      "explanation": "Jenny grabs Martha immediately before Martha cries out. Jenny then addresses Smith in the second line.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_human_nature.srt",
+        "cue": 635,
+        "text": "-Get off me!\n-She's your friend, isn't she?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-8.htm"
+      ]
+    },
+    {
+      "id": "S03E09-I-616",
+      "episodeId": "S03E09",
+      "title": "Human Nature",
+      "subtitleFile": "ar-improved/S03E09_human_nature.improved.ar.srt",
+      "cue": 616,
+      "start": "00:44:56,027",
+      "end": "00:44:59,197",
+      "currentArabic": "- لا أعرف ماذا تعني!\n- انتظر لحظة.",
+      "proposedArabic": "- لا أعرف ماذا تعنين!\n- انتظر لحظة.",
+      "speaker": "John Smith (first line)",
+      "recipientOrReferent": "Jenny / Mother of Mine",
+      "explanation": "Smith answers Jenny’s threat about Martha. Jenny speaks the second line.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_human_nature.srt",
+        "cue": 637,
+        "text": "-I don't know what you mean!\n-Wait a minute.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-8.htm"
+      ]
+    },
+    {
+      "id": "S03E08-I-16",
+      "episodeId": "S03E08",
+      "title": "42",
+      "subtitleFile": "ar-improved/S03E08_42.improved.ar.srt",
+      "cue": 16,
+      "start": "00:01:10,153",
+      "end": "00:01:12,823",
+      "currentArabic": "- اخرجا من هناك!\n- أغلق ذلك الباب الآن!",
+      "proposedArabic": "- اخرجا من هناك!\n- أغلقا ذلك الباب الآن!",
+      "speaker": "Riley Vashti (second line)",
+      "recipientOrReferent": "The Doctor, or the Doctor and Martha",
+      "explanation": "Kath addresses both arrivals in the first line. The transcript identifies Riley as the second speaker but does not establish whether he gives the door command to one arrival or both.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_42.srt",
+        "cue": 17,
+        "text": "-Get out of there!\n-Seal that door now!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-7.htm"
+      ]
+    }
+  ],
+  "validation": {
+    "syntax": "Passed.",
+    "productionCheck": "Passed with zero failures and warnings.",
+    "improvedArabic": "Passed with zero failures and warnings.",
+    "torrent": "Passed, eight accepted with zero warnings. Generated output saved under the batch backup.",
+    "scopedModeration": "1,744 cues, zero failures. Before/after warning lists are identical (1,773 existing punctuation/BiDi advisories).",
+    "repositoryModeration": "52,672 Torchwood cues, zero failures and 44,402 existing advisories across 80 files.",
+    "gitWhitespace": "CRLF-aware full and scoped diff checks passed. The default check flags pre-existing CRLF lines.",
+    "cueVerification": "Production bytes matched staged approvals for all 21 edits. Cue segmentation, numbering, timing, BOM, UTF-8, line endings and BiDi controls verified.",
+    "warningEvidence": "Exactly three Arabic source hashes refreshed, with all existing warning evidence preserved.",
+    "preservation": "Verified production hashes for all 36 previously completed files.",
+    "resume": "Three post-correction cache hits with no reviewed cue selected again."
+  }
+}

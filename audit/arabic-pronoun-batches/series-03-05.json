@@ -1,0 +1,913 @@
+{
+  "id": "series-03-05",
+  "date": "2026-12-05",
+  "type": "completed_targeted_correction",
+  "episodes": [
+    {
+      "episodeId": "S03E13",
+      "title": "The Sound of Drums",
+      "file": "ar-improved/S03E13_the_sound_of_drums.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E13_the_sound_of_drums.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/29-12.htm",
+      "transcriptAlignment": {
+        "medium": 211,
+        "high": 436,
+        "low": 32,
+        "unmatched": 17
+      },
+      "automaticCues": 696,
+      "contextualCues": 245,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          22
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          45,
+          45
+        ],
+        [
+          58,
+          58
+        ],
+        [
+          67,
+          67
+        ],
+        [
+          71,
+          71
+        ],
+        [
+          75,
+          75
+        ],
+        [
+          84,
+          84
+        ],
+        [
+          88,
+          88
+        ],
+        [
+          91,
+          91
+        ],
+        [
+          94,
+          94
+        ],
+        [
+          97,
+          97
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          110,
+          124
+        ],
+        [
+          147,
+          147
+        ],
+        [
+          150,
+          150
+        ],
+        [
+          152,
+          152
+        ],
+        [
+          159,
+          160
+        ],
+        [
+          163,
+          178
+        ],
+        [
+          192,
+          210
+        ],
+        [
+          240,
+          266
+        ],
+        [
+          275,
+          275
+        ],
+        [
+          284,
+          284
+        ],
+        [
+          286,
+          287
+        ],
+        [
+          289,
+          289
+        ],
+        [
+          292,
+          292
+        ],
+        [
+          300,
+          300
+        ],
+        [
+          311,
+          311
+        ],
+        [
+          313,
+          313
+        ],
+        [
+          328,
+          328
+        ],
+        [
+          337,
+          339
+        ],
+        [
+          350,
+          350
+        ],
+        [
+          357,
+          357
+        ],
+        [
+          362,
+          362
+        ],
+        [
+          372,
+          372
+        ],
+        [
+          383,
+          383
+        ],
+        [
+          393,
+          393
+        ],
+        [
+          397,
+          397
+        ],
+        [
+          401,
+          401
+        ],
+        [
+          429,
+          429
+        ],
+        [
+          432,
+          432
+        ],
+        [
+          463,
+          463
+        ],
+        [
+          472,
+          472
+        ],
+        [
+          474,
+          499
+        ],
+        [
+          501,
+          501
+        ],
+        [
+          514,
+          514
+        ],
+        [
+          519,
+          519
+        ],
+        [
+          525,
+          525
+        ],
+        [
+          557,
+          557
+        ],
+        [
+          563,
+          563
+        ],
+        [
+          586,
+          586
+        ],
+        [
+          590,
+          590
+        ],
+        [
+          614,
+          614
+        ],
+        [
+          616,
+          616
+        ],
+        [
+          622,
+          623
+        ],
+        [
+          627,
+          627
+        ],
+        [
+          632,
+          696
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 8,
+      "pendingVerificationIds": [
+        "S03E13-I-199"
+      ],
+      "preCorrectionSha256": "a4d0661e1b6791ab5e630180d8e141a00bae6482de891c80144b01f8ca8848c4",
+      "currentSha256": "d0357ccabdd3577dec95d76bd310f93bf4e8f0fc5c92089ca9223977f5e1b2a8"
+    },
+    {
+      "episodeId": "S03E14",
+      "title": "Last of the Time Lords",
+      "file": "ar-improved/S03E14_last_of_the_time_lords.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E14_last_of_the_time_lords.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/29-13.htm",
+      "transcriptAlignment": {
+        "unmatched": 15,
+        "low": 40,
+        "medium": 173,
+        "high": 404
+      },
+      "automaticCues": 632,
+      "contextualCues": 244,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          23
+        ],
+        [
+          25,
+          27
+        ],
+        [
+          37,
+          37
+        ],
+        [
+          45,
+          45
+        ],
+        [
+          53,
+          53
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          77,
+          78
+        ],
+        [
+          80,
+          80
+        ],
+        [
+          103,
+          103
+        ],
+        [
+          109,
+          109
+        ],
+        [
+          119,
+          119
+        ],
+        [
+          121,
+          155
+        ],
+        [
+          159,
+          159
+        ],
+        [
+          161,
+          162
+        ],
+        [
+          175,
+          187
+        ],
+        [
+          190,
+          190
+        ],
+        [
+          202,
+          202
+        ],
+        [
+          207,
+          216
+        ],
+        [
+          220,
+          220
+        ],
+        [
+          222,
+          222
+        ],
+        [
+          228,
+          228
+        ],
+        [
+          236,
+          236
+        ],
+        [
+          240,
+          240
+        ],
+        [
+          254,
+          254
+        ],
+        [
+          261,
+          261
+        ],
+        [
+          263,
+          264
+        ],
+        [
+          278,
+          278
+        ],
+        [
+          286,
+          286
+        ],
+        [
+          306,
+          306
+        ],
+        [
+          310,
+          310
+        ],
+        [
+          317,
+          344
+        ],
+        [
+          346,
+          346
+        ],
+        [
+          349,
+          350
+        ],
+        [
+          383,
+          384
+        ],
+        [
+          388,
+          388
+        ],
+        [
+          390,
+          390
+        ],
+        [
+          393,
+          393
+        ],
+        [
+          395,
+          395
+        ],
+        [
+          399,
+          399
+        ],
+        [
+          403,
+          403
+        ],
+        [
+          409,
+          409
+        ],
+        [
+          421,
+          430
+        ],
+        [
+          432,
+          434
+        ],
+        [
+          465,
+          465
+        ],
+        [
+          475,
+          475
+        ],
+        [
+          482,
+          482
+        ],
+        [
+          487,
+          487
+        ],
+        [
+          490,
+          490
+        ],
+        [
+          516,
+          516
+        ],
+        [
+          524,
+          541
+        ],
+        [
+          545,
+          545
+        ],
+        [
+          550,
+          568
+        ],
+        [
+          574,
+          574
+        ],
+        [
+          577,
+          577
+        ],
+        [
+          582,
+          582
+        ],
+        [
+          602,
+          632
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 3,
+      "pendingVerificationIds": [
+        "S03E14-I-338"
+      ],
+      "preCorrectionSha256": "9c9ea147e2dc9b31e2fecf4a26299e5ba4a2d1919bafc662bd02a81b3f6ea1c7",
+      "currentSha256": "9e03da84bfefbb76c63c74f69252b6c60f7bbfb9edf3a2af13c90b16747e4a47"
+    },
+    {
+      "episodeId": "S03E15",
+      "title": "Time Crash (Minisode)",
+      "file": "ar-improved/S03E15_time_crash_minisode.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E15_time_crash_minisode.srt",
+      "transcriptSource": "https://tardis.guide/story/time-crash/transcript/",
+      "transcriptAlignment": {
+        "high": 72,
+        "unmatched": 3,
+        "medium": 34,
+        "low": 11
+      },
+      "automaticCues": 120,
+      "contextualCues": 120,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          120
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": true,
+      "applied": 1,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "79b872fcb1c0b0ee4505e5d2a2910133580e7154bfd9ed1361eb412bc0ed03b3",
+      "currentSha256": "3735673798bca08b01555a92def82ce4f87de61f040f2987c0fa2fdde607b774"
+    }
+  ],
+  "approval": "audit/arabic-pronoun-batches/series-03-05-approval.json",
+  "backup": ".recovery-backups/2026-12-05-arabic-pronouns-series-03-05/original",
+  "reviewPacket": ".subtitle-audit-cache/pronoun-hybrid/project-005.json",
+  "targetedPacket": ".subtitle-audit-cache/pronoun-hybrid/project-005-targeted.json",
+  "expandedSceneCues": ".subtitle-audit-cache/pronoun-hybrid/project-005-scene-cues.json",
+  "findings": [
+    {
+      "id": "S03E13-I-13",
+      "episodeId": "S03E13",
+      "title": "The Sound of Drums",
+      "subtitleFile": "ar-improved/S03E13_the_sound_of_drums.improved.ar.srt",
+      "cue": 13,
+      "start": "00:00:49,841",
+      "end": "00:00:53,554",
+      "currentArabic": "- يمكن أن يكون في أي مكان في الزمان والمكان.\n- لا. إنه هنا. ثق بي.",
+      "proposedArabic": "- يمكن أن يكون في أي مكان في الزمان والمكان.\n- لا. إنه هنا. ثقي بي.",
+      "speaker": "The Doctor (second line)",
+      "recipientOrReferent": "Martha Jones",
+      "explanation": "The Doctor answers Martha directly when she says the Master could be anywhere.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E13_the_sound_of_drums.srt",
+        "cue": 14,
+        "text": "-He could be anywhere in time and space.\n-No. He's here. Trust me.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-12.htm"
+      ]
+    },
+    {
+      "id": "S03E13-I-170",
+      "episodeId": "S03E13",
+      "title": "The Sound of Drums",
+      "subtitleFile": "ar-improved/S03E13_the_sound_of_drums.improved.ar.srt",
+      "cue": 170,
+      "start": "00:10:57,407",
+      "end": "00:10:58,783",
+      "currentArabic": "أنا آسف.",
+      "proposedArabic": "أنا آسفة.",
+      "speaker": "Vivien Rook",
+      "recipientOrReferent": "The Master",
+      "explanation": "Vivien reacts as the Master introduces the spheres.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E13_the_sound_of_drums.srt",
+        "cue": 174,
+        "text": "I'm sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-12.htm"
+      ]
+    },
+    {
+      "id": "S03E13-I-199",
+      "episodeId": "S03E13",
+      "title": "The Sound of Drums",
+      "subtitleFile": "ar-improved/S03E13_the_sound_of_drums.improved.ar.srt",
+      "cue": 199,
+      "start": "00:12:48,142",
+      "end": "00:12:51,020",
+      "currentArabic": "- وأنا أيضاً.\n- لماذا تقولين ذلك؟",
+      "proposedArabic": "- وأنا أيضاً.\n- لماذا تقولان ذلك؟",
+      "speaker": "The Doctor (second line)",
+      "recipientOrReferent": "Martha Jones, or Martha Jones and Jack Harkness",
+      "explanation": "Jack echoes Martha just before the Doctor asks his question, but Martha answers it. The transcript supports either addressing Martha or including both companions.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E13_the_sound_of_drums.srt",
+        "cue": 205,
+        "text": "-Me, too.\n-Why do you say that?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-12.htm"
+      ]
+    },
+    {
+      "id": "S03E13-I-264",
+      "episodeId": "S03E13",
+      "title": "The Sound of Drums",
+      "subtitleFile": "ar-improved/S03E13_the_sound_of_drums.improved.ar.srt",
+      "cue": 264,
+      "start": "00:16:29,113",
+      "end": "00:16:30,907",
+      "currentArabic": "ابتعد عني!",
+      "proposedArabic": "ابتعدوا عني!",
+      "speaker": "Clive Jones",
+      "recipientOrReferent": "The police carrying him",
+      "explanation": "The police bundle Clive into the van. He protests while they are holding him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E13_the_sound_of_drums.srt",
+        "cue": 271,
+        "text": "Get off!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-12.htm"
+      ]
+    },
+    {
+      "id": "S03E13-I-483",
+      "episodeId": "S03E13",
+      "title": "The Sound of Drums",
+      "subtitleFile": "ar-improved/S03E13_the_sound_of_drums.improved.ar.srt",
+      "cue": 483,
+      "start": "00:30:34,458",
+      "end": "00:30:35,959",
+      "currentArabic": "لا تركضوا.",
+      "proposedArabic": "لا تركضا.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Martha Jones and Jack Harkness",
+      "explanation": "The Doctor instructs his two companions as they use their perception filters together.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E13_the_sound_of_drums.srt",
+        "cue": 497,
+        "text": "DOCTOR: Don't run.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-12.htm"
+      ]
+    },
+    {
+      "id": "S03E13-I-484",
+      "episodeId": "S03E13",
+      "title": "The Sound of Drums",
+      "subtitleFile": "ar-improved/S03E13_the_sound_of_drums.improved.ar.srt",
+      "cue": 484,
+      "start": "00:30:37,044",
+      "end": "00:30:39,880",
+      "currentArabic": "لا تصرخوا، اخفضوا أصواتكم فقط.",
+      "proposedArabic": "لا تصرخا، اخفضا صوتيكما فقط.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Martha Jones and Jack Harkness",
+      "explanation": "The instruction continues as the three pass unnoticed through the crowd.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E13_the_sound_of_drums.srt",
+        "cue": 498,
+        "text": "Don't shout, just keep your voice down.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-12.htm"
+      ]
+    },
+    {
+      "id": "S03E13-I-485",
+      "episodeId": "S03E13",
+      "title": "The Sound of Drums",
+      "subtitleFile": "ar-improved/S03E13_the_sound_of_drums.improved.ar.srt",
+      "cue": 485,
+      "start": "00:30:40,630",
+      "end": "00:30:43,300",
+      "currentArabic": "اجذب الانتباه إلى نفسك\nوسينكسر السحر.",
+      "proposedArabic": "إن جذبتما الانتباه إلى نفسيكما\nفسينكسر السحر.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Martha Jones and Jack Harkness",
+      "explanation": "He warns the same two companions about breaking the perception filter.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E13_the_sound_of_drums.srt",
+        "cue": 499,
+        "text": "Draw attention to yourself\nand the spell is broken.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-12.htm"
+      ]
+    },
+    {
+      "id": "S03E13-I-486",
+      "episodeId": "S03E13",
+      "title": "The Sound of Drums",
+      "subtitleFile": "ar-improved/S03E13_the_sound_of_drums.improved.ar.srt",
+      "cue": 486,
+      "start": "00:30:43,383",
+      "end": "00:30:45,510",
+      "currentArabic": "ابقوا في الظلال فقط.",
+      "proposedArabic": "ابقيا في الظلال فقط.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Martha Jones and Jack Harkness",
+      "explanation": "The final instruction is part of the same sequence to his two companions.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E13_the_sound_of_drums.srt",
+        "cue": 500,
+        "text": "Just keep to the shadows.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-12.htm"
+      ]
+    },
+    {
+      "id": "S03E13-I-645",
+      "episodeId": "S03E13",
+      "title": "The Sound of Drums",
+      "subtitleFile": "ar-improved/S03E13_the_sound_of_drums.improved.ar.srt",
+      "cue": 645,
+      "start": "00:41:18,810",
+      "end": "00:41:20,395",
+      "currentArabic": "اتركه.",
+      "proposedArabic": "اتركاه.",
+      "speaker": "The Master",
+      "recipientOrReferent": "The two guards holding the Doctor",
+      "explanation": "The Master orders the two men who seized the Doctor to release him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E13_the_sound_of_drums.srt",
+        "cue": 663,
+        "text": "Let him go.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-12.htm"
+      ]
+    },
+    {
+      "id": "S03E14-I-184",
+      "episodeId": "S03E14",
+      "title": "Last of the Time Lords",
+      "subtitleFile": "ar-improved/S03E14_last_of_the_time_lords.improved.ar.srt",
+      "cue": 184,
+      "start": "00:14:12,268",
+      "end": "00:14:13,603",
+      "currentArabic": "أنا آسفة.",
+      "proposedArabic": "أنا آسف.",
+      "speaker": "Tom Milligan",
+      "recipientOrReferent": "Martha Jones",
+      "explanation": "Tom speaks after the Master’s broadcast ends. Martha answers that the Doctor is still alive.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_last_of_the_time_lords.srt",
+        "cue": 190,
+        "text": "I'm sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-13.htm"
+      ]
+    },
+    {
+      "id": "S03E14-I-212",
+      "episodeId": "S03E14",
+      "title": "Last of the Time Lords",
+      "subtitleFile": "ar-improved/S03E14_last_of_the_time_lords.improved.ar.srt",
+      "cue": 212,
+      "start": "00:16:12,555",
+      "end": "00:16:16,225",
+      "currentArabic": "- إنه قادم! هل أنت جاهز؟\n- افعلي عملك، وسأفعل عملي!",
+      "proposedArabic": "- إنه قادم! هل أنتِ جاهزة؟\n- افعلي عملك، وسأفعل عملي!",
+      "speaker": "Martha Jones (first line)",
+      "recipientOrReferent": "Professor Docherty",
+      "explanation": "Martha asks Docherty if she is ready while Tom is still outside drawing the sphere toward them. Docherty replies.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_last_of_the_time_lords.srt",
+        "cue": 218,
+        "text": "-He's coming! You ready?\n-You do your job, I'll do mine!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-13.htm"
+      ]
+    },
+    {
+      "id": "S03E14-I-338",
+      "episodeId": "S03E14",
+      "title": "Last of the Time Lords",
+      "subtitleFile": "ar-improved/S03E14_last_of_the_time_lords.improved.ar.srt",
+      "cue": 338,
+      "start": "00:24:59,164",
+      "end": "00:25:02,292",
+      "currentArabic": "- بروفيسورة، شكراً لك.\n- وأنتِ أيضاً. حظاً موفقاً.",
+      "proposedArabic": "- بروفيسورة، شكراً لك.\n- وأنتَ أيضاً. حظاً موفقاً.",
+      "speaker": "Professor Docherty (second line)",
+      "recipientOrReferent": "Tom Milligan or Martha Jones",
+      "explanation": "Tom thanks Docherty in the first line. Docherty may reciprocate to Tom or turn to Martha, who says thanks in the next cue.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_last_of_the_time_lords.srt",
+        "cue": 347,
+        "text": "-Professor, thank you.\n-Oh, and you. Good luck.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-13.htm"
+      ]
+    },
+    {
+      "id": "S03E14-I-556",
+      "episodeId": "S03E14",
+      "title": "Last of the Time Lords",
+      "subtitleFile": "ar-improved/S03E14_last_of_the_time_lords.improved.ar.srt",
+      "cue": 556,
+      "start": "00:45:18,424",
+      "end": "00:45:21,135",
+      "currentArabic": "- والآن نسوكِ جميعاً.\n- جيد.",
+      "proposedArabic": "- والآن نسوكَ جميعاً.\n- جيد.",
+      "speaker": "Martha Jones (first line)",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Martha speaks to the Doctor about how people no longer remember him. The Doctor replies.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_last_of_the_time_lords.srt",
+        "cue": 574,
+        "text": "-Now they've all forgotten you.\n-Good.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-13.htm"
+      ]
+    },
+    {
+      "id": "S03E15-I-91",
+      "episodeId": "S03E15",
+      "title": "Time Crash (Minisode)",
+      "subtitleFile": "ar-improved/S03E15_time_crash_minisode.improved.ar.srt",
+      "cue": 91,
+      "start": "00:05:45,720",
+      "end": "00:05:49,280",
+      "currentArabic": "تذكرت أنك كنت مكاني،\nتشاهدني أفعل ذلك.",
+      "proposedArabic": "تذكرت أنك كنت مكاني،\nتشاهد نفسك تفعل ذلك.",
+      "speaker": "Fifth Doctor",
+      "recipientOrReferent": "Tenth Doctor",
+      "explanation": "The Fifth Doctor explains that the Tenth remembered watching his future self act. In cue 92 the Fifth confirms he is the one now watching the Tenth.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E15_time_crash_minisode.srt",
+        "cue": 97,
+        "text": "You remembered being me,\nwatching you doing that.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://tardis.guide/story/time-crash/transcript/"
+      ]
+    }
+  ],
+  "validation": {
+    "syntax": "Passed.",
+    "productionCheck": "Passed with zero failures and warnings.",
+    "improvedArabic": "Passed with zero failures and warnings.",
+    "torrent": "Passed, eight accepted with zero warnings. Generated report saved under the batch backup.",
+    "scopedModeration": "1,448 cues, zero failures. Before/after warning lists are identical (1,354 existing advisories).",
+    "repositoryModeration": "52,672 Torchwood cues, zero failures and 44,402 existing advisories across 80 files.",
+    "gitWhitespace": "CRLF-aware full diff check passed. Default diff check flags pre-existing CRLF lines.",
+    "cueVerification": "Production bytes matched staged approvals for all 12 edits. Cue segmentation, numbering, timing, BOM, UTF-8, line endings and BiDi controls verified.",
+    "warningEvidence": "Exactly three Arabic source hashes refreshed, with all existing warning evidence preserved.",
+    "preservation": "Verified production hashes for all 42 previously completed files.",
+    "resume": "Three post-correction cache hits with no reviewed cue selected again. Time Crash has full contextual coverage."
+  }
+}

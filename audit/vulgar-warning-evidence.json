@@ -14,7 +14,7 @@
         },
         "arabic": {
           "path": "ar-improved/S01E01_rose.improved.ar.srt",
-          "sha256": "d5d5e0fa0c2cc7c8d419152d7c98945a90d485b0bd8ed88113dc04fdf8a10f00"
+          "sha256": "1fbbc7bfda99075195b233ef20f7d7f4c5bb3141c4068cad647448d768ec8c2e"
         }
       },
       "wordEvidence": [
@@ -39,7 +39,7 @@
         },
         "arabic": {
           "path": "ar-improved/S01E02_the_end_of_the_world.improved.ar.srt",
-          "sha256": "cef96928d5ba97695900e1740764fc44609f6accfcf0675f75ff3c27798d5cf1"
+          "sha256": "bc34c9523bb3bb671ab284394c10ba81a7476b95f3ab3df72f529b3b95ad4f00"
         }
       },
       "wordEvidence": [
@@ -88,7 +88,7 @@
         },
         "arabic": {
           "path": "ar-improved/S01E03_the_unquiet_dead.improved.ar.srt",
-          "sha256": "0be468801df6f232f815aa6ed19f39b0335311d2278806fafd12aca1c2c57504"
+          "sha256": "3b7f900a6d72de9d339c819cdb73342a79736e1df2ff7e9f0c5db83531cc51e7"
         }
       },
       "wordEvidence": [
@@ -113,7 +113,7 @@
         },
         "arabic": {
           "path": "ar-improved/S01E04_aliens_of_london.improved.ar.srt",
-          "sha256": "c8286fe09afe720287edee80b6320d66c4288139f2499a7da808172a04ae47ad"
+          "sha256": "ee72bec49f1db39c5942bb373809edf3773920018bf0ab2bf66388eb266895fb"
         }
       },
       "wordEvidence": [
@@ -168,7 +168,7 @@
         },
         "arabic": {
           "path": "ar-improved/S01E05_world_war_three.improved.ar.srt",
-          "sha256": "cd0fe43b5c3ea507d7502e4155d4a9ee244b1ed744507f6d88a04d42b2de8c31"
+          "sha256": "e781c0050e59a9e5debaec37b254462896bdb36c373a0ceb62bebdee4214fe27"
         }
       },
       "wordEvidence": [
@@ -211,7 +211,7 @@
         },
         "arabic": {
           "path": "ar-improved/S01E06_dalek.improved.ar.srt",
-          "sha256": "f5847f89f489066c4ce7ff3b478abd0328559ce63a31506902ba088858f59d95"
+          "sha256": "8b7fe12604c1a7af8380e1574e8dce8f5a2819aa4935db2d8c15538df390984d"
         }
       },
       "wordEvidence": [
@@ -248,7 +248,7 @@
         },
         "arabic": {
           "path": "ar-improved/S01E07_the_long_game.improved.ar.srt",
-          "sha256": "e50fd68300478000fc7a047bf854fd7ee5bfa34a91606bd3ae23ce7882739fc1"
+          "sha256": "47ccf7cea57878a0e2b43a97eada917ad05c9ed618dd7de8dfa083928074a314"
         }
       },
       "wordEvidence": [
@@ -279,7 +279,7 @@
         },
         "arabic": {
           "path": "ar-improved/S01E08_fathers_day.improved.ar.srt",
-          "sha256": "6127a29cc5bb9224505ef3d69bb831c6ba1d418d4c4f3960ec14ee073e7e6cff"
+          "sha256": "2f32a15838b9af8771a52ad91f6f50e0ed2f0da0124ff1fe822261d7a912e8aa"
         }
       },
       "wordEvidence": [],
@@ -297,7 +297,7 @@
         },
         "arabic": {
           "path": "ar-improved/S01E09_the_empty_child.improved.ar.srt",
-          "sha256": "a8109a20ea1db475ec9484f8330b0f05448a4d969eec18dc439260babc6cb452"
+          "sha256": "736f031a6b02ab5a242dd6f11d5c87ff50621910ccff61e57981335ac790a780"
         }
       },
       "wordEvidence": [
@@ -322,7 +322,7 @@
         },
         "arabic": {
           "path": "ar-improved/S01E10_the_doctor_dances.improved.ar.srt",
-          "sha256": "8a84b167321e23c830e83c0570a20ed5e85491916a810c4abc525287a136e4a4"
+          "sha256": "29fc1378d1249f09ddd7d607c4022c3991971625de4b02392965dee40c8ab4bc"
         }
       },
       "wordEvidence": [
@@ -384,7 +384,7 @@
         },
         "arabic": {
           "path": "ar-improved/S01E12_bad_wolf.improved.ar.srt",
-          "sha256": "3f5fdb41b41affadffd05201a23068c0c723336f2fa7c6f53a0393c1d058c30f"
+          "sha256": "12d2e221829eee95bdf42054a1865c8b97096f45bbc77bce971b26af84bd6a10"
         }
       },
       "wordEvidence": [
@@ -409,7 +409,7 @@
         },
         "arabic": {
           "path": "ar-improved/S01E13_the_parting_of_the_ways.improved.ar.srt",
-          "sha256": "a11d142b842a3eeda307216ac2e331aa00c672fc891800e80d2a41fa0d97540e"
+          "sha256": "559e3961f5b3b209c18b76257904f3213bbf1a212fe6f73b8b10574a76858dd7"
         }
       },
       "wordEvidence": [
@@ -452,7 +452,7 @@
         },
         "arabic": {
           "path": "ar-improved/S01E15_the_christmas_invasion_special.improved.ar.srt",
-          "sha256": "6bc6674edc7b9b7444c7e21fd224a9406818dc728eb199f568e29b39e7fbdaa0"
+          "sha256": "00bcc9aeef697e4424463d254a026cc2e3886a0a235f912feecf4fec98c421f6"
         }
       },
       "wordEvidence": [
@@ -483,7 +483,7 @@
         },
         "arabic": {
           "path": "ar-improved/S02E01_new_earth.improved.ar.srt",
-          "sha256": "02421c96f8295a443ab707969221b909e4309120033a1de28d73614c402aa465"
+          "sha256": "1e539012f6c3a8996d00eeeef8778efedffe15f3c0932e90126070476ae45c4a"
         }
       },
       "wordEvidence": [
@@ -508,7 +508,7 @@
         },
         "arabic": {
           "path": "ar-improved/S02E02_tooth_and_claw.improved.ar.srt",
-          "sha256": "2f5b9497c8c36c5a0008c44d4c5d89072a9c21b81a0146f52de3891eaa5ac32e"
+          "sha256": "a2af746c4d7670a96c22c883e4c0b827609487c20f7b5ea4d443a892267c4b63"
         }
       },
       "wordEvidence": [
@@ -533,7 +533,7 @@
         },
         "arabic": {
           "path": "ar-improved/S02E03_school_reunion.improved.ar.srt",
-          "sha256": "01587f9b5dcb4f5b9f06e3497e0e9739de68bf84b243895bdaa5c4ca88532967"
+          "sha256": "ab1dd11ecc0ba01b706f90f42c998750ee356f3cde083c39986320d01e2ba6ba"
         }
       },
       "wordEvidence": [],
@@ -551,7 +551,7 @@
         },
         "arabic": {
           "path": "ar-improved/S02E04_the_girl_in_the_fireplace.improved.ar.srt",
-          "sha256": "e34b3e5345ac6cb099f4afb937b30815d0c8a03e60c53e714099ad92c7420e61"
+          "sha256": "8af302b659c9c796eba3d581fce4d22be78436f171802bc78d1ea525f8fc7091"
         }
       },
       "wordEvidence": [
@@ -582,7 +582,7 @@
         },
         "arabic": {
           "path": "ar-improved/S02E05_rise_of_the_cybermen.improved.ar.srt",
-          "sha256": "1f4a3a0ea6468169d4d15613493e73a10c34fc5aeb1861e1b420446bb30f5a56"
+          "sha256": "e2bd22ea55fd846974a52f68628bea67f77b104e98477923ab2fa79048cfd0cd"
         }
       },
       "wordEvidence": [
@@ -613,7 +613,7 @@
         },
         "arabic": {
           "path": "ar-improved/S02E06_the_age_of_steel.improved.ar.srt",
-          "sha256": "9b1b3384e0bc9dba3c6fd413da40d04a12971f9dcde0100525197317a592fd82"
+          "sha256": "d9ca184f16027b31fc21e0f903f8d19a0558b0a14a8c5d020b26c4efec8114b6"
         }
       },
       "wordEvidence": [
@@ -638,7 +638,7 @@
         },
         "arabic": {
           "path": "ar-improved/S02E07_the_idiots_lantern.improved.ar.srt",
-          "sha256": "c3f99bbc024b5eee76ab4262c9be288003d620f996fbde09fe7071c89ae7d8b7"
+          "sha256": "ed79b2a2c42ce4c5d8a56c8fc1302983469fb66b61a0d2a228e49c927941aa63"
         }
       },
       "wordEvidence": [
@@ -663,7 +663,7 @@
         },
         "arabic": {
           "path": "ar-improved/S02E08_the_impossible_planet.improved.ar.srt",
-          "sha256": "0242a89135296823f17e37415a3f91042eaaa16dbab570c5866f459baefaeab8"
+          "sha256": "f93eca34ea21a7c3e5e696e2a1060e6d936758c2b4598b51df9a820c43de9ff5"
         }
       },
       "wordEvidence": [
@@ -694,7 +694,7 @@
         },
         "arabic": {
           "path": "ar-improved/S02E09_the_satan_pit.improved.ar.srt",
-          "sha256": "06f36c546e5f2a28c64cfe3d95660b0c3481a77c2baf3b18ab016ea90f9761f7"
+          "sha256": "5bd231433c55aa2fe62800c5cf304dcaa6b641daa72c675d038d8a8f067d40b4"
         }
       },
       "wordEvidence": [
@@ -725,7 +725,7 @@
         },
         "arabic": {
           "path": "ar-improved/S02E10_love_and_monsters.improved.ar.srt",
-          "sha256": "fa6dc3f172ae75b06baacaaa983a0411ed3290bf09365276c9d776d0c8910701"
+          "sha256": "167aa2213f6a85703a9d4e77244bd2a44842927581565f48f1cb9bc81d1fb93f"
         }
       },
       "wordEvidence": [],
@@ -743,7 +743,7 @@
         },
         "arabic": {
           "path": "ar-improved/S02E11_fear_her.improved.ar.srt",
-          "sha256": "669c9b984a280851796f1c350646ad994b5e054872ac14216979e5334bb7390a"
+          "sha256": "4d3164d36d515c565ad733dab54d89873683f514292e96f6974f0f5e92018463"
         }
       },
       "wordEvidence": [
@@ -768,7 +768,7 @@
         },
         "arabic": {
           "path": "ar-improved/S02E12_army_of_ghosts.improved.ar.srt",
-          "sha256": "74e16c75747a9ea8c28970b01607fae44edbd87995a4b8dc77357a620c199e57"
+          "sha256": "334afdb6ea4c0c1d3394705375858be78ac4a5ffc0d2dd99a39e02c26bd72e1b"
         }
       },
       "wordEvidence": [
@@ -793,7 +793,7 @@
         },
         "arabic": {
           "path": "ar-improved/S02E13_doomsday.improved.ar.srt",
-          "sha256": "f2bee992b4460000271b8b87a65eeeaa72276fb623b56fd0f7c9598b848eaaeb"
+          "sha256": "94a4f391a8dff5aab4c59f92ca06bef5eaf22d38f9a4473afeae725bd88c4869"
         }
       },
       "wordEvidence": [
@@ -818,7 +818,7 @@
         },
         "arabic": {
           "path": "ar-improved/S02E14_the_runaway_bride_special.improved.ar.srt",
-          "sha256": "42f9325a95e44cfdfb84ded283e963fd82750ab225c26ba0aec2ed501a6a3066"
+          "sha256": "82be851d903d0818b95ea493fb5517136f13d9bab219d793d6edd0959d2718c6"
         }
       },
       "wordEvidence": [
@@ -855,7 +855,7 @@
         },
         "arabic": {
           "path": "ar-improved/S03E01_smith_and_jones.improved.ar.srt",
-          "sha256": "169d6b0d05263440afdfb14a25c7bdc7b2f9fc012c3921b2d82f0952480451cf"
+          "sha256": "6d8c079b2d22a6c15633d83be9c9505a87d9f6fe1e494926ead128d423dd83cc"
         }
       },
       "wordEvidence": [
@@ -886,7 +886,7 @@
         },
         "arabic": {
           "path": "ar-improved/S03E02_the_shakespeare_code.improved.ar.srt",
-          "sha256": "fd908c9370809037602a796ebae6f96cc34f4638e31d3dfeb51d5dba2a018d3b"
+          "sha256": "40b7d8bd405d826b4f5113c1e20e04251b33abffe9b137153d0409db2e6db39a"
         }
       },
       "wordEvidence": [
@@ -917,7 +917,7 @@
         },
         "arabic": {
           "path": "ar-improved/S03E03_gridlock.improved.ar.srt",
-          "sha256": "c477a7132b97d8fb78ba953069380cb556036fc112a65c36ddd8b57f03d99e5f"
+          "sha256": "b6e3b8244d8ae7feeeacff1f38b38116ec3d8fcef0ac44d4a33ed30557cce167"
         }
       },
       "wordEvidence": [
@@ -948,7 +948,7 @@
         },
         "arabic": {
           "path": "ar-improved/S03E04_daleks_in_manhattan.improved.ar.srt",
-          "sha256": "b8afff0608a86a2de775421c8c83d7407e4ff61bb159d81a5de0889c663fb3d4"
+          "sha256": "0fa8b6e1d800876191ead3cade9d1545dd7f0c04f72cf443d64b0d57598cfdf5"
         }
       },
       "wordEvidence": [
@@ -973,7 +973,7 @@
         },
         "arabic": {
           "path": "ar-improved/S03E05_evolution_of_the_daleks.improved.ar.srt",
-          "sha256": "22f52f11e1c62295e1f34ffa283dc7a9ebc7cfd97e5bc286129ae61244971e89"
+          "sha256": "4a2f49467cc49b13817bc56aef5e81911f82cc3ea6eb769299630901e4e5712c"
         }
       },
       "wordEvidence": [
@@ -998,7 +998,7 @@
         },
         "arabic": {
           "path": "ar-improved/S03E06_the_infinite_quest_animated_series.improved.ar.srt",
-          "sha256": "8fe552c35f57d8de441cc0581ab1ab93dc7ec41ce79eb4d61d1773c6f4c81555"
+          "sha256": "8c1efda0f2933d7334a3225159c1bb665bd6946519818a1235bf84598374e75f"
         }
       },
       "wordEvidence": [],
@@ -1016,7 +1016,7 @@
         },
         "arabic": {
           "path": "ar-improved/S03E07_the_lazarus_experiment.improved.ar.srt",
-          "sha256": "28c2633b67b7c00ce8ad1e5eb5c464d4de20cf4633a1bb2d2e4f6fab2ec1b6a2"
+          "sha256": "bb8ef7e42dc932ac56dfd6fbd28f5d3732b47dc0518ba0a1fd6de8ddea5a67fe"
         }
       },
       "wordEvidence": [],
@@ -1034,7 +1034,7 @@
         },
         "arabic": {
           "path": "ar-improved/S03E08_42.improved.ar.srt",
-          "sha256": "bf6631dad0d6424fcc2fcfd5fef5cf54b37081d6ff13059aa9e9bc2607e2e5cb"
+          "sha256": "6ddc59f9a63f7c87452c7ef07cbd67bbfeb85a239ad6b79159df4c952d4f76e6"
         }
       },
       "wordEvidence": [
@@ -1065,7 +1065,7 @@
         },
         "arabic": {
           "path": "ar-improved/S03E09_human_nature.improved.ar.srt",
-          "sha256": "1db18681c184e37f737852e47ad56298d121c8eebb2ff377d88d843400f2612d"
+          "sha256": "065e564763a45feb4863c48698ecfaffd02e9fb1bb961f18afc1f4e3ceb5beab"
         }
       },
       "wordEvidence": [
@@ -1102,7 +1102,7 @@
         },
         "arabic": {
           "path": "ar-improved/S03E10_the_family_of_blood.improved.ar.srt",
-          "sha256": "decf19f0d666d9c4d479006881e5eea64a07236276e992930e713f02f34feb7d"
+          "sha256": "75c67e13cf8a49ee839fca09e9616d51615565d401d91c03de385572811476a3"
         }
       },
       "wordEvidence": [
@@ -1127,7 +1127,7 @@
         },
         "arabic": {
           "path": "ar-improved/S03E11_blink.improved.ar.srt",
-          "sha256": "3fe1e773a6cf1346832430076333a4d8961b95e3463377176b8b694f44c2bf68"
+          "sha256": "0f508516352348987982578631cb0a3a1eb68245965703444d8b73eb41934301"
         }
       },
       "wordEvidence": [
@@ -1152,7 +1152,7 @@
         },
         "arabic": {
           "path": "ar-improved/S03E12_utopia.improved.ar.srt",
-          "sha256": "c6dcd96028db0f807b082e92f2722aecaa4d10b039c87ea1de3a5cc33a39d286"
+          "sha256": "cc13453f38f81b001822bd8ca4e2c646a94cd217e7e48acced0b2c6b4af0816e"
         }
       },
       "wordEvidence": [
@@ -1183,7 +1183,7 @@
         },
         "arabic": {
           "path": "ar-improved/S03E13_the_sound_of_drums.improved.ar.srt",
-          "sha256": "a4d0661e1b6791ab5e630180d8e141a00bae6482de891c80144b01f8ca8848c4"
+          "sha256": "d0357ccabdd3577dec95d76bd310f93bf4e8f0fc5c92089ca9223977f5e1b2a8"
         }
       },
       "wordEvidence": [
@@ -1214,7 +1214,7 @@
         },
         "arabic": {
           "path": "ar-improved/S03E14_last_of_the_time_lords.improved.ar.srt",
-          "sha256": "9c9ea147e2dc9b31e2fecf4a26299e5ba4a2d1919bafc662bd02a81b3f6ea1c7"
+          "sha256": "9e03da84bfefbb76c63c74f69252b6c60f7bbfb9edf3a2af13c90b16747e4a47"
         }
       },
       "wordEvidence": [
@@ -1239,7 +1239,7 @@
         },
         "arabic": {
           "path": "ar-improved/S03E15_time_crash_minisode.improved.ar.srt",
-          "sha256": "79b872fcb1c0b0ee4505e5d2a2910133580e7154bfd9ed1361eb412bc0ed03b3"
+          "sha256": "3735673798bca08b01555a92def82ce4f87de61f040f2987c0fa2fdde607b774"
         }
       },
       "wordEvidence": [],
@@ -1257,7 +1257,7 @@
         },
         "arabic": {
           "path": "ar-improved/S03E16_voyage_of_the_damned_special.improved.ar.srt",
-          "sha256": "7feffb9f1c71b02a7c69365388798d3db7dc4ff62abd536adf6ff9da95b4bad9"
+          "sha256": "70a1dfcb806d70d6bab5c9b4a82578e3946c037baaba23d01b85ff2586aeb456"
         }
       },
       "wordEvidence": [
@@ -1306,7 +1306,7 @@
         },
         "arabic": {
           "path": "ar-improved/S04E01_partners_in_crime.improved.ar.srt",
-          "sha256": "905aab223759dc3a04e7bc0dbc7ef84d7c95fdc9bc8d4e0f74d3a6587697e67d"
+          "sha256": "0a2cf40c7fd03df69f15954b6cda6ad071a7c10d3938afc96fca51f4095e7fb0"
         }
       },
       "wordEvidence": [
@@ -1331,7 +1331,7 @@
         },
         "arabic": {
           "path": "ar-improved/S04E02_the_fires_of_pompeii.improved.ar.srt",
-          "sha256": "e2cdd623d5b7315cda7dde71d13b9b82fe1044ff6c19eaabd0e9060a21220df5"
+          "sha256": "74e583fafe7f9579d6337d2f68efdc606158bb0563b1d2bf14c30f126b190390"
         }
       },
       "wordEvidence": [
@@ -1368,7 +1368,7 @@
         },
         "arabic": {
           "path": "ar-improved/S04E03_planet_of_the_ood.improved.ar.srt",
-          "sha256": "baba64703411df9b1185da90c8672c3c16e3a90f7bba80bd63e35d5cfe06b3dc"
+          "sha256": "274481c0154c2a83de29aebc602f21114134be29040c0cc08f1c5cad9b162139"
         }
       },
       "wordEvidence": [
@@ -1393,7 +1393,7 @@
         },
         "arabic": {
           "path": "ar-improved/S04E04_the_sontaran_stratagem.improved.ar.srt",
-          "sha256": "704557a14bc36ac12a17b788dc45b405e30c6197a381a36c41e65622f143c04a"
+          "sha256": "327d95b48a9b8cf92bc86b036d8543952587ef765b2f733b1a7e7944947874b7"
         }
       },
       "wordEvidence": [
@@ -1418,7 +1418,7 @@
         },
         "arabic": {
           "path": "ar-improved/S04E05_the_poison_sky.improved.ar.srt",
-          "sha256": "c007eaa426bbb5f4dd49fa2cecc4f046ff5a58d7b354ae4acca30c2ffeac39b3"
+          "sha256": "38d354f58c31547068fe3528bd228d782eb7ef9544198ea1e3652de5839c3471"
         }
       },
       "wordEvidence": [
@@ -1443,7 +1443,7 @@
         },
         "arabic": {
           "path": "ar-improved/S04E06_the_doctors_daughter.improved.ar.srt",
-          "sha256": "dfe313af0dcc41585d87e07e2b578abdfa2094843318e4f7e68179ec557f92c0"
+          "sha256": "b5136d7135b3d848423d4ff6410624f75a5630a6917aef7d7aba7f4bc7774c94"
         }
       },
       "wordEvidence": [
@@ -1474,7 +1474,7 @@
         },
         "arabic": {
           "path": "ar-improved/S04E07_the_unicorn_and_the_wasp.improved.ar.srt",
-          "sha256": "80f1f1ce293f70e243ef7acde13a8408cae06b708f22e1272f306718cd8f7be4"
+          "sha256": "a9b34c88d763fefef31940ebd9a578a488eaa8c72a607c814bce3a261058daec"
         }
       },
       "wordEvidence": [
@@ -1511,7 +1511,7 @@
         },
         "arabic": {
           "path": "ar-improved/S04E08_silence_in_the_library.improved.ar.srt",
-          "sha256": "dd74a9131a57527dcc7545c4b24df6597b889f3428795bbcd01c1503cc821d45"
+          "sha256": "32ac3e98b41228deb1ad4af51b7ca984caa8111fa1983581f7ddbef799d5bb5b"
         }
       },
       "wordEvidence": [
@@ -1536,7 +1536,7 @@
         },
         "arabic": {
           "path": "ar-improved/S04E09_forest_of_the_dead.improved.ar.srt",
-          "sha256": "9083ce85f2f6645221d32641229926a4f347b74dcef10d34265c97fba8727553"
+          "sha256": "4a9f29b485f124533460a5722d0b669cabee008df53ef5a78a560caa9f3c8deb"
         }
       },
       "wordEvidence": [
@@ -1561,7 +1561,7 @@
         },
         "arabic": {
           "path": "ar-improved/S04E10_midnight.improved.ar.srt",
-          "sha256": "7c367b37ca5e4c44ca25898ffebc1c77a58a557eb1ace0ac74245176bb52ad32"
+          "sha256": "7a8fbbea735c98c8bcc7e35c0947b14ac4f1f40b184776f7a42eec829b256a71"
         }
       },
       "wordEvidence": [
@@ -1586,7 +1586,7 @@
         },
         "arabic": {
           "path": "ar-improved/S04E11_turn_left.improved.ar.srt",
-          "sha256": "806604ce956b29985b8643c4a45b4647b980d02990d473884bae231d3283ecfe"
+          "sha256": "33b348437b32dce99b6487106d2073a5663e2141c7903a6fb63db4711ea7d42e"
         }
       },
       "wordEvidence": [
@@ -1611,7 +1611,7 @@
         },
         "arabic": {
           "path": "ar-improved/S04E12_the_stolen_earth.improved.ar.srt",
-          "sha256": "8d6a60bed0a808464c3c8e557feb6ef2f9c074cebf9a2e0f3981fdb3614008ed"
+          "sha256": "98f4b958a2926698de708600032995b75d237c9d85347720c7a71b3ae0ad3563"
         }
       },
       "wordEvidence": [
@@ -1642,7 +1642,7 @@
         },
         "arabic": {
           "path": "ar-improved/S04E13_journeys_end.improved.ar.srt",
-          "sha256": "b6b86058d0186a83a06cfd42c3f32b9c35aa3bc8cf3130da4877e571eff8fe58"
+          "sha256": "c3b0e079c7bf96d1b957a0e56db204c3282e8f0223397a7c9d25bc2ee3bd0532"
         }
       },
       "wordEvidence": [
@@ -1697,7 +1697,7 @@
         },
         "arabic": {
           "path": "ar-improved/S04E15_the_next_doctor_special.improved.ar.srt",
-          "sha256": "767733ca91307ac92bec99f9da870fc6d26fd614a4733c8ca464b192a85c1d0a"
+          "sha256": "133356ec16b6d86f948606e44f69f3568ce49236e3ae83d0d9d594000bea0fb0"
         }
       },
       "wordEvidence": [
@@ -1746,7 +1746,7 @@
         },
         "arabic": {
           "path": "ar-improved/S04E16_planet_of_the_dead_special.improved.ar.srt",
-          "sha256": "22fd690ef355934d2f42d3ba7342e17740665e4a20d620928664c15c31b48e8d"
+          "sha256": "53b382aa38dcbe3c8cd7f7b95f571fb51ffbc3ed85925834455165ad95a8e7be"
         }
       },
       "wordEvidence": [
@@ -1771,7 +1771,7 @@
         },
         "arabic": {
           "path": "ar-improved/S04E17_the_waters_of_mars_special.improved.ar.srt",
-          "sha256": "cbbe31c026e4508bdca943d133eda9d1934049bd4d7024ec7bcb60767fda334c"
+          "sha256": "0406d1ce33cbec708b54e9e23fb4be5fde63b4b0cb7cd0da0f1137eb0f69f597"
         }
       },
       "wordEvidence": [
@@ -1820,7 +1820,7 @@
         },
         "arabic": {
           "path": "ar-improved/S04E18_dreamland_animated_series.improved.ar.srt",
-          "sha256": "fd90fb7d09b4c3f5a3f726076a289f9bfd4ec8adf30872228984dd2f74581633"
+          "sha256": "67d8169a883c47b07b05c1951a8b176d02583776ee93406c4ace1eca3fea94cb"
         }
       },
       "wordEvidence": [
@@ -1851,7 +1851,7 @@
         },
         "arabic": {
           "path": "ar-improved/S04E19_the_end_of_time_part_one_special.improved.ar.srt",
-          "sha256": "c9cebc419fe3372305b2d69d13ee7d66362b129530401a38739ba1e74cf11753"
+          "sha256": "13a4dea7e36969a2f8b33077369143ad595fd907b30088a9157764a08960cffe"
         }
       },
       "wordEvidence": [
@@ -1882,7 +1882,7 @@
         },
         "arabic": {
           "path": "ar-improved/S04E20_the_end_of_time_part_two_special.improved.ar.srt",
-          "sha256": "3c5d4cee143d70db63dab7808e98f18ac3056335badb617ec2aa6e54b85134f9"
+          "sha256": "4ad395c2e9faa9bcf602c78ae0cc578c9064e728042f1e042f482b20fbd2e909"
         }
       },
       "wordEvidence": [
@@ -1907,7 +1907,7 @@
         },
         "arabic": {
           "path": "ar-improved/S05E01_the_eleventh_hour.improved.ar.srt",
-          "sha256": "e1e4ad22c7bafd6252a911d397fe413ffcab1c91feb5b225c43636567160c783"
+          "sha256": "f3a44f29ec2da4842d1f5b46517e253990fe7864934b8c261ee08d27f14cb4da"
         }
       },
       "wordEvidence": [
@@ -1950,7 +1950,7 @@
         },
         "arabic": {
           "path": "ar-improved/S05E02_the_beast_below.improved.ar.srt",
-          "sha256": "da6d32e86ea8c749849f8aa9d274066065b97df80fe1e460b770ffe1ece7ae30"
+          "sha256": "e19ab4d5fe1844e5a9a9ee2ef56520d73587045cd38a2daad6cf9956f1eae585"
         }
       },
       "wordEvidence": [
@@ -1981,7 +1981,7 @@
         },
         "arabic": {
           "path": "ar-improved/S05E03_victory_of_the_daleks.improved.ar.srt",
-          "sha256": "6961a2edcf8d54cc6fc0e321fe4781803624d6cb754ec6e1099f1f7d34602c98"
+          "sha256": "d1d3b74b7eaed25e35a4aa57d7728cf90dd1c1756b113c0e9757e7d658719304"
         }
       },
       "wordEvidence": [
@@ -2018,7 +2018,7 @@
         },
         "arabic": {
           "path": "ar-improved/S05E04_the_time_of_angels.improved.ar.srt",
-          "sha256": "aa494b40c31978b717d33bf74324af1702fb4969d6683ffa57d2fa2abf475944"
+          "sha256": "6c2212212c72f8714ebd816121389742cf37786a7c2cb70a4fa45a2063bcf7d1"
         }
       },
       "wordEvidence": [],
@@ -2036,7 +2036,7 @@
         },
         "arabic": {
           "path": "ar-improved/S05E05_flesh_and_stone.improved.ar.srt",
-          "sha256": "25549cb752eaac0fee35551f41cbb05a5f15b20e3730cc232f3bb3009ed4ca7c"
+          "sha256": "60ffa7bc8bbd9ff7d57041cc94fb749864b58362628557511872103f3256b30c"
         }
       },
       "wordEvidence": [
@@ -2079,7 +2079,7 @@
         },
         "arabic": {
           "path": "ar-improved/S05E06_the_vampires_of_venice.improved.ar.srt",
-          "sha256": "9574bdfcf3a8a1b48d8afae0b9caef67b083c6d46e29ef57bdfbda64232a68a9"
+          "sha256": "ed75fee04aa862d156e1903add15d216f4a0a43a398a28819cc7364fbf98a0e8"
         }
       },
       "wordEvidence": [],
@@ -2097,7 +2097,7 @@
         },
         "arabic": {
           "path": "ar-improved/S05E07_amys_choice.improved.ar.srt",
-          "sha256": "e111d5dd464f897da1f1c410a2a58105be82e0eded6da6a850d1db2f3f3f5168"
+          "sha256": "af1cc604c60508c12b96b629729bf460469cc3779f4ed4b8bb36ce4b647d1f43"
         }
       },
       "wordEvidence": [
@@ -2122,7 +2122,7 @@
         },
         "arabic": {
           "path": "ar-improved/S05E08_the_hungry_earth.improved.ar.srt",
-          "sha256": "a23119d7b94e718a9a196f8d200ba69ef221489e6bb53be8d5b4f425e8664ac6"
+          "sha256": "b8c412c387bb3b33e51b9f96a969afd658fce7d9201a4ce06b652dc86522fc2d"
         }
       },
       "wordEvidence": [
@@ -2147,7 +2147,7 @@
         },
         "arabic": {
           "path": "ar-improved/S05E09_cold_blood.improved.ar.srt",
-          "sha256": "4eec3250d586a8d8840f6eab2c4b7c70336bb69e4b20f64ae91c455343df5d7a"
+          "sha256": "f473c6d6aaa704397cd86986388272cd7243f3f1bdc45ae7d0bdcaddab3217c4"
         }
       },
       "wordEvidence": [],
@@ -2183,7 +2183,7 @@
         },
         "arabic": {
           "path": "ar-improved/S05E10_vincent_and_the_doctor.improved.ar.srt",
-          "sha256": "351b5d35b4d548f8112a4445813c8e5f865376916021b46f65a08abe9b344d30"
+          "sha256": "ccb4ac91159d712fd9b5235493200fe055613480de7e67b36525d3f85a65c64b"
         }
       },
       "wordEvidence": [
@@ -2214,7 +2214,7 @@
         },
         "arabic": {
           "path": "ar-improved/S05E11_the_lodger.improved.ar.srt",
-          "sha256": "49ff0e8793a2c102fa6d9f6d78e347f35240a55ae96054647c880ee8e6580b85"
+          "sha256": "c0d92cbfa020f858128c76c715d3c66ff7c596901f49bef79bc37f956339f06f"
         }
       },
       "wordEvidence": [
@@ -2247,7 +2247,7 @@
         },
         "arabic": {
           "path": "ar-improved/S05E12_the_pandorica_opens.improved.ar.srt",
-          "sha256": "737ba96d5693757748d96c8dbbeff845b0fc2e21d64b0011f59453885ed6ced4"
+          "sha256": "ec1f1c0c0ebc60e11b22148d6986623b275f15b19b1a0a62cd5c872abe924ef0"
         }
       },
       "wordEvidence": [
@@ -2278,7 +2278,7 @@
         },
         "arabic": {
           "path": "ar-improved/S05E13_the_big_bang.improved.ar.srt",
-          "sha256": "6cc141aa412835949b2eccdc0eabd2429787e18a1d6e97a1b0169c3e4428e43c"
+          "sha256": "9aa82967d7d8a0f4d221259f44ee8bcb170aecccca421b1c1f40deaacc3a6d3c"
         }
       },
       "wordEvidence": [
@@ -2323,7 +2323,7 @@
         },
         "arabic": {
           "path": "ar-improved/S05E14_a_christmas_carol_special.improved.ar.srt",
-          "sha256": "20707d254a40b1183434014195e16ffa16e9769d4aa8cd9031d824fd0be1d153"
+          "sha256": "869175933196e85a21ba4cb2ff1b396bd9cf854569d3cb19f63e072aee059e39"
         }
       },
       "wordEvidence": [
@@ -2407,7 +2407,7 @@
         },
         "arabic": {
           "path": "ar-improved/S06E01_the_impossible_astronaut.improved.ar.srt",
-          "sha256": "5054f96cda801783cd0d6457c7bd3ad874d8a87b3cc77392c779ed03af11100c"
+          "sha256": "9afafd917b272cae5bf3088a22529f66ad6e21e58515e58dd6c1fe80afadf383"
         }
       },
       "wordEvidence": [
@@ -2444,7 +2444,7 @@
         },
         "arabic": {
           "path": "ar-improved/S06E02_day_of_the_moon.improved.ar.srt",
-          "sha256": "24de0188c4c14ddcb4b0fc8e3cb086dfe23db468f137429d54ff8b2e6d1a5451"
+          "sha256": "8b1b1542fd6e631a3fca34769cb872bde9af4a2ac1a569ee1fa08d9915f97553"
         }
       },
       "wordEvidence": [
@@ -2499,7 +2499,7 @@
         },
         "arabic": {
           "path": "ar-improved/S06E03_the_curse_of_the_black_spot.improved.ar.srt",
-          "sha256": "6c652ac2df7ccb758e5356d70a6e9da34c5b3b5514f3b9de90fbcaae75f1cb8a"
+          "sha256": "1dc13293b3e2e4260763fb4595f541a204f79897a409e7728f429c72ea2e88fb"
         }
       },
       "wordEvidence": [
@@ -2548,7 +2548,7 @@
         },
         "arabic": {
           "path": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
-          "sha256": "57890a5b574c03799454c9ea63b25be82d32aa40626e5f3524f4d2176cf7a3cf"
+          "sha256": "4730d2ba95bdbaf5d50a782b6bb2c99dba0feb129757ccbd510c0fbe2f1cc212"
         }
       },
       "wordEvidence": [
@@ -2603,7 +2603,7 @@
         },
         "arabic": {
           "path": "ar-improved/S06E05_the_rebel_flesh.improved.ar.srt",
-          "sha256": "0a476450f0b1d54986f6d3dbd9191715fa65ef25427ee87f677c6d017470872d"
+          "sha256": "570deaa344824760ca9d7dfe6eb5d87e6fb72037b54e581e7fa3808a83bf6bd2"
         }
       },
       "wordEvidence": [
@@ -2640,7 +2640,7 @@
         },
         "arabic": {
           "path": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
-          "sha256": "969587a15f7e9e39294974954643370539efc0c91df568631b42ffa5c02264fc"
+          "sha256": "27453cad9b5fbe1dcee132f4358cd4990cd25b210c0612befa8eeb31628c8235"
         }
       },
       "wordEvidence": [
@@ -2701,7 +2701,7 @@
         },
         "arabic": {
           "path": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
-          "sha256": "52520a3f7b606d7722cbff5a18b9fc4c4936e603cf0ddb8a52844babd77fc50b"
+          "sha256": "ffd6da0b1fdceaf22b1bde035bec3d6553f3961b0656d6b443e556b865ee8f6c"
         }
       },
       "wordEvidence": [
@@ -2769,7 +2769,7 @@
         },
         "arabic": {
           "path": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
-          "sha256": "c00eb1df8d1dafe5539f2654ba25b54e52a6b0885feba6d4d198ccd8659fb881"
+          "sha256": "495f078cda66cb08fd760b71ca85a03852872002aee01ac2fe7fb27ccb31cfa7"
         }
       },
       "wordEvidence": [
@@ -2794,7 +2794,7 @@
         },
         "arabic": {
           "path": "ar-improved/S06E09_night_terrors.improved.ar.srt",
-          "sha256": "21c01a8bee05592304e35b60ce3f92771ae716e4ac37f85b22f325970c571cd5"
+          "sha256": "0b752ed21b54e0fb1e5dd52ef43e274a8d99d6cef02e07e9c615e0618ff07b22"
         }
       },
       "wordEvidence": [],
@@ -2848,7 +2848,7 @@
         },
         "arabic": {
           "path": "ar-improved/S06E10_the_girl_who_waited.improved.ar.srt",
-          "sha256": "551b87a9e930b79a7b072a9139abee21e4841b2e74e6425d234f3bd8fcacf77f"
+          "sha256": "9b2c267a33a80e8d3ab1bc82310e0030000b1992a35065884bb8a86b218e643c"
         }
       },
       "wordEvidence": [],
@@ -2866,7 +2866,7 @@
         },
         "arabic": {
           "path": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
-          "sha256": "8d2297ea693d69b86c2d7d8ff66c4b6ea58fbe3224ddd18a0479dee7f37cc55d"
+          "sha256": "228702f942bab15e60c644c56dc9dd31e63b58c0ebcf0c14662953155cf4645c"
         }
       },
       "wordEvidence": [],
@@ -2902,7 +2902,7 @@
         },
         "arabic": {
           "path": "ar-improved/S06E12_closing_time.improved.ar.srt",
-          "sha256": "c844ddc51b59a8df5d91188fd35876cba658a974884c6824258fa948f30506cc"
+          "sha256": "d9e5becee8532f568336b38d3bd64e24cb243a9b64276ca2a02f599ba3b64634"
         }
       },
       "wordEvidence": [
@@ -2941,7 +2941,7 @@
         },
         "arabic": {
           "path": "ar-improved/S06E13_the_wedding_of_river_song.improved.ar.srt",
-          "sha256": "0a06bd4a50823adc4d75400ed65a2c9853ba46ca1d02d9ddb48a0748c7635698"
+          "sha256": "a78315cb85dde1aed92c14129cd7b980cdb88cdb94942b11ddc116fa2403e179"
         }
       },
       "wordEvidence": [],
@@ -2977,7 +2977,7 @@
         },
         "arabic": {
           "path": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
-          "sha256": "f0fa602012feac3e0cf8b00f2dcc55f2501552bac7a97ab41cf268f0924176bb"
+          "sha256": "d31870cb05b9b7cf4d2d707aaa32ebae7e7ea5f9b1196be381cba84e0c6f2613"
         }
       },
       "wordEvidence": [
@@ -3034,7 +3034,7 @@
         },
         "arabic": {
           "path": "ar-improved/S07E01_asylum_of_the_daleks.improved.ar.srt",
-          "sha256": "dc733bcd9dc672f4b63ece3794b43dc39b44477e964084a2f29e1c318755e7f8"
+          "sha256": "c3e4a6bd2db1ca74bb37cb371fecd9928f88d79355550a237f608bd7d377232a"
         }
       },
       "wordEvidence": [
@@ -3096,7 +3096,7 @@
         },
         "arabic": {
           "path": "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt",
-          "sha256": "10336ad0246d67cf9840ea07e4b14a2849c3791332c85ebfeb2bfa603c8216c0"
+          "sha256": "ea5b1ac40e642c5b7029edd5cedada94178def7deb2cb62dbe740e052c1f0ab6"
         }
       },
       "wordEvidence": [
@@ -3145,7 +3145,7 @@
         },
         "arabic": {
           "path": "ar-improved/S07E03_a_town_called_mercy.improved.ar.srt",
-          "sha256": "a71b8b0620e04ac34dbc071a4f7862427f57bab1cf9f31d8ddfcedb5f40c30c0"
+          "sha256": "44419a6a02e3354aa2f3cfa3402fb31a644b45fdd3e49f857c81822414b359b5"
         }
       },
       "wordEvidence": [
@@ -3170,7 +3170,7 @@
         },
         "arabic": {
           "path": "ar-improved/S07E04_the_power_of_three.improved.ar.srt",
-          "sha256": "4f4b2912ec931a02711013603257a63c8fa261d2ad0555ec77f4d016e3e82ca0"
+          "sha256": "4d099d3cdd2a57116e464aa448f91a037839ff3bba5bbd2cb01bd05596ed007b"
         }
       },
       "wordEvidence": [
@@ -3195,7 +3195,7 @@
         },
         "arabic": {
           "path": "ar-improved/S07E05_the_angels_take_manhattan.improved.ar.srt",
-          "sha256": "5c7b4e3f173b9b5b7fe2f9f92e481d91fcd45e063b5664e191e8a238215e10b3"
+          "sha256": "9be3f1539f9cfbb0ca4da0298c1671039496f4202f4179af831ac9381d6d1dcc"
         }
       },
       "wordEvidence": [
@@ -3309,7 +3309,7 @@
         },
         "arabic": {
           "path": "ar-improved/S07E06_the_snowmen_special.improved.ar.srt",
-          "sha256": "bbd788309b0e52788397eade942146d278b3829b42420976a549ea2d39d03915"
+          "sha256": "b47d325240859369ffcbe7005f936f20a10581944160b8c2e1700c46b135eb93"
         }
       },
       "wordEvidence": [
@@ -3352,7 +3352,7 @@
         },
         "arabic": {
           "path": "ar-improved/S07E07_the_bells_of_saint_john.improved.ar.srt",
-          "sha256": "225c2d877c71e3d3b2bc1bf1726b17029d38faaf9a01061f21f45e21322ae0ae"
+          "sha256": "06b41c1f74787293548167c061729235ca8749da358f30f11ffa472a6fa94526"
         }
       },
       "wordEvidence": [
@@ -3377,7 +3377,7 @@
         },
         "arabic": {
           "path": "ar-improved/S07E08_the_rings_of_akhaten.improved.ar.srt",
-          "sha256": "2b331dd91a17731a992052e954bbdbae6e2ac8684fb9f16159975a7f6aef8785"
+          "sha256": "5e50dd733ee36725afea6fc0beb61706995080138db8df526e63942ce2afacb1"
         }
       },
       "wordEvidence": [],
@@ -3413,7 +3413,7 @@
         },
         "arabic": {
           "path": "ar-improved/S07E09_cold_war.improved.ar.srt",
-          "sha256": "a87ba043ec104cfcdb32e1b007268a13a577ead41b194d5cf41032176116a7c4"
+          "sha256": "dd464db42caa31901e8ed7c3c4edbc0aad92d79ded38a22936e75f59138b11a2"
         }
       },
       "wordEvidence": [
@@ -3444,7 +3444,7 @@
         },
         "arabic": {
           "path": "ar-improved/S07E10_hide.improved.ar.srt",
-          "sha256": "2c4d27dc3895d4480b56efcb5ce1727b95b26b8cc56e0641776730151e8ee438"
+          "sha256": "3e1503dad760ba12c0cbcf4c3e398d1650ad722a31c52f2a5927b20a86d8837b"
         }
       },
       "wordEvidence": [],
@@ -3462,7 +3462,7 @@
         },
         "arabic": {
           "path": "ar-improved/S07E11_journey_to_the_centre_of_the_tardis.improved.ar.srt",
-          "sha256": "e2b7e6be008d8e5f282a433b84ee87b68a222f0e95da531c2416e7e328f7704d"
+          "sha256": "2f525cfa9cc84116ab735ac3cbd0d984664485d4e7bc9468a9b82211911e477e"
         }
       },
       "wordEvidence": [
@@ -3524,7 +3524,7 @@
         },
         "arabic": {
           "path": "ar-improved/S07E12_the_crimson_horror.improved.ar.srt",
-          "sha256": "4d582fbdaf7f7e6ff41bc5e67f296f53f62f3ecc8158419f7c5a1b9a8e3648d4"
+          "sha256": "c95e658bda994e776a0f6e702196f101ae21d1349511a66648075b4f5146e936"
         }
       },
       "wordEvidence": [],
@@ -3542,7 +3542,7 @@
         },
         "arabic": {
           "path": "ar-improved/S07E13_nightmare_in_silver.improved.ar.srt",
-          "sha256": "da7b9dba174a3dc958bf3eff7ae0cf77ab6441f52277b894f872dc5ea3212fcf"
+          "sha256": "e504c194348dc591559fc9ed229dd61af2b79fb30461816274c8b2515417c35a"
         }
       },
       "wordEvidence": [],
@@ -3588,7 +3588,7 @@
         },
         "arabic": {
           "path": "ar-improved/S07E14_the_name_of_the_doctor.improved.ar.srt",
-          "sha256": "19fc0233d645881837ff39dca0c12d5013357de356b39c061963812747664af9"
+          "sha256": "b4905cf5072ad07262ded4d6853f80358b299b9fff6f046b39366bd2959bf830"
         }
       },
       "wordEvidence": [],
@@ -3624,7 +3624,7 @@
         },
         "arabic": {
           "path": "ar-improved/S07E16_the_last_day_minisode.improved.ar.srt",
-          "sha256": "f52ebb3a05600a3872735ad859ca46608c19dbc5fbc2a145aa9c5652bbaa7767"
+          "sha256": "505a5ac3e1595065292c918798dbddd935dc15f932cd52ef9c15a5ea7be72afa"
         }
       },
       "wordEvidence": [],
@@ -3642,7 +3642,7 @@
         },
         "arabic": {
           "path": "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt",
-          "sha256": "e7204ce529eec95bc7d8146d5d76a21c081f13aef6ca963e680391242c02b8d4"
+          "sha256": "dd4f376084e0b0273f397e22f79e70c8a32ed9ee871ad900f6faf8008960f333"
         }
       },
       "wordEvidence": [
@@ -9613,7 +9613,7 @@
       "sources": {
         "arabic": {
           "path": "movie-subtitles/doctor-who-movie-1996.primary.improved.ar.srt",
-          "sha256": "188985068eaaac21cfe9c929496f745f2f20ac0da3d1a250b310164b1552c725"
+          "sha256": "b9425ee96af6df390b1132e2b012f78725ad04acbdcbb8b7e8869f07688584c2"
         }
       },
       "wordEvidence": [

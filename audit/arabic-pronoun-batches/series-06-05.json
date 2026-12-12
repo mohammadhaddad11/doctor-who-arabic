@@ -1,0 +1,2741 @@
+{
+  "id": "series-06-05",
+  "date": "2026-12-06",
+  "type": "completed_targeted_correction",
+  "episodes": [
+    {
+      "episodeId": "S06E27",
+      "title": "The Doctor, the Widow and the Wardrobe (Special)",
+      "file": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E27_the_doctor_the_widow_and_the_wardrobe_special.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/33-0.htm",
+      "transcriptAlignment": {
+        "high": 468,
+        "low": 58,
+        "unmatched": 11,
+        "medium": 212
+      },
+      "automaticCues": 749,
+      "contextualCues": 487,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          13,
+          23
+        ],
+        [
+          25,
+          30
+        ],
+        [
+          32,
+          33
+        ],
+        [
+          35,
+          37
+        ],
+        [
+          42,
+          44
+        ],
+        [
+          46,
+          46
+        ],
+        [
+          48,
+          48
+        ],
+        [
+          50,
+          54
+        ],
+        [
+          60,
+          62
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          69,
+          69
+        ],
+        [
+          71,
+          78
+        ],
+        [
+          80,
+          85
+        ],
+        [
+          87,
+          90
+        ],
+        [
+          92,
+          93
+        ],
+        [
+          96,
+          96
+        ],
+        [
+          98,
+          101
+        ],
+        [
+          103,
+          107
+        ],
+        [
+          110,
+          120
+        ],
+        [
+          126,
+          126
+        ],
+        [
+          129,
+          131
+        ],
+        [
+          134,
+          135
+        ],
+        [
+          138,
+          140
+        ],
+        [
+          142,
+          143
+        ],
+        [
+          145,
+          145
+        ],
+        [
+          150,
+          150
+        ],
+        [
+          153,
+          153
+        ],
+        [
+          155,
+          158
+        ],
+        [
+          161,
+          162
+        ],
+        [
+          165,
+          172
+        ],
+        [
+          174,
+          174
+        ],
+        [
+          177,
+          182
+        ],
+        [
+          184,
+          185
+        ],
+        [
+          190,
+          190
+        ],
+        [
+          192,
+          195
+        ],
+        [
+          197,
+          212
+        ],
+        [
+          214,
+          220
+        ],
+        [
+          222,
+          222
+        ],
+        [
+          231,
+          231
+        ],
+        [
+          233,
+          235
+        ],
+        [
+          243,
+          243
+        ],
+        [
+          245,
+          248
+        ],
+        [
+          250,
+          250
+        ],
+        [
+          252,
+          255
+        ],
+        [
+          257,
+          257
+        ],
+        [
+          261,
+          261
+        ],
+        [
+          263,
+          263
+        ],
+        [
+          266,
+          266
+        ],
+        [
+          269,
+          269
+        ],
+        [
+          271,
+          273
+        ],
+        [
+          275,
+          277
+        ],
+        [
+          282,
+          288
+        ],
+        [
+          290,
+          295
+        ],
+        [
+          297,
+          298
+        ],
+        [
+          300,
+          301
+        ],
+        [
+          304,
+          304
+        ],
+        [
+          308,
+          309
+        ],
+        [
+          312,
+          313
+        ],
+        [
+          318,
+          320
+        ],
+        [
+          326,
+          330
+        ],
+        [
+          333,
+          338
+        ],
+        [
+          340,
+          340
+        ],
+        [
+          345,
+          355
+        ],
+        [
+          357,
+          360
+        ],
+        [
+          362,
+          362
+        ],
+        [
+          364,
+          367
+        ],
+        [
+          369,
+          373
+        ],
+        [
+          378,
+          380
+        ],
+        [
+          382,
+          383
+        ],
+        [
+          389,
+          389
+        ],
+        [
+          391,
+          391
+        ],
+        [
+          393,
+          394
+        ],
+        [
+          397,
+          400
+        ],
+        [
+          404,
+          405
+        ],
+        [
+          407,
+          407
+        ],
+        [
+          410,
+          415
+        ],
+        [
+          417,
+          417
+        ],
+        [
+          420,
+          420
+        ],
+        [
+          422,
+          422
+        ],
+        [
+          425,
+          436
+        ],
+        [
+          438,
+          438
+        ],
+        [
+          440,
+          446
+        ],
+        [
+          450,
+          450
+        ],
+        [
+          452,
+          457
+        ],
+        [
+          462,
+          464
+        ],
+        [
+          466,
+          469
+        ],
+        [
+          472,
+          493
+        ],
+        [
+          495,
+          495
+        ],
+        [
+          499,
+          502
+        ],
+        [
+          506,
+          507
+        ],
+        [
+          510,
+          511
+        ],
+        [
+          515,
+          516
+        ],
+        [
+          520,
+          520
+        ],
+        [
+          522,
+          523
+        ],
+        [
+          525,
+          525
+        ],
+        [
+          527,
+          527
+        ],
+        [
+          529,
+          531
+        ],
+        [
+          533,
+          538
+        ],
+        [
+          542,
+          544
+        ],
+        [
+          546,
+          548
+        ],
+        [
+          550,
+          565
+        ],
+        [
+          568,
+          569
+        ],
+        [
+          571,
+          571
+        ],
+        [
+          573,
+          581
+        ],
+        [
+          583,
+          588
+        ],
+        [
+          592,
+          594
+        ],
+        [
+          596,
+          600
+        ],
+        [
+          602,
+          607
+        ],
+        [
+          610,
+          610
+        ],
+        [
+          612,
+          618
+        ],
+        [
+          620,
+          622
+        ],
+        [
+          624,
+          629
+        ],
+        [
+          632,
+          634
+        ],
+        [
+          638,
+          638
+        ],
+        [
+          640,
+          651
+        ],
+        [
+          653,
+          657
+        ],
+        [
+          665,
+          670
+        ],
+        [
+          672,
+          674
+        ],
+        [
+          678,
+          680
+        ],
+        [
+          682,
+          683
+        ],
+        [
+          685,
+          686
+        ],
+        [
+          689,
+          695
+        ],
+        [
+          698,
+          699
+        ],
+        [
+          701,
+          701
+        ],
+        [
+          703,
+          703
+        ],
+        [
+          705,
+          707
+        ],
+        [
+          710,
+          711
+        ],
+        [
+          713,
+          715
+        ],
+        [
+          717,
+          721
+        ],
+        [
+          723,
+          723
+        ],
+        [
+          725,
+          726
+        ],
+        [
+          729,
+          729
+        ],
+        [
+          732,
+          735
+        ],
+        [
+          737,
+          737
+        ],
+        [
+          739,
+          740
+        ],
+        [
+          742,
+          743
+        ],
+        [
+          745,
+          746
+        ],
+        [
+          748,
+          748
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 17,
+      "pendingVerificationIds": [
+        "S06E27-I-283"
+      ],
+      "preCorrectionSha256": "f0fa602012feac3e0cf8b00f2dcc55f2501552bac7a97ab41cf268f0924176bb",
+      "currentSha256": "d31870cb05b9b7cf4d2d707aaa32ebae7e7ea5f9b1196be381cba84e0c6f2613"
+    },
+    {
+      "episodeId": "S07E03",
+      "title": "Asylum of the Daleks",
+      "file": "ar-improved/S07E01_asylum_of_the_daleks.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E03_asylum_of_the_daleks.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/33-1.htm",
+      "transcriptAlignment": {
+        "high": 367,
+        "medium": 226,
+        "unmatched": 58,
+        "low": 87
+      },
+      "automaticCues": 738,
+      "contextualCues": 423,
+      "contextuallyReviewedCueRanges": [
+        [
+          4,
+          10
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          16,
+          21
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          26,
+          27
+        ],
+        [
+          30,
+          32
+        ],
+        [
+          35,
+          36
+        ],
+        [
+          38,
+          38
+        ],
+        [
+          40,
+          40
+        ],
+        [
+          56,
+          63
+        ],
+        [
+          65,
+          69
+        ],
+        [
+          72,
+          74
+        ],
+        [
+          79,
+          79
+        ],
+        [
+          81,
+          82
+        ],
+        [
+          84,
+          86
+        ],
+        [
+          88,
+          89
+        ],
+        [
+          91,
+          91
+        ],
+        [
+          95,
+          97
+        ],
+        [
+          100,
+          101
+        ],
+        [
+          103,
+          107
+        ],
+        [
+          109,
+          109
+        ],
+        [
+          115,
+          117
+        ],
+        [
+          122,
+          122
+        ],
+        [
+          124,
+          124
+        ],
+        [
+          126,
+          126
+        ],
+        [
+          129,
+          130
+        ],
+        [
+          134,
+          135
+        ],
+        [
+          138,
+          141
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          146,
+          147
+        ],
+        [
+          149,
+          150
+        ],
+        [
+          152,
+          152
+        ],
+        [
+          154,
+          157
+        ],
+        [
+          159,
+          159
+        ],
+        [
+          161,
+          161
+        ],
+        [
+          178,
+          179
+        ],
+        [
+          182,
+          184
+        ],
+        [
+          186,
+          192
+        ],
+        [
+          194,
+          196
+        ],
+        [
+          198,
+          200
+        ],
+        [
+          204,
+          204
+        ],
+        [
+          208,
+          209
+        ],
+        [
+          212,
+          212
+        ],
+        [
+          214,
+          214
+        ],
+        [
+          216,
+          216
+        ],
+        [
+          218,
+          220
+        ],
+        [
+          223,
+          225
+        ],
+        [
+          228,
+          228
+        ],
+        [
+          230,
+          230
+        ],
+        [
+          232,
+          232
+        ],
+        [
+          234,
+          234
+        ],
+        [
+          240,
+          240
+        ],
+        [
+          242,
+          242
+        ],
+        [
+          244,
+          244
+        ],
+        [
+          246,
+          247
+        ],
+        [
+          250,
+          250
+        ],
+        [
+          253,
+          258
+        ],
+        [
+          261,
+          266
+        ],
+        [
+          274,
+          274
+        ],
+        [
+          280,
+          281
+        ],
+        [
+          283,
+          283
+        ],
+        [
+          285,
+          292
+        ],
+        [
+          295,
+          299
+        ],
+        [
+          302,
+          302
+        ],
+        [
+          305,
+          305
+        ],
+        [
+          307,
+          307
+        ],
+        [
+          310,
+          312
+        ],
+        [
+          318,
+          321
+        ],
+        [
+          327,
+          327
+        ],
+        [
+          330,
+          331
+        ],
+        [
+          334,
+          334
+        ],
+        [
+          336,
+          336
+        ],
+        [
+          338,
+          348
+        ],
+        [
+          351,
+          351
+        ],
+        [
+          353,
+          357
+        ],
+        [
+          359,
+          359
+        ],
+        [
+          361,
+          361
+        ],
+        [
+          365,
+          370
+        ],
+        [
+          372,
+          373
+        ],
+        [
+          376,
+          377
+        ],
+        [
+          381,
+          381
+        ],
+        [
+          384,
+          394
+        ],
+        [
+          396,
+          396
+        ],
+        [
+          399,
+          400
+        ],
+        [
+          402,
+          407
+        ],
+        [
+          411,
+          416
+        ],
+        [
+          418,
+          420
+        ],
+        [
+          424,
+          424
+        ],
+        [
+          426,
+          429
+        ],
+        [
+          431,
+          432
+        ],
+        [
+          434,
+          445
+        ],
+        [
+          447,
+          452
+        ],
+        [
+          457,
+          459
+        ],
+        [
+          461,
+          467
+        ],
+        [
+          472,
+          472
+        ],
+        [
+          474,
+          476
+        ],
+        [
+          478,
+          478
+        ],
+        [
+          480,
+          480
+        ],
+        [
+          483,
+          483
+        ],
+        [
+          485,
+          485
+        ],
+        [
+          487,
+          487
+        ],
+        [
+          491,
+          491
+        ],
+        [
+          495,
+          498
+        ],
+        [
+          500,
+          501
+        ],
+        [
+          503,
+          504
+        ],
+        [
+          506,
+          508
+        ],
+        [
+          514,
+          515
+        ],
+        [
+          517,
+          517
+        ],
+        [
+          520,
+          523
+        ],
+        [
+          526,
+          530
+        ],
+        [
+          532,
+          533
+        ],
+        [
+          535,
+          564
+        ],
+        [
+          569,
+          569
+        ],
+        [
+          587,
+          587
+        ],
+        [
+          589,
+          590
+        ],
+        [
+          592,
+          592
+        ],
+        [
+          597,
+          600
+        ],
+        [
+          602,
+          606
+        ],
+        [
+          608,
+          609
+        ],
+        [
+          612,
+          612
+        ],
+        [
+          614,
+          615
+        ],
+        [
+          617,
+          618
+        ],
+        [
+          620,
+          620
+        ],
+        [
+          628,
+          628
+        ],
+        [
+          630,
+          644
+        ],
+        [
+          646,
+          649
+        ],
+        [
+          651,
+          659
+        ],
+        [
+          663,
+          663
+        ],
+        [
+          665,
+          665
+        ],
+        [
+          667,
+          667
+        ],
+        [
+          669,
+          675
+        ],
+        [
+          677,
+          677
+        ],
+        [
+          680,
+          681
+        ],
+        [
+          683,
+          684
+        ],
+        [
+          686,
+          688
+        ],
+        [
+          690,
+          692
+        ],
+        [
+          694,
+          694
+        ],
+        [
+          703,
+          703
+        ],
+        [
+          705,
+          705
+        ],
+        [
+          709,
+          710
+        ],
+        [
+          712,
+          713
+        ],
+        [
+          717,
+          719
+        ],
+        [
+          721,
+          721
+        ],
+        [
+          723,
+          723
+        ],
+        [
+          727,
+          730
+        ],
+        [
+          733,
+          735
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 4,
+      "pendingVerificationIds": [
+        "S07E03-I-451",
+        "S07E03-I-498"
+      ],
+      "preCorrectionSha256": "dc733bcd9dc672f4b63ece3794b43dc39b44477e964084a2f29e1c318755e7f8",
+      "currentSha256": "c3e4a6bd2db1ca74bb37cb371fecd9928f88d79355550a237f608bd7d377232a"
+    },
+    {
+      "episodeId": "S07E05",
+      "title": "Dinosaurs on a Spaceship",
+      "file": "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E05_dinosaurs_on_a_spaceship.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/33-2.htm",
+      "transcriptAlignment": {
+        "high": 389,
+        "low": 65,
+        "medium": 239,
+        "unmatched": 32
+      },
+      "automaticCues": 725,
+      "contextualCues": 444,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          12
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          31,
+          34
+        ],
+        [
+          36,
+          36
+        ],
+        [
+          39,
+          43
+        ],
+        [
+          46,
+          48
+        ],
+        [
+          50,
+          53
+        ],
+        [
+          55,
+          55
+        ],
+        [
+          60,
+          63
+        ],
+        [
+          65,
+          75
+        ],
+        [
+          77,
+          77
+        ],
+        [
+          79,
+          80
+        ],
+        [
+          82,
+          86
+        ],
+        [
+          89,
+          89
+        ],
+        [
+          92,
+          93
+        ],
+        [
+          95,
+          97
+        ],
+        [
+          101,
+          101
+        ],
+        [
+          104,
+          106
+        ],
+        [
+          110,
+          110
+        ],
+        [
+          112,
+          112
+        ],
+        [
+          114,
+          122
+        ],
+        [
+          125,
+          125
+        ],
+        [
+          127,
+          128
+        ],
+        [
+          130,
+          135
+        ],
+        [
+          138,
+          142
+        ],
+        [
+          144,
+          144
+        ],
+        [
+          146,
+          147
+        ],
+        [
+          154,
+          154
+        ],
+        [
+          156,
+          158
+        ],
+        [
+          160,
+          160
+        ],
+        [
+          162,
+          164
+        ],
+        [
+          166,
+          168
+        ],
+        [
+          170,
+          170
+        ],
+        [
+          174,
+          174
+        ],
+        [
+          178,
+          178
+        ],
+        [
+          180,
+          181
+        ],
+        [
+          183,
+          185
+        ],
+        [
+          187,
+          188
+        ],
+        [
+          190,
+          191
+        ],
+        [
+          193,
+          193
+        ],
+        [
+          195,
+          195
+        ],
+        [
+          197,
+          197
+        ],
+        [
+          207,
+          208
+        ],
+        [
+          211,
+          214
+        ],
+        [
+          216,
+          218
+        ],
+        [
+          220,
+          220
+        ],
+        [
+          222,
+          222
+        ],
+        [
+          224,
+          224
+        ],
+        [
+          226,
+          226
+        ],
+        [
+          229,
+          237
+        ],
+        [
+          239,
+          239
+        ],
+        [
+          241,
+          242
+        ],
+        [
+          244,
+          246
+        ],
+        [
+          248,
+          248
+        ],
+        [
+          252,
+          252
+        ],
+        [
+          255,
+          264
+        ],
+        [
+          266,
+          268
+        ],
+        [
+          271,
+          271
+        ],
+        [
+          274,
+          274
+        ],
+        [
+          277,
+          277
+        ],
+        [
+          279,
+          280
+        ],
+        [
+          282,
+          287
+        ],
+        [
+          295,
+          300
+        ],
+        [
+          303,
+          305
+        ],
+        [
+          307,
+          308
+        ],
+        [
+          312,
+          314
+        ],
+        [
+          316,
+          320
+        ],
+        [
+          322,
+          323
+        ],
+        [
+          326,
+          327
+        ],
+        [
+          329,
+          332
+        ],
+        [
+          334,
+          335
+        ],
+        [
+          339,
+          342
+        ],
+        [
+          345,
+          350
+        ],
+        [
+          358,
+          360
+        ],
+        [
+          364,
+          371
+        ],
+        [
+          375,
+          377
+        ],
+        [
+          379,
+          380
+        ],
+        [
+          382,
+          383
+        ],
+        [
+          385,
+          389
+        ],
+        [
+          391,
+          391
+        ],
+        [
+          393,
+          397
+        ],
+        [
+          399,
+          399
+        ],
+        [
+          401,
+          401
+        ],
+        [
+          403,
+          403
+        ],
+        [
+          407,
+          410
+        ],
+        [
+          413,
+          413
+        ],
+        [
+          419,
+          419
+        ],
+        [
+          423,
+          428
+        ],
+        [
+          430,
+          430
+        ],
+        [
+          432,
+          433
+        ],
+        [
+          438,
+          446
+        ],
+        [
+          448,
+          448
+        ],
+        [
+          451,
+          465
+        ],
+        [
+          467,
+          474
+        ],
+        [
+          477,
+          479
+        ],
+        [
+          481,
+          482
+        ],
+        [
+          484,
+          486
+        ],
+        [
+          490,
+          493
+        ],
+        [
+          496,
+          498
+        ],
+        [
+          500,
+          500
+        ],
+        [
+          503,
+          503
+        ],
+        [
+          505,
+          505
+        ],
+        [
+          507,
+          507
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          514,
+          517
+        ],
+        [
+          519,
+          522
+        ],
+        [
+          525,
+          525
+        ],
+        [
+          535,
+          535
+        ],
+        [
+          538,
+          538
+        ],
+        [
+          541,
+          542
+        ],
+        [
+          544,
+          548
+        ],
+        [
+          550,
+          550
+        ],
+        [
+          553,
+          555
+        ],
+        [
+          558,
+          558
+        ],
+        [
+          560,
+          560
+        ],
+        [
+          562,
+          565
+        ],
+        [
+          567,
+          571
+        ],
+        [
+          573,
+          575
+        ],
+        [
+          577,
+          577
+        ],
+        [
+          579,
+          585
+        ],
+        [
+          595,
+          596
+        ],
+        [
+          599,
+          605
+        ],
+        [
+          607,
+          607
+        ],
+        [
+          610,
+          610
+        ],
+        [
+          612,
+          613
+        ],
+        [
+          615,
+          623
+        ],
+        [
+          625,
+          625
+        ],
+        [
+          627,
+          627
+        ],
+        [
+          629,
+          629
+        ],
+        [
+          631,
+          634
+        ],
+        [
+          636,
+          637
+        ],
+        [
+          639,
+          639
+        ],
+        [
+          641,
+          647
+        ],
+        [
+          649,
+          650
+        ],
+        [
+          652,
+          661
+        ],
+        [
+          663,
+          663
+        ],
+        [
+          667,
+          670
+        ],
+        [
+          672,
+          672
+        ],
+        [
+          675,
+          675
+        ],
+        [
+          679,
+          679
+        ],
+        [
+          684,
+          685
+        ],
+        [
+          688,
+          694
+        ],
+        [
+          696,
+          699
+        ],
+        [
+          701,
+          707
+        ],
+        [
+          710,
+          710
+        ],
+        [
+          712,
+          712
+        ],
+        [
+          714,
+          714
+        ],
+        [
+          717,
+          721
+        ],
+        [
+          724,
+          724
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 10,
+      "pendingVerificationIds": [
+        "S07E05-I-633"
+      ],
+      "preCorrectionSha256": "10336ad0246d67cf9840ea07e4b14a2849c3791332c85ebfeb2bfa603c8216c0",
+      "currentSha256": "ea5b1ac40e642c5b7029edd5cedada94178def7deb2cb62dbe740e052c1f0ab6"
+    }
+  ],
+  "approval": "audit/arabic-pronoun-batches/series-06-05-approval.json",
+  "backup": ".recovery-backups/2026-12-06-arabic-pronouns-series-06-05/original",
+  "reviewPacket": ".subtitle-audit-cache/pronoun-hybrid/project-022.json",
+  "targetedPacket": ".subtitle-audit-cache/pronoun-hybrid/project-022-targeted.json",
+  "expandedSceneCues": ".subtitle-audit-cache/pronoun-hybrid/project-022-scene-cues.json",
+  "findings": [
+    {
+      "id": "S06E27-I-283",
+      "episodeId": "S06E27",
+      "title": "The Doctor, the Widow and the Wardrobe (Special)",
+      "subtitleFile": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 283,
+      "start": "00:26:27,760",
+      "end": "00:26:31,080",
+      "currentArabic": "مزرعة الأشجار هذه\nملكية خاصة، أنتم تتعدون.",
+      "proposedArabic": null,
+      "speaker": "Droxil",
+      "recipientOrReferent": "Madge Arwell or all trespassers",
+      "explanation": "Madge is the lone visible person in the encounter, but the loudspeaker warning could apply to everyone in the tree farm.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_doctor_the_widow_and_the_wardrobe_special.srt",
+        "cue": 329,
+        "text": "MAN: (ON PA) This tree farm is\nprivate property, you are trespassing.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-0.htm"
+      ]
+    },
+    {
+      "id": "S06E27-I-304",
+      "episodeId": "S06E27",
+      "title": "The Doctor, the Widow and the Wardrobe (Special)",
+      "subtitleFile": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 304,
+      "start": "00:28:34,960",
+      "end": "00:28:36,920",
+      "currentArabic": "آه، انظر إلى هذا!",
+      "proposedArabic": "آه، انظري إلى هذا!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Lily Arwell",
+      "explanation": "The Doctor and Lily arrive together at the tower. Lily responds to the Doctor's exclamation by asking whether they are going inside.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_doctor_the_widow_and_the_wardrobe_special.srt",
+        "cue": 353,
+        "text": "Oh, look at that!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-0.htm"
+      ]
+    },
+    {
+      "id": "S06E27-I-348",
+      "episodeId": "S06E27",
+      "title": "The Doctor, the Widow and the Wardrobe (Special)",
+      "subtitleFile": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 348,
+      "start": "00:30:50,000",
+      "end": "00:30:51,440",
+      "currentArabic": "ماذا تفعل؟",
+      "proposedArabic": "ماذا تفعلين؟",
+      "speaker": "Droxil",
+      "recipientOrReferent": "Billis",
+      "explanation": "Droxil asks Billis what she is doing after she puts down her gun. Billis replies directly.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_doctor_the_widow_and_the_wardrobe_special.srt",
+        "cue": 400,
+        "text": "What are you doing?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-0.htm"
+      ]
+    },
+    {
+      "id": "S06E27-I-359",
+      "episodeId": "S06E27",
+      "title": "The Doctor, the Widow and the Wardrobe (Special)",
+      "subtitleFile": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 359,
+      "start": "00:31:31,760",
+      "end": "00:31:33,960",
+      "currentArabic": "- بأنك ستستخدم ذلك السلاح أبدًا.\n- حقًا؟",
+      "proposedArabic": "- بأنك ستستخدمين ذلك السلاح أبدًا.\n- حقًا؟",
+      "speaker": "Droxil",
+      "recipientOrReferent": "Madge Arwell",
+      "explanation": "Droxil continues speaking to Madge about the gun she holds. She replies by challenging him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_doctor_the_widow_and_the_wardrobe_special.srt",
+        "cue": 412,
+        "text": "-you'd ever use that gun.\n-Really?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-0.htm"
+      ]
+    },
+    {
+      "id": "S06E27-I-379",
+      "episodeId": "S06E27",
+      "title": "The Doctor, the Widow and the Wardrobe (Special)",
+      "subtitleFile": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 379,
+      "start": "00:32:39,720",
+      "end": "00:32:41,720",
+      "currentArabic": "البكاء عندما تكون سعيدًا.",
+      "proposedArabic": "البكاء عندما تكونين سعيدة.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Lily Arwell",
+      "explanation": "The Doctor comments directly on Lily's emotional reaction after Lily says the lights are beautiful enough to make her cry.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_doctor_the_widow_and_the_wardrobe_special.srt",
+        "cue": 432,
+        "text": "Crying when you're happy.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-0.htm"
+      ]
+    },
+    {
+      "id": "S06E27-I-397",
+      "episodeId": "S06E27",
+      "title": "The Doctor, the Widow and the Wardrobe (Special)",
+      "subtitleFile": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 397,
+      "start": "00:33:48,920",
+      "end": "00:33:50,200",
+      "currentArabic": "- تقصد مثل الرادار؟\n- نعم.",
+      "proposedArabic": "- تقصدين مثل الرادار؟\n- نعم.",
+      "speaker": "Madge Arwell",
+      "recipientOrReferent": "Billis",
+      "explanation": "Madge makes the comparison to radar. Billis answers her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_doctor_the_widow_and_the_wardrobe_special.srt",
+        "cue": 451,
+        "text": "-You mean like RDF, radar?\n-Yeah.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-0.htm"
+      ]
+    },
+    {
+      "id": "S06E27-I-398",
+      "episodeId": "S06E27",
+      "title": "The Doctor, the Widow and the Wardrobe (Special)",
+      "subtitleFile": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 398,
+      "start": "00:33:50,280",
+      "end": "00:33:52,520",
+      "currentArabic": "حسنًا، إذن توقف من فضلك\nعن معاملتي بتعالٍ وابدأ.",
+      "proposedArabic": "حسنًا، إذن توقفي من فضلك\nعن معاملتي بتعالٍ وابدئي.",
+      "speaker": "Madge Arwell",
+      "recipientOrReferent": "Billis",
+      "explanation": "Madge tells Billis to begin after Billis confirms the device works like radar.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_doctor_the_widow_and_the_wardrobe_special.srt",
+        "cue": 452,
+        "text": "Well, then please stop\npatronising me and get on with it.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-0.htm"
+      ]
+    },
+    {
+      "id": "S06E27-I-429",
+      "episodeId": "S06E27",
+      "title": "The Doctor, the Widow and the Wardrobe (Special)",
+      "subtitleFile": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 429,
+      "start": "00:35:41,920",
+      "end": "00:35:44,120",
+      "currentArabic": "لا، لكنك تستطيعين.",
+      "proposedArabic": "لا، لكنك تستطيع.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Cyril Arwell",
+      "explanation": "Cyril says he hears the trees screaming. The Doctor replies to Cyril that he can hear them even though the others cannot.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_doctor_the_widow_and_the_wardrobe_special.srt",
+        "cue": 484,
+        "text": "No, but you can.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-0.htm"
+      ]
+    },
+    {
+      "id": "S06E27-I-430",
+      "episodeId": "S06E27",
+      "title": "The Doctor, the Widow and the Wardrobe (Special)",
+      "subtitleFile": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 430,
+      "start": "00:35:44,880",
+      "end": "00:35:46,160",
+      "currentArabic": "أنت متصلة بهم.",
+      "proposedArabic": "أنت متصل بهم.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Cyril Arwell",
+      "explanation": "The Doctor continues explaining Cyril's connection to the trees.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_doctor_the_widow_and_the_wardrobe_special.srt",
+        "cue": 485,
+        "text": "You're connected to them.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-0.htm"
+      ]
+    },
+    {
+      "id": "S06E27-I-433",
+      "episodeId": "S06E27",
+      "title": "The Doctor, the Widow and the Wardrobe (Special)",
+      "subtitleFile": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 433,
+      "start": "00:35:52,360",
+      "end": "00:35:54,120",
+      "currentArabic": "لست مدربًا يا سيدتي. هذان الاثنان مدربان.",
+      "proposedArabic": "لست مدرّبة يا سيدتي. هذان الاثنان مدربان.",
+      "speaker": "Billis",
+      "recipientOrReferent": "Madge Arwell",
+      "explanation": "Billis tells Madge that she cannot operate the platform, and that Droxil and Ven-Garr are trained. The official cast lists Arabella Weir as Billis.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_doctor_the_widow_and_the_wardrobe_special.srt",
+        "cue": 488,
+        "text": "I'm not trained, ma'am. Those two are.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-0.htm"
+      ]
+    },
+    {
+      "id": "S06E27-I-441",
+      "episodeId": "S06E27",
+      "title": "The Doctor, the Widow and the Wardrobe (Special)",
+      "subtitleFile": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 441,
+      "start": "00:36:12,200",
+      "end": "00:36:14,960",
+      "currentArabic": "أنا آسفة جدًا،\nعليكم إيجاد مخرج!",
+      "proposedArabic": "أنا آسفة جدًا،\nعليكِ إيجاد مخرج!",
+      "speaker": "Billis",
+      "recipientOrReferent": "Madge Arwell",
+      "explanation": "Billis warns Madge directly to find a way out before the crew beams away and leaves her alone on the platform.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_doctor_the_widow_and_the_wardrobe_special.srt",
+        "cue": 496,
+        "text": "I'm so sorry,\nyou have to find a way out!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-0.htm"
+      ]
+    },
+    {
+      "id": "S06E27-I-443",
+      "episodeId": "S06E27",
+      "title": "The Doctor, the Widow and the Wardrobe (Special)",
+      "subtitleFile": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 443,
+      "start": "00:36:16,480",
+      "end": "00:36:17,920",
+      "currentArabic": "لن تصمدوا دقيقتين.",
+      "proposedArabic": "لن تصمدي دقيقتين.",
+      "speaker": "Billis",
+      "recipientOrReferent": "Madge Arwell",
+      "explanation": "Billis continues her warning to Madge, who answers by asking what to do.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_doctor_the_widow_and_the_wardrobe_special.srt",
+        "cue": 498,
+        "text": "You won't last two minutes.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-0.htm"
+      ]
+    },
+    {
+      "id": "S06E27-I-596",
+      "episodeId": "S06E27",
+      "title": "The Doctor, the Widow and the Wardrobe (Special)",
+      "subtitleFile": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 596,
+      "start": "00:45:58,400",
+      "end": "00:46:02,280",
+      "currentArabic": "أمكم تطير بغابة\nعبر دوامة الزمن،",
+      "proposedArabic": "أمكما تطير بغابة\nعبر دوامة الزمن،",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Lily and Cyril Arwell",
+      "explanation": "The Doctor answers Lily's question and explains to both children what their mother is doing.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_doctor_the_widow_and_the_wardrobe_special.srt",
+        "cue": 663,
+        "text": "Your mother is flying a forest\nthrough the time vortex,",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-0.htm"
+      ]
+    },
+    {
+      "id": "S06E27-I-597",
+      "episodeId": "S06E27",
+      "title": "The Doctor, the Widow and the Wardrobe (Special)",
+      "subtitleFile": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 597,
+      "start": "00:46:02,360",
+      "end": "00:46:03,760",
+      "currentArabic": "اندهشوا قليلًا!",
+      "proposedArabic": "اندهشا قليلًا!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Lily and Cyril Arwell",
+      "explanation": "The Doctor continues speaking to the two children about their mother flying the forest.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_doctor_the_widow_and_the_wardrobe_special.srt",
+        "cue": 664,
+        "text": "be a little impressed!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-0.htm"
+      ]
+    },
+    {
+      "id": "S06E27-I-647",
+      "episodeId": "S06E27",
+      "title": "The Doctor, the Widow and the Wardrobe (Special)",
+      "subtitleFile": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 647,
+      "start": "00:49:09,160",
+      "end": "00:49:11,280",
+      "currentArabic": "آه، انظروا إليكم.",
+      "proposedArabic": "آه، انظرا إليكما.",
+      "speaker": "Madge Arwell",
+      "recipientOrReferent": "Lily and Cyril Arwell",
+      "explanation": "Madge addresses both children on their return home. The Arabic text across these cues trails the timed English slightly. The scene transcript verifies the spoken line.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_doctor_the_widow_and_the_wardrobe_special.srt",
+        "cue": 716,
+        "text": "You've been so brave, you...",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-0.htm"
+      ]
+    },
+    {
+      "id": "S06E27-I-648",
+      "episodeId": "S06E27",
+      "title": "The Doctor, the Widow and the Wardrobe (Special)",
+      "subtitleFile": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 648,
+      "start": "00:49:12,640",
+      "end": "00:49:14,680",
+      "currentArabic": "كنتم شجعانًا جدًا، أنتم...",
+      "proposedArabic": "كنتما شجاعين جدًا، أنتما...",
+      "speaker": "Madge Arwell",
+      "recipientOrReferent": "Lily and Cyril Arwell",
+      "explanation": "Madge praises both children for their bravery. The transcript confirms the line despite the nearby offset in the timed English.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_doctor_the_widow_and_the_wardrobe_special.srt",
+        "cue": 717,
+        "text": "Look, we're home again, see?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-0.htm"
+      ]
+    },
+    {
+      "id": "S06E27-I-649",
+      "episodeId": "S06E27",
+      "title": "The Doctor, the Widow and the Wardrobe (Special)",
+      "subtitleFile": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 649,
+      "start": "00:49:15,200",
+      "end": "00:49:17,600",
+      "currentArabic": "انظروا، عدنا إلى البيت، أترون؟",
+      "proposedArabic": "انظرا، عدنا إلى البيت، أتريان؟",
+      "speaker": "Madge Arwell",
+      "recipientOrReferent": "Lily and Cyril Arwell",
+      "explanation": "Madge draws the children's attention to their return home. This Arabic line matches Madge's turn in the transcript, one cue before Lily's question in the timed English.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_doctor_the_widow_and_the_wardrobe_special.srt",
+        "cue": 718,
+        "text": "What did you mean, \"watch him die\"?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-0.htm"
+      ]
+    },
+    {
+      "id": "S06E27-I-746",
+      "episodeId": "S06E27",
+      "title": "The Doctor, the Widow and the Wardrobe (Special)",
+      "subtitleFile": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 746,
+      "start": "00:56:58,600",
+      "end": "00:57:00,560",
+      "currentArabic": "لكنكم لم تعرفوا أنني قادم.\nلماذا تعدون لي مكانًا؟",
+      "proposedArabic": "لكنكما لم تعرفا أنني قادم.\nلماذا تعدّان لي مكانًا؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "The Doctor asks both hosts why they set a place for him. Amy replies that they always do.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E27_the_doctor_the_widow_and_the_wardrobe_special.srt",
+        "cue": 818,
+        "text": "But you didn't know I was coming.\nWhy would you set me a place?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-0.htm"
+      ]
+    },
+    {
+      "id": "S07E03-I-18",
+      "episodeId": "S07E03",
+      "title": "Asylum of the Daleks",
+      "subtitleFile": "ar-improved/S07E01_asylum_of_the_daleks.improved.ar.srt",
+      "cue": 18,
+      "start": "00:01:07,720",
+      "end": "00:01:09,080",
+      "currentArabic": "انظر إلى حاله.",
+      "proposedArabic": "انظري إلى حاله.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Darla von Karlsen",
+      "explanation": "The Doctor is alone with Darla on Skaro. He comments on the planet and then asks Darla who told her about him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_asylum_of_the_daleks.srt",
+        "cue": 19,
+        "text": "Look at the state of it.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-1.htm"
+      ]
+    },
+    {
+      "id": "S07E03-I-139",
+      "episodeId": "S07E03",
+      "title": "Asylum of the Daleks",
+      "subtitleFile": "ar-improved/S07E01_asylum_of_the_daleks.improved.ar.srt",
+      "cue": 139,
+      "start": "00:11:13,000",
+      "end": "00:11:16,480",
+      "currentArabic": "مرحبًا! نعم، نعم! آسف. هل تسمعينني؟",
+      "proposedArabic": "مرحبًا! نعم، نعم! آسفة. هل تسمعني؟",
+      "speaker": "Oswin Oswald",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Oswin apologizes and checks whether the Doctor hears her over the link. The Doctor answers that he hears her clearly.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_asylum_of_the_daleks.srt",
+        "cue": 163,
+        "text": "Hello! Yes, yes! Sorry. Do you read me?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-1.htm"
+      ]
+    },
+    {
+      "id": "S07E03-I-451",
+      "episodeId": "S07E03",
+      "title": "Asylum of the Daleks",
+      "subtitleFile": "ar-improved/S07E01_asylum_of_the_daleks.improved.ar.srt",
+      "cue": 451,
+      "start": "00:32:21,120",
+      "end": "00:32:22,560",
+      "currentArabic": "لكن انظر إليه، إنه حطام.",
+      "proposedArabic": null,
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Oswin Oswald or the people in the teleport room",
+      "explanation": "The Doctor has just spoken to Oswin, but the next remark draws attention to the wrecked equipment around him. The transcript does not establish whether he redirects his gaze to Amy or Rory.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_asylum_of_the_daleks.srt",
+        "cue": 525,
+        "text": "But look at it, it's a wreck.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-1.htm"
+      ]
+    },
+    {
+      "id": "S07E03-I-498",
+      "episodeId": "S07E03",
+      "title": "Asylum of the Daleks",
+      "subtitleFile": "ar-improved/S07E01_asylum_of_the_daleks.improved.ar.srt",
+      "cue": 498,
+      "start": "00:34:07,800",
+      "end": "00:34:10,560",
+      "currentArabic": "أستطيع فعل ذلك من هنا.\nحالما تأتون وتأخذونني.",
+      "proposedArabic": null,
+      "speaker": "Oswin Oswald",
+      "recipientOrReferent": "The Doctor or the whole rescue group",
+      "explanation": "Oswin answers the Doctor, who has just asked about the force field. The promise can refer to him or the whole group at this point. The Doctor later goes alone.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_asylum_of_the_daleks.srt",
+        "cue": 572,
+        "text": "I can do it from here.\nAs soon as you come and get me.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-1.htm"
+      ]
+    },
+    {
+      "id": "S07E03-I-532",
+      "episodeId": "S07E03",
+      "title": "Asylum of the Daleks",
+      "subtitleFile": "ar-improved/S07E01_asylum_of_the_daleks.improved.ar.srt",
+      "cue": 532,
+      "start": "00:36:06,440",
+      "end": "00:36:07,480",
+      "currentArabic": "آسف، ماذا؟",
+      "proposedArabic": "آسفة، ماذا؟",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "Amy asks Rory to repeat himself after he says it will take longer to convert him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_asylum_of_the_daleks.srt",
+        "cue": 613,
+        "text": "Sorry, what?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-1.htm"
+      ]
+    },
+    {
+      "id": "S07E03-I-605",
+      "episodeId": "S07E03",
+      "title": "Asylum of the Daleks",
+      "subtitleFile": "ar-improved/S07E01_asylum_of_the_daleks.improved.ar.srt",
+      "cue": 605,
+      "start": "00:40:20,920",
+      "end": "00:40:22,680",
+      "currentArabic": "قولي لي إنني رائعة، يا فتى الذقن.",
+      "proposedArabic": "قل لي إنني رائعة، يا فتى الذقن.",
+      "speaker": "Oswin Oswald",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Oswin asks the Doctor to praise her after removing his records from the Dalek network. She addresses him as 'chin boy'.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_asylum_of_the_daleks.srt",
+        "cue": 689,
+        "text": "Tell me I'm cool, chin boy.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-1.htm"
+      ]
+    },
+    {
+      "id": "S07E05-I-60",
+      "episodeId": "S07E05",
+      "title": "Dinosaurs on a Spaceship",
+      "subtitleFile": "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt",
+      "cue": 60,
+      "start": "00:02:59,080",
+      "end": "00:03:00,200",
+      "currentArabic": "لا تتحركوا!",
+      "proposedArabic": "لا تتحرك!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Brian Williams",
+      "explanation": "The Doctor confronts Brian, the unexpected individual to step out of the TARDIS, and questions him until Rory explains who he is.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_dinosaurs_on_a_spaceship.srt",
+        "cue": 63,
+        "text": "Don't move!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-2.htm"
+      ]
+    },
+    {
+      "id": "S07E05-I-62",
+      "episodeId": "S07E05",
+      "title": "Dinosaurs on a Spaceship",
+      "subtitleFile": "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt",
+      "cue": 62,
+      "start": "00:03:03,040",
+      "end": "00:03:04,640",
+      "currentArabic": "كيف صعدتم على متنها؟ هاه؟ نقل مادي؟",
+      "proposedArabic": "كيف صعدت على متنها؟ هاه؟ نقل مادي؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Brian Williams",
+      "explanation": "The Doctor continues questioning Brian alone about how he came to be aboard.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_dinosaurs_on_a_spaceship.srt",
+        "cue": 65,
+        "text": "How did you get aboard, hey? Transmat?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-2.htm"
+      ]
+    },
+    {
+      "id": "S07E05-I-63",
+      "episodeId": "S07E05",
+      "title": "Dinosaurs on a Spaceship",
+      "subtitleFile": "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt",
+      "cue": 63,
+      "start": "00:03:04,760",
+      "end": "00:03:06,600",
+      "currentArabic": "-من أرسلكم؟\n-دكتور...",
+      "proposedArabic": "-من أرسلك؟\n-دكتور...",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Brian Williams",
+      "explanation": "The Doctor finishes his question to Brian in the first line. Rory interrupts to identify his father.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_dinosaurs_on_a_spaceship.srt",
+        "cue": 66,
+        "text": "-Who sent you?\n-Doctor... (CLEARS THROAT)",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-2.htm"
+      ]
+    },
+    {
+      "id": "S07E05-I-66",
+      "episodeId": "S07E05",
+      "title": "Dinosaurs on a Spaceship",
+      "subtitleFile": "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt",
+      "cue": 66,
+      "start": "00:03:12,840",
+      "end": "00:03:15,280",
+      "currentArabic": "أتظنين أنك تستطيعين إحضار\nوالدك من دون أن تسألي؟",
+      "proposedArabic": "أتظن أنك تستطيع إحضار\nوالدك من دون أن تسأل؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "The Doctor shifts to Rory once Rory identifies Brian as his father. He asks Rory why he brought his father along.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_dinosaurs_on_a_spaceship.srt",
+        "cue": 69,
+        "text": "You think you can just bring\nyour dad along without asking?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-2.htm"
+      ]
+    },
+    {
+      "id": "S07E05-I-67",
+      "episodeId": "S07E05",
+      "title": "Dinosaurs on a Spaceship",
+      "subtitleFile": "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt",
+      "cue": 67,
+      "start": "00:03:15,360",
+      "end": "00:03:18,960",
+      "currentArabic": "-أنا لست خدمة سيارات أجرة، كما تعلمين.\n-لقد تجسدت حولنا!",
+      "proposedArabic": "-أنا لست خدمة سيارات أجرة، كما تعلم.\n-لقد تجسدت حولنا!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "The Doctor continues speaking to Rory, who replies that the TARDIS materialized around them.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_dinosaurs_on_a_spaceship.srt",
+        "cue": 70,
+        "text": "-I'm not a taxi service, you know.\n-You materialised around us!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-2.htm"
+      ]
+    },
+    {
+      "id": "S07E05-I-163",
+      "episodeId": "S07E05",
+      "title": "Dinosaurs on a Spaceship",
+      "subtitleFile": "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt",
+      "cue": 163,
+      "start": "00:09:45,880",
+      "end": "00:09:47,640",
+      "currentArabic": "آسف، ما كان اسمك مرة أخرى؟",
+      "proposedArabic": "آسفة، ما كان اسمك مرة أخرى؟",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Nefertiti",
+      "explanation": "Amy asks Nefertiti her name after Nefertiti threatens Riddell for speaking rudely.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_dinosaurs_on_a_spaceship.srt",
+        "cue": 178,
+        "text": "Sorry, what was your name again?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-2.htm"
+      ]
+    },
+    {
+      "id": "S07E05-I-259",
+      "episodeId": "S07E05",
+      "title": "Dinosaurs on a Spaceship",
+      "subtitleFile": "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt",
+      "cue": 259,
+      "start": "00:15:31,200",
+      "end": "00:15:34,920",
+      "currentArabic": "لن يفعلا ذلك. لن تقتلاننا،\nأليس كذلك أيها الصدئ؟",
+      "proposedArabic": "لن يفعلا ذلك. لن تقتلنا،\nأليس كذلك أيها الصدئ؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "The robot nicknamed Rusty",
+      "explanation": "The Doctor first refers to both robots, then addresses the one he calls Rusty. That robot asks who he is calling rusty.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_dinosaurs_on_a_spaceship.srt",
+        "cue": 285,
+        "text": "They wouldn't do that. You're not\ngoing to kill us, are you, rusty?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-2.htm"
+      ]
+    },
+    {
+      "id": "S07E05-I-467",
+      "episodeId": "S07E05",
+      "title": "Dinosaurs on a Spaceship",
+      "subtitleFile": "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt",
+      "cue": 467,
+      "start": "00:27:16,720",
+      "end": "00:27:18,480",
+      "currentArabic": "-هل ناديت؟\n-ماذا تفعلون؟",
+      "proposedArabic": "-هل ناديت؟\n-ماذا تفعلان؟",
+      "speaker": "Solomon (second line)",
+      "recipientOrReferent": "The two robots",
+      "explanation": "Solomon rebukes the pair of robots after one of them answers his call.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_dinosaurs_on_a_spaceship.srt",
+        "cue": 502,
+        "text": "-Did you call?\n-SOLOMON: What are you doing?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-2.htm"
+      ]
+    },
+    {
+      "id": "S07E05-I-468",
+      "episodeId": "S07E05",
+      "title": "Dinosaurs on a Spaceship",
+      "subtitleFile": "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt",
+      "cue": 468,
+      "start": "00:27:18,560",
+      "end": "00:27:19,640",
+      "currentArabic": "أوقفوهما!",
+      "proposedArabic": "أوقفاهم!",
+      "speaker": "Solomon",
+      "recipientOrReferent": "The two robots",
+      "explanation": "Solomon orders both robots to stop the Doctor, Rory and Brian. The scene shows all three men leaving on the Triceratops.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_dinosaurs_on_a_spaceship.srt",
+        "cue": 503,
+        "text": "Stop them!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-2.htm"
+      ]
+    },
+    {
+      "id": "S07E05-I-633",
+      "episodeId": "S07E05",
+      "title": "Dinosaurs on a Spaceship",
+      "subtitleFile": "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt",
+      "cue": 633,
+      "start": "00:37:36,040",
+      "end": "00:37:38,640",
+      "currentArabic": "أيها البشر، أنتم خطيون جدًا.\nسلطوا مصباحًا هنا.",
+      "proposedArabic": null,
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond or the people at the control deck",
+      "explanation": "The Doctor addresses humans collectively, then requests a torch. Amy responds next, but the transcript does not specify who is directed to handle the torch.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_dinosaurs_on_a_spaceship.srt",
+        "cue": 683,
+        "text": "Humans, you're so linear.\nShine a torch in here.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-2.htm"
+      ]
+    },
+    {
+      "id": "S07E05-I-656",
+      "episodeId": "S07E05",
+      "title": "Dinosaurs on a Spaceship",
+      "subtitleFile": "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt",
+      "cue": 656,
+      "start": "00:38:38,280",
+      "end": "00:38:39,280",
+      "currentArabic": "ماذا تفعل؟",
+      "proposedArabic": "ماذا تفعلين؟",
+      "speaker": "Riddell",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "Riddell asks Amy what she is doing when she takes the other stun gun. She responds to him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_dinosaurs_on_a_spaceship.srt",
+        "cue": 706,
+        "text": "What are you doing?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-2.htm"
+      ]
+    }
+  ],
+  "validation": {
+    "syntax": "Passed.",
+    "productionCheck": "Passed with zero failures and warnings.",
+    "improvedArabic": "Passed with zero failures and warnings.",
+    "torrent": "Passed, eight accepted with zero warnings. Generated report saved under the batch backup.",
+    "scopedModeration": "2,212 cues, zero failures. The 1,996 existing advisories were identical before and after.",
+    "repositoryModeration": "52,672 Torchwood cues, zero failures and 44,402 existing advisories across 80 files.",
+    "gitWhitespace": "The batch passed the default diff check. The full diff passed the CRLF-aware check. The default full diff flags pre-existing CRLF lines.",
+    "cueVerification": "Production bytes matched staged approvals for all 31 edits. Cue segmentation, numbering, timing, BOM, UTF-8, line endings and BiDi controls verified.",
+    "warningEvidence": "Exactly three Arabic source hashes refreshed, with all existing warning evidence preserved.",
+    "preservation": "Verified production hashes for all 93 previously completed files.",
+    "resume": "Three post-correction cache hits with no reviewed cue selected again."
+  }
+}

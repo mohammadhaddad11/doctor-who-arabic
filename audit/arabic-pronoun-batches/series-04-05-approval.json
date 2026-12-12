@@ -1,0 +1,193 @@
+{
+  "backupId": "2026-12-05-arabic-pronouns-series-04-05",
+  "mappingHashes": {
+    "arabicImprovedSubtitles.json": "422124496b0f47e39f678bfd986834e9dbaf7a608b8cc33ff347ff3e8be2168e",
+    "arabicSubtitles.json": "31afd8d81275c26a5edb1d29ffbaae52efa54655c96ac8ec1c0b4a16e8e6341e",
+    "arabicSubtitleAlternatives.json": "8868a90489d8cb14080537e5902de586b452ef04aad1da4078f827345203b0da",
+    "contentLibrary.js": "03c5a907b0a075db3563017c99a77f33414bb06a8c51142467b99c3359499ce4",
+    "subtitleRegistry.js": "0b7b5da7136f48535b309b458b42143e979a1b4a678b474897aeddfa38c640ff",
+    "torchwoodArabicSubtitles.json": "57a69d5d0fa46748b7af93992bc38425c60b42ca8d7023d9d08b244f9395982f"
+  },
+  "originalHashes": {
+    "ar-improved/S04E12_the_stolen_earth.improved.ar.srt": "8d6a60bed0a808464c3c8e557feb6ef2f9c074cebf9a2e0f3981fdb3614008ed",
+    "ar-improved/S04E13_journeys_end.improved.ar.srt": "b6b86058d0186a83a06cfd42c3f32b9c35aa3bc8cf3130da4877e571eff8fe58"
+  },
+  "approved": [
+    {
+      "id": "S04E12-I-317",
+      "episodeId": "S04E12",
+      "file": "ar-improved/S04E12_the_stolen_earth.improved.ar.srt",
+      "cue": 317,
+      "start": "00:21:33,793",
+      "end": "00:21:37,463",
+      "before": "-هل تقول إن النحل فضائي؟\n-لا تكن سخيفًا. ليس كله.",
+      "after": "-هل تقول إن النحل فضائي؟\n-لا تكوني سخيفة. ليس كله.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E12-I-370",
+      "episodeId": "S04E12",
+      "file": "ar-improved/S04E12_the_stolen_earth.improved.ar.srt",
+      "cue": 370,
+      "start": "00:24:42,231",
+      "end": "00:24:44,233",
+      "before": "هل تريدان التبادل؟",
+      "after": "هل تريدين التبادل؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E12-I-380",
+      "episodeId": "S04E12",
+      "file": "ar-improved/S04E12_the_stolen_earth.improved.ar.srt",
+      "cue": 380,
+      "start": "00:25:09,925",
+      "end": "00:25:12,469",
+      "before": "-كانت تفعل ذلك دائمًا.\n-لا تكوني سخيفة.",
+      "after": "-كانت تفعل ذلك دائمًا.\n-لا تكن سخيفًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E12-I-420",
+      "episodeId": "S04E12",
+      "file": "ar-improved/S04E12_the_stolen_earth.improved.ar.srt",
+      "cue": 420,
+      "start": "00:27:56,675",
+      "end": "00:27:59,803",
+      "before": "-لا شيء يمكننا فعله.\n-لكن انظر إلى السيد سميث.",
+      "after": "-لا شيء يمكننا فعله.\n-لكن انظري إلى السيد سميث.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E12-I-678",
+      "episodeId": "S04E12",
+      "file": "ar-improved/S04E12_the_stolen_earth.improved.ar.srt",
+      "cue": 678,
+      "start": "00:44:47,685",
+      "end": "00:44:49,604",
+      "before": "كنت مشغولًا، تعرفين.",
+      "after": "كنت مشغولة، تعرف.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E12-I-690",
+      "episodeId": "S04E12",
+      "file": "ar-improved/S04E12_the_stolen_earth.improved.ar.srt",
+      "cue": 690,
+      "start": "00:45:31,604",
+      "end": "00:45:33,773",
+      "before": "-ماذا تعنين؟\n-لا يمكنه.",
+      "after": "-ماذا تعني؟\n-لا يمكنه.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E12-I-692",
+      "episodeId": "S04E12",
+      "file": "ar-improved/S04E12_the_stolen_earth.improved.ar.srt",
+      "cue": 692,
+      "start": "00:45:36,442",
+      "end": "00:45:38,986",
+      "before": "ماذا تعنين؟ ماذا يحدث بعد ذلك؟",
+      "after": "ماذا تعني؟ ماذا يحدث بعد ذلك؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E12-I-695",
+      "episodeId": "S04E12",
+      "file": "ar-improved/S04E12_the_stolen_earth.improved.ar.srt",
+      "cue": 695,
+      "start": "00:46:06,013",
+      "end": "00:46:07,974",
+      "before": "أستسلم! أنا آسف!",
+      "after": "أستسلم! أنا آسفة!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E12-I-696",
+      "episodeId": "S04E12",
+      "file": "ar-improved/S04E12_the_stolen_earth.improved.ar.srt",
+      "cue": 696,
+      "start": "00:46:08,099",
+      "end": "00:46:12,561",
+      "before": "الداليك لا يقبلون الاعتذارات!\nستُباد!",
+      "after": "الداليك لا يقبلون الاعتذارات!\nستُبادين!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E13-I-6",
+      "episodeId": "S04E13",
+      "file": "ar-improved/S04E13_journeys_end.improved.ar.srt",
+      "cue": 6,
+      "start": "00:00:27,819",
+      "end": "00:00:29,947",
+      "before": "أستسلم! أنا آسف!",
+      "after": "أستسلم! أنا آسفة!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E13-I-9",
+      "episodeId": "S04E13",
+      "file": "ar-improved/S04E13_journeys_end.improved.ar.srt",
+      "cue": 9,
+      "start": "00:00:36,620",
+      "end": "00:00:39,206",
+      "before": "-لكنه لا يستطيع.\n-ماذا تعنين؟ ماذا يحدث بعد ذلك؟",
+      "after": "-لكنه لا يستطيع.\n-ماذا تعني؟ ماذا يحدث بعد ذلك؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E13-I-176",
+      "episodeId": "S04E13",
+      "file": "ar-improved/S04E13_journeys_end.improved.ar.srt",
+      "cue": 176,
+      "start": "00:14:47,970",
+      "end": "00:14:49,722",
+      "before": "لا تسقط مفتاح ربط. يعجبني الأزرق.\nما رأيك؟",
+      "after": "لا تسقطي مفتاح ربط. يعجبني الأزرق.\nما رأيك؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E13-I-567",
+      "episodeId": "S04E13",
+      "file": "ar-improved/S04E13_journeys_end.improved.ar.srt",
+      "cue": 567,
+      "start": "00:42:03,104",
+      "end": "00:42:06,107",
+      "before": "مستعدون؟ والآن اعكسوا!",
+      "after": "مستعدان؟ والآن اعكسا!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E13-I-684",
+      "episodeId": "S04E13",
+      "file": "ar-improved/S04E13_journeys_end.improved.ar.srt",
+      "cue": 684,
+      "start": "00:52:17,051",
+      "end": "00:52:20,012",
+      "before": "أي شيء. حياة جديدة تمامًا.\nانتظري وسترين.",
+      "after": "أي شيء. حياة جديدة تمامًا.\nانتظر وسترى.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E13-I-797",
+      "episodeId": "S04E13",
+      "file": "ar-improved/S04E13_journeys_end.improved.ar.srt",
+      "cue": 797,
+      "start": "01:00:49,729",
+      "end": "01:00:52,107",
+      "before": "-لكنها كانت أفضل معك.\n-لا تقولي ذلك.",
+      "after": "-لكنها كانت أفضل معك.\n-لا تقل ذلك.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E13-I-819",
+      "episodeId": "S04E13",
+      "file": "ar-improved/S04E13_journeys_end.improved.ar.srt",
+      "cue": 819,
+      "start": "01:02:18,818",
+      "end": "01:02:22,864",
+      "before": "إلى أي حد تظنينني غبية؟ كواكب!\nسأخبرك ما كان ذلك يا غبي،",
+      "after": "إلى أي حد تظنينني غبية؟ كواكب!\nسأخبرك ما كان ذلك يا غبية،",
+      "decision": "approved"
+    }
+  ]
+}

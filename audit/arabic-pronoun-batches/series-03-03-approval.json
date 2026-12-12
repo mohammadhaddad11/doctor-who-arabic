@@ -1,0 +1,249 @@
+{
+  "backupId": "2026-12-05-arabic-pronouns-series-03-03",
+  "mappingHashes": {
+    "arabicImprovedSubtitles.json": "422124496b0f47e39f678bfd986834e9dbaf7a608b8cc33ff347ff3e8be2168e",
+    "arabicSubtitles.json": "31afd8d81275c26a5edb1d29ffbaae52efa54655c96ac8ec1c0b4a16e8e6341e",
+    "arabicSubtitleAlternatives.json": "8868a90489d8cb14080537e5902de586b452ef04aad1da4078f827345203b0da",
+    "contentLibrary.js": "03c5a907b0a075db3563017c99a77f33414bb06a8c51142467b99c3359499ce4",
+    "subtitleRegistry.js": "0b7b5da7136f48535b309b458b42143e979a1b4a678b474897aeddfa38c640ff",
+    "torchwoodArabicSubtitles.json": "57a69d5d0fa46748b7af93992bc38425c60b42ca8d7023d9d08b244f9395982f"
+  },
+  "originalHashes": {
+    "ar-improved/S03E07_the_lazarus_experiment.improved.ar.srt": "28c2633b67b7c00ce8ad1e5eb5c464d4de20cf4633a1bb2d2e4f6fab2ec1b6a2",
+    "ar-improved/S03E08_42.improved.ar.srt": "bf6631dad0d6424fcc2fcfd5fef5cf54b37081d6ff13059aa9e9bc2607e2e5cb",
+    "ar-improved/S03E09_human_nature.improved.ar.srt": "1db18681c184e37f737852e47ad56298d121c8eebb2ff377d88d843400f2612d"
+  },
+  "approved": [
+    {
+      "id": "S03E07-I-3",
+      "episodeId": "S03E07",
+      "file": "ar-improved/S03E07_the_lazarus_experiment.improved.ar.srt",
+      "cue": 3,
+      "start": "00:00:18,060",
+      "end": "00:00:20,312",
+      "before": "يفترض أن تكوني قد اعتدتِ\nالأماكن الضيقة الآن.",
+      "after": "يفترض أن تكون قد اعتدتَ\nالأماكن الضيقة الآن.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E07-I-16",
+      "episodeId": "S03E07",
+      "file": "ar-improved/S03E07_the_lazarus_experiment.improved.ar.srt",
+      "cue": 16,
+      "start": "00:01:08,819",
+      "end": "00:01:10,862",
+      "before": "أنا آسف.",
+      "after": "أنا آسفة.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E07-I-29",
+      "episodeId": "S03E07",
+      "file": "ar-improved/S03E07_the_lazarus_experiment.improved.ar.srt",
+      "cue": 29,
+      "start": "00:01:45,647",
+      "end": "00:01:48,358",
+      "before": "آسف. كنتِ تقولين إن عليك...",
+      "after": "آسفة. كنت تقول إن عليك...",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E07-I-522",
+      "episodeId": "S03E07",
+      "file": "ar-improved/S03E07_the_lazarus_experiment.improved.ar.srt",
+      "cue": 522,
+      "start": "00:41:53,261",
+      "end": "00:41:56,305",
+      "before": "عليكِ أن تكوني أكثر حذراً\nفي المستقبل. وفي الماضي.",
+      "after": "عليك أن تكون أكثر حذراً\nفي المستقبل. وفي الماضي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E07-I-523",
+      "episodeId": "S03E07",
+      "file": "ar-improved/S03E07_the_lazarus_experiment.improved.ar.srt",
+      "cue": 523,
+      "start": "00:41:56,431",
+      "end": "00:41:59,517",
+      "before": "وأي فترة زمنية أخرى\nتجدين نفسكِ فيها.",
+      "after": "وأي فترة زمنية أخرى\nتجد نفسك فيها.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E08-I-93",
+      "episodeId": "S03E08",
+      "file": "ar-improved/S03E08_42.improved.ar.srt",
+      "cue": 93,
+      "start": "00:06:22,841",
+      "end": "00:06:24,843",
+      "before": "- ماذا تفعلين به؟\n- لا تقتربي كثيراً.",
+      "after": "- ماذا تفعل به؟\n- لا تقتربي كثيراً.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E08-I-94",
+      "episodeId": "S03E08",
+      "file": "ar-improved/S03E08_42.improved.ar.srt",
+      "cue": 94,
+      "start": "00:06:24,968",
+      "end": "00:06:28,972",
+      "before": "- لا تكوني غبية. إنه زوجي.\n- وقد خرّب سفينتنا للتو.",
+      "after": "- لا تكن غبياً. إنه زوجي.\n- وقد خرّب سفينتنا للتو.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E08-I-327",
+      "episodeId": "S03E08",
+      "file": "ar-improved/S03E08_42.improved.ar.srt",
+      "cue": 327,
+      "start": "00:24:04,318",
+      "end": "00:24:05,945",
+      "before": "آسف.",
+      "after": "آسفة.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E08-I-467",
+      "episodeId": "S03E08",
+      "file": "ar-improved/S03E08_42.improved.ar.srt",
+      "cue": 467,
+      "start": "00:37:35,754",
+      "end": "00:37:37,589",
+      "before": "جزيئات الشمس في الوقود.\nتخلصوا منها.",
+      "after": "جزيئات الشمس في الوقود.\nتخلصي منها.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E08-I-469",
+      "episodeId": "S03E08",
+      "file": "ar-improved/S03E08_42.improved.ar.srt",
+      "cue": 469,
+      "start": "00:37:41,259",
+      "end": "00:37:43,136",
+      "before": "أعيدوا ما أخذوه.",
+      "after": "أعيدي ما أخذوه.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E08-I-521",
+      "episodeId": "S03E08",
+      "file": "ar-improved/S03E08_42.improved.ar.srt",
+      "cue": 521,
+      "start": "00:43:58,344",
+      "end": "00:44:02,056",
+      "before": "أحسنتِ. ساخنة جداً.",
+      "after": "أحسنتَ. كان ذلك حارّاً جداً.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E08-I-523",
+      "episodeId": "S03E08",
+      "file": "ar-improved/S03E08_42.improved.ar.srt",
+      "cue": 523,
+      "start": "00:44:11,357",
+      "end": "00:44:12,692",
+      "before": "آسف.",
+      "after": "آسفة.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E09-I-1",
+      "episodeId": "S03E09",
+      "file": "ar-improved/S03E09_human_nature.improved.ar.srt",
+      "cue": 1,
+      "start": "00:00:01,710",
+      "end": "00:00:03,837",
+      "before": "انبطحا!",
+      "after": "انبطحي!",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E09-I-70",
+      "episodeId": "S03E09",
+      "file": "ar-improved/S03E09_human_nature.improved.ar.srt",
+      "cue": 70,
+      "start": "00:05:10,894",
+      "end": "00:05:13,396",
+      "before": "- دعيني أساعدك.\n- لا، لا، توليت الأمر، لا.",
+      "after": "- دعني أساعدك.\n- لا، لا، توليت الأمر، لا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E09-I-79",
+      "episodeId": "S03E09",
+      "file": "ar-improved/S03E09_human_nature.improved.ar.srt",
+      "cue": 79,
+      "start": "00:05:31,873",
+      "end": "00:05:35,836",
+      "before": "- يبدو أنني أحمل كتبك.\n- نعم، بالفعل، آسفة. آسفة.",
+      "after": "- يبدو أنني أحمل كتبك.\n- نعم، بالفعل، آسف. آسف.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E09-I-80",
+      "episodeId": "S03E09",
+      "file": "ar-improved/S03E09_human_nature.improved.ar.srt",
+      "cue": 80,
+      "start": "00:05:35,919",
+      "end": "00:05:39,172",
+      "before": "- نعم، دعني فقط...\n- لا، لم لا آخذ نصفها؟",
+      "after": "- نعم، دعيني فقط...\n- لا، لم لا آخذ نصفها؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E09-I-110",
+      "episodeId": "S03E09",
+      "file": "ar-improved/S03E09_human_nature.improved.ar.srt",
+      "cue": 110,
+      "start": "00:07:05,008",
+      "end": "00:07:07,177",
+      "before": "آسفة. أنت محق، نعم.",
+      "after": "آسفة. أنتِ محقة، نعم.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E09-I-538",
+      "episodeId": "S03E09",
+      "file": "ar-improved/S03E09_human_nature.improved.ar.srt",
+      "cue": 538,
+      "start": "00:39:28,199",
+      "end": "00:39:29,450",
+      "before": "آه! آسف!",
+      "after": "آه! آسفة!",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E09-I-539",
+      "episodeId": "S03E09",
+      "file": "ar-improved/S03E09_human_nature.improved.ar.srt",
+      "cue": 539,
+      "start": "00:39:30,660",
+      "end": "00:39:32,161",
+      "before": "آسف!",
+      "after": "آسفة!",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E09-I-614",
+      "episodeId": "S03E09",
+      "file": "ar-improved/S03E09_human_nature.improved.ar.srt",
+      "cue": 614,
+      "start": "00:44:50,438",
+      "end": "00:44:53,316",
+      "before": "- ابتعد عني!\n- إنها صديقتك، أليست كذلك؟",
+      "after": "- ابتعدي عني!\n- إنها صديقتك، أليست كذلك؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E09-I-616",
+      "episodeId": "S03E09",
+      "file": "ar-improved/S03E09_human_nature.improved.ar.srt",
+      "cue": 616,
+      "start": "00:44:56,027",
+      "end": "00:44:59,197",
+      "before": "- لا أعرف ماذا تعني!\n- انتظر لحظة.",
+      "after": "- لا أعرف ماذا تعنين!\n- انتظر لحظة.",
+      "decision": "approved"
+    }
+  ]
+}

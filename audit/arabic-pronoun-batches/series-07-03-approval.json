@@ -1,0 +1,139 @@
+{
+  "backupId": "2026-12-08-arabic-pronouns-series-07-03",
+  "mappingHashes": {
+    "arabicImprovedSubtitles.json": "422124496b0f47e39f678bfd986834e9dbaf7a608b8cc33ff347ff3e8be2168e",
+    "arabicSubtitles.json": "31afd8d81275c26a5edb1d29ffbaae52efa54655c96ac8ec1c0b4a16e8e6341e",
+    "arabicSubtitleAlternatives.json": "8868a90489d8cb14080537e5902de586b452ef04aad1da4078f827345203b0da",
+    "contentLibrary.js": "03c5a907b0a075db3563017c99a77f33414bb06a8c51142467b99c3359499ce4",
+    "subtitleRegistry.js": "0b7b5da7136f48535b309b458b42143e979a1b4a678b474897aeddfa38c640ff",
+    "torchwoodArabicSubtitles.json": "57a69d5d0fa46748b7af93992bc38425c60b42ca8d7023d9d08b244f9395982f"
+  },
+  "originalHashes": {
+    "ar-improved/S07E09_cold_war.improved.ar.srt": "a87ba043ec104cfcdb32e1b007268a13a577ead41b194d5cf41032176116a7c4",
+    "ar-improved/S07E10_hide.improved.ar.srt": "2c4d27dc3895d4480b56efcb5ce1727b95b26b8cc56e0641776730151e8ee438",
+    "ar-improved/S07E11_journey_to_the_centre_of_the_tardis.improved.ar.srt": "e2b7e6be008d8e5f282a433b84ee87b68a222f0e95da531c2416e7e328f7704d"
+  },
+  "approved": [
+    {
+      "id": "S07E19-I-167",
+      "episodeId": "S07E19",
+      "file": "ar-improved/S07E09_cold_war.improved.ar.srt",
+      "cue": 167,
+      "start": "00:11:03,400",
+      "end": "00:11:06,840",
+      "before": "انظر، جعلتني أخبرك عنهم\nوأنا قلت إنه لا وقت!",
+      "after": "انظري، جعلتني أخبرك عنهم\nوأنا قلت إنه لا وقت!",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E19-I-377",
+      "episodeId": "S07E19",
+      "file": "ar-improved/S07E09_cold_war.improved.ar.srt",
+      "cue": 377,
+      "start": "00:25:08,520",
+      "end": "00:25:10,440",
+      "before": "قد تكون شرسة جداً كما تعرف.",
+      "after": "قد تكون شرسة جداً كما تعرفين.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E20-I-80",
+      "episodeId": "S07E20",
+      "file": "ar-improved/S07E10_hide.improved.ar.srt",
+      "cue": 80,
+      "start": "00:05:21,200",
+      "end": "00:05:23,840",
+      "before": "آسف.\nذهبت إلى المصرف وقلت،",
+      "after": "آسفة.\nذهبت إلى المصرف وقلت،",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E20-I-150",
+      "episodeId": "S07E20",
+      "file": "ar-improved/S07E10_hide.improved.ar.srt",
+      "cue": 150,
+      "start": "00:08:55,680",
+      "end": "00:08:56,960",
+      "before": "هنا. هل تراني؟",
+      "after": "هنا. هل ترينني؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E20-I-151",
+      "episodeId": "S07E20",
+      "file": "ar-improved/S07E10_hide.improved.ar.srt",
+      "cue": 151,
+      "start": "00:08:57,040",
+      "end": "00:08:58,320",
+      "before": "انظر إلى وجهي.",
+      "after": "انظري إلى وجهي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E20-I-186",
+      "episodeId": "S07E20",
+      "file": "ar-improved/S07E10_hide.improved.ar.srt",
+      "cue": 186,
+      "start": "00:11:49,120",
+      "end": "00:11:51,040",
+      "before": "هل تشعرين كأن أحداً يراقبك؟",
+      "after": "هل تشعر كأن أحداً يراقبك؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E20-I-261",
+      "episodeId": "S07E20",
+      "file": "ar-improved/S07E10_hide.improved.ar.srt",
+      "cue": 261,
+      "start": "00:17:37,440",
+      "end": "00:17:38,920",
+      "before": "تعلمين، لم أمانع الموت.",
+      "after": "تعلم، لم أمانع الموت.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E20-I-562",
+      "episodeId": "S07E20",
+      "file": "ar-improved/S07E10_hide.improved.ar.srt",
+      "cue": 562,
+      "start": "00:40:54,320",
+      "end": "00:40:58,040",
+      "before": "- فأنت لم تولد بعد حتى.\n- لا، لا يمكن أن تكونا التقيتما، لكنها قد تكون",
+      "after": "- فأنت لم تولدي بعد حتى.\n- لا، لا يمكن أن تكونا التقيتما، لكنها قد تكون",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E20-I-589",
+      "episodeId": "S07E20",
+      "file": "ar-improved/S07E10_hide.improved.ar.srt",
+      "cue": 589,
+      "start": "00:42:23,320",
+      "end": "00:42:26,920",
+      "before": "تعرفون، هذه أقدم قصة\nفي الكون، هذا أو أي كون آخر.",
+      "after": "تعرفين، هذه أقدم قصة\nفي الكون، هذا أو أي كون آخر.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E21-I-477",
+      "episodeId": "S07E21",
+      "file": "ar-improved/S07E11_journey_to_the_centre_of_the_tardis.improved.ar.srt",
+      "cue": 477,
+      "start": "00:36:35,360",
+      "end": "00:36:37,360",
+      "before": "نحن على وشك الموت.\nأخبرني فقط من أنت.",
+      "after": "نحن على وشك الموت.\nأخبريني فقط من أنت.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E21-I-478",
+      "episodeId": "S07E21",
+      "file": "ar-improved/S07E11_journey_to_the_centre_of_the_tardis.improved.ar.srt",
+      "cue": 478,
+      "start": "00:36:37,440",
+      "end": "00:36:38,880",
+      "before": "- تعرفين من أنا.\n- لا، لا أعرف.",
+      "after": "- تعرف من أنا.\n- لا، لا أعرف.",
+      "decision": "approved"
+    }
+  ]
+}

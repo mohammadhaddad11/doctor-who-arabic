@@ -1,0 +1,2893 @@
+{
+  "id": "series-06-03",
+  "date": "2026-12-06",
+  "type": "completed_targeted_correction",
+  "episodes": [
+    {
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "file": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/32-8.htm",
+      "transcriptAlignment": {
+        "low": 58,
+        "unmatched": 53,
+        "high": 417,
+        "medium": 249
+      },
+      "automaticCues": 777,
+      "contextualCues": 463,
+      "contextuallyReviewedCueRanges": [
+        [
+          4,
+          4
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          17,
+          21
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          25,
+          28
+        ],
+        [
+          30,
+          36
+        ],
+        [
+          40,
+          46
+        ],
+        [
+          48,
+          51
+        ],
+        [
+          54,
+          55
+        ],
+        [
+          57,
+          57
+        ],
+        [
+          59,
+          59
+        ],
+        [
+          61,
+          62
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          68,
+          69
+        ],
+        [
+          72,
+          73
+        ],
+        [
+          75,
+          78
+        ],
+        [
+          82,
+          83
+        ],
+        [
+          85,
+          88
+        ],
+        [
+          90,
+          90
+        ],
+        [
+          93,
+          97
+        ],
+        [
+          99,
+          103
+        ],
+        [
+          107,
+          107
+        ],
+        [
+          109,
+          113
+        ],
+        [
+          115,
+          116
+        ],
+        [
+          118,
+          118
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          124,
+          124
+        ],
+        [
+          129,
+          130
+        ],
+        [
+          136,
+          136
+        ],
+        [
+          139,
+          144
+        ],
+        [
+          146,
+          152
+        ],
+        [
+          154,
+          154
+        ],
+        [
+          156,
+          158
+        ],
+        [
+          161,
+          161
+        ],
+        [
+          163,
+          168
+        ],
+        [
+          178,
+          178
+        ],
+        [
+          188,
+          190
+        ],
+        [
+          192,
+          192
+        ],
+        [
+          195,
+          195
+        ],
+        [
+          199,
+          199
+        ],
+        [
+          201,
+          201
+        ],
+        [
+          204,
+          205
+        ],
+        [
+          207,
+          212
+        ],
+        [
+          214,
+          219
+        ],
+        [
+          222,
+          222
+        ],
+        [
+          236,
+          236
+        ],
+        [
+          239,
+          240
+        ],
+        [
+          242,
+          251
+        ],
+        [
+          253,
+          253
+        ],
+        [
+          255,
+          255
+        ],
+        [
+          257,
+          259
+        ],
+        [
+          261,
+          262
+        ],
+        [
+          264,
+          273
+        ],
+        [
+          275,
+          276
+        ],
+        [
+          282,
+          282
+        ],
+        [
+          285,
+          289
+        ],
+        [
+          291,
+          291
+        ],
+        [
+          295,
+          295
+        ],
+        [
+          297,
+          297
+        ],
+        [
+          301,
+          302
+        ],
+        [
+          305,
+          305
+        ],
+        [
+          307,
+          307
+        ],
+        [
+          309,
+          309
+        ],
+        [
+          311,
+          314
+        ],
+        [
+          316,
+          316
+        ],
+        [
+          318,
+          325
+        ],
+        [
+          327,
+          329
+        ],
+        [
+          331,
+          333
+        ],
+        [
+          335,
+          335
+        ],
+        [
+          337,
+          338
+        ],
+        [
+          342,
+          342
+        ],
+        [
+          345,
+          345
+        ],
+        [
+          347,
+          347
+        ],
+        [
+          350,
+          351
+        ],
+        [
+          353,
+          355
+        ],
+        [
+          357,
+          358
+        ],
+        [
+          360,
+          361
+        ],
+        [
+          363,
+          363
+        ],
+        [
+          366,
+          366
+        ],
+        [
+          370,
+          371
+        ],
+        [
+          373,
+          374
+        ],
+        [
+          377,
+          378
+        ],
+        [
+          380,
+          380
+        ],
+        [
+          382,
+          382
+        ],
+        [
+          384,
+          392
+        ],
+        [
+          394,
+          396
+        ],
+        [
+          398,
+          400
+        ],
+        [
+          405,
+          407
+        ],
+        [
+          409,
+          410
+        ],
+        [
+          413,
+          413
+        ],
+        [
+          415,
+          416
+        ],
+        [
+          418,
+          437
+        ],
+        [
+          440,
+          442
+        ],
+        [
+          444,
+          454
+        ],
+        [
+          466,
+          466
+        ],
+        [
+          472,
+          472
+        ],
+        [
+          475,
+          475
+        ],
+        [
+          477,
+          478
+        ],
+        [
+          480,
+          480
+        ],
+        [
+          482,
+          483
+        ],
+        [
+          485,
+          486
+        ],
+        [
+          488,
+          491
+        ],
+        [
+          495,
+          495
+        ],
+        [
+          497,
+          499
+        ],
+        [
+          501,
+          501
+        ],
+        [
+          503,
+          503
+        ],
+        [
+          506,
+          511
+        ],
+        [
+          513,
+          513
+        ],
+        [
+          515,
+          526
+        ],
+        [
+          531,
+          532
+        ],
+        [
+          535,
+          536
+        ],
+        [
+          538,
+          542
+        ],
+        [
+          545,
+          549
+        ],
+        [
+          551,
+          553
+        ],
+        [
+          555,
+          556
+        ],
+        [
+          558,
+          559
+        ],
+        [
+          563,
+          565
+        ],
+        [
+          567,
+          569
+        ],
+        [
+          571,
+          572
+        ],
+        [
+          574,
+          574
+        ],
+        [
+          577,
+          581
+        ],
+        [
+          583,
+          583
+        ],
+        [
+          591,
+          591
+        ],
+        [
+          595,
+          599
+        ],
+        [
+          602,
+          605
+        ],
+        [
+          607,
+          607
+        ],
+        [
+          609,
+          611
+        ],
+        [
+          613,
+          620
+        ],
+        [
+          626,
+          626
+        ],
+        [
+          629,
+          636
+        ],
+        [
+          638,
+          639
+        ],
+        [
+          641,
+          642
+        ],
+        [
+          644,
+          646
+        ],
+        [
+          648,
+          655
+        ],
+        [
+          658,
+          659
+        ],
+        [
+          663,
+          663
+        ],
+        [
+          672,
+          673
+        ],
+        [
+          685,
+          688
+        ],
+        [
+          690,
+          690
+        ],
+        [
+          692,
+          694
+        ],
+        [
+          696,
+          702
+        ],
+        [
+          704,
+          708
+        ],
+        [
+          710,
+          711
+        ],
+        [
+          714,
+          718
+        ],
+        [
+          720,
+          720
+        ],
+        [
+          722,
+          727
+        ],
+        [
+          729,
+          735
+        ],
+        [
+          744,
+          744
+        ],
+        [
+          747,
+          747
+        ],
+        [
+          749,
+          749
+        ],
+        [
+          752,
+          753
+        ],
+        [
+          755,
+          756
+        ],
+        [
+          759,
+          759
+        ],
+        [
+          761,
+          761
+        ],
+        [
+          763,
+          763
+        ],
+        [
+          765,
+          776
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 22,
+      "pendingVerificationIds": [
+        "S06E16-I-374",
+        "S06E16-I-545"
+      ],
+      "preCorrectionSha256": "c00eb1df8d1dafe5539f2654ba25b54e52a6b0885feba6d4d198ccd8659fb881",
+      "currentSha256": "495f078cda66cb08fd760b71ca85a03852872002aee01ac2fe7fb27ccb31cfa7"
+    },
+    {
+      "episodeId": "S06E17",
+      "title": "Night Terrors",
+      "file": "ar-improved/S06E09_night_terrors.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E17_night_terrors.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/32-9.htm",
+      "transcriptAlignment": {
+        "unmatched": 24,
+        "low": 63,
+        "high": 293,
+        "medium": 221
+      },
+      "automaticCues": 601,
+      "contextualCues": 347,
+      "contextuallyReviewedCueRanges": [
+        [
+          2,
+          8
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          16,
+          24
+        ],
+        [
+          26,
+          27
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          34,
+          34
+        ],
+        [
+          41,
+          41
+        ],
+        [
+          43,
+          43
+        ],
+        [
+          46,
+          47
+        ],
+        [
+          50,
+          50
+        ],
+        [
+          53,
+          55
+        ],
+        [
+          58,
+          64
+        ],
+        [
+          66,
+          66
+        ],
+        [
+          68,
+          71
+        ],
+        [
+          73,
+          73
+        ],
+        [
+          80,
+          80
+        ],
+        [
+          82,
+          82
+        ],
+        [
+          85,
+          85
+        ],
+        [
+          87,
+          90
+        ],
+        [
+          92,
+          95
+        ],
+        [
+          97,
+          97
+        ],
+        [
+          99,
+          99
+        ],
+        [
+          102,
+          103
+        ],
+        [
+          106,
+          111
+        ],
+        [
+          113,
+          115
+        ],
+        [
+          119,
+          120
+        ],
+        [
+          123,
+          123
+        ],
+        [
+          125,
+          131
+        ],
+        [
+          133,
+          137
+        ],
+        [
+          139,
+          141
+        ],
+        [
+          144,
+          146
+        ],
+        [
+          148,
+          148
+        ],
+        [
+          150,
+          150
+        ],
+        [
+          152,
+          152
+        ],
+        [
+          155,
+          156
+        ],
+        [
+          158,
+          162
+        ],
+        [
+          169,
+          171
+        ],
+        [
+          173,
+          173
+        ],
+        [
+          176,
+          179
+        ],
+        [
+          181,
+          188
+        ],
+        [
+          190,
+          190
+        ],
+        [
+          204,
+          205
+        ],
+        [
+          207,
+          207
+        ],
+        [
+          209,
+          210
+        ],
+        [
+          212,
+          214
+        ],
+        [
+          216,
+          216
+        ],
+        [
+          218,
+          218
+        ],
+        [
+          220,
+          226
+        ],
+        [
+          230,
+          232
+        ],
+        [
+          236,
+          236
+        ],
+        [
+          243,
+          246
+        ],
+        [
+          248,
+          248
+        ],
+        [
+          251,
+          251
+        ],
+        [
+          253,
+          261
+        ],
+        [
+          263,
+          267
+        ],
+        [
+          269,
+          270
+        ],
+        [
+          272,
+          274
+        ],
+        [
+          276,
+          276
+        ],
+        [
+          279,
+          279
+        ],
+        [
+          281,
+          285
+        ],
+        [
+          299,
+          299
+        ],
+        [
+          307,
+          307
+        ],
+        [
+          310,
+          311
+        ],
+        [
+          314,
+          315
+        ],
+        [
+          320,
+          322
+        ],
+        [
+          324,
+          324
+        ],
+        [
+          326,
+          326
+        ],
+        [
+          331,
+          337
+        ],
+        [
+          339,
+          339
+        ],
+        [
+          341,
+          347
+        ],
+        [
+          350,
+          350
+        ],
+        [
+          353,
+          353
+        ],
+        [
+          365,
+          366
+        ],
+        [
+          368,
+          372
+        ],
+        [
+          374,
+          375
+        ],
+        [
+          377,
+          380
+        ],
+        [
+          382,
+          384
+        ],
+        [
+          386,
+          386
+        ],
+        [
+          389,
+          389
+        ],
+        [
+          391,
+          391
+        ],
+        [
+          395,
+          396
+        ],
+        [
+          399,
+          404
+        ],
+        [
+          406,
+          406
+        ],
+        [
+          408,
+          409
+        ],
+        [
+          413,
+          414
+        ],
+        [
+          416,
+          416
+        ],
+        [
+          419,
+          425
+        ],
+        [
+          427,
+          434
+        ],
+        [
+          439,
+          439
+        ],
+        [
+          442,
+          442
+        ],
+        [
+          446,
+          448
+        ],
+        [
+          452,
+          452
+        ],
+        [
+          454,
+          459
+        ],
+        [
+          461,
+          461
+        ],
+        [
+          463,
+          467
+        ],
+        [
+          469,
+          471
+        ],
+        [
+          473,
+          477
+        ],
+        [
+          480,
+          480
+        ],
+        [
+          483,
+          486
+        ],
+        [
+          488,
+          492
+        ],
+        [
+          504,
+          504
+        ],
+        [
+          508,
+          509
+        ],
+        [
+          515,
+          518
+        ],
+        [
+          520,
+          521
+        ],
+        [
+          523,
+          524
+        ],
+        [
+          526,
+          534
+        ],
+        [
+          537,
+          539
+        ],
+        [
+          541,
+          542
+        ],
+        [
+          544,
+          544
+        ],
+        [
+          546,
+          546
+        ],
+        [
+          553,
+          553
+        ],
+        [
+          559,
+          561
+        ],
+        [
+          564,
+          576
+        ],
+        [
+          578,
+          580
+        ],
+        [
+          583,
+          591
+        ],
+        [
+          593,
+          593
+        ],
+        [
+          596,
+          601
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 7,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "21c01a8bee05592304e35b60ce3f92771ae716e4ac37f85b22f325970c571cd5",
+      "currentSha256": "0b752ed21b54e0fb1e5dd52ef43e274a8d99d6cef02e07e9c615e0618ff07b22"
+    },
+    {
+      "episodeId": "S06E20",
+      "title": "The Girl Who Waited",
+      "file": "ar-improved/S06E10_the_girl_who_waited.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E20_the_girl_who_waited.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/32-10.htm",
+      "transcriptAlignment": {
+        "unmatched": 44,
+        "medium": 227,
+        "high": 341,
+        "low": 87
+      },
+      "automaticCues": 699,
+      "contextualCues": 444,
+      "contextuallyReviewedCueRanges": [
+        [
+          7,
+          8
+        ],
+        [
+          10,
+          21
+        ],
+        [
+          23,
+          23
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          29,
+          30
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          34,
+          34
+        ],
+        [
+          36,
+          40
+        ],
+        [
+          43,
+          44
+        ],
+        [
+          46,
+          48
+        ],
+        [
+          51,
+          60
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          67,
+          67
+        ],
+        [
+          69,
+          70
+        ],
+        [
+          72,
+          72
+        ],
+        [
+          74,
+          75
+        ],
+        [
+          78,
+          78
+        ],
+        [
+          80,
+          84
+        ],
+        [
+          86,
+          87
+        ],
+        [
+          92,
+          92
+        ],
+        [
+          95,
+          95
+        ],
+        [
+          99,
+          99
+        ],
+        [
+          101,
+          102
+        ],
+        [
+          105,
+          106
+        ],
+        [
+          108,
+          108
+        ],
+        [
+          110,
+          111
+        ],
+        [
+          113,
+          113
+        ],
+        [
+          115,
+          119
+        ],
+        [
+          122,
+          122
+        ],
+        [
+          124,
+          128
+        ],
+        [
+          132,
+          137
+        ],
+        [
+          141,
+          141
+        ],
+        [
+          144,
+          144
+        ],
+        [
+          149,
+          149
+        ],
+        [
+          151,
+          152
+        ],
+        [
+          154,
+          163
+        ],
+        [
+          170,
+          171
+        ],
+        [
+          173,
+          176
+        ],
+        [
+          178,
+          179
+        ],
+        [
+          181,
+          182
+        ],
+        [
+          191,
+          191
+        ],
+        [
+          195,
+          195
+        ],
+        [
+          198,
+          200
+        ],
+        [
+          204,
+          206
+        ],
+        [
+          209,
+          209
+        ],
+        [
+          215,
+          216
+        ],
+        [
+          218,
+          223
+        ],
+        [
+          227,
+          227
+        ],
+        [
+          229,
+          229
+        ],
+        [
+          231,
+          232
+        ],
+        [
+          234,
+          235
+        ],
+        [
+          240,
+          240
+        ],
+        [
+          242,
+          242
+        ],
+        [
+          244,
+          244
+        ],
+        [
+          246,
+          248
+        ],
+        [
+          250,
+          254
+        ],
+        [
+          257,
+          261
+        ],
+        [
+          264,
+          265
+        ],
+        [
+          267,
+          269
+        ],
+        [
+          271,
+          277
+        ],
+        [
+          279,
+          279
+        ],
+        [
+          281,
+          283
+        ],
+        [
+          285,
+          285
+        ],
+        [
+          289,
+          289
+        ],
+        [
+          293,
+          296
+        ],
+        [
+          300,
+          306
+        ],
+        [
+          309,
+          312
+        ],
+        [
+          314,
+          317
+        ],
+        [
+          320,
+          328
+        ],
+        [
+          330,
+          332
+        ],
+        [
+          334,
+          334
+        ],
+        [
+          336,
+          340
+        ],
+        [
+          343,
+          343
+        ],
+        [
+          345,
+          346
+        ],
+        [
+          352,
+          354
+        ],
+        [
+          356,
+          356
+        ],
+        [
+          359,
+          359
+        ],
+        [
+          361,
+          361
+        ],
+        [
+          364,
+          365
+        ],
+        [
+          367,
+          368
+        ],
+        [
+          370,
+          370
+        ],
+        [
+          372,
+          377
+        ],
+        [
+          379,
+          384
+        ],
+        [
+          386,
+          386
+        ],
+        [
+          388,
+          399
+        ],
+        [
+          405,
+          410
+        ],
+        [
+          412,
+          422
+        ],
+        [
+          425,
+          425
+        ],
+        [
+          428,
+          430
+        ],
+        [
+          433,
+          439
+        ],
+        [
+          441,
+          441
+        ],
+        [
+          444,
+          449
+        ],
+        [
+          451,
+          451
+        ],
+        [
+          453,
+          453
+        ],
+        [
+          455,
+          455
+        ],
+        [
+          462,
+          462
+        ],
+        [
+          464,
+          465
+        ],
+        [
+          467,
+          467
+        ],
+        [
+          469,
+          470
+        ],
+        [
+          474,
+          474
+        ],
+        [
+          476,
+          476
+        ],
+        [
+          478,
+          480
+        ],
+        [
+          484,
+          489
+        ],
+        [
+          491,
+          500
+        ],
+        [
+          502,
+          504
+        ],
+        [
+          506,
+          509
+        ],
+        [
+          511,
+          518
+        ],
+        [
+          523,
+          523
+        ],
+        [
+          525,
+          531
+        ],
+        [
+          533,
+          533
+        ],
+        [
+          535,
+          535
+        ],
+        [
+          538,
+          538
+        ],
+        [
+          540,
+          541
+        ],
+        [
+          543,
+          545
+        ],
+        [
+          547,
+          550
+        ],
+        [
+          553,
+          553
+        ],
+        [
+          556,
+          556
+        ],
+        [
+          560,
+          560
+        ],
+        [
+          567,
+          570
+        ],
+        [
+          574,
+          584
+        ],
+        [
+          586,
+          586
+        ],
+        [
+          588,
+          588
+        ],
+        [
+          590,
+          590
+        ],
+        [
+          592,
+          592
+        ],
+        [
+          594,
+          595
+        ],
+        [
+          597,
+          600
+        ],
+        [
+          603,
+          604
+        ],
+        [
+          609,
+          613
+        ],
+        [
+          615,
+          618
+        ],
+        [
+          620,
+          625
+        ],
+        [
+          628,
+          630
+        ],
+        [
+          632,
+          634
+        ],
+        [
+          636,
+          643
+        ],
+        [
+          646,
+          647
+        ],
+        [
+          649,
+          654
+        ],
+        [
+          656,
+          658
+        ],
+        [
+          660,
+          660
+        ],
+        [
+          662,
+          689
+        ],
+        [
+          692,
+          692
+        ],
+        [
+          694,
+          695
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 1,
+      "fullyContextuallyReviewed": false,
+      "applied": 13,
+      "pendingVerificationIds": [
+        "S06E20-I-540"
+      ],
+      "preCorrectionSha256": "551b87a9e930b79a7b072a9139abee21e4841b2e74e6425d234f3bd8fcacf77f",
+      "currentSha256": "9b2c267a33a80e8d3ab1bc82310e0030000b1992a35065884bb8a86b218e643c"
+    }
+  ],
+  "approval": "audit/arabic-pronoun-batches/series-06-03-approval.json",
+  "backup": ".recovery-backups/2026-12-06-arabic-pronouns-series-06-03/original",
+  "reviewPacket": ".subtitle-audit-cache/pronoun-hybrid/project-020.json",
+  "targetedPacket": ".subtitle-audit-cache/pronoun-hybrid/project-020-targeted.json",
+  "expandedSceneCues": ".subtitle-audit-cache/pronoun-hybrid/project-020-scene-cues.json",
+  "findings": [
+    {
+      "id": "S06E16-I-17",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 17,
+      "start": "00:00:43,440",
+      "end": "00:00:44,920",
+      "currentArabic": "قل لي من أنت.",
+      "proposedArabic": "أخبريني من أنتِ.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "River Song",
+      "explanation": "The opening recap repeats the Doctor's request for River to identify herself in A Good Man Goes to War.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 18,
+        "text": "Tell me who you are.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E16-I-34",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 34,
+      "start": "00:02:15,520",
+      "end": "00:02:17,880",
+      "currentArabic": "أنت تعرف من ستصبح عندما تكبر.",
+      "proposedArabic": "أنتِ تعرفين من ستصبح عندما تكبر.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The Doctor hands the newspaper to Rory, then turns to hug Amy and reassure her about Melody. Amy answers him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 37,
+        "text": "You know who she grows up to be.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E16-I-35",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 35,
+      "start": "00:02:18,320",
+      "end": "00:02:21,320",
+      "currentArabic": "إذًا تعرف أنني سأجدها.",
+      "proposedArabic": "إذًا تعرفين أنني سأجدها.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The Doctor continues his reassurance to Amy. Amy replies that he has not found Melody yet.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 38,
+        "text": "So you know I will find her.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E16-I-140",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 140,
+      "start": "00:08:39,280",
+      "end": "00:08:41,040",
+      "currentArabic": "- اركض!\n- نعم أيها القبطان.",
+      "proposedArabic": "- اركضي!\n- نعم أيها القبطان.",
+      "speaker": "Captain Carter",
+      "recipientOrReferent": "Harriet",
+      "explanation": "Carter tells Harriet to hurry to the eye. She immediately answers him, and Carter tells the others what she is doing.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 152,
+        "text": "-Run!\n-Yes, Captain.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E16-I-147",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 147,
+      "start": "00:09:21,680",
+      "end": "00:09:24,080",
+      "currentArabic": "مرحبًا. أنت غير مخول.",
+      "proposedArabic": "مرحبًا. أنتِ غير مخوّلة.",
+      "speaker": "Antibody",
+      "recipientOrReferent": "Harriet",
+      "explanation": "The antibody addresses Harriet after her access monitor turns red.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 160,
+        "text": "MAN: Welcome. You are unauthorised.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E16-I-152",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 152,
+      "start": "00:09:35,480",
+      "end": "00:09:38,760",
+      "currentArabic": "أنت مخول. سيستمر وجودك.",
+      "proposedArabic": "أنتِ مخوّلة. سيستمر وجودك.",
+      "speaker": "Antibody",
+      "recipientOrReferent": "Harriet",
+      "explanation": "The antibody confirms Harriet's access after her monitor turns green and she identifies herself as staff.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 165,
+        "text": "You are authorised.\nYour existence will continue.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E16-I-269",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 269,
+      "start": "00:17:30,880",
+      "end": "00:17:34,960",
+      "currentArabic": "وأترون؟ سار كل شيء على ما يرام في النهاية، أليس كذلك؟",
+      "proposedArabic": "وأتريان؟ سار كل شيء على ما يرام في النهاية، أليس كذلك؟",
+      "speaker": "Mels / Melody Pond",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "Mels has just said she is glad to have found both of her parents and tells the two of them that things worked out.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 289,
+        "text": "And you see?\nIt all worked out in the end, didn't it?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E16-I-318",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 318,
+      "start": "00:20:22,640",
+      "end": "00:20:25,320",
+      "currentArabic": "ما إن عرفت أنك قادم، رتبت المكان قليلًا.",
+      "proposedArabic": "ما إن عرفت أنكِ قادمة، رتبت المكان قليلًا.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "River Song",
+      "explanation": "The Doctor explains to Melody after her regeneration that he anticipated her trying to shoot him. She replies that she knew.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 343,
+        "text": "As soon as I knew you were coming,\nI tidied up a bit.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E16-I-321",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 321,
+      "start": "00:20:33,080",
+      "end": "00:20:34,080",
+      "currentArabic": "أعرف أنك تعرف.",
+      "proposedArabic": "أعرف أنكِ تعرفين.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "River Song",
+      "explanation": "The Doctor continues his reply to Melody while she holds him at gunpoint.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 346,
+        "text": "I know you know.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E16-I-374",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 374,
+      "start": "00:23:18,400",
+      "end": "00:23:20,320",
+      "currentArabic": "اخرس، أنا أحتضر.",
+      "proposedArabic": null,
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond or both companions",
+      "explanation": "The Doctor responds to Amy's objection, then cuts off any protest about his remark. Both Amy and Rory are there, and the transcript does not specify the final addressee.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 402,
+        "text": "Oh, shut up, I'm dying.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E16-I-501",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 501,
+      "start": "00:30:38,000",
+      "end": "00:30:39,880",
+      "currentArabic": "لست مذنبا بأي شيء.",
+      "proposedArabic": "لستما مذنبين بأي شيء.",
+      "speaker": "Jim",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "Jim has just activated access for both Amy and Rory and welcomes both aboard.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 538,
+        "text": "You're not guilty of anything.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E16-I-545",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 545,
+      "start": "00:32:52,200",
+      "end": "00:32:54,720",
+      "currentArabic": "لا تلمسها! لا تؤذها بأي شكل!",
+      "proposedArabic": null,
+      "speaker": "The Doctor",
+      "recipientOrReferent": "The Teselecta or its crew",
+      "explanation": "The Doctor protests when the Teselecta captures River. The target of the warning can be the machine or its operators aboard it.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 586,
+        "text": "Don't you touch her!\nDo not harm her in any way!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E16-I-579",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 579,
+      "start": "00:34:47,640",
+      "end": "00:34:50,360",
+      "currentArabic": "قل: \"الوصول إلى السجلات الشخصية، الدكتور\".",
+      "proposedArabic": "قولي: \"الوصول إلى السجلات الشخصية، الدكتور\".",
+      "speaker": "Jim",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "Jim explains that Amy has access as Melody's relative and tells her how to request the Doctor's records.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 623,
+        "text": "Say, \"Access personal records,\nthe Doctor.\"”",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E16-I-595",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 595,
+      "start": "00:35:31,120",
+      "end": "00:35:33,160",
+      "currentArabic": "يا لها من فائدة عظيمة، أيها الأحمر الضخم!",
+      "proposedArabic": "يا لها من فائدة عظيمة، أيتها الحمراء الضخمة!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Teselecta in Amy's form",
+      "explanation": "The Doctor addresses the Teselecta's red-haired Amy projection immediately after it fails to answer his question.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 640,
+        "text": "Oh, well, fat load of use that is,\nyou big ginge!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E16-I-609",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 609,
+      "start": "00:36:13,320",
+      "end": "00:36:15,720",
+      "currentArabic": "هذا أنا. هذا أنا أتحدث فعلا. ماذا نفعل؟",
+      "proposedArabic": "هذه أنا. أنا من تتحدث فعلًا. ماذا نفعل؟",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Amy uses the Teselecta to tell the Doctor that he is now hearing her own voice.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 657,
+        "text": "This is me. This is me actually talking.\nWhat do we do?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E16-I-610",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 610,
+      "start": "00:36:15,800",
+      "end": "00:36:18,320",
+      "currentArabic": "أوقفوهم فحسب. إنها ابنتكما.",
+      "proposedArabic": "أوقفاهم فحسب. إنها ابنتكما.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "The Doctor urges both parents to stop the operators. He refers to Melody as the daughter of both.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 658,
+        "text": "Just stop them. She's your daughter.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E16-I-611",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 611,
+      "start": "00:36:18,840",
+      "end": "00:36:20,000",
+      "currentArabic": "أوقفوهم فحسب!",
+      "proposedArabic": "أوقفاهم فحسب!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "The Doctor repeats the same command addressed to both of Melody's parents.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 659,
+        "text": "Just stop them!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E16-I-615",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 615,
+      "start": "00:36:26,560",
+      "end": "00:36:29,400",
+      "currentArabic": "إنها ابنتكما. أوقفوهم فحسب.",
+      "proposedArabic": "إنها ابنتكما. أوقفاهم فحسب.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "The recording repeats the Doctor's instruction to Amy and Rory.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 663,
+        "text": "She is your daughter. Just stop them.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E16-I-618",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 618,
+      "start": "00:36:43,040",
+      "end": "00:36:46,720",
+      "currentArabic": "أنت غير مخول.",
+      "proposedArabic": "أنتِ غير مخوّلة.",
+      "speaker": "Antibody",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "Amy disables her own wrist monitor, and the antibody addresses her just before she gives Carter an ultimatum.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 667,
+        "text": "You are unauthorised.\nYour death will now be implemented.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E16-I-650",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 650,
+      "start": "00:38:41,920",
+      "end": "00:38:43,320",
+      "currentArabic": "ما زلتِ تهتمين.",
+      "proposedArabic": "ما زلتَ تهتم.",
+      "speaker": "River Song",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "River watches the dying Doctor try to help Amy and Rory and tells him that he still cares.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 701,
+        "text": "you still care.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E16-I-704",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 704,
+      "start": "00:42:24,720",
+      "end": "00:42:28,040",
+      "currentArabic": "هل ما زلت تعمل؟ لأنني ما زلت قريبة لها.",
+      "proposedArabic": "هل ما زلتِ تعملين؟ لأنني ما زلت قريبة لها.",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Teselecta in Amy's form",
+      "explanation": "Amy checks whether the Teselecta's Amy projection is still working and invokes her access as Melody's relative.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 757,
+        "text": "Are you still working?\nBecause I'm still a relative.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E16-I-705",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 705,
+      "start": "00:42:28,880",
+      "end": "00:42:30,960",
+      "currentArabic": "افتح ملفات ريفر سونغ.",
+      "proposedArabic": "افتحي ملفات ريفر سونغ.",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Teselecta in Amy's form",
+      "explanation": "Amy directs the same projection to open River's files.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 758,
+        "text": "Access files on River Song.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E16-I-707",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 707,
+      "start": "00:42:33,320",
+      "end": "00:42:34,720",
+      "currentArabic": "أرني إياها.",
+      "proposedArabic": "أريني إياها.",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Teselecta in Amy's form",
+      "explanation": "Amy asks the projection to show her River after it reports that the records are available.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 760,
+        "text": "Show me her.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E16-I-708",
+      "episodeId": "S06E16",
+      "title": "Let's Kill Hitler",
+      "subtitleFile": "ar-improved/S06E08_lets_kill_hitler.improved.ar.srt",
+      "cue": 708,
+      "start": "00:42:35,320",
+      "end": "00:42:37,040",
+      "currentArabic": "أرني ريفر سونغ.",
+      "proposedArabic": "أريني ريفر سونغ.",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Teselecta in Amy's form",
+      "explanation": "Amy repeats the command to the projection, using River's name.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_lets_kill_hitler.srt",
+        "cue": 761,
+        "text": "Show me River Song.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-8.htm"
+      ]
+    },
+    {
+      "id": "S06E17-I-18",
+      "episodeId": "S06E17",
+      "title": "Night Terrors",
+      "subtitleFile": "ar-improved/S06E09_night_terrors.improved.ar.srt",
+      "cue": 18,
+      "start": "00:01:46,560",
+      "end": "00:01:49,640",
+      "currentArabic": "أنا قلقة عليه، لماذا هو مرعوب طوال الوقت؟",
+      "proposedArabic": "أنا قلق عليه، لماذا هو مرعوب طوال الوقت؟",
+      "speaker": "Alex",
+      "recipientOrReferent": "Claire",
+      "explanation": "George's father Alex tells Claire that he is worried about George.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E17_night_terrors.srt",
+        "cue": 22,
+        "text": "I'm worried about him,\nwhy is he terrified all the time?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-9.htm"
+      ]
+    },
+    {
+      "id": "S06E17-I-55",
+      "episodeId": "S06E17",
+      "title": "Night Terrors",
+      "subtitleFile": "ar-improved/S06E09_night_terrors.improved.ar.srt",
+      "cue": 55,
+      "start": "00:05:19,040",
+      "end": "00:05:21,400",
+      "currentArabic": "آه، نعم، لا، آسف، كنت أتساءل فقط إن كنتم تعرضتم لأي إزعاج",
+      "proposedArabic": "آه، نعم، لا، آسفة، كنت أتساءل فقط إن كنتم تعرضتم لأي إزعاج",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Julie",
+      "explanation": "Amy apologizes to Julie before asking about disturbances in the building.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E17_night_terrors.srt",
+        "cue": 67,
+        "text": "Um, yeah, no, sorry, I was just\nwondering if you've had any bother",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-9.htm"
+      ]
+    },
+    {
+      "id": "S06E17-I-59",
+      "episodeId": "S06E17",
+      "title": "Night Terrors",
+      "subtitleFile": "ar-improved/S06E09_night_terrors.improved.ar.srt",
+      "cue": 59,
+      "start": "00:05:27,960",
+      "end": "00:05:30,040",
+      "currentArabic": "- إزعاج؟ ماذا تقصد؟\n- حسنًا، أقصد...",
+      "proposedArabic": "- إزعاج؟ ماذا تقصدين؟\n- حسنًا، أقصد...",
+      "speaker": "Julie (first line)",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "Julie asks Amy what she means, and Amy begins to explain.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E17_night_terrors.srt",
+        "cue": 71,
+        "text": "-Bother? What do you mean?\n-Well, I mean...",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-9.htm"
+      ]
+    },
+    {
+      "id": "S06E17-I-80",
+      "episodeId": "S06E17",
+      "title": "Night Terrors",
+      "subtitleFile": "ar-improved/S06E09_night_terrors.improved.ar.srt",
+      "cue": 80,
+      "start": "00:07:11,160",
+      "end": "00:07:13,480",
+      "currentArabic": "همم، جرب الطابق الأدنى التالي. أراك لاحقًا.",
+      "proposedArabic": "همم، جرّبي الطابق الأدنى التالي. أراك لاحقًا.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "Amy asks whether her report of scary children counts. The Doctor tells Amy to try the next floor, and she acknowledges him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E17_night_terrors.srt",
+        "cue": 95,
+        "text": "Hmm, try the next floor down.\nCatch you later.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-9.htm"
+      ]
+    },
+    {
+      "id": "S06E17-I-253",
+      "episodeId": "S06E17",
+      "title": "Night Terrors",
+      "subtitleFile": "ar-improved/S06E09_night_terrors.improved.ar.srt",
+      "cue": 253,
+      "start": "00:19:36,640",
+      "end": "00:19:39,120",
+      "currentArabic": "- ماذا؟\n- انظري، العقارب. إنها مرسومة.",
+      "proposedArabic": "- ماذا؟\n- انظر، العقارب. إنها مرسومة.",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "Rory asks what is wrong with the clock. Amy directs his attention to the painted hands.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E17_night_terrors.srt",
+        "cue": 285,
+        "text": "-What?\n-Look, the hands. They're painted on.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-9.htm"
+      ]
+    },
+    {
+      "id": "S06E17-I-448",
+      "episodeId": "S06E17",
+      "title": "Night Terrors",
+      "subtitleFile": "ar-improved/S06E09_night_terrors.improved.ar.srt",
+      "cue": 448,
+      "start": "00:33:18,840",
+      "end": "00:33:21,800",
+      "currentArabic": "-روري، روري!\n-إيمي! ابتعدي.",
+      "proposedArabic": "-روري، روري!\n-إيمي! ابتعد عنها.",
+      "speaker": "Rory Williams (second line)",
+      "recipientOrReferent": "The Purcell doll",
+      "explanation": "Rory calls Amy's name and orders the Purcell doll, which is holding her, to let go.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E17_night_terrors.srt",
+        "cue": 516,
+        "text": "-AMY: Rory, Rory!\n-Amy! Get off.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-9.htm"
+      ]
+    },
+    {
+      "id": "S06E17-I-585",
+      "episodeId": "S06E17",
+      "title": "Night Terrors",
+      "subtitleFile": "ar-improved/S06E09_night_terrors.improved.ar.srt",
+      "cue": 585,
+      "start": "00:41:10,120",
+      "end": "00:41:11,880",
+      "currentArabic": "- نعم.\n- إلى أين تريدون الذهاب؟",
+      "proposedArabic": "- نعم.\n- إلى أين تريدان الذهاب؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "The Doctor asks both companions where they want to go. Amy hesitates, and Rory comments on the difficulty of choosing.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E17_night_terrors.srt",
+        "cue": 677,
+        "text": "-RORY: Yeah.\n-Where do you want to go?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-9.htm"
+      ]
+    },
+    {
+      "id": "S06E20-I-12",
+      "episodeId": "S06E20",
+      "title": "The Girl Who Waited",
+      "subtitleFile": "ar-improved/S06E10_the_girl_who_waited.improved.ar.srt",
+      "cue": 12,
+      "start": "00:00:23,000",
+      "end": "00:00:27,520",
+      "currentArabic": "أبلاباتشيا. أقدم لكم غروب الشمس، والأبراج، والأعمدة الفضية الشاهقة.",
+      "proposedArabic": "أبلاباتشيا. أقدم لكما غروب الشمس، والأبراج، والأعمدة الفضية الشاهقة.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "The Doctor presents the destination to the two companions travelling with him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E20_the_girl_who_waited.srt",
+        "cue": 12,
+        "text": "Appalapachia. I give you sunsets,\nspires, soaring silver colonnades.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-10.htm"
+      ]
+    },
+    {
+      "id": "S06E20-I-13",
+      "episodeId": "S06E20",
+      "title": "The Girl Who Waited",
+      "subtitleFile": "ar-improved/S06E10_the_girl_who_waited.improved.ar.srt",
+      "cue": 13,
+      "start": "00:00:27,600",
+      "end": "00:00:30,200",
+      "currentArabic": "أقدم لكم...",
+      "proposedArabic": "أقدم لكما...",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "The Doctor continues his introduction to Amy and Rory while opening the TARDIS doors.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E20_the_girl_who_waited.srt",
+        "cue": 13,
+        "text": "I give you...",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-10.htm"
+      ]
+    },
+    {
+      "id": "S06E20-I-15",
+      "episodeId": "S06E20",
+      "title": "The Girl Who Waited",
+      "subtitleFile": "ar-improved/S06E10_the_girl_who_waited.improved.ar.srt",
+      "cue": 15,
+      "start": "00:00:33,040",
+      "end": "00:00:35,200",
+      "currentArabic": "أبوابا، نعم. أقدم لكم أبوابا.",
+      "proposedArabic": "أبوابا، نعم. أقدم لكما أبوابا.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "The Doctor continues speaking to Amy and Rory when the doors reveal another door.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E20_the_girl_who_waited.srt",
+        "cue": 15,
+        "text": "Doors, yes. I give you doors.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-10.htm"
+      ]
+    },
+    {
+      "id": "S06E20-I-16",
+      "episodeId": "S06E20",
+      "title": "The Girl Who Waited",
+      "subtitleFile": "ar-improved/S06E10_the_girl_who_waited.improved.ar.srt",
+      "cue": 16,
+      "start": "00:00:35,280",
+      "end": "00:00:38,160",
+      "currentArabic": "لكن على الجانب الآخر من تلك الأبواب، أقدم لكم غروب الشمس والأبراج،",
+      "proposedArabic": "لكن على الجانب الآخر من تلك الأبواب، أقدم لكما غروب الشمس والأبراج،",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "The Doctor finishes the introduction to both companions in the white arrival space.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E20_the_girl_who_waited.srt",
+        "cue": 16,
+        "text": "But on the other side of those doors,\nI give you sunsets, spires,",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-10.htm"
+      ]
+    },
+    {
+      "id": "S06E20-I-95",
+      "episodeId": "S06E20",
+      "title": "The Girl Who Waited",
+      "subtitleFile": "ar-improved/S06E10_the_girl_who_waited.improved.ar.srt",
+      "cue": 95,
+      "start": "00:05:21,040",
+      "end": "00:05:23,080",
+      "currentArabic": "منطقة معقمة، أنا آمنة.",
+      "proposedArabic": "منطقة معقمة، أنا آمن.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "The Doctor describes himself as safe in the sterile area after the Handbot's announcement.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E20_the_girl_who_waited.srt",
+        "cue": 98,
+        "text": "Sterile area, I'm safe.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-10.htm"
+      ]
+    },
+    {
+      "id": "S06E20-I-206",
+      "episodeId": "S06E20",
+      "title": "The Girl Who Waited",
+      "subtitleFile": "ar-improved/S06E10_the_girl_who_waited.improved.ar.srt",
+      "cue": 206,
+      "start": "00:12:15,520",
+      "end": "00:12:17,120",
+      "currentArabic": "شش! أطفئ ذلك الضوء!",
+      "proposedArabic": "شش! أطفئي ذلك الضوء!",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "The Two-Streams Interface",
+      "explanation": "Amy asks the same female-voiced Interface that has just acknowledged her to turn off the light.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E20_the_girl_who_waited.srt",
+        "cue": 212,
+        "text": "Shh! Turn that light off!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-10.htm"
+      ]
+    },
+    {
+      "id": "S06E20-I-415",
+      "episodeId": "S06E20",
+      "title": "The Girl Who Waited",
+      "subtitleFile": "ar-improved/S06E10_the_girl_who_waited.improved.ar.srt",
+      "cue": 415,
+      "start": "00:24:54,480",
+      "end": "00:24:57,400",
+      "currentArabic": "إنها أنا. كلانا أنا.",
+      "proposedArabic": "إنها أنا. كلتانا أنا.",
+      "speaker": "Older Amy Pond",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "Older Amy tells Rory that she and her younger self are both Amy.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E20_the_girl_who_waited.srt",
+        "cue": 428,
+        "text": "She is me. We're both me.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-10.htm"
+      ]
+    },
+    {
+      "id": "S06E20-I-540",
+      "episodeId": "S06E20",
+      "title": "The Girl Who Waited",
+      "subtitleFile": "ar-improved/S06E10_the_girl_who_waited.improved.ar.srt",
+      "cue": 540,
+      "start": "00:33:23,720",
+      "end": "00:33:26,400",
+      "currentArabic": "بعد أن نعيد توجيهه، سيكون أمامكم عشر دقائق للعودة إلى التارديس.",
+      "proposedArabic": null,
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Rory or all three travellers",
+      "explanation": "The Doctor has been giving Rory instructions for the regulator, but the deadline applies to both Amys as well. The transcript does not resolve whether he expands the address.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E20_the_girl_who_waited.srt",
+        "cue": 557,
+        "text": "After we reroute it, you'll have\n10 minutes to get back to the Tardis.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-10.htm"
+      ]
+    },
+    {
+      "id": "S06E20-I-618",
+      "episodeId": "S06E20",
+      "title": "The Girl Who Waited",
+      "subtitleFile": "ar-improved/S06E10_the_girl_who_waited.improved.ar.srt",
+      "cue": 618,
+      "start": "00:37:20,760",
+      "end": "00:37:22,800",
+      "currentArabic": "- هس.\n- لا تتظاهري بالخجل الآن.",
+      "proposedArabic": "- هس.\n- لا تتظاهر بالخجل الآن.",
+      "speaker": "Older Amy Pond",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "Older Amy teases Rory after he asks her to stop flirting with him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E20_the_girl_who_waited.srt",
+        "cue": 637,
+        "text": "-Shh.\n-Don't get coy now.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-10.htm"
+      ]
+    },
+    {
+      "id": "S06E20-I-656",
+      "episodeId": "S06E20",
+      "title": "The Girl Who Waited",
+      "subtitleFile": "ar-improved/S06E10_the_girl_who_waited.improved.ar.srt",
+      "cue": 656,
+      "start": "00:41:25,320",
+      "end": "00:41:27,800",
+      "currentArabic": "أنا آسفة. لا أستطيع تحمل هذا.",
+      "proposedArabic": "أنا آسف. لا أستطيع تحمل هذا.",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "Older Amy Pond",
+      "explanation": "Rory apologizes while struggling with the decision to leave Older Amy outside the TARDIS.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E20_the_girl_who_waited.srt",
+        "cue": 679,
+        "text": "(SOBBING)\nI'm sorry. I can't deal with this.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-10.htm"
+      ]
+    },
+    {
+      "id": "S06E20-I-673",
+      "episodeId": "S06E20",
+      "title": "The Girl Who Waited",
+      "subtitleFile": "ar-improved/S06E10_the_girl_who_waited.improved.ar.srt",
+      "cue": 673,
+      "start": "00:42:47,840",
+      "end": "00:42:51,160",
+      "currentArabic": "لا تقلق.\nهذا من باب الرحمة.",
+      "proposedArabic": "لا تقلقي.\nهذا من باب الرحمة.",
+      "speaker": "Handbot",
+      "recipientOrReferent": "Older Amy Pond",
+      "explanation": "The Handbot approaches Older Amy, who is alone outside the TARDIS.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E20_the_girl_who_waited.srt",
+        "cue": 698,
+        "text": "HANDBOT: Do not be alarmed.\nThis is a kindness.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-10.htm"
+      ]
+    },
+    {
+      "id": "S06E20-I-674",
+      "episodeId": "S06E20",
+      "title": "The Girl Who Waited",
+      "subtitleFile": "ar-improved/S06E10_the_girl_who_waited.improved.ar.srt",
+      "cue": 674,
+      "start": "00:42:53,640",
+      "end": "00:42:56,720",
+      "currentArabic": "لا تقلق. هذا من باب الرحمة.",
+      "proposedArabic": "لا تقلقي. هذا من باب الرحمة.",
+      "speaker": "Handbot",
+      "recipientOrReferent": "Older Amy Pond",
+      "explanation": "The Handbot repeats the reassurance to Older Amy.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E20_the_girl_who_waited.srt",
+        "cue": 699,
+        "text": "Do not be alarmed. This is a kindness.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-10.htm"
+      ]
+    },
+    {
+      "id": "S06E20-I-677",
+      "episodeId": "S06E20",
+      "title": "The Girl Who Waited",
+      "subtitleFile": "ar-improved/S06E10_the_girl_who_waited.improved.ar.srt",
+      "cue": 677,
+      "start": "00:43:08,080",
+      "end": "00:43:09,360",
+      "currentArabic": "أرني الأرض.",
+      "proposedArabic": "أريني الأرض.",
+      "speaker": "Older Amy Pond",
+      "recipientOrReferent": "The Two-Streams Interface",
+      "explanation": "Older Amy summons the female-voiced Interface and asks it to show her Earth.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E20_the_girl_who_waited.srt",
+        "cue": 702,
+        "text": "Show me Earth.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-10.htm"
+      ]
+    },
+    {
+      "id": "S06E20-I-678",
+      "episodeId": "S06E20",
+      "title": "The Girl Who Waited",
+      "subtitleFile": "ar-improved/S06E10_the_girl_who_waited.improved.ar.srt",
+      "cue": 678,
+      "start": "00:43:11,640",
+      "end": "00:43:12,880",
+      "currentArabic": "أرني الوطن.",
+      "proposedArabic": "أريني الوطن.",
+      "speaker": "Older Amy Pond",
+      "recipientOrReferent": "The Two-Streams Interface",
+      "explanation": "Older Amy continues addressing the Interface, asking to see home.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E20_the_girl_who_waited.srt",
+        "cue": 703,
+        "text": "Show me home.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-10.htm"
+      ]
+    }
+  ],
+  "validation": {
+    "syntax": "Passed.",
+    "productionCheck": "Passed with zero failures and warnings.",
+    "improvedArabic": "Passed with zero failures and warnings.",
+    "torrent": "Passed, eight accepted with zero warnings. Generated report saved under the batch backup.",
+    "scopedModeration": "2,077 cues, zero failures. The 1,853 existing advisories were identical before and after.",
+    "repositoryModeration": "52,672 Torchwood cues, zero failures and 44,402 existing advisories across 80 files.",
+    "gitWhitespace": "The batch passed the default diff check. The full diff passed the CRLF-aware check. The default full diff flags pre-existing CRLF lines.",
+    "cueVerification": "Production bytes matched staged approvals for all 42 edits. Cue segmentation, numbering, timing, BOM, UTF-8, line endings and BiDi controls verified.",
+    "warningEvidence": "Exactly three Arabic source hashes refreshed, with all existing warning evidence preserved.",
+    "preservation": "Verified production hashes for all 87 previously completed files.",
+    "resume": "Three post-correction cache hits with no reviewed cue selected again."
+  }
+}

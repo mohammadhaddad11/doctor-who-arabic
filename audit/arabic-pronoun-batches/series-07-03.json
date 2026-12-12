@@ -1,0 +1,1871 @@
+{
+  "id": "series-07-03",
+  "date": "2026-12-08",
+  "type": "completed_targeted_correction",
+  "episodes": [
+    {
+      "episodeId": "S07E19",
+      "title": "Cold War",
+      "file": "ar-improved/S07E09_cold_war.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E19_cold_war.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/33-9.htm",
+      "transcriptAlignment": {
+        "high": 242,
+        "medium": 140,
+        "low": 176,
+        "unmatched": 36
+      },
+      "automaticCues": 594,
+      "contextualCues": 293,
+      "contextuallyReviewedCueRanges": [
+        [
+          24,
+          24
+        ],
+        [
+          31,
+          34
+        ],
+        [
+          37,
+          37
+        ],
+        [
+          40,
+          41
+        ],
+        [
+          43,
+          43
+        ],
+        [
+          45,
+          48
+        ],
+        [
+          50,
+          51
+        ],
+        [
+          53,
+          53
+        ],
+        [
+          55,
+          57
+        ],
+        [
+          60,
+          61
+        ],
+        [
+          79,
+          80
+        ],
+        [
+          84,
+          84
+        ],
+        [
+          86,
+          86
+        ],
+        [
+          88,
+          92
+        ],
+        [
+          94,
+          97
+        ],
+        [
+          99,
+          99
+        ],
+        [
+          101,
+          103
+        ],
+        [
+          110,
+          110
+        ],
+        [
+          116,
+          119
+        ],
+        [
+          121,
+          123
+        ],
+        [
+          126,
+          129
+        ],
+        [
+          134,
+          134
+        ],
+        [
+          136,
+          139
+        ],
+        [
+          144,
+          144
+        ],
+        [
+          147,
+          147
+        ],
+        [
+          153,
+          158
+        ],
+        [
+          160,
+          160
+        ],
+        [
+          166,
+          168
+        ],
+        [
+          170,
+          172
+        ],
+        [
+          176,
+          177
+        ],
+        [
+          187,
+          187
+        ],
+        [
+          189,
+          190
+        ],
+        [
+          192,
+          192
+        ],
+        [
+          195,
+          197
+        ],
+        [
+          200,
+          200
+        ],
+        [
+          203,
+          215
+        ],
+        [
+          217,
+          217
+        ],
+        [
+          220,
+          220
+        ],
+        [
+          222,
+          222
+        ],
+        [
+          224,
+          227
+        ],
+        [
+          229,
+          231
+        ],
+        [
+          233,
+          233
+        ],
+        [
+          236,
+          243
+        ],
+        [
+          246,
+          247
+        ],
+        [
+          249,
+          250
+        ],
+        [
+          252,
+          253
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          258,
+          258
+        ],
+        [
+          260,
+          260
+        ],
+        [
+          262,
+          262
+        ],
+        [
+          264,
+          266
+        ],
+        [
+          269,
+          271
+        ],
+        [
+          276,
+          276
+        ],
+        [
+          281,
+          286
+        ],
+        [
+          292,
+          293
+        ],
+        [
+          296,
+          296
+        ],
+        [
+          303,
+          305
+        ],
+        [
+          309,
+          309
+        ],
+        [
+          316,
+          318
+        ],
+        [
+          321,
+          321
+        ],
+        [
+          325,
+          326
+        ],
+        [
+          328,
+          328
+        ],
+        [
+          330,
+          331
+        ],
+        [
+          333,
+          333
+        ],
+        [
+          344,
+          349
+        ],
+        [
+          351,
+          353
+        ],
+        [
+          358,
+          358
+        ],
+        [
+          360,
+          361
+        ],
+        [
+          363,
+          363
+        ],
+        [
+          366,
+          368
+        ],
+        [
+          371,
+          371
+        ],
+        [
+          375,
+          375
+        ],
+        [
+          377,
+          378
+        ],
+        [
+          380,
+          380
+        ],
+        [
+          383,
+          383
+        ],
+        [
+          385,
+          386
+        ],
+        [
+          388,
+          392
+        ],
+        [
+          395,
+          396
+        ],
+        [
+          399,
+          399
+        ],
+        [
+          401,
+          401
+        ],
+        [
+          403,
+          404
+        ],
+        [
+          407,
+          407
+        ],
+        [
+          409,
+          415
+        ],
+        [
+          419,
+          419
+        ],
+        [
+          425,
+          425
+        ],
+        [
+          432,
+          432
+        ],
+        [
+          434,
+          435
+        ],
+        [
+          437,
+          439
+        ],
+        [
+          441,
+          444
+        ],
+        [
+          446,
+          451
+        ],
+        [
+          453,
+          453
+        ],
+        [
+          463,
+          463
+        ],
+        [
+          465,
+          465
+        ],
+        [
+          470,
+          470
+        ],
+        [
+          474,
+          478
+        ],
+        [
+          483,
+          487
+        ],
+        [
+          490,
+          490
+        ],
+        [
+          493,
+          494
+        ],
+        [
+          496,
+          501
+        ],
+        [
+          504,
+          508
+        ],
+        [
+          511,
+          513
+        ],
+        [
+          515,
+          521
+        ],
+        [
+          524,
+          527
+        ],
+        [
+          529,
+          529
+        ],
+        [
+          531,
+          534
+        ],
+        [
+          541,
+          544
+        ],
+        [
+          547,
+          549
+        ],
+        [
+          551,
+          551
+        ],
+        [
+          553,
+          556
+        ],
+        [
+          560,
+          566
+        ],
+        [
+          570,
+          570
+        ],
+        [
+          572,
+          572
+        ],
+        [
+          574,
+          575
+        ],
+        [
+          577,
+          579
+        ],
+        [
+          582,
+          582
+        ],
+        [
+          584,
+          587
+        ],
+        [
+          593,
+          594
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 2,
+      "pendingVerificationIds": [
+        "S07E19-I-84",
+        "S07E19-I-122"
+      ],
+      "preCorrectionSha256": "a87ba043ec104cfcdb32e1b007268a13a577ead41b194d5cf41032176116a7c4",
+      "currentSha256": "dd464db42caa31901e8ed7c3c4edbc0aad92d79ded38a22936e75f59138b11a2"
+    },
+    {
+      "episodeId": "S07E20",
+      "title": "Hide",
+      "file": "ar-improved/S07E10_hide.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E20_hide.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/33-10.htm",
+      "transcriptAlignment": {
+        "medium": 219,
+        "high": 323,
+        "low": 52,
+        "unmatched": 27
+      },
+      "automaticCues": 621,
+      "contextualCues": 355,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          14,
+          22
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          31,
+          31
+        ],
+        [
+          40,
+          40
+        ],
+        [
+          46,
+          46
+        ],
+        [
+          49,
+          52
+        ],
+        [
+          56,
+          58
+        ],
+        [
+          60,
+          63
+        ],
+        [
+          65,
+          68
+        ],
+        [
+          70,
+          72
+        ],
+        [
+          74,
+          75
+        ],
+        [
+          79,
+          82
+        ],
+        [
+          84,
+          84
+        ],
+        [
+          87,
+          87
+        ],
+        [
+          89,
+          89
+        ],
+        [
+          91,
+          91
+        ],
+        [
+          93,
+          93
+        ],
+        [
+          95,
+          98
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          103,
+          103
+        ],
+        [
+          105,
+          105
+        ],
+        [
+          107,
+          107
+        ],
+        [
+          110,
+          110
+        ],
+        [
+          112,
+          116
+        ],
+        [
+          127,
+          127
+        ],
+        [
+          130,
+          130
+        ],
+        [
+          132,
+          132
+        ],
+        [
+          134,
+          136
+        ],
+        [
+          138,
+          139
+        ],
+        [
+          141,
+          141
+        ],
+        [
+          144,
+          151
+        ],
+        [
+          154,
+          154
+        ],
+        [
+          156,
+          157
+        ],
+        [
+          159,
+          159
+        ],
+        [
+          162,
+          163
+        ],
+        [
+          165,
+          165
+        ],
+        [
+          168,
+          171
+        ],
+        [
+          178,
+          178
+        ],
+        [
+          180,
+          181
+        ],
+        [
+          183,
+          186
+        ],
+        [
+          188,
+          189
+        ],
+        [
+          191,
+          191
+        ],
+        [
+          201,
+          201
+        ],
+        [
+          204,
+          204
+        ],
+        [
+          207,
+          207
+        ],
+        [
+          209,
+          209
+        ],
+        [
+          211,
+          211
+        ],
+        [
+          213,
+          214
+        ],
+        [
+          217,
+          220
+        ],
+        [
+          222,
+          222
+        ],
+        [
+          224,
+          226
+        ],
+        [
+          228,
+          229
+        ],
+        [
+          234,
+          235
+        ],
+        [
+          237,
+          237
+        ],
+        [
+          241,
+          241
+        ],
+        [
+          243,
+          243
+        ],
+        [
+          245,
+          247
+        ],
+        [
+          249,
+          250
+        ],
+        [
+          252,
+          255
+        ],
+        [
+          257,
+          258
+        ],
+        [
+          260,
+          262
+        ],
+        [
+          264,
+          265
+        ],
+        [
+          268,
+          268
+        ],
+        [
+          270,
+          271
+        ],
+        [
+          273,
+          277
+        ],
+        [
+          279,
+          282
+        ],
+        [
+          284,
+          288
+        ],
+        [
+          290,
+          292
+        ],
+        [
+          295,
+          295
+        ],
+        [
+          303,
+          305
+        ],
+        [
+          307,
+          309
+        ],
+        [
+          313,
+          319
+        ],
+        [
+          322,
+          322
+        ],
+        [
+          325,
+          325
+        ],
+        [
+          327,
+          328
+        ],
+        [
+          330,
+          330
+        ],
+        [
+          333,
+          336
+        ],
+        [
+          338,
+          341
+        ],
+        [
+          360,
+          360
+        ],
+        [
+          362,
+          366
+        ],
+        [
+          368,
+          368
+        ],
+        [
+          370,
+          372
+        ],
+        [
+          374,
+          375
+        ],
+        [
+          377,
+          378
+        ],
+        [
+          380,
+          380
+        ],
+        [
+          384,
+          387
+        ],
+        [
+          390,
+          399
+        ],
+        [
+          403,
+          406
+        ],
+        [
+          409,
+          411
+        ],
+        [
+          413,
+          413
+        ],
+        [
+          417,
+          421
+        ],
+        [
+          427,
+          432
+        ],
+        [
+          439,
+          448
+        ],
+        [
+          450,
+          450
+        ],
+        [
+          453,
+          454
+        ],
+        [
+          456,
+          457
+        ],
+        [
+          460,
+          460
+        ],
+        [
+          468,
+          469
+        ],
+        [
+          471,
+          474
+        ],
+        [
+          478,
+          478
+        ],
+        [
+          481,
+          492
+        ],
+        [
+          494,
+          499
+        ],
+        [
+          502,
+          503
+        ],
+        [
+          506,
+          507
+        ],
+        [
+          510,
+          510
+        ],
+        [
+          512,
+          513
+        ],
+        [
+          516,
+          526
+        ],
+        [
+          528,
+          528
+        ],
+        [
+          532,
+          534
+        ],
+        [
+          536,
+          536
+        ],
+        [
+          541,
+          541
+        ],
+        [
+          543,
+          545
+        ],
+        [
+          547,
+          547
+        ],
+        [
+          549,
+          549
+        ],
+        [
+          552,
+          554
+        ],
+        [
+          556,
+          557
+        ],
+        [
+          559,
+          560
+        ],
+        [
+          562,
+          566
+        ],
+        [
+          571,
+          575
+        ],
+        [
+          577,
+          581
+        ],
+        [
+          584,
+          586
+        ],
+        [
+          588,
+          590
+        ],
+        [
+          592,
+          605
+        ],
+        [
+          608,
+          608
+        ],
+        [
+          610,
+          611
+        ],
+        [
+          613,
+          613
+        ],
+        [
+          616,
+          616
+        ],
+        [
+          619,
+          621
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 7,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "2c4d27dc3895d4480b56efcb5ce1727b95b26b8cc56e0641776730151e8ee438",
+      "currentSha256": "3e1503dad760ba12c0cbcf4c3e398d1650ad722a31c52f2a5927b20a86d8837b"
+    },
+    {
+      "episodeId": "S07E21",
+      "title": "Journey to the Centre of the TARDIS",
+      "file": "ar-improved/S07E11_journey_to_the_centre_of_the_tardis.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E21_journey_to_the_centre_of_the_tardis.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/33-11.htm",
+      "transcriptAlignment": {
+        "medium": 199,
+        "high": 339,
+        "low": 43,
+        "unmatched": 17
+      },
+      "automaticCues": 598,
+      "contextualCues": 390,
+      "contextuallyReviewedCueRanges": [
+        [
+          3,
+          4
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          12,
+          16
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          20,
+          29
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          36,
+          38
+        ],
+        [
+          40,
+          43
+        ],
+        [
+          48,
+          59
+        ],
+        [
+          61,
+          61
+        ],
+        [
+          63,
+          66
+        ],
+        [
+          71,
+          72
+        ],
+        [
+          74,
+          74
+        ],
+        [
+          77,
+          80
+        ],
+        [
+          82,
+          89
+        ],
+        [
+          91,
+          91
+        ],
+        [
+          93,
+          96
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          102,
+          103
+        ],
+        [
+          107,
+          107
+        ],
+        [
+          109,
+          110
+        ],
+        [
+          114,
+          114
+        ],
+        [
+          116,
+          121
+        ],
+        [
+          124,
+          127
+        ],
+        [
+          129,
+          137
+        ],
+        [
+          140,
+          140
+        ],
+        [
+          142,
+          142
+        ],
+        [
+          144,
+          149
+        ],
+        [
+          153,
+          153
+        ],
+        [
+          155,
+          156
+        ],
+        [
+          161,
+          167
+        ],
+        [
+          178,
+          179
+        ],
+        [
+          181,
+          181
+        ],
+        [
+          184,
+          184
+        ],
+        [
+          186,
+          190
+        ],
+        [
+          193,
+          194
+        ],
+        [
+          196,
+          200
+        ],
+        [
+          202,
+          202
+        ],
+        [
+          205,
+          211
+        ],
+        [
+          213,
+          215
+        ],
+        [
+          218,
+          221
+        ],
+        [
+          223,
+          226
+        ],
+        [
+          229,
+          229
+        ],
+        [
+          231,
+          231
+        ],
+        [
+          233,
+          243
+        ],
+        [
+          246,
+          248
+        ],
+        [
+          250,
+          254
+        ],
+        [
+          256,
+          260
+        ],
+        [
+          262,
+          263
+        ],
+        [
+          265,
+          266
+        ],
+        [
+          268,
+          275
+        ],
+        [
+          277,
+          281
+        ],
+        [
+          283,
+          283
+        ],
+        [
+          287,
+          287
+        ],
+        [
+          289,
+          294
+        ],
+        [
+          296,
+          296
+        ],
+        [
+          299,
+          302
+        ],
+        [
+          304,
+          304
+        ],
+        [
+          306,
+          307
+        ],
+        [
+          310,
+          311
+        ],
+        [
+          314,
+          315
+        ],
+        [
+          317,
+          321
+        ],
+        [
+          324,
+          327
+        ],
+        [
+          332,
+          334
+        ],
+        [
+          338,
+          340
+        ],
+        [
+          348,
+          348
+        ],
+        [
+          350,
+          356
+        ],
+        [
+          359,
+          360
+        ],
+        [
+          363,
+          364
+        ],
+        [
+          366,
+          368
+        ],
+        [
+          370,
+          370
+        ],
+        [
+          372,
+          380
+        ],
+        [
+          383,
+          385
+        ],
+        [
+          390,
+          396
+        ],
+        [
+          398,
+          399
+        ],
+        [
+          402,
+          403
+        ],
+        [
+          406,
+          406
+        ],
+        [
+          409,
+          410
+        ],
+        [
+          412,
+          421
+        ],
+        [
+          423,
+          428
+        ],
+        [
+          432,
+          432
+        ],
+        [
+          435,
+          442
+        ],
+        [
+          445,
+          445
+        ],
+        [
+          449,
+          450
+        ],
+        [
+          452,
+          455
+        ],
+        [
+          458,
+          458
+        ],
+        [
+          460,
+          460
+        ],
+        [
+          463,
+          463
+        ],
+        [
+          467,
+          468
+        ],
+        [
+          471,
+          484
+        ],
+        [
+          486,
+          494
+        ],
+        [
+          498,
+          501
+        ],
+        [
+          503,
+          507
+        ],
+        [
+          515,
+          518
+        ],
+        [
+          520,
+          521
+        ],
+        [
+          523,
+          526
+        ],
+        [
+          528,
+          528
+        ],
+        [
+          531,
+          533
+        ],
+        [
+          535,
+          537
+        ],
+        [
+          540,
+          542
+        ],
+        [
+          544,
+          545
+        ],
+        [
+          547,
+          552
+        ],
+        [
+          557,
+          561
+        ],
+        [
+          564,
+          564
+        ],
+        [
+          569,
+          576
+        ],
+        [
+          578,
+          578
+        ],
+        [
+          580,
+          580
+        ],
+        [
+          582,
+          588
+        ],
+        [
+          592,
+          592
+        ],
+        [
+          594,
+          595
+        ],
+        [
+          597,
+          597
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 2,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "e2b7e6be008d8e5f282a433b84ee87b68a222f0e95da531c2416e7e328f7704d",
+      "currentSha256": "2f525cfa9cc84116ab735ac3cbd0d984664485d4e7bc9468a9b82211911e477e"
+    }
+  ],
+  "approval": "audit/arabic-pronoun-batches/series-07-03-approval.json",
+  "backup": ".recovery-backups/2026-12-08-arabic-pronouns-series-07-03/original",
+  "reviewPacket": ".subtitle-audit-cache/pronoun-hybrid/project-025.json",
+  "targetedPacket": ".subtitle-audit-cache/pronoun-hybrid/project-025-targeted.json",
+  "expandedSceneCues": ".subtitle-audit-cache/pronoun-hybrid/project-025-scene-cues.json",
+  "findings": [
+    {
+      "id": "S07E19-I-84",
+      "episodeId": "S07E19",
+      "title": "Cold War",
+      "subtitleFile": "ar-improved/S07E09_cold_war.improved.ar.srt",
+      "cue": 84,
+      "start": "00:06:35,160",
+      "end": "00:06:36,560",
+      "currentArabic": "من أنتم؟",
+      "proposedArabic": "من أنت؟",
+      "speaker": "Captain Zhukov",
+      "recipientOrReferent": "The Doctor or both travelers",
+      "explanation": "The Captain interrogates the Doctor while Clara is coming around, but the question may also refer to both travelers.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E19_cold_war.srt",
+        "cue": 97,
+        "text": "Who are you?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-9.htm"
+      ]
+    },
+    {
+      "id": "S07E19-I-122",
+      "episodeId": "S07E19",
+      "title": "Cold War",
+      "subtitleFile": "ar-improved/S07E09_cold_war.improved.ar.srt",
+      "cue": 122,
+      "start": "00:08:22,280",
+      "end": "00:08:25,360",
+      "currentArabic": "اسمعوني فقط. أنت...\nأنت مرتبك ومشوش.",
+      "proposedArabic": "اسمعني فقط. أنت...\nأنت مرتبك ومشوش.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Skaldak or the armed group",
+      "explanation": "The Doctor first addresses the armed people in the room and then speaks directly to Skaldak. The exact point where he changes addressee is unclear.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E19_cold_war.srt",
+        "cue": 139,
+        "text": "Just hear me out. You're...\nYou're confused, disorientated.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-9.htm"
+      ]
+    },
+    {
+      "id": "S07E19-I-167",
+      "episodeId": "S07E19",
+      "title": "Cold War",
+      "subtitleFile": "ar-improved/S07E09_cold_war.improved.ar.srt",
+      "cue": 167,
+      "start": "00:11:03,400",
+      "end": "00:11:06,840",
+      "currentArabic": "انظر، جعلتني أخبرك عنهم\nوأنا قلت إنه لا وقت!",
+      "proposedArabic": "انظري، جعلتني أخبرك عنهم\nوأنا قلت إنه لا وقت!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "Clara responds to the Doctor’s explanation about Ice Warriors and immediately asks how dangerous this one is.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E19_cold_war.srt",
+        "cue": 185,
+        "text": "Oh, look, you've got me telling you\nabout them and I said there wasn't time!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-9.htm"
+      ]
+    },
+    {
+      "id": "S07E19-I-377",
+      "episodeId": "S07E19",
+      "title": "Cold War",
+      "subtitleFile": "ar-improved/S07E09_cold_war.improved.ar.srt",
+      "cue": 377,
+      "start": "00:25:08,520",
+      "end": "00:25:10,440",
+      "currentArabic": "قد تكون شرسة جداً كما تعرف.",
+      "proposedArabic": "قد تكون شرسة جداً كما تعرفين.",
+      "speaker": "Grisenko",
+      "recipientOrReferent": "Clara",
+      "explanation": "Grisenko tells Clara about polar bears, and she replies that she would take one over an Ice Warrior.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E19_cold_war.srt",
+        "cue": 421,
+        "text": "Can be quite nasty, you know.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-9.htm"
+      ]
+    },
+    {
+      "id": "S07E20-I-80",
+      "episodeId": "S07E20",
+      "title": "Hide",
+      "subtitleFile": "ar-improved/S07E10_hide.improved.ar.srt",
+      "cue": 80,
+      "start": "00:05:21,200",
+      "end": "00:05:23,840",
+      "currentArabic": "آسف.\nذهبت إلى المصرف وقلت،",
+      "proposedArabic": "آسفة.\nذهبت إلى المصرف وقلت،",
+      "speaker": "Clara",
+      "recipientOrReferent": "Professor Palmer",
+      "explanation": "Clara asks Palmer about buying the haunted house and makes the apology herself.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E20_hide.srt",
+        "cue": 93,
+        "text": "(CHUCKLES) Sorry.\nYou went to the bank and said,",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-10.htm"
+      ]
+    },
+    {
+      "id": "S07E20-I-150",
+      "episodeId": "S07E20",
+      "title": "Hide",
+      "subtitleFile": "ar-improved/S07E10_hide.improved.ar.srt",
+      "cue": 150,
+      "start": "00:08:55,680",
+      "end": "00:08:56,960",
+      "currentArabic": "هنا. هل تراني؟",
+      "proposedArabic": "هنا. هل ترينني؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "The Doctor asks Clara to look at his expression while trying to persuade her to come ghost hunting.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E20_hide.srt",
+        "cue": 166,
+        "text": "Here. Can you see me?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-10.htm"
+      ]
+    },
+    {
+      "id": "S07E20-I-151",
+      "episodeId": "S07E20",
+      "title": "Hide",
+      "subtitleFile": "ar-improved/S07E10_hide.improved.ar.srt",
+      "cue": 151,
+      "start": "00:08:57,040",
+      "end": "00:08:58,320",
+      "currentArabic": "انظر إلى وجهي.",
+      "proposedArabic": "انظري إلى وجهي.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "The Doctor tells Clara to look at his face in the same whispered exchange.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E20_hide.srt",
+        "cue": 167,
+        "text": "Look at my face.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-10.htm"
+      ]
+    },
+    {
+      "id": "S07E20-I-186",
+      "episodeId": "S07E20",
+      "title": "Hide",
+      "subtitleFile": "ar-improved/S07E10_hide.improved.ar.srt",
+      "cue": 186,
+      "start": "00:11:49,120",
+      "end": "00:11:51,040",
+      "currentArabic": "هل تشعرين كأن أحداً يراقبك؟",
+      "proposedArabic": "هل تشعر كأن أحداً يراقبك؟",
+      "speaker": "Clara",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Clara asks the Doctor if he feels watched, and he replies about the feeling on the back of his neck.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E20_hide.srt",
+        "cue": 205,
+        "text": "(WHISPERING) Do you feel like\nyou're being watched?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-10.htm"
+      ]
+    },
+    {
+      "id": "S07E20-I-261",
+      "episodeId": "S07E20",
+      "title": "Hide",
+      "subtitleFile": "ar-improved/S07E10_hide.improved.ar.srt",
+      "cue": 261,
+      "start": "00:17:37,440",
+      "end": "00:17:38,920",
+      "currentArabic": "تعلمين، لم أمانع الموت.",
+      "proposedArabic": "تعلم، لم أمانع الموت.",
+      "speaker": "Professor Palmer",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Palmer tells the Doctor about his wartime work and why he did not mind dying. The Doctor asks what he would say to the people who died.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E20_hide.srt",
+        "cue": 299,
+        "text": "you know, I didn't mind dying.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-10.htm"
+      ]
+    },
+    {
+      "id": "S07E20-I-562",
+      "episodeId": "S07E20",
+      "title": "Hide",
+      "subtitleFile": "ar-improved/S07E10_hide.improved.ar.srt",
+      "cue": 562,
+      "start": "00:40:54,320",
+      "end": "00:40:58,040",
+      "currentArabic": "- فأنت لم تولد بعد حتى.\n- لا، لا يمكن أن تكونا التقيتما، لكنها قد تكون",
+      "proposedArabic": "- فأنت لم تولدي بعد حتى.\n- لا، لا يمكن أن تكونا التقيتما، لكنها قد تكون",
+      "speaker": "Emma",
+      "recipientOrReferent": "Hila Tacorian",
+      "explanation": "Emma tells the female time traveler Hila that she has yet to be born in 1974.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E20_hide.srt",
+        "cue": 663,
+        "text": "-You haven't even been born yet.\n-No, you can't have met but she can be",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-10.htm"
+      ]
+    },
+    {
+      "id": "S07E20-I-589",
+      "episodeId": "S07E20",
+      "title": "Hide",
+      "subtitleFile": "ar-improved/S07E10_hide.improved.ar.srt",
+      "cue": 589,
+      "start": "00:42:23,320",
+      "end": "00:42:26,920",
+      "currentArabic": "تعرفون، هذه أقدم قصة\nفي الكون، هذا أو أي كون آخر.",
+      "proposedArabic": "تعرفين، هذه أقدم قصة\nفي الكون، هذا أو أي كون آخر.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "The Doctor answers Clara’s observation about the pair of creatures while standing with his arm around her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E20_hide.srt",
+        "cue": 691,
+        "text": "You know, it's the oldest story\nin the universe, this one or any other.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-10.htm"
+      ]
+    },
+    {
+      "id": "S07E21-I-477",
+      "episodeId": "S07E21",
+      "title": "Journey to the Centre of the TARDIS",
+      "subtitleFile": "ar-improved/S07E11_journey_to_the_centre_of_the_tardis.improved.ar.srt",
+      "cue": 477,
+      "start": "00:36:35,360",
+      "end": "00:36:37,360",
+      "currentArabic": "نحن على وشك الموت.\nأخبرني فقط من أنت.",
+      "proposedArabic": "نحن على وشك الموت.\nأخبريني فقط من أنت.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "The Doctor asks Clara to tell him who she is while they face the collapsing engine room.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E21_journey_to_the_centre_of_the_tardis.srt",
+        "cue": 542,
+        "text": "We're about to die.\nJust tell me who you are.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-11.htm"
+      ]
+    },
+    {
+      "id": "S07E21-I-478",
+      "episodeId": "S07E21",
+      "title": "Journey to the Centre of the TARDIS",
+      "subtitleFile": "ar-improved/S07E11_journey_to_the_centre_of_the_tardis.improved.ar.srt",
+      "cue": 478,
+      "start": "00:36:37,440",
+      "end": "00:36:38,880",
+      "currentArabic": "- تعرفين من أنا.\n- لا، لا أعرف.",
+      "proposedArabic": "- تعرف من أنا.\n- لا، لا أعرف.",
+      "speaker": "Clara",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Clara replies that the Doctor knows who she is. The Doctor speaks the second line.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E21_journey_to_the_centre_of_the_tardis.srt",
+        "cue": 543,
+        "text": "-You know who I am.\n-No, I don't.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-11.htm"
+      ]
+    }
+  ],
+  "validation": {
+    "syntax": "Passed.",
+    "productionCheck": "Passed with zero failures and warnings.",
+    "improvedArabic": "Passed with zero failures and warnings.",
+    "torrent": "Passed, eight accepted with zero warnings. Generated report saved under the batch backup.",
+    "scopedModeration": "1,813 cues, zero failures. The 1,654 existing advisories were identical before and after.",
+    "repositoryModeration": "52,672 Torchwood cues, zero failures and 44,402 existing advisories across 80 files.",
+    "gitWhitespace": "The batch passed the default diff check. The full diff passed the CRLF-aware check. The default full diff flags pre-existing CRLF lines.",
+    "cueVerification": "Production bytes matched staged approvals for all 11 edits. Cue segmentation, numbering, timing, BOM, UTF-8, line endings and BiDi controls verified.",
+    "warningEvidence": "Exactly three Arabic source hashes refreshed, with all existing warning evidence preserved.",
+    "preservation": "Verified production hashes for all 102 previously completed files.",
+    "resume": "Three post-correction cache hits with no reviewed cue selected again."
+  }
+}

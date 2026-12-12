@@ -1,0 +1,326 @@
+{
+  "backupId": "2026-12-06-arabic-pronouns-series-05-03",
+  "mappingHashes": {
+    "arabicImprovedSubtitles.json": "422124496b0f47e39f678bfd986834e9dbaf7a608b8cc33ff347ff3e8be2168e",
+    "arabicSubtitles.json": "31afd8d81275c26a5edb1d29ffbaae52efa54655c96ac8ec1c0b4a16e8e6341e",
+    "arabicSubtitleAlternatives.json": "8868a90489d8cb14080537e5902de586b452ef04aad1da4078f827345203b0da",
+    "contentLibrary.js": "03c5a907b0a075db3563017c99a77f33414bb06a8c51142467b99c3359499ce4",
+    "subtitleRegistry.js": "0b7b5da7136f48535b309b458b42143e979a1b4a678b474897aeddfa38c640ff",
+    "torchwoodArabicSubtitles.json": "57a69d5d0fa46748b7af93992bc38425c60b42ca8d7023d9d08b244f9395982f"
+  },
+  "originalHashes": {
+    "ar-improved/S05E07_amys_choice.improved.ar.srt": "e111d5dd464f897da1f1c410a2a58105be82e0eded6da6a850d1db2f3f3f5168",
+    "ar-improved/S05E08_the_hungry_earth.improved.ar.srt": "a23119d7b94e718a9a196f8d200ba69ef221489e6bb53be8d5b4f425e8664ac6",
+    "ar-improved/S05E09_cold_blood.improved.ar.srt": "4eec3250d586a8d8840f6eab2c4b7c70336bb69e4b20f64ae91c455343df5d7a"
+  },
+  "approved": [
+    {
+      "id": "S05E09-I-32",
+      "episodeId": "S05E09",
+      "file": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 32,
+      "start": "00:02:16,200",
+      "end": "00:02:17,800",
+      "before": "حسنًا، لا تدع ذلك يحبطك.",
+      "after": "حسنًا، لا تدعي ذلك يحبطك.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E09-I-114",
+      "episodeId": "S05E09",
+      "file": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 114,
+      "start": "00:06:59,760",
+      "end": "00:07:01,600",
+      "before": "- ونحلم بهذا. ألا تفهم؟\n- لا.",
+      "after": "- ونحلم بهذا. ألا تفهمين؟\n- لا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E09-I-138",
+      "episodeId": "S05E09",
+      "file": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 138,
+      "start": "00:08:26,560",
+      "end": "00:08:29,280",
+      "before": "طبيب، لا ممرض.\nتمامًا كما حلمتِ دائمًا.",
+      "after": "طبيب، لا ممرض.\nتمامًا كما حلمتَ دائمًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E09-I-263",
+      "episodeId": "S05E09",
+      "file": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 263,
+      "start": "00:15:44,920",
+      "end": "00:15:46,760",
+      "before": "أمسكه، وسأقصه.",
+      "after": "أمسكيه، وسأقصه.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E09-I-273",
+      "episodeId": "S05E09",
+      "file": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 273,
+      "start": "00:16:23,200",
+      "end": "00:16:25,680",
+      "before": "آسفة. آسفة. أم...",
+      "after": "آسف. آسف. أم...",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E09-I-276",
+      "episodeId": "S05E09",
+      "file": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 276,
+      "start": "00:16:50,720",
+      "end": "00:16:56,600",
+      "before": "تعرف، حيث نكون سعيدين ومستقرين\nوعلى وشك إنجاب طفل.",
+      "after": "تعرفين، حيث نكون سعيدين ومستقرين\nوعلى وشك إنجاب طفل.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E09-I-277",
+      "episodeId": "S05E09",
+      "file": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 277,
+      "start": "00:16:56,680",
+      "end": "00:16:59,480",
+      "before": "لكن ألا تتساءلين،\nإن كانت تلك الحياة حقيقية،",
+      "after": "لكن ألا تتساءل،\nإن كانت تلك الحياة حقيقية،",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E09-I-374",
+      "episodeId": "S05E09",
+      "file": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 374,
+      "start": "00:22:31,760",
+      "end": "00:22:34,720",
+      "before": "اركضوا! ...حسنًا، اتركوهم.\nتحدثوا إليّ. تحدثوا إليّ.",
+      "after": "اركضا! ...حسنًا، اتركوهما.\nتحدثوا إليّ. تحدثوا إليّ.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E09-I-391",
+      "episodeId": "S05E09",
+      "file": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 391,
+      "start": "00:23:32,280",
+      "end": "00:23:34,760",
+      "before": "سأتولى هذه يا بدين. والآن...",
+      "after": "سأتولى هذه يا بدينة. والآن...",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E09-I-395",
+      "episodeId": "S05E09",
+      "file": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 395,
+      "start": "00:24:05,520",
+      "end": "00:24:10,480",
+      "before": "تركنا الدكتور للتو.\nلا تنادني بدينًا مرة أخرى أبدًا.",
+      "after": "تركنا الدكتور للتو.\nلا تنادني بدينة مرة أخرى أبدًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E09-I-422",
+      "episodeId": "S05E09",
+      "file": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 422,
+      "start": "00:25:54,800",
+      "end": "00:25:56,400",
+      "before": "حسنًا، أي عالم تظنين أنه حقيقي؟",
+      "after": "حسنًا، أي عالم تظنان أنه حقيقي؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E09-I-518",
+      "episodeId": "S05E09",
+      "file": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 518,
+      "start": "00:34:13,960",
+      "end": "00:34:17,600",
+      "before": "- لا! لست مستعدة.\n- ابقي.",
+      "after": "- لا! لست مستعدًا.\n- ابقَ.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E09-I-571",
+      "episodeId": "S05E09",
+      "file": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 571,
+      "start": "00:39:29,240",
+      "end": "00:39:31,360",
+      "before": "- بلى، إنه الحلم!\n- أوقفاه.",
+      "after": "- بلى، إنه الحلم!\n- أوقفه.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E10-I-73",
+      "episodeId": "S05E10",
+      "file": "ar-improved/S05E08_the_hungry_earth.improved.ar.srt",
+      "cue": 73,
+      "start": "00:06:22,680",
+      "end": "00:06:24,640",
+      "before": "ألم تري ما هناك؟\nكل شيء سينتهي بخير.",
+      "after": "ألم ترَ ما هناك؟\nكل شيء سينتهي بخير.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E10-I-103",
+      "episodeId": "S05E10",
+      "file": "ar-improved/S05E08_the_hungry_earth.improved.ar.srt",
+      "cue": 103,
+      "start": "00:08:23,120",
+      "end": "00:08:25,000",
+      "before": "هل أنت متأكد أن روري سيلحق بنا؟",
+      "after": "هل أنتِ متأكدة أن روري سيلحق بنا؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E10-I-116",
+      "episodeId": "S05E10",
+      "file": "ar-improved/S05E08_the_hungry_earth.improved.ar.srt",
+      "cue": 116,
+      "start": "00:09:07,520",
+      "end": "00:09:09,680",
+      "before": "آسفة، لا أفهم.",
+      "after": "آسف، لا أفهم.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E10-I-565",
+      "episodeId": "S05E10",
+      "file": "ar-improved/S05E08_the_hungry_earth.improved.ar.srt",
+      "cue": 565,
+      "start": "00:37:41,320",
+      "end": "00:37:44,360",
+      "before": "- مهلًا... عد سالمًا.\n- بالطبع.",
+      "after": "- مهلًا... عودي سالمة.\n- بالطبع.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E11-I-102",
+      "episodeId": "S05E11",
+      "file": "ar-improved/S05E09_cold_blood.improved.ar.srt",
+      "cue": 102,
+      "start": "00:06:40,480",
+      "end": "00:06:45,080",
+      "before": "أترين؟ تتوسل\nوتعرض الخيانة سريعًا!",
+      "after": "أترى؟ تتوسل\nوتعرض الخيانة سريعًا!",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E11-I-140",
+      "episodeId": "S05E11",
+      "file": "ar-improved/S05E09_cold_blood.improved.ar.srt",
+      "cue": 140,
+      "start": "00:08:55,520",
+      "end": "00:08:57,960",
+      "before": "أوه! أطفئه بسرعة!",
+      "after": "أوه! أطفئيه بسرعة!",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E11-I-148",
+      "episodeId": "S05E11",
+      "file": "ar-improved/S05E09_cold_blood.improved.ar.srt",
+      "cue": 148,
+      "start": "00:09:36,560",
+      "end": "00:09:37,840",
+      "before": "مهلًا، انظر.",
+      "after": "مهلًا، انظري.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E11-I-233",
+      "episodeId": "S05E11",
+      "file": "ar-improved/S05E09_cold_blood.improved.ar.srt",
+      "cue": 233,
+      "start": "00:15:57,040",
+      "end": "00:16:01,080",
+      "before": "حسنًا، آسف، كعمليات إنقاذ،\nلم ترقَ هذه إلى إمكاناتها.",
+      "after": "حسنًا، آسفة، كعمليات إنقاذ،\nلم ترقَ هذه إلى إمكاناتها.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E11-I-234",
+      "episodeId": "S05E11",
+      "file": "ar-improved/S05E09_cold_blood.improved.ar.srt",
+      "cue": 234,
+      "start": "00:16:01,160",
+      "end": "00:16:03,520",
+      "before": "- أنا سعيدة أنك بخير.\n- وأنا أيضًا!",
+      "after": "- أنا سعيد أنكِ بخير.\n- وأنا أيضًا!",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E11-I-382",
+      "episodeId": "S05E11",
+      "file": "ar-improved/S05E09_cold_blood.improved.ar.srt",
+      "cue": 382,
+      "start": "00:24:55,080",
+      "end": "00:24:59,000",
+      "before": "إليوت، أنا آسفة.",
+      "after": "إليوت، أنا آسف.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E11-I-432",
+      "episodeId": "S05E11",
+      "file": "ar-improved/S05E09_cold_blood.improved.ar.srt",
+      "cue": 432,
+      "start": "00:28:47,520",
+      "end": "00:28:48,680",
+      "before": "أردت استعادتم فقط.",
+      "after": "أردت استعادتكما فقط.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E11-I-433",
+      "episodeId": "S05E11",
+      "file": "ar-improved/S05E09_cold_blood.improved.ar.srt",
+      "cue": 433,
+      "start": "00:28:57,720",
+      "end": "00:28:59,000",
+      "before": "أنا آسفة. لم أكن أعلم.",
+      "after": "أنا آسف. لم أكن أعلم.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E11-I-658",
+      "episodeId": "S05E11",
+      "file": "ar-improved/S05E09_cold_blood.improved.ar.srt",
+      "cue": 658,
+      "start": "00:42:44,040",
+      "end": "00:42:47,000",
+      "before": "كان بإمكانك أن تدعي\nتلك الأشياء تطلق النار علي.",
+      "after": "كان بإمكانك أن تدع\nتلك الأشياء تطلق النار علي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E11-I-665",
+      "episodeId": "S05E11",
+      "file": "ar-improved/S05E09_cold_blood.improved.ar.srt",
+      "cue": 665,
+      "start": "00:43:30,000",
+      "end": "00:43:31,440",
+      "before": "أنتِ هادئة جدًا.",
+      "after": "أنت هادئ جدًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E11-I-670",
+      "episodeId": "S05E11",
+      "file": "ar-improved/S05E09_cold_blood.improved.ar.srt",
+      "cue": 670,
+      "start": "00:43:51,640",
+      "end": "00:43:56,880",
+      "before": "ادخل أنت.\nسأصلح هذا القفل فقط، يعلق باستمرار.",
+      "after": "ادخلي أنتِ.\nسأصلح هذا القفل فقط، يعلق باستمرار.",
+      "decision": "approved"
+    }
+  ]
+}

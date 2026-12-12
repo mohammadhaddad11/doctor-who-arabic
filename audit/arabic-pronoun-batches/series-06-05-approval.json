@@ -1,0 +1,359 @@
+{
+  "backupId": "2026-12-06-arabic-pronouns-series-06-05",
+  "mappingHashes": {
+    "arabicImprovedSubtitles.json": "422124496b0f47e39f678bfd986834e9dbaf7a608b8cc33ff347ff3e8be2168e",
+    "arabicSubtitles.json": "31afd8d81275c26a5edb1d29ffbaae52efa54655c96ac8ec1c0b4a16e8e6341e",
+    "arabicSubtitleAlternatives.json": "8868a90489d8cb14080537e5902de586b452ef04aad1da4078f827345203b0da",
+    "contentLibrary.js": "03c5a907b0a075db3563017c99a77f33414bb06a8c51142467b99c3359499ce4",
+    "subtitleRegistry.js": "0b7b5da7136f48535b309b458b42143e979a1b4a678b474897aeddfa38c640ff",
+    "torchwoodArabicSubtitles.json": "57a69d5d0fa46748b7af93992bc38425c60b42ca8d7023d9d08b244f9395982f"
+  },
+  "originalHashes": {
+    "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt": "f0fa602012feac3e0cf8b00f2dcc55f2501552bac7a97ab41cf268f0924176bb",
+    "ar-improved/S07E01_asylum_of_the_daleks.improved.ar.srt": "dc733bcd9dc672f4b63ece3794b43dc39b44477e964084a2f29e1c318755e7f8",
+    "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt": "10336ad0246d67cf9840ea07e4b14a2849c3791332c85ebfeb2bfa603c8216c0"
+  },
+  "approved": [
+    {
+      "id": "S06E27-I-304",
+      "episodeId": "S06E27",
+      "file": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 304,
+      "start": "00:28:34,960",
+      "end": "00:28:36,920",
+      "before": "آه، انظر إلى هذا!",
+      "after": "آه، انظري إلى هذا!",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E27-I-348",
+      "episodeId": "S06E27",
+      "file": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 348,
+      "start": "00:30:50,000",
+      "end": "00:30:51,440",
+      "before": "ماذا تفعل؟",
+      "after": "ماذا تفعلين؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E27-I-359",
+      "episodeId": "S06E27",
+      "file": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 359,
+      "start": "00:31:31,760",
+      "end": "00:31:33,960",
+      "before": "- بأنك ستستخدم ذلك السلاح أبدًا.\n- حقًا؟",
+      "after": "- بأنك ستستخدمين ذلك السلاح أبدًا.\n- حقًا؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E27-I-379",
+      "episodeId": "S06E27",
+      "file": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 379,
+      "start": "00:32:39,720",
+      "end": "00:32:41,720",
+      "before": "البكاء عندما تكون سعيدًا.",
+      "after": "البكاء عندما تكونين سعيدة.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E27-I-397",
+      "episodeId": "S06E27",
+      "file": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 397,
+      "start": "00:33:48,920",
+      "end": "00:33:50,200",
+      "before": "- تقصد مثل الرادار؟\n- نعم.",
+      "after": "- تقصدين مثل الرادار؟\n- نعم.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E27-I-398",
+      "episodeId": "S06E27",
+      "file": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 398,
+      "start": "00:33:50,280",
+      "end": "00:33:52,520",
+      "before": "حسنًا، إذن توقف من فضلك\nعن معاملتي بتعالٍ وابدأ.",
+      "after": "حسنًا، إذن توقفي من فضلك\nعن معاملتي بتعالٍ وابدئي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E27-I-429",
+      "episodeId": "S06E27",
+      "file": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 429,
+      "start": "00:35:41,920",
+      "end": "00:35:44,120",
+      "before": "لا، لكنك تستطيعين.",
+      "after": "لا، لكنك تستطيع.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E27-I-430",
+      "episodeId": "S06E27",
+      "file": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 430,
+      "start": "00:35:44,880",
+      "end": "00:35:46,160",
+      "before": "أنت متصلة بهم.",
+      "after": "أنت متصل بهم.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E27-I-433",
+      "episodeId": "S06E27",
+      "file": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 433,
+      "start": "00:35:52,360",
+      "end": "00:35:54,120",
+      "before": "لست مدربًا يا سيدتي. هذان الاثنان مدربان.",
+      "after": "لست مدرّبة يا سيدتي. هذان الاثنان مدربان.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E27-I-441",
+      "episodeId": "S06E27",
+      "file": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 441,
+      "start": "00:36:12,200",
+      "end": "00:36:14,960",
+      "before": "أنا آسفة جدًا،\nعليكم إيجاد مخرج!",
+      "after": "أنا آسفة جدًا،\nعليكِ إيجاد مخرج!",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E27-I-443",
+      "episodeId": "S06E27",
+      "file": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 443,
+      "start": "00:36:16,480",
+      "end": "00:36:17,920",
+      "before": "لن تصمدوا دقيقتين.",
+      "after": "لن تصمدي دقيقتين.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E27-I-596",
+      "episodeId": "S06E27",
+      "file": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 596,
+      "start": "00:45:58,400",
+      "end": "00:46:02,280",
+      "before": "أمكم تطير بغابة\nعبر دوامة الزمن،",
+      "after": "أمكما تطير بغابة\nعبر دوامة الزمن،",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E27-I-597",
+      "episodeId": "S06E27",
+      "file": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 597,
+      "start": "00:46:02,360",
+      "end": "00:46:03,760",
+      "before": "اندهشوا قليلًا!",
+      "after": "اندهشا قليلًا!",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E27-I-647",
+      "episodeId": "S06E27",
+      "file": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 647,
+      "start": "00:49:09,160",
+      "end": "00:49:11,280",
+      "before": "آه، انظروا إليكم.",
+      "after": "آه، انظرا إليكما.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E27-I-648",
+      "episodeId": "S06E27",
+      "file": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 648,
+      "start": "00:49:12,640",
+      "end": "00:49:14,680",
+      "before": "كنتم شجعانًا جدًا، أنتم...",
+      "after": "كنتما شجاعين جدًا، أنتما...",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E27-I-649",
+      "episodeId": "S06E27",
+      "file": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 649,
+      "start": "00:49:15,200",
+      "end": "00:49:17,600",
+      "before": "انظروا، عدنا إلى البيت، أترون؟",
+      "after": "انظرا، عدنا إلى البيت، أتريان؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E27-I-746",
+      "episodeId": "S06E27",
+      "file": "ar-improved/S06E14_the_doctor_the_widow_and_the_wardrobe_special.improved.ar.srt",
+      "cue": 746,
+      "start": "00:56:58,600",
+      "end": "00:57:00,560",
+      "before": "لكنكم لم تعرفوا أنني قادم.\nلماذا تعدون لي مكانًا؟",
+      "after": "لكنكما لم تعرفا أنني قادم.\nلماذا تعدّان لي مكانًا؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E03-I-18",
+      "episodeId": "S07E03",
+      "file": "ar-improved/S07E01_asylum_of_the_daleks.improved.ar.srt",
+      "cue": 18,
+      "start": "00:01:07,720",
+      "end": "00:01:09,080",
+      "before": "انظر إلى حاله.",
+      "after": "انظري إلى حاله.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E03-I-139",
+      "episodeId": "S07E03",
+      "file": "ar-improved/S07E01_asylum_of_the_daleks.improved.ar.srt",
+      "cue": 139,
+      "start": "00:11:13,000",
+      "end": "00:11:16,480",
+      "before": "مرحبًا! نعم، نعم! آسف. هل تسمعينني؟",
+      "after": "مرحبًا! نعم، نعم! آسفة. هل تسمعني؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E03-I-532",
+      "episodeId": "S07E03",
+      "file": "ar-improved/S07E01_asylum_of_the_daleks.improved.ar.srt",
+      "cue": 532,
+      "start": "00:36:06,440",
+      "end": "00:36:07,480",
+      "before": "آسف، ماذا؟",
+      "after": "آسفة، ماذا؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E03-I-605",
+      "episodeId": "S07E03",
+      "file": "ar-improved/S07E01_asylum_of_the_daleks.improved.ar.srt",
+      "cue": 605,
+      "start": "00:40:20,920",
+      "end": "00:40:22,680",
+      "before": "قولي لي إنني رائعة، يا فتى الذقن.",
+      "after": "قل لي إنني رائعة، يا فتى الذقن.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E05-I-60",
+      "episodeId": "S07E05",
+      "file": "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt",
+      "cue": 60,
+      "start": "00:02:59,080",
+      "end": "00:03:00,200",
+      "before": "لا تتحركوا!",
+      "after": "لا تتحرك!",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E05-I-62",
+      "episodeId": "S07E05",
+      "file": "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt",
+      "cue": 62,
+      "start": "00:03:03,040",
+      "end": "00:03:04,640",
+      "before": "كيف صعدتم على متنها؟ هاه؟ نقل مادي؟",
+      "after": "كيف صعدت على متنها؟ هاه؟ نقل مادي؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E05-I-63",
+      "episodeId": "S07E05",
+      "file": "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt",
+      "cue": 63,
+      "start": "00:03:04,760",
+      "end": "00:03:06,600",
+      "before": "-من أرسلكم؟\n-دكتور...",
+      "after": "-من أرسلك؟\n-دكتور...",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E05-I-66",
+      "episodeId": "S07E05",
+      "file": "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt",
+      "cue": 66,
+      "start": "00:03:12,840",
+      "end": "00:03:15,280",
+      "before": "أتظنين أنك تستطيعين إحضار\nوالدك من دون أن تسألي؟",
+      "after": "أتظن أنك تستطيع إحضار\nوالدك من دون أن تسأل؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E05-I-67",
+      "episodeId": "S07E05",
+      "file": "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt",
+      "cue": 67,
+      "start": "00:03:15,360",
+      "end": "00:03:18,960",
+      "before": "-أنا لست خدمة سيارات أجرة، كما تعلمين.\n-لقد تجسدت حولنا!",
+      "after": "-أنا لست خدمة سيارات أجرة، كما تعلم.\n-لقد تجسدت حولنا!",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E05-I-163",
+      "episodeId": "S07E05",
+      "file": "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt",
+      "cue": 163,
+      "start": "00:09:45,880",
+      "end": "00:09:47,640",
+      "before": "آسف، ما كان اسمك مرة أخرى؟",
+      "after": "آسفة، ما كان اسمك مرة أخرى؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E05-I-259",
+      "episodeId": "S07E05",
+      "file": "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt",
+      "cue": 259,
+      "start": "00:15:31,200",
+      "end": "00:15:34,920",
+      "before": "لن يفعلا ذلك. لن تقتلاننا،\nأليس كذلك أيها الصدئ؟",
+      "after": "لن يفعلا ذلك. لن تقتلنا،\nأليس كذلك أيها الصدئ؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E05-I-467",
+      "episodeId": "S07E05",
+      "file": "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt",
+      "cue": 467,
+      "start": "00:27:16,720",
+      "end": "00:27:18,480",
+      "before": "-هل ناديت؟\n-ماذا تفعلون؟",
+      "after": "-هل ناديت؟\n-ماذا تفعلان؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E05-I-468",
+      "episodeId": "S07E05",
+      "file": "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt",
+      "cue": 468,
+      "start": "00:27:18,560",
+      "end": "00:27:19,640",
+      "before": "أوقفوهما!",
+      "after": "أوقفاهم!",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E05-I-656",
+      "episodeId": "S07E05",
+      "file": "ar-improved/S07E02_dinosaurs_on_a_spaceship.improved.ar.srt",
+      "cue": 656,
+      "start": "00:38:38,280",
+      "end": "00:38:39,280",
+      "before": "ماذا تفعل؟",
+      "after": "ماذا تفعلين؟",
+      "decision": "approved"
+    }
+  ]
+}

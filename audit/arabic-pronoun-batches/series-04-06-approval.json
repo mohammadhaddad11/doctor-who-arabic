@@ -1,0 +1,271 @@
+{
+  "backupId": "2026-12-05-arabic-pronouns-series-04-06",
+  "mappingHashes": {
+    "arabicImprovedSubtitles.json": "422124496b0f47e39f678bfd986834e9dbaf7a608b8cc33ff347ff3e8be2168e",
+    "arabicSubtitles.json": "31afd8d81275c26a5edb1d29ffbaae52efa54655c96ac8ec1c0b4a16e8e6341e",
+    "arabicSubtitleAlternatives.json": "8868a90489d8cb14080537e5902de586b452ef04aad1da4078f827345203b0da",
+    "contentLibrary.js": "03c5a907b0a075db3563017c99a77f33414bb06a8c51142467b99c3359499ce4",
+    "subtitleRegistry.js": "0b7b5da7136f48535b309b458b42143e979a1b4a678b474897aeddfa38c640ff",
+    "torchwoodArabicSubtitles.json": "57a69d5d0fa46748b7af93992bc38425c60b42ca8d7023d9d08b244f9395982f"
+  },
+  "originalHashes": {
+    "ar-improved/S04E15_the_next_doctor_special.improved.ar.srt": "767733ca91307ac92bec99f9da870fc6d26fd614a4733c8ca464b192a85c1d0a",
+    "ar-improved/S04E16_planet_of_the_dead_special.improved.ar.srt": "22fd690ef355934d2f42d3ba7342e17740665e4a20d620928664c15c31b48e8d",
+    "ar-improved/S04E17_the_waters_of_mars_special.improved.ar.srt": "cbbe31c026e4508bdca943d133eda9d1934049bd4d7024ec7bcb60767fda334c"
+  },
+  "approved": [
+    {
+      "id": "S04E15-I-16",
+      "episodeId": "S04E15",
+      "file": "ar-improved/S04E15_the_next_doctor_special.improved.ar.srt",
+      "cue": 16,
+      "start": "00:01:23,850",
+      "end": "00:01:26,353",
+      "before": "لا تقلقي! لا تقلقي! ابتعدوا.\nماذا لدينا هنا؟",
+      "after": "لا تقلقي! لا تقلقي! ابتعدي.\nماذا لدينا هنا؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E15-I-504",
+      "episodeId": "S04E15",
+      "file": "ar-improved/S04E15_the_next_doctor_special.improved.ar.srt",
+      "cue": 504,
+      "start": "00:34:39,844",
+      "end": "00:34:43,315",
+      "before": "نعم، ذلك لأن قاعدة بياناتكم\nتلفت. أوه، انظري، انظري، انظري.",
+      "after": "نعم، ذلك لأن قاعدة بياناتكم\nتلفت. أوه، انظر، انظر، انظر.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E15-I-505",
+      "episodeId": "S04E15",
+      "file": "ar-improved/S04E15_the_next_doctor_special.improved.ar.srt",
+      "cue": 505,
+      "start": "00:34:43,381",
+      "end": "00:34:44,583",
+      "before": "افحصي هذا.",
+      "after": "افحص هذا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E15-I-507",
+      "episodeId": "S04E15",
+      "file": "ar-improved/S04E15_the_next_doctor_special.improved.ar.srt",
+      "cue": 507,
+      "start": "00:34:48,053",
+      "end": "00:34:49,921",
+      "before": "وصليه. هيا، حمّلي.",
+      "after": "صله. هيا، حمّل.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E15-I-535",
+      "episodeId": "S04E15",
+      "file": "ar-improved/S04E15_the_next_doctor_special.improved.ar.srt",
+      "cue": 535,
+      "start": "00:36:17,108",
+      "end": "00:36:19,444",
+      "before": "ابتعد عني! قلت ابتعد!",
+      "after": "ابتعدا عني! قلت ابتعدا!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E15-I-573",
+      "episodeId": "S04E15",
+      "file": "ar-improved/S04E15_the_next_doctor_special.improved.ar.srt",
+      "cue": 573,
+      "start": "00:39:22,527",
+      "end": "00:39:25,763",
+      "before": "وهذا عرش لا بأس به.\nأوه، ستبدين متألقة.",
+      "after": "وهذا عرش لا بأس به.\nأوه، ستبدو متألقًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E15-I-735",
+      "episodeId": "S04E15",
+      "file": "ar-improved/S04E15_the_next_doctor_special.improved.ar.srt",
+      "cue": 735,
+      "start": "00:52:45,496",
+      "end": "00:52:47,498",
+      "before": "أنتم جعلتموني هكذا.",
+      "after": "أنتِ جعلتني هكذا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E15-I-736",
+      "episodeId": "S04E15",
+      "file": "ar-improved/S04E15_the_next_doctor_special.improved.ar.srt",
+      "cue": 736,
+      "start": "00:53:05,182",
+      "end": "00:53:07,217",
+      "before": "إذن جعلتك فاشلة.",
+      "after": "إذن جعلتك فاشلًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E16-I-5",
+      "episodeId": "S04E16",
+      "file": "ar-improved/S04E16_planet_of_the_dead_special.improved.ar.srt",
+      "cue": 5,
+      "start": "00:02:49,703",
+      "end": "00:02:51,505",
+      "before": "مرحبًا. أنا آسف جدًا.",
+      "after": "مرحبًا. أنا آسفة جدًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E16-I-6",
+      "episodeId": "S04E16",
+      "file": "ar-improved/S04E16_planet_of_the_dead_special.improved.ar.srt",
+      "cue": 6,
+      "start": "00:02:51,605",
+      "end": "00:02:54,374",
+      "before": "ذلك الشيء الخاص بجهاز دفع البطاقات،\nإنها بطاقة لوبستر، أأنا محق؟",
+      "after": "ذلك الشيء الخاص بجهاز دفع البطاقات،\nإنها بطاقة لوبستر، أأنا محقة؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E16-I-7",
+      "episodeId": "S04E16",
+      "file": "ar-improved/S04E16_planet_of_the_dead_special.improved.ar.srt",
+      "cue": 7,
+      "start": "00:02:54,474",
+      "end": "00:02:56,910",
+      "before": "-بطاقة أويستر.\n-آه، حسنًا، هذه هي المشكلة كما ترين.",
+      "after": "-بطاقة أويستر.\n-آه، حسنًا، هذه هي المشكلة كما ترى.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E16-I-25",
+      "episodeId": "S04E16",
+      "file": "ar-improved/S04E16_planet_of_the_dead_special.improved.ar.srt",
+      "cue": 25,
+      "start": "00:04:46,186",
+      "end": "00:04:47,954",
+      "before": "أوه، آسف، أمسك بهذا من أجلي.",
+      "after": "أوه، آسف، أمسكي بهذا من أجلي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E16-I-26",
+      "episodeId": "S04E16",
+      "file": "ar-improved/S04E16_planet_of_the_dead_special.improved.ar.srt",
+      "cue": 26,
+      "start": "00:04:48,889",
+      "end": "00:04:50,423",
+      "before": "في الواقع، تفضل، خذه، أنهه.",
+      "after": "في الواقع، تفضلي، خذيه، أنهيه.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E16-I-379",
+      "episodeId": "S04E16",
+      "file": "ar-improved/S04E16_planet_of_the_dead_special.improved.ar.srt",
+      "cue": 379,
+      "start": "00:25:13,245",
+      "end": "00:25:16,548",
+      "before": "هناك شيء في تلك الغيوم.\nشيء يلمع، انظري.",
+      "after": "هناك شيء في تلك الغيوم.\nشيء يلمع، انظر.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E16-I-560",
+      "episodeId": "S04E16",
+      "file": "ar-improved/S04E16_planet_of_the_dead_special.improved.ar.srt",
+      "cue": 560,
+      "start": "00:36:25,417",
+      "end": "00:36:28,687",
+      "before": "آه! الاتصالات الداخلية، شغّل ذلك!",
+      "after": "آه! الاتصالات الداخلية، شغّلي ذلك!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E16-I-561",
+      "episodeId": "S04E16",
+      "file": "ar-improved/S04E16_planet_of_the_dead_special.improved.ar.srt",
+      "cue": 561,
+      "start": "00:36:28,787",
+      "end": "00:36:32,991",
+      "before": "ابق هنا! راقب الفتحة!\nأخبرني إذا حدث أي شيء!",
+      "after": "ابقي هنا! راقبي الفتحة!\nأخبريني إذا حدث أي شيء!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E16-I-649",
+      "episodeId": "S04E16",
+      "file": "ar-improved/S04E16_planet_of_the_dead_special.improved.ar.srt",
+      "cue": 649,
+      "start": "00:42:03,021",
+      "end": "00:42:04,822",
+      "before": "لا شيء نستطيع فعله. اركضا!",
+      "after": "لا شيء نستطيع فعله. اركضي!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E17-I-9",
+      "episodeId": "S04E17",
+      "file": "ar-improved/S04E17_the_waters_of_mars_special.improved.ar.srt",
+      "cue": 9,
+      "start": "00:00:32,399",
+      "end": "00:00:33,534",
+      "before": "تكلم بسرعة أكبر.",
+      "after": "تكلمي بسرعة أكبر.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E17-I-68",
+      "episodeId": "S04E17",
+      "file": "ar-improved/S04E17_the_waters_of_mars_special.improved.ar.srt",
+      "cue": 68,
+      "start": "00:05:04,137",
+      "end": "00:05:05,472",
+      "before": "انظر إلى هذا.",
+      "after": "انظري إلى هذا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E17-I-612",
+      "episodeId": "S04E17",
+      "file": "ar-improved/S04E17_the_waters_of_mars_special.improved.ar.srt",
+      "cue": 612,
+      "start": "00:45:06,437",
+      "end": "00:45:08,306",
+      "before": "اخرجوا. اخرجوا.",
+      "after": "اخرجي. اخرجي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E17-I-676",
+      "episodeId": "S04E17",
+      "file": "ar-improved/S04E17_the_waters_of_mars_special.improved.ar.srt",
+      "cue": 676,
+      "start": "00:50:03,434",
+      "end": "00:50:05,903",
+      "before": "آسف يا دكتور، لكن يبدو أن\nللتاريخ أفكارًا أخرى.",
+      "after": "آسفة يا دكتور، لكن يبدو أن\nللتاريخ أفكارًا أخرى.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E17-I-715",
+      "episodeId": "S04E17",
+      "file": "ar-improved/S04E17_the_waters_of_mars_special.improved.ar.srt",
+      "cue": 715,
+      "start": "00:55:17,314",
+      "end": "00:55:18,982",
+      "before": "ألا تفهم؟",
+      "after": "ألا تفهمين؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E17-I-722",
+      "episodeId": "S04E17",
+      "file": "ar-improved/S04E17_the_waters_of_mars_special.improved.ar.srt",
+      "cue": 722,
+      "start": "00:55:49,446",
+      "end": "00:55:51,982",
+      "before": "-اعتني بها.\n-نعم يا سيدتي.",
+      "after": "-اعتنِ بها.\n-نعم يا سيدتي.",
+      "decision": "approved"
+    }
+  ]
+}

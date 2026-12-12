@@ -1,0 +1,139 @@
+{
+  "backupId": "2026-12-08-arabic-pronouns-series-07-05",
+  "mappingHashes": {
+    "arabicImprovedSubtitles.json": "422124496b0f47e39f678bfd986834e9dbaf7a608b8cc33ff347ff3e8be2168e",
+    "arabicSubtitles.json": "31afd8d81275c26a5edb1d29ffbaae52efa54655c96ac8ec1c0b4a16e8e6341e",
+    "arabicSubtitleAlternatives.json": "8868a90489d8cb14080537e5902de586b452ef04aad1da4078f827345203b0da",
+    "contentLibrary.js": "03c5a907b0a075db3563017c99a77f33414bb06a8c51142467b99c3359499ce4",
+    "subtitleRegistry.js": "0b7b5da7136f48535b309b458b42143e979a1b4a678b474897aeddfa38c640ff",
+    "torchwoodArabicSubtitles.json": "57a69d5d0fa46748b7af93992bc38425c60b42ca8d7023d9d08b244f9395982f"
+  },
+  "originalHashes": {
+    "ar-improved/S07E15_the_night_of_the_doctor_minisode.improved.ar.srt": "0bf24528c0e8d4c17b41db6b92000b38b998674aaeac05d002a6ac4c533e38fb",
+    "ar-improved/S07E16_the_last_day_minisode.improved.ar.srt": "f52ebb3a05600a3872735ad859ca46608c19dbc5fbc2a145aa9c5652bbaa7767",
+    "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt": "e7204ce529eec95bc7d8146d5d76a21c081f13aef6ca963e680391242c02b8d4"
+  },
+  "approved": [
+    {
+      "id": "S07E29-I-50",
+      "episodeId": "S07E29",
+      "file": "ar-improved/S07E16_the_last_day_minisode.improved.ar.srt",
+      "cue": 50,
+      "start": "00:03:20,033",
+      "end": "00:03:22,577",
+      "before": "هذه ليست هلوسة.\nإنها حقيقية. إنها حقيقية!",
+      "after": "هذه ليست هلوسة.\nإنه حقيقي. إنه حقيقي!",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E30-I-5",
+      "episodeId": "S07E30",
+      "file": "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt",
+      "cue": 5,
+      "start": "00:00:46,129",
+      "end": "00:00:49,174",
+      "before": "- هل كنت تركضين؟\n- هل أنت بخير؟",
+      "after": "- هل كنت تركض؟\n- هل أنت بخير؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E30-I-24",
+      "episodeId": "S07E30",
+      "file": "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt",
+      "cue": 24,
+      "start": "00:02:45,290",
+      "end": "00:02:47,668",
+      "before": "- أخبر مالكوم أننا نحتاج بطاريات جديدة.\n- إنه هو.",
+      "after": "- أخبري مالكوم أننا نحتاج بطاريات جديدة.\n- إنه هو.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E30-I-301",
+      "episodeId": "S07E30",
+      "file": "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt",
+      "cue": 301,
+      "start": "00:22:40,609",
+      "end": "00:22:42,903",
+      "before": "وأحتاج إليك حية يوم زفافنا.",
+      "after": "وأحتاج إليك حيًا يوم زفافنا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E30-I-396",
+      "episodeId": "S07E30",
+      "file": "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt",
+      "cue": 396,
+      "start": "00:29:22,928",
+      "end": "00:29:25,180",
+      "before": "- بالطبع يا حبيبي.\n- ابقي حية يا حبيبتي.",
+      "after": "- بالطبع يا حبيبي.\n- ابق حيًا يا حبيبي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E30-I-405",
+      "episodeId": "S07E30",
+      "file": "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt",
+      "cue": 405,
+      "start": "00:29:52,291",
+      "end": "00:29:54,876",
+      "before": "نعم، هذا أنا. نسمعك. أين أنت؟",
+      "after": "نعم، هذه أنا. نسمعك. أين أنت؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E30-I-732",
+      "episodeId": "S07E30",
+      "file": "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt",
+      "cue": 732,
+      "start": "00:51:07,648",
+      "end": "00:51:10,985",
+      "before": "لو كنت بشرية لقلت إنه عيد الميلاد.",
+      "after": "لو كنت بشريًا لقلت إنه عيد الميلاد.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E30-I-733",
+      "episodeId": "S07E30",
+      "file": "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt",
+      "cue": 733,
+      "start": "00:51:11,694",
+      "end": "00:51:15,531",
+      "before": "لا، أخشى أنك لن تقولي ذلك. لسنا مسلحين، فاسترخوا.",
+      "after": "لا، أخشى أنك لن تقول ذلك. لسنا مسلحين، فاسترخوا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E30-I-806",
+      "episodeId": "S07E30",
+      "file": "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt",
+      "cue": 806,
+      "start": "00:56:25,966",
+      "end": "00:56:28,719",
+      "before": "ألغيا التفجير!",
+      "after": "ألغ التفجير!",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E30-I-823",
+      "episodeId": "S07E30",
+      "file": "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt",
+      "cue": 823,
+      "start": "00:58:14,783",
+      "end": "00:58:20,580",
+      "before": "انظر هناك. بشر وزايغون يعملون معًا بسلام.",
+      "after": "انظري هناك. بشر وزايغون يعملون معًا بسلام.",
+      "decision": "approved"
+    },
+    {
+      "id": "S07E30-I-879",
+      "episodeId": "S07E30",
+      "file": "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt",
+      "cue": 879,
+      "start": "01:02:52,519",
+      "end": "01:02:54,104",
+      "before": "ثمة شيء. أخبرني.",
+      "after": "ثمة شيء. أخبريني.",
+      "decision": "approved"
+    }
+  ]
+}

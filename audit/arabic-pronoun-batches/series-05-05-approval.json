@@ -1,0 +1,293 @@
+{
+  "backupId": "2026-12-06-arabic-pronouns-series-05-05",
+  "mappingHashes": {
+    "arabicImprovedSubtitles.json": "422124496b0f47e39f678bfd986834e9dbaf7a608b8cc33ff347ff3e8be2168e",
+    "arabicSubtitles.json": "31afd8d81275c26a5edb1d29ffbaae52efa54655c96ac8ec1c0b4a16e8e6341e",
+    "arabicSubtitleAlternatives.json": "8868a90489d8cb14080537e5902de586b452ef04aad1da4078f827345203b0da",
+    "contentLibrary.js": "03c5a907b0a075db3563017c99a77f33414bb06a8c51142467b99c3359499ce4",
+    "subtitleRegistry.js": "0b7b5da7136f48535b309b458b42143e979a1b4a678b474897aeddfa38c640ff",
+    "torchwoodArabicSubtitles.json": "57a69d5d0fa46748b7af93992bc38425c60b42ca8d7023d9d08b244f9395982f"
+  },
+  "originalHashes": {
+    "ar-improved/S05E13_the_big_bang.improved.ar.srt": "6cc141aa412835949b2eccdc0eabd2429787e18a1d6e97a1b0169c3e4428e43c",
+    "ar-improved/S05E14_a_christmas_carol_special.improved.ar.srt": "20707d254a40b1183434014195e16ffa16e9769d4aa8cd9031d824fd0be1d153",
+    "ar-improved/S06E01_the_impossible_astronaut.improved.ar.srt": "5054f96cda801783cd0d6457c7bd3ad874d8a87b3cc77392c779ed03af11100c"
+  },
+  "approved": [
+    {
+      "id": "S05E16-I-23",
+      "episodeId": "S05E16",
+      "file": "ar-improved/S05E13_the_big_bang.improved.ar.srt",
+      "cue": 23,
+      "start": "00:01:11,640",
+      "end": "00:01:16,040",
+      "before": "الكون كله لن يكون قد وُجد أبدًا! اسمعيني!",
+      "after": "الكون كله لن يكون قد وُجد أبدًا! اسمعوني!",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E16-I-147",
+      "episodeId": "S05E16",
+      "file": "ar-improved/S05E13_the_big_bang.improved.ar.srt",
+      "cue": 147,
+      "start": "00:13:22,840",
+      "end": "00:13:26,360",
+      "before": "المتحف الوطني، صحيح؟ كنت هنا مرة عندما كنت صغيرة...",
+      "after": "المتحف الوطني، صحيح؟ كنت هنا مرة عندما كنت صغيرًا...",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E16-I-315",
+      "episodeId": "S05E16",
+      "file": "ar-improved/S05E13_the_big_bang.improved.ar.srt",
+      "cue": 315,
+      "start": "00:23:24,440",
+      "end": "00:23:25,880",
+      "before": "أنا آسفة يا حبيبي.",
+      "after": "أنا آسفة يا حبيبتي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E16-I-321",
+      "episodeId": "S05E16",
+      "file": "ar-improved/S05E13_the_big_bang.improved.ar.srt",
+      "cue": 321,
+      "start": "00:23:40,560",
+      "end": "00:23:41,800",
+      "before": "أنا آسفة يا حبيبي.",
+      "after": "أنا آسفة يا حبيبتي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E16-I-322",
+      "episodeId": "S05E16",
+      "file": "ar-improved/S05E13_the_big_bang.improved.ar.srt",
+      "cue": 322,
+      "start": "00:23:41,880",
+      "end": "00:23:43,560",
+      "before": "أنا آسفة يا حبيبي.",
+      "after": "أنا آسفة يا حبيبتي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E16-I-323",
+      "episodeId": "S05E16",
+      "file": "ar-improved/S05E13_the_big_bang.improved.ar.srt",
+      "cue": 323,
+      "start": "00:23:54,760",
+      "end": "00:23:56,280",
+      "before": "أنا آسفة يا حبيبي.",
+      "after": "أنا آسفة يا حبيبتي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E16-I-324",
+      "episodeId": "S05E16",
+      "file": "ar-improved/S05E13_the_big_bang.improved.ar.srt",
+      "cue": 324,
+      "start": "00:24:06,680",
+      "end": "00:24:09,160",
+      "before": "أنا آسفة يا حبيبي.",
+      "after": "أنا آسفة يا حبيبتي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E16-I-325",
+      "episodeId": "S05E16",
+      "file": "ar-improved/S05E13_the_big_bang.improved.ar.srt",
+      "cue": 325,
+      "start": "00:24:15,400",
+      "end": "00:24:17,440",
+      "before": "مرحبًا يا عزيزي. لقد عدت إلى البيت.",
+      "after": "مرحبًا يا عزيزتي. لقد عدت إلى البيت.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E16-I-689",
+      "episodeId": "S05E16",
+      "file": "ar-improved/S05E13_the_big_bang.improved.ar.srt",
+      "cue": 689,
+      "start": "00:48:58,240",
+      "end": "00:49:01,040",
+      "before": "أنا صديقة إيمي الخيالية.",
+      "after": "أنا صديق إيمي الخيالي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E16-I-707",
+      "episodeId": "S05E16",
+      "file": "ar-improved/S05E13_the_big_bang.improved.ar.srt",
+      "cue": 707,
+      "start": "00:50:29,520",
+      "end": "00:50:30,760",
+      "before": "أنت أخبرني.",
+      "after": "أنتِ أخبريني.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E18-I-26",
+      "episodeId": "S05E18",
+      "file": "ar-improved/S05E14_a_christmas_carol_special.improved.ar.srt",
+      "cue": 26,
+      "start": "00:01:16,840",
+      "end": "00:01:19,720",
+      "before": "آسفة، هل يعني هذا أنه آت، أم يعني أن عليّ تغيير المصباح؟",
+      "after": "آسف، هل يعني هذا أنه آت، أم يعني أن عليّ تغيير المصباح؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E18-I-30",
+      "episodeId": "S05E18",
+      "file": "ar-improved/S05E14_a_christmas_carol_special.improved.ar.srt",
+      "cue": 30,
+      "start": "00:01:25,600",
+      "end": "00:01:27,920",
+      "before": "لا يوجد شيء نثبت عليه.\nأنا أطير عمياء.",
+      "after": "لا يوجد شيء نثبت عليه.\nأنا أطير أعمى.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E18-I-90",
+      "episodeId": "S05E18",
+      "file": "ar-improved/S05E14_a_christmas_carol_special.improved.ar.srt",
+      "cue": 90,
+      "start": "00:05:25,520",
+      "end": "00:05:28,640",
+      "before": "اسمعي يا عزيزتي، لدينا بالفعل فائض في السكان.",
+      "after": "اسمع يا عزيزي، لدينا بالفعل فائض في السكان.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E18-I-188",
+      "episodeId": "S05E18",
+      "file": "ar-improved/S05E14_a_christmas_carol_special.improved.ar.srt",
+      "cue": 188,
+      "start": "00:10:39,240",
+      "end": "00:10:40,640",
+      "before": "ما زلت عمياء!",
+      "after": "ما زلت أعمى!",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E18-I-617",
+      "episodeId": "S05E18",
+      "file": "ar-improved/S05E14_a_christmas_carol_special.improved.ar.srt",
+      "cue": 617,
+      "start": "00:36:15,080",
+      "end": "00:36:17,320",
+      "before": "- لا أفهم.\n- لست متأكدًا أنني أفهم.",
+      "after": "- لا أفهم.\n- لست متأكدة أنني أفهم.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E18-I-619",
+      "episodeId": "S05E18",
+      "file": "ar-improved/S05E14_a_christmas_carol_special.improved.ar.srt",
+      "cue": 619,
+      "start": "00:36:19,640",
+      "end": "00:36:21,120",
+      "before": "لا تدعيني أراها.",
+      "after": "لا تدعني أراها.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E18-I-630",
+      "episodeId": "S05E18",
+      "file": "ar-improved/S05E14_a_christmas_carol_special.improved.ar.srt",
+      "cue": 630,
+      "start": "00:36:43,920",
+      "end": "00:36:45,680",
+      "before": "هل أنت متأكدة؟\nلأنني بارع جدًا في خدع البطاقات.",
+      "after": "هل أنت متأكد؟\nلأنني بارع جدًا في خدع البطاقات.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E18-I-633",
+      "episodeId": "S05E18",
+      "file": "ar-improved/S05E14_a_christmas_carol_special.improved.ar.srt",
+      "cue": 633,
+      "start": "00:36:50,400",
+      "end": "00:36:53,160",
+      "before": "- لا.\n- مهلاً، توقفي، تفعلينها خطأ.",
+      "after": "- لا.\n- مهلاً، توقف، تفعلها خطأ.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E04-I-24",
+      "episodeId": "S06E04",
+      "file": "ar-improved/S06E01_the_impossible_astronaut.improved.ar.srt",
+      "cue": 24,
+      "start": "00:01:19,000",
+      "end": "00:01:20,080",
+      "before": "هل تشاهدين هذا مجددًا؟",
+      "after": "هل تشاهد هذا مجددًا؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E04-I-170",
+      "episodeId": "S06E04",
+      "file": "ar-improved/S06E01_the_impossible_astronaut.improved.ar.srt",
+      "cue": 170,
+      "start": "00:11:16,600",
+      "end": "00:11:17,600",
+      "before": "آسفة، ماذا؟",
+      "after": "آسف، ماذا؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E04-I-175",
+      "episodeId": "S06E04",
+      "file": "ar-improved/S06E01_the_impossible_astronaut.improved.ar.srt",
+      "cue": 175,
+      "start": "00:11:26,240",
+      "end": "00:11:28,000",
+      "before": "ماذا، أتظن أنه دعا شخصًا آخر؟",
+      "after": "ماذا، أتظنين أنه دعا شخصًا آخر؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E04-I-373",
+      "episodeId": "S06E04",
+      "file": "ar-improved/S06E01_the_impossible_astronaut.improved.ar.srt",
+      "cue": 373,
+      "start": "00:21:07,560",
+      "end": "00:21:09,200",
+      "before": "أنا خائف يا سيد الرئيس.",
+      "after": "أشعر بالخوف يا سيد الرئيس.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E04-I-374",
+      "episodeId": "S06E04",
+      "file": "ar-improved/S06E01_the_impossible_astronaut.improved.ar.srt",
+      "cue": 374,
+      "start": "00:21:10,040",
+      "end": "00:21:11,680",
+      "before": "أنا خائف من رجل الفضاء.",
+      "after": "أخاف من رجل الفضاء.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E04-I-376",
+      "episodeId": "S06E04",
+      "file": "ar-improved/S06E01_the_impossible_astronaut.improved.ar.srt",
+      "cue": 376,
+      "start": "00:21:13,480",
+      "end": "00:21:15,080",
+      "before": "كيف تتأكدين؟",
+      "after": "كيف تتأكد؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E04-I-607",
+      "episodeId": "S06E04",
+      "file": "ar-improved/S06E01_the_impossible_astronaut.improved.ar.srt",
+      "cue": 607,
+      "start": "00:32:51,080",
+      "end": "00:32:52,880",
+      "before": "حسنًا، ماذا تسمونني؟",
+      "after": "حسنًا، ماذا تسمينني؟",
+      "decision": "approved"
+    }
+  ]
+}

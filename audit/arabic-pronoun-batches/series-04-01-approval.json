@@ -1,0 +1,238 @@
+{
+  "backupId": "2026-12-05-arabic-pronouns-series-04-01",
+  "mappingHashes": {
+    "arabicImprovedSubtitles.json": "422124496b0f47e39f678bfd986834e9dbaf7a608b8cc33ff347ff3e8be2168e",
+    "arabicSubtitles.json": "31afd8d81275c26a5edb1d29ffbaae52efa54655c96ac8ec1c0b4a16e8e6341e",
+    "arabicSubtitleAlternatives.json": "8868a90489d8cb14080537e5902de586b452ef04aad1da4078f827345203b0da",
+    "contentLibrary.js": "03c5a907b0a075db3563017c99a77f33414bb06a8c51142467b99c3359499ce4",
+    "subtitleRegistry.js": "0b7b5da7136f48535b309b458b42143e979a1b4a678b474897aeddfa38c640ff",
+    "torchwoodArabicSubtitles.json": "57a69d5d0fa46748b7af93992bc38425c60b42ca8d7023d9d08b244f9395982f"
+  },
+  "originalHashes": {
+    "ar-improved/S03E16_voyage_of_the_damned_special.improved.ar.srt": "7feffb9f1c71b02a7c69365388798d3db7dc4ff62abd536adf6ff9da95b4bad9",
+    "ar-improved/S04E01_partners_in_crime.improved.ar.srt": "905aab223759dc3a04e7bc0dbc7ef84d7c95fdc9bc8d4e0f74d3a6587697e67d",
+    "ar-improved/S04E02_the_fires_of_pompeii.improved.ar.srt": "e2cdd623d5b7315cda7dde71d13b9b82fe1044ff6c19eaabd0e9060a21220df5"
+  },
+  "approved": [
+    {
+      "id": "S03E16-I-322",
+      "episodeId": "S03E16",
+      "file": "ar-improved/S03E16_voyage_of_the_damned_special.improved.ar.srt",
+      "cue": 322,
+      "start": "00:25:06,505",
+      "end": "00:25:09,633",
+      "before": "ماذا تفعلون؟ أيها المضيف؟",
+      "after": "ماذا تفعل؟ أيها المضيف؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E16-I-323",
+      "episodeId": "S03E16",
+      "file": "ar-improved/S03E16_voyage_of_the_damned_special.improved.ar.srt",
+      "cue": 323,
+      "start": "00:25:09,758",
+      "end": "00:25:12,678",
+      "before": "أنا آمركم. توقفوا!",
+      "after": "أنا آمرك. توقف!",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E16-I-324",
+      "episodeId": "S03E16",
+      "file": "ar-improved/S03E16_voyage_of_the_damned_special.improved.ar.srt",
+      "cue": 324,
+      "start": "00:25:12,761",
+      "end": "00:25:14,513",
+      "before": "توقفوا حالاً!",
+      "after": "توقف حالاً!",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E16-I-394",
+      "episodeId": "S03E16",
+      "file": "ar-improved/S03E16_voyage_of_the_damned_special.improved.ar.srt",
+      "cue": 394,
+      "start": "00:29:29,017",
+      "end": "00:29:31,853",
+      "before": "- أنا صغير بما يكفي، أستطيع العبور.\n- حذراً.",
+      "after": "- أنا صغيرة بما يكفي، أستطيع العبور.\n- حذراً.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E16-I-471",
+      "episodeId": "S03E16",
+      "file": "ar-improved/S03E16_voyage_of_the_damned_special.improved.ar.srt",
+      "cue": 471,
+      "start": "00:33:57,702",
+      "end": "00:34:00,205",
+      "before": "- اصعدوا إلى الأعلى!\n- اركضي يا عزيزتي، اركضي!",
+      "after": "- اصعدوا إلى الأعلى!\n- اركض يا عزيزي، اركض!",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E16-I-475",
+      "episodeId": "S03E16",
+      "file": "ar-improved/S03E16_voyage_of_the_damned_special.improved.ar.srt",
+      "cue": 475,
+      "start": "00:34:11,716",
+      "end": "00:34:14,594",
+      "before": "- لن أعبر من هناك أبداً.\n- بلى، تستطيع. دعني أزيل...",
+      "after": "- لن أعبر من هناك أبداً.\n- بلى، تستطيعين. دعني أزيل...",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E16-I-583",
+      "episodeId": "S03E16",
+      "file": "ar-improved/S03E16_voyage_of_the_damned_special.improved.ar.srt",
+      "cue": 583,
+      "start": "00:40:43,775",
+      "end": "00:40:47,153",
+      "before": "أنا آسف يا فون، لقد رحل.",
+      "after": "أنا آسفة يا فون، لقد رحل.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E01-I-67",
+      "episodeId": "S04E01",
+      "file": "ar-improved/S04E01_partners_in_crime.improved.ar.srt",
+      "cue": 67,
+      "start": "00:05:05,722",
+      "end": "00:05:09,059",
+      "before": "الصحة والسلامة.\nأنت تكونين الصحة، وأنا السلامة.",
+      "after": "الصحة والسلامة.\nأنت تكون الصحة، وأنا السلامة.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E01-I-69",
+      "episodeId": "S04E01",
+      "file": "ar-improved/S04E01_partners_in_crime.improved.ar.srt",
+      "cue": 69,
+      "start": "00:05:11,561",
+      "end": "00:05:16,066",
+      "before": "لكن هذا يخالف\nالفقرة 5، البند ج. آسفة.",
+      "after": "لكن هذا يخالف\nالفقرة 5، البند ج. آسف.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E01-I-111",
+      "episodeId": "S04E01",
+      "file": "ar-improved/S04E01_partners_in_crime.improved.ar.srt",
+      "cue": 111,
+      "start": "00:08:10,949",
+      "end": "00:08:13,868",
+      "before": "أتعرفين، ربما يمكنك التوقف عن\nالحبوب لأسبوع أو نحو ذلك.",
+      "after": "أتعرف، ربما يمكنك التوقف عن\nالحبوب لأسبوع أو نحو ذلك.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E01-I-112",
+      "episodeId": "S04E01",
+      "file": "ar-improved/S04E01_partners_in_crime.improved.ar.srt",
+      "cue": 112,
+      "start": "00:08:16,413",
+      "end": "00:08:18,123",
+      "before": "يجب أن أذهب! آسفة!",
+      "after": "يجب أن أذهب! آسف!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E01-I-209",
+      "episodeId": "S04E01",
+      "file": "ar-improved/S04E01_partners_in_crime.improved.ar.srt",
+      "cue": 209,
+      "start": "00:16:47,757",
+      "end": "00:16:51,093",
+      "before": "- حسناً، ها أنت ذا. اذهبي وابحثي عنه.\n- حاولت.",
+      "after": "- حسناً، ها أنتِ ذي. اذهبي وابحثي عنه.\n- حاولت.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E01-I-343",
+      "episodeId": "S04E01",
+      "file": "ar-improved/S04E01_partners_in_crime.improved.ar.srt",
+      "cue": 343,
+      "start": "00:30:20,861",
+      "end": "00:30:23,238",
+      "before": "والآن اسدِ لنفسك معروفاً. اخرجي!",
+      "after": "والآن أسدي لنفسك معروفاً. اخرجي!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E01-I-595",
+      "episodeId": "S04E01",
+      "file": "ar-improved/S04E01_partners_in_crime.improved.ar.srt",
+      "cue": 595,
+      "start": "00:47:40,149",
+      "end": "00:47:43,110",
+      "before": "اسمع، هناك امرأة\nستأتي بعد قليل،",
+      "after": "اسمعي، هناك امرأة\nستأتي بعد قليل،",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E01-I-597",
+      "episodeId": "S04E01",
+      "file": "ar-improved/S04E01_partners_in_crime.improved.ar.srt",
+      "cue": 597,
+      "start": "00:47:45,446",
+      "end": "00:47:47,323",
+      "before": "قل لها: \"تلك السلة هناك.\"",
+      "after": "قولي لها: \"تلك السلة هناك.\"",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E02-I-45",
+      "episodeId": "S04E02",
+      "file": "ar-improved/S04E02_the_fires_of_pompeii.improved.ar.srt",
+      "cue": 45,
+      "start": "00:02:35,906",
+      "end": "00:02:37,991",
+      "before": "انتظري لحظة.",
+      "after": "انتظر لحظة.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E02-I-179",
+      "episodeId": "S04E02",
+      "file": "ar-improved/S04E02_the_fires_of_pompeii.improved.ar.srt",
+      "cue": 179,
+      "start": "00:11:09,127",
+      "end": "00:11:13,006",
+      "before": "آسف يا سيدي،\nأعتذر عن ابني.",
+      "after": "آسفة يا سيدي،\nأعتذر عن ابني.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E02-I-248",
+      "episodeId": "S04E02",
+      "file": "ar-improved/S04E02_the_fires_of_pompeii.improved.ar.srt",
+      "cue": 248,
+      "start": "00:14:26,324",
+      "end": "00:14:29,952",
+      "before": "آسف، كانت ابنتي\nتستنشق الأبخرة.",
+      "after": "آسفة، كانت ابنتي\nتستنشق الأبخرة.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E02-I-473",
+      "episodeId": "S04E02",
+      "file": "ar-improved/S04E02_the_fires_of_pompeii.improved.ar.srt",
+      "cue": 473,
+      "start": "00:28:27,623",
+      "end": "00:28:30,626",
+      "before": "هل لي أن أطلب المثول؟\nانظري إلى الكاهنة العليا.",
+      "after": "هل لي أن أطلب المثول؟\nأن أنظر إلى الكاهنة العليا؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E02-I-692",
+      "episodeId": "S04E02",
+      "file": "ar-improved/S04E02_the_fires_of_pompeii.improved.ar.srt",
+      "cue": 692,
+      "start": "00:47:41,984",
+      "end": "00:47:44,195",
+      "before": "كنت محقاً.",
+      "after": "كنتِ محقة.",
+      "decision": "approved"
+    }
+  ]
+}

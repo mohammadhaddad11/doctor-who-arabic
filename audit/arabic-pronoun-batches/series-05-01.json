@@ -1,0 +1,1893 @@
+{
+  "id": "series-05-01",
+  "date": "2026-12-05",
+  "type": "completed_targeted_correction",
+  "episodes": [
+    {
+      "episodeId": "S05E01",
+      "title": "The Eleventh Hour",
+      "file": "ar-improved/S05E01_the_eleventh_hour.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E01_the_eleventh_hour.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/31-1.htm",
+      "transcriptAlignment": {
+        "unmatched": 21,
+        "high": 490,
+        "medium": 265,
+        "low": 63
+      },
+      "automaticCues": 839,
+      "contextualCues": 331,
+      "contextuallyReviewedCueRanges": [
+        [
+          4,
+          4
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          43,
+          43
+        ],
+        [
+          51,
+          51
+        ],
+        [
+          57,
+          58
+        ],
+        [
+          61,
+          61
+        ],
+        [
+          67,
+          69
+        ],
+        [
+          73,
+          76
+        ],
+        [
+          78,
+          85
+        ],
+        [
+          87,
+          90
+        ],
+        [
+          93,
+          94
+        ],
+        [
+          96,
+          97
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          107,
+          107
+        ],
+        [
+          115,
+          115
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          143,
+          143
+        ],
+        [
+          171,
+          171
+        ],
+        [
+          176,
+          177
+        ],
+        [
+          186,
+          189
+        ],
+        [
+          191,
+          199
+        ],
+        [
+          203,
+          206
+        ],
+        [
+          211,
+          211
+        ],
+        [
+          216,
+          216
+        ],
+        [
+          222,
+          222
+        ],
+        [
+          225,
+          225
+        ],
+        [
+          236,
+          236
+        ],
+        [
+          238,
+          244
+        ],
+        [
+          246,
+          246
+        ],
+        [
+          249,
+          253
+        ],
+        [
+          257,
+          261
+        ],
+        [
+          263,
+          263
+        ],
+        [
+          265,
+          271
+        ],
+        [
+          275,
+          278
+        ],
+        [
+          280,
+          282
+        ],
+        [
+          284,
+          288
+        ],
+        [
+          290,
+          293
+        ],
+        [
+          305,
+          305
+        ],
+        [
+          308,
+          315
+        ],
+        [
+          317,
+          320
+        ],
+        [
+          322,
+          327
+        ],
+        [
+          329,
+          329
+        ],
+        [
+          331,
+          333
+        ],
+        [
+          335,
+          335
+        ],
+        [
+          344,
+          344
+        ],
+        [
+          357,
+          357
+        ],
+        [
+          359,
+          367
+        ],
+        [
+          369,
+          371
+        ],
+        [
+          373,
+          375
+        ],
+        [
+          377,
+          377
+        ],
+        [
+          380,
+          384
+        ],
+        [
+          386,
+          386
+        ],
+        [
+          389,
+          393
+        ],
+        [
+          416,
+          416
+        ],
+        [
+          418,
+          418
+        ],
+        [
+          420,
+          420
+        ],
+        [
+          424,
+          424
+        ],
+        [
+          443,
+          443
+        ],
+        [
+          445,
+          450
+        ],
+        [
+          453,
+          459
+        ],
+        [
+          461,
+          467
+        ],
+        [
+          475,
+          475
+        ],
+        [
+          481,
+          481
+        ],
+        [
+          483,
+          483
+        ],
+        [
+          487,
+          493
+        ],
+        [
+          499,
+          499
+        ],
+        [
+          501,
+          501
+        ],
+        [
+          503,
+          503
+        ],
+        [
+          505,
+          509
+        ],
+        [
+          513,
+          517
+        ],
+        [
+          519,
+          523
+        ],
+        [
+          525,
+          525
+        ],
+        [
+          528,
+          529
+        ],
+        [
+          535,
+          535
+        ],
+        [
+          538,
+          538
+        ],
+        [
+          547,
+          547
+        ],
+        [
+          550,
+          550
+        ],
+        [
+          554,
+          554
+        ],
+        [
+          563,
+          563
+        ],
+        [
+          567,
+          569
+        ],
+        [
+          573,
+          573
+        ],
+        [
+          575,
+          575
+        ],
+        [
+          587,
+          587
+        ],
+        [
+          590,
+          590
+        ],
+        [
+          593,
+          603
+        ],
+        [
+          605,
+          611
+        ],
+        [
+          614,
+          614
+        ],
+        [
+          616,
+          617
+        ],
+        [
+          619,
+          622
+        ],
+        [
+          624,
+          626
+        ],
+        [
+          628,
+          628
+        ],
+        [
+          631,
+          631
+        ],
+        [
+          635,
+          635
+        ],
+        [
+          654,
+          654
+        ],
+        [
+          667,
+          667
+        ],
+        [
+          670,
+          674
+        ],
+        [
+          676,
+          685
+        ],
+        [
+          687,
+          688
+        ],
+        [
+          698,
+          699
+        ],
+        [
+          706,
+          706
+        ],
+        [
+          711,
+          711
+        ],
+        [
+          713,
+          714
+        ],
+        [
+          717,
+          717
+        ],
+        [
+          721,
+          725
+        ],
+        [
+          727,
+          727
+        ],
+        [
+          729,
+          731
+        ],
+        [
+          750,
+          750
+        ],
+        [
+          761,
+          763
+        ],
+        [
+          775,
+          776
+        ],
+        [
+          778,
+          784
+        ],
+        [
+          786,
+          789
+        ],
+        [
+          791,
+          791
+        ],
+        [
+          793,
+          794
+        ],
+        [
+          797,
+          800
+        ],
+        [
+          802,
+          802
+        ],
+        [
+          804,
+          813
+        ],
+        [
+          815,
+          815
+        ],
+        [
+          830,
+          831
+        ],
+        [
+          834,
+          834
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 1,
+      "fullyContextuallyReviewed": false,
+      "applied": 8,
+      "pendingVerificationIds": [
+        "S05E01-I-722"
+      ],
+      "preCorrectionSha256": "e1e4ad22c7bafd6252a911d397fe413ffcab1c91feb5b225c43636567160c783",
+      "currentSha256": "f3a44f29ec2da4842d1f5b46517e253990fe7864934b8c261ee08d27f14cb4da"
+    },
+    {
+      "episodeId": "S05E03",
+      "title": "The Beast Below",
+      "file": "ar-improved/S05E02_the_beast_below.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E03_the_beast_below.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/31-2.htm",
+      "transcriptAlignment": {
+        "medium": 203,
+        "high": 395,
+        "unmatched": 16,
+        "low": 21
+      },
+      "automaticCues": 635,
+      "contextualCues": 238,
+      "contextuallyReviewedCueRanges": [
+        [
+          13,
+          14
+        ],
+        [
+          31,
+          31
+        ],
+        [
+          61,
+          61
+        ],
+        [
+          66,
+          66
+        ],
+        [
+          68,
+          69
+        ],
+        [
+          71,
+          71
+        ],
+        [
+          73,
+          80
+        ],
+        [
+          84,
+          84
+        ],
+        [
+          86,
+          87
+        ],
+        [
+          90,
+          93
+        ],
+        [
+          95,
+          95
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          130,
+          130
+        ],
+        [
+          139,
+          140
+        ],
+        [
+          142,
+          145
+        ],
+        [
+          149,
+          151
+        ],
+        [
+          157,
+          161
+        ],
+        [
+          163,
+          166
+        ],
+        [
+          169,
+          170
+        ],
+        [
+          174,
+          174
+        ],
+        [
+          179,
+          180
+        ],
+        [
+          184,
+          189
+        ],
+        [
+          191,
+          192
+        ],
+        [
+          195,
+          199
+        ],
+        [
+          201,
+          201
+        ],
+        [
+          204,
+          204
+        ],
+        [
+          208,
+          215
+        ],
+        [
+          221,
+          224
+        ],
+        [
+          226,
+          227
+        ],
+        [
+          229,
+          231
+        ],
+        [
+          234,
+          242
+        ],
+        [
+          245,
+          256
+        ],
+        [
+          266,
+          266
+        ],
+        [
+          312,
+          312
+        ],
+        [
+          338,
+          338
+        ],
+        [
+          365,
+          367
+        ],
+        [
+          369,
+          373
+        ],
+        [
+          375,
+          375
+        ],
+        [
+          377,
+          378
+        ],
+        [
+          382,
+          383
+        ],
+        [
+          385,
+          386
+        ],
+        [
+          388,
+          389
+        ],
+        [
+          394,
+          394
+        ],
+        [
+          397,
+          399
+        ],
+        [
+          401,
+          404
+        ],
+        [
+          406,
+          406
+        ],
+        [
+          408,
+          408
+        ],
+        [
+          410,
+          413
+        ],
+        [
+          415,
+          415
+        ],
+        [
+          417,
+          418
+        ],
+        [
+          421,
+          425
+        ],
+        [
+          427,
+          427
+        ],
+        [
+          454,
+          455
+        ],
+        [
+          469,
+          472
+        ],
+        [
+          474,
+          474
+        ],
+        [
+          476,
+          486
+        ],
+        [
+          501,
+          501
+        ],
+        [
+          505,
+          507
+        ],
+        [
+          509,
+          511
+        ],
+        [
+          516,
+          524
+        ],
+        [
+          533,
+          533
+        ],
+        [
+          540,
+          541
+        ],
+        [
+          546,
+          548
+        ],
+        [
+          552,
+          557
+        ],
+        [
+          561,
+          566
+        ],
+        [
+          568,
+          568
+        ],
+        [
+          570,
+          570
+        ],
+        [
+          574,
+          590
+        ],
+        [
+          592,
+          594
+        ],
+        [
+          599,
+          599
+        ],
+        [
+          601,
+          606
+        ],
+        [
+          608,
+          608
+        ],
+        [
+          613,
+          613
+        ],
+        [
+          615,
+          616
+        ],
+        [
+          618,
+          618
+        ],
+        [
+          620,
+          621
+        ],
+        [
+          623,
+          623
+        ],
+        [
+          625,
+          626
+        ],
+        [
+          628,
+          629
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 5,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "da6d32e86ea8c749849f8aa9d274066065b97df80fe1e460b770ffe1ece7ae30",
+      "currentSha256": "e19ab4d5fe1844e5a9a9ee2ef56520d73587045cd38a2daad6cf9956f1eae585"
+    },
+    {
+      "episodeId": "S05E04",
+      "title": "Victory of the Daleks",
+      "file": "ar-improved/S05E03_victory_of_the_daleks.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E04_victory_of_the_daleks.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/31-3.htm",
+      "transcriptAlignment": {
+        "high": 396,
+        "medium": 214,
+        "low": 31,
+        "unmatched": 21
+      },
+      "automaticCues": 662,
+      "contextualCues": 344,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          30,
+          32
+        ],
+        [
+          34,
+          34
+        ],
+        [
+          36,
+          37
+        ],
+        [
+          40,
+          41
+        ],
+        [
+          63,
+          72
+        ],
+        [
+          74,
+          75
+        ],
+        [
+          79,
+          84
+        ],
+        [
+          87,
+          89
+        ],
+        [
+          91,
+          91
+        ],
+        [
+          93,
+          94
+        ],
+        [
+          96,
+          96
+        ],
+        [
+          98,
+          106
+        ],
+        [
+          108,
+          111
+        ],
+        [
+          114,
+          114
+        ],
+        [
+          116,
+          123
+        ],
+        [
+          126,
+          126
+        ],
+        [
+          131,
+          132
+        ],
+        [
+          137,
+          137
+        ],
+        [
+          139,
+          140
+        ],
+        [
+          143,
+          146
+        ],
+        [
+          148,
+          148
+        ],
+        [
+          150,
+          152
+        ],
+        [
+          154,
+          159
+        ],
+        [
+          161,
+          161
+        ],
+        [
+          163,
+          164
+        ],
+        [
+          166,
+          166
+        ],
+        [
+          168,
+          171
+        ],
+        [
+          175,
+          177
+        ],
+        [
+          182,
+          184
+        ],
+        [
+          187,
+          187
+        ],
+        [
+          190,
+          190
+        ],
+        [
+          193,
+          197
+        ],
+        [
+          199,
+          207
+        ],
+        [
+          210,
+          211
+        ],
+        [
+          213,
+          213
+        ],
+        [
+          215,
+          216
+        ],
+        [
+          220,
+          222
+        ],
+        [
+          224,
+          225
+        ],
+        [
+          228,
+          228
+        ],
+        [
+          230,
+          230
+        ],
+        [
+          232,
+          232
+        ],
+        [
+          234,
+          234
+        ],
+        [
+          236,
+          236
+        ],
+        [
+          238,
+          239
+        ],
+        [
+          242,
+          246
+        ],
+        [
+          251,
+          251
+        ],
+        [
+          253,
+          253
+        ],
+        [
+          255,
+          255
+        ],
+        [
+          259,
+          262
+        ],
+        [
+          264,
+          266
+        ],
+        [
+          268,
+          273
+        ],
+        [
+          280,
+          280
+        ],
+        [
+          286,
+          287
+        ],
+        [
+          289,
+          292
+        ],
+        [
+          295,
+          296
+        ],
+        [
+          304,
+          304
+        ],
+        [
+          309,
+          309
+        ],
+        [
+          315,
+          315
+        ],
+        [
+          321,
+          321
+        ],
+        [
+          324,
+          324
+        ],
+        [
+          327,
+          327
+        ],
+        [
+          329,
+          329
+        ],
+        [
+          335,
+          337
+        ],
+        [
+          340,
+          340
+        ],
+        [
+          344,
+          345
+        ],
+        [
+          347,
+          347
+        ],
+        [
+          349,
+          349
+        ],
+        [
+          352,
+          355
+        ],
+        [
+          362,
+          362
+        ],
+        [
+          364,
+          364
+        ],
+        [
+          366,
+          366
+        ],
+        [
+          368,
+          368
+        ],
+        [
+          370,
+          376
+        ],
+        [
+          379,
+          380
+        ],
+        [
+          383,
+          389
+        ],
+        [
+          393,
+          393
+        ],
+        [
+          395,
+          395
+        ],
+        [
+          397,
+          401
+        ],
+        [
+          403,
+          405
+        ],
+        [
+          410,
+          411
+        ],
+        [
+          413,
+          413
+        ],
+        [
+          415,
+          415
+        ],
+        [
+          417,
+          417
+        ],
+        [
+          419,
+          419
+        ],
+        [
+          426,
+          426
+        ],
+        [
+          430,
+          430
+        ],
+        [
+          432,
+          433
+        ],
+        [
+          435,
+          435
+        ],
+        [
+          440,
+          441
+        ],
+        [
+          443,
+          444
+        ],
+        [
+          446,
+          451
+        ],
+        [
+          453,
+          460
+        ],
+        [
+          463,
+          463
+        ],
+        [
+          465,
+          465
+        ],
+        [
+          467,
+          469
+        ],
+        [
+          476,
+          476
+        ],
+        [
+          478,
+          478
+        ],
+        [
+          486,
+          486
+        ],
+        [
+          489,
+          490
+        ],
+        [
+          492,
+          492
+        ],
+        [
+          494,
+          495
+        ],
+        [
+          497,
+          497
+        ],
+        [
+          499,
+          501
+        ],
+        [
+          505,
+          505
+        ],
+        [
+          507,
+          510
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          514,
+          521
+        ],
+        [
+          523,
+          523
+        ],
+        [
+          526,
+          526
+        ],
+        [
+          528,
+          528
+        ],
+        [
+          530,
+          532
+        ],
+        [
+          535,
+          535
+        ],
+        [
+          537,
+          539
+        ],
+        [
+          545,
+          545
+        ],
+        [
+          547,
+          550
+        ],
+        [
+          552,
+          552
+        ],
+        [
+          554,
+          554
+        ],
+        [
+          560,
+          560
+        ],
+        [
+          562,
+          562
+        ],
+        [
+          565,
+          565
+        ],
+        [
+          571,
+          571
+        ],
+        [
+          573,
+          573
+        ],
+        [
+          576,
+          579
+        ],
+        [
+          581,
+          585
+        ],
+        [
+          588,
+          588
+        ],
+        [
+          590,
+          593
+        ],
+        [
+          595,
+          595
+        ],
+        [
+          599,
+          599
+        ],
+        [
+          603,
+          603
+        ],
+        [
+          605,
+          607
+        ],
+        [
+          611,
+          612
+        ],
+        [
+          614,
+          614
+        ],
+        [
+          616,
+          616
+        ],
+        [
+          618,
+          621
+        ],
+        [
+          623,
+          626
+        ],
+        [
+          629,
+          631
+        ],
+        [
+          633,
+          633
+        ],
+        [
+          635,
+          635
+        ],
+        [
+          637,
+          638
+        ],
+        [
+          640,
+          644
+        ],
+        [
+          646,
+          648
+        ],
+        [
+          654,
+          656
+        ],
+        [
+          659,
+          662
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 2,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "6961a2edcf8d54cc6fc0e321fe4781803624d6cb754ec6e1099f1f7d34602c98",
+      "currentSha256": "d1d3b74b7eaed25e35a4aa57d7728cf90dd1c1756b113c0e9757e7d658719304"
+    }
+  ],
+  "approval": "audit/arabic-pronoun-batches/series-05-01-approval.json",
+  "backup": ".recovery-backups/2026-12-05-arabic-pronouns-series-05-01/original",
+  "reviewPacket": ".subtitle-audit-cache/pronoun-hybrid/project-013.json",
+  "targetedPacket": ".subtitle-audit-cache/pronoun-hybrid/project-013-targeted.json",
+  "expandedSceneCues": ".subtitle-audit-cache/pronoun-hybrid/project-013-scene-cues.json",
+  "findings": [
+    {
+      "id": "S05E01-I-79",
+      "episodeId": "S05E01",
+      "title": "The Eleventh Hour",
+      "subtitleFile": "ar-improved/S05E01_the_eleventh_hour.improved.ar.srt",
+      "cue": 79,
+      "start": "00:08:38,000",
+      "end": "00:08:39,600",
+      "currentArabic": "أنت محظوظة.",
+      "proposedArabic": "أنت محظوظ.",
+      "speaker": "Amelia Pond",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Amelia responds to the Doctor after he says he does not even have an aunt.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E01_the_eleventh_hour.srt",
+        "cue": 84,
+        "text": "You're lucky.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-1.htm"
+      ]
+    },
+    {
+      "id": "S05E01-I-261",
+      "episodeId": "S05E01",
+      "title": "The Eleventh Hour",
+      "subtitleFile": "ar-improved/S05E01_the_eleventh_hour.improved.ar.srt",
+      "cue": 261,
+      "start": "00:22:38,960",
+      "end": "00:22:41,320",
+      "currentArabic": "ما هو؟ ماذا تفعل؟",
+      "proposedArabic": "ما هو؟ ماذا تفعلين؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The Doctor calls to Amy from outside the spare room while she looks inside.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E01_the_eleventh_hour.srt",
+        "cue": 274,
+        "text": "What is it? What are you doing?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-1.htm"
+      ]
+    },
+    {
+      "id": "S05E01-I-281",
+      "episodeId": "S05E01",
+      "title": "The Eleventh Hour",
+      "subtitleFile": "ar-improved/S05E01_the_eleventh_hour.improved.ar.srt",
+      "cue": 281,
+      "start": "00:24:02,800",
+      "end": "00:24:06,360",
+      "currentArabic": "ماذا؟ أنا آسف، لكن ماذا؟!",
+      "proposedArabic": "ماذا؟ أنا آسفة، لكن ماذا؟!",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Amy responds in disbelief to the Doctor's explanation about the faces.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E01_the_eleventh_hour.srt",
+        "cue": 297,
+        "text": "What? I'm sorry, but what?!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-1.htm"
+      ]
+    },
+    {
+      "id": "S05E01-I-393",
+      "episodeId": "S05E01",
+      "title": "The Eleventh Hour",
+      "subtitleFile": "ar-improved/S05E01_the_eleventh_hour.improved.ar.srt",
+      "cue": 393,
+      "start": "00:30:20,640",
+      "end": "00:30:22,320",
+      "currentArabic": "اصمت.",
+      "proposedArabic": "اصمتي.",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Mrs Angelo",
+      "explanation": "Amy whispers to Mrs Angelo after she brings up Amy's childhood drawings.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E01_the_eleventh_hour.srt",
+        "cue": 413,
+        "text": "(WHISPERS) Shut up.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-1.htm"
+      ]
+    },
+    {
+      "id": "S05E01-I-420",
+      "episodeId": "S05E01",
+      "title": "The Eleventh Hour",
+      "subtitleFile": "ar-improved/S05E01_the_eleventh_hour.improved.ar.srt",
+      "cue": 420,
+      "start": "00:31:39,560",
+      "end": "00:31:41,400",
+      "currentArabic": "إذًا كيف تعرف أنها بركة بط؟",
+      "proposedArabic": "إذًا كيف تعرفين أنها بركة بط؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The Doctor asks Amy how she knows after she says there are never any ducks.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E01_the_eleventh_hour.srt",
+        "cue": 440,
+        "text": "Then how do you know it's a duck pond?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-1.htm"
+      ]
+    },
+    {
+      "id": "S05E01-I-483",
+      "episodeId": "S05E01",
+      "title": "The Eleventh Hour",
+      "subtitleFile": "ar-improved/S05E01_the_eleventh_hour.improved.ar.srt",
+      "cue": 483,
+      "start": "00:36:15,840",
+      "end": "00:36:18,160",
+      "currentArabic": "انظروا، تلك السفينة في الأعلى\nتمسح هذه المنطقة",
+      "proposedArabic": "انظرا، تلك السفينة في الأعلى\nتمسح هذه المنطقة",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "The Doctor points out the ship to Amy and Rory just before using the sonic screwdriver on the village green.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E01_the_eleventh_hour.srt",
+        "cue": 506,
+        "text": "See, that ship up there\nis scanning this area",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-1.htm"
+      ]
+    },
+    {
+      "id": "S05E01-I-593",
+      "episodeId": "S05E01",
+      "title": "The Eleventh Hour",
+      "subtitleFile": "ar-improved/S05E01_the_eleventh_hour.improved.ar.srt",
+      "cue": 593,
+      "start": "00:43:09,120",
+      "end": "00:43:11,200",
+      "currentArabic": "- هل دخلتم؟\n- نعم.",
+      "proposedArabic": "- هل دخلتما؟\n- نعم.",
+      "speaker": "The Doctor (first line)",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "The Doctor asks whether the two people he sent to the hospital have made it inside. Amy answers for both.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E01_the_eleventh_hour.srt",
+        "cue": 619,
+        "text": "- Are you in?\n- Yep.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-1.htm"
+      ]
+    },
+    {
+      "id": "S05E01-I-722",
+      "episodeId": "S05E01",
+      "title": "The Eleventh Hour",
+      "subtitleFile": "ar-improved/S05E01_the_eleventh_hour.improved.ar.srt",
+      "cue": 722,
+      "start": "00:51:48,240",
+      "end": "00:51:52,080",
+      "currentArabic": "- إيمي، إنه يخلع ملابسه.\n- أدر ظهرك إن كان هذا يحرجك.",
+      "proposedArabic": null,
+      "speaker": "The Doctor (second line)",
+      "recipientOrReferent": "Rory Williams or Amy Pond",
+      "explanation": "The Doctor replies after Rory comments on his changing clothes and calls to Amy. The transcript assigns the line to the Doctor but does not specify whom he tells to turn away.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E01_the_eleventh_hour.srt",
+        "cue": 756,
+        "text": "- Amy, he's taking his clothes off.\n- Turn your back if it embarrasses you.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-1.htm"
+      ]
+    },
+    {
+      "id": "S05E01-I-725",
+      "episodeId": "S05E01",
+      "title": "The Eleventh Hour",
+      "subtitleFile": "ar-improved/S05E01_the_eleventh_hour.improved.ar.srt",
+      "cue": 725,
+      "start": "00:52:02,200",
+      "end": "00:52:04,680",
+      "currentArabic": "ألا تنوي أن تدير ظهرك؟",
+      "proposedArabic": "ألا تنوين أن تديري ظهرك؟",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The transcript explicitly marks Rory turning to Amy for this question. Amy answers no.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E01_the_eleventh_hour.srt",
+        "cue": 759,
+        "text": "Are you not going to turn your back?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-1.htm"
+      ]
+    },
+    {
+      "id": "S05E03-I-198",
+      "episodeId": "S05E03",
+      "title": "The Beast Below",
+      "subtitleFile": "ar-improved/S05E02_the_beast_below.improved.ar.srt",
+      "cue": 198,
+      "start": "00:13:29,160",
+      "end": "00:13:32,920",
+      "currentArabic": "وصلات الطاقة هذه،\nليست متصلة. انظر.",
+      "proposedArabic": "وصلات الطاقة هذه،\nليست متصلة. انظري.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Liz Ten",
+      "explanation": "Liz and the Doctor are alone in the engine room discussing the disconnected power couplings.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_the_beast_below.srt",
+        "cue": 206,
+        "text": "These power couplings,\nthey're not connected. Look.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-2.htm"
+      ]
+    },
+    {
+      "id": "S05E03-I-199",
+      "episodeId": "S05E03",
+      "title": "The Beast Below",
+      "subtitleFile": "ar-improved/S05E02_the_beast_below.improved.ar.srt",
+      "cue": 199,
+      "start": "00:13:33,000",
+      "end": "00:13:34,480",
+      "currentArabic": "انظر، إنها وهمية، أترى؟",
+      "proposedArabic": "انظري، إنها وهمية، أترين؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Liz Ten",
+      "explanation": "The Doctor continues pointing out the dummy couplings to Liz.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_the_beast_below.srt",
+        "cue": 207,
+        "text": "Look - they're dummies, see?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-2.htm"
+      ]
+    },
+    {
+      "id": "S05E03-I-369",
+      "episodeId": "S05E03",
+      "title": "The Beast Below",
+      "subtitleFile": "ar-improved/S05E02_the_beast_below.improved.ar.srt",
+      "cue": 369,
+      "start": "00:24:13,360",
+      "end": "00:24:15,080",
+      "currentArabic": "إليزابيث العاشرة. وانبطحوا!",
+      "proposedArabic": "إليزابيث العاشرة. وانبطحا!",
+      "speaker": "Liz Ten",
+      "recipientOrReferent": "The Doctor and Amy Pond",
+      "explanation": "Liz tells both companions to duck. They do so before she fires at the repaired Smilers.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_the_beast_below.srt",
+        "cue": 384,
+        "text": "Elizabeth X. And down!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-2.htm"
+      ]
+    },
+    {
+      "id": "S05E03-I-584",
+      "episodeId": "S05E03",
+      "title": "The Beast Below",
+      "subtitleFile": "ar-improved/S05E02_the_beast_below.improved.ar.srt",
+      "cue": 584,
+      "start": "00:37:32,400",
+      "end": "00:37:34,280",
+      "currentArabic": "كان بوسعك أن تقتلي حوتًا نجميًا.",
+      "proposedArabic": "كان بوسعك أن تقتل حوتًا نجميًا.",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Amy answers the Doctor's warning about her decision by pointing out what his own plan could have done.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_the_beast_below.srt",
+        "cue": 610,
+        "text": "You could have killed a Star Whale.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-2.htm"
+      ]
+    },
+    {
+      "id": "S05E03-I-618",
+      "episodeId": "S05E03",
+      "title": "The Beast Below",
+      "subtitleFile": "ar-improved/S05E02_the_beast_below.improved.ar.srt",
+      "cue": 618,
+      "start": "00:39:46,280",
+      "end": "00:39:47,880",
+      "currentArabic": "آسف، من؟",
+      "proposedArabic": "آسفة، من؟",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Winston Churchill",
+      "explanation": "Amy answers the TARDIS phone and asks the caller to identify himself.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_the_beast_below.srt",
+        "cue": 645,
+        "text": "Sorry, who?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-2.htm"
+      ]
+    },
+    {
+      "id": "S05E04-I-190",
+      "episodeId": "S05E04",
+      "title": "Victory of the Daleks",
+      "subtitleFile": "ar-improved/S05E03_victory_of_the_daleks.improved.ar.srt",
+      "cue": 190,
+      "start": "00:11:28,440",
+      "end": "00:11:30,360",
+      "currentArabic": "أوقفوه! رئيس الوزراء، أرجوك!",
+      "proposedArabic": "أوقفه! رئيس الوزراء، أرجوك!",
+      "speaker": "Edwin Bracewell",
+      "recipientOrReferent": "Winston Churchill",
+      "explanation": "Bracewell appeals to the Prime Minister to intervene. Churchill immediately asks the Doctor to stop.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E04_victory_of_the_daleks.srt",
+        "cue": 196,
+        "text": "Stop him! Prime Minister, please!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-3.htm"
+      ]
+    },
+    {
+      "id": "S05E04-I-435",
+      "episodeId": "S05E04",
+      "title": "Victory of the Daleks",
+      "subtitleFile": "ar-improved/S05E03_victory_of_the_daleks.improved.ar.srt",
+      "cue": 435,
+      "start": "00:26:51,920",
+      "end": "00:26:55,240",
+      "currentArabic": "سأدخل. تمنوا لي الحظ. انتهى.",
+      "proposedArabic": "سأدخل. تمنّ لي الحظ. انتهى.",
+      "speaker": "Danny Boy",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "The pilot, now alone, radios the Doctor to ask for help and finishes that same exchange before going in.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E04_victory_of_the_daleks.srt",
+        "cue": 453,
+        "text": "DANNY BOY: Going in. Wish me luck. Over.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-3.htm"
+      ]
+    }
+  ],
+  "validation": {
+    "syntax": "Passed.",
+    "productionCheck": "Passed with zero failures and warnings.",
+    "improvedArabic": "Passed with zero failures and warnings.",
+    "torrent": "Passed, eight accepted with zero warnings. Generated report saved under the batch backup.",
+    "scopedModeration": "2,136 cues, zero failures. The 1,951 existing advisories were identical before and after.",
+    "repositoryModeration": "52,672 Torchwood cues, zero failures and 44,402 existing advisories across 80 files.",
+    "gitWhitespace": "The batch passed the default diff check. The full diff passed the CRLF-aware check. The default full diff flags pre-existing CRLF lines.",
+    "cueVerification": "Production bytes matched staged approvals for all 15 edits. Cue segmentation, numbering, timing, BOM, UTF-8, line endings and BiDi controls verified.",
+    "warningEvidence": "Exactly three Arabic source hashes refreshed, with all existing warning evidence preserved.",
+    "preservation": "Verified production hashes for all 66 previously completed files.",
+    "resume": "Three post-correction cache hits with no reviewed cue selected again."
+  }
+}

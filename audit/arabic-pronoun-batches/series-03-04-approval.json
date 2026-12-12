@@ -1,0 +1,227 @@
+{
+  "backupId": "2026-12-05-arabic-pronouns-series-03-04",
+  "mappingHashes": {
+    "arabicImprovedSubtitles.json": "422124496b0f47e39f678bfd986834e9dbaf7a608b8cc33ff347ff3e8be2168e",
+    "arabicSubtitles.json": "31afd8d81275c26a5edb1d29ffbaae52efa54655c96ac8ec1c0b4a16e8e6341e",
+    "arabicSubtitleAlternatives.json": "8868a90489d8cb14080537e5902de586b452ef04aad1da4078f827345203b0da",
+    "contentLibrary.js": "03c5a907b0a075db3563017c99a77f33414bb06a8c51142467b99c3359499ce4",
+    "subtitleRegistry.js": "0b7b5da7136f48535b309b458b42143e979a1b4a678b474897aeddfa38c640ff",
+    "torchwoodArabicSubtitles.json": "57a69d5d0fa46748b7af93992bc38425c60b42ca8d7023d9d08b244f9395982f"
+  },
+  "originalHashes": {
+    "ar-improved/S03E10_the_family_of_blood.improved.ar.srt": "decf19f0d666d9c4d479006881e5eea64a07236276e992930e713f02f34feb7d",
+    "ar-improved/S03E11_blink.improved.ar.srt": "3fe1e773a6cf1346832430076333a4d8961b95e3463377176b8b694f44c2bf68",
+    "ar-improved/S03E12_utopia.improved.ar.srt": "c6dcd96028db0f807b082e92f2722aecaa4d10b039c87ea1de3a5cc33a39d286"
+  },
+  "approved": [
+    {
+      "id": "S03E10-I-1",
+      "episodeId": "S03E10",
+      "file": "ar-improved/S03E10_the_family_of_blood.improved.ar.srt",
+      "cue": 1,
+      "start": "00:00:01,543",
+      "end": "00:00:03,295",
+      "before": "انبطحا!",
+      "after": "انبطحي!",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E10-I-30",
+      "episodeId": "S03E10",
+      "file": "ar-improved/S03E10_the_family_of_blood.improved.ar.srt",
+      "cue": 30,
+      "start": "00:02:11,632",
+      "end": "00:02:13,925",
+      "before": "جربي. سنموت معاً.",
+      "after": "جرّب. سنموت معاً.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E10-I-259",
+      "episodeId": "S03E10",
+      "file": "ar-improved/S03E10_the_family_of_blood.improved.ar.srt",
+      "cue": 259,
+      "start": "00:16:20,396",
+      "end": "00:16:23,191",
+      "before": "- من أنتِ؟\n- رأيتك في الحفل.",
+      "after": "- من أنتَ؟\n- رأيتك في الحفل.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E10-I-322",
+      "episodeId": "S03E10",
+      "file": "ar-improved/S03E10_the_family_of_blood.improved.ar.srt",
+      "cue": 322,
+      "start": "00:21:13,022",
+      "end": "00:21:14,857",
+      "before": "أصر، أنتما الاثنان، اذهبا فقط!",
+      "after": "أصر، أنتما الاثنتان، اذهبا فقط!",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E10-I-542",
+      "episodeId": "S03E10",
+      "file": "ar-improved/S03E10_the_family_of_blood.improved.ar.srt",
+      "cue": 542,
+      "start": "00:36:23,848",
+      "end": "00:36:25,975",
+      "before": "لست متأكداً مما أقول.",
+      "after": "لست متأكدة مما أقول.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E11-I-17",
+      "episodeId": "S03E11",
+      "file": "ar-improved/S03E11_blink.improved.ar.srt",
+      "cue": 17,
+      "start": "00:04:18,675",
+      "end": "00:04:24,181",
+      "before": "لست متأكدة، لكنني آمل حقاً، حقاً...",
+      "after": "لست متأكداً، لكنني آمل حقاً، حقاً...",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E11-I-127",
+      "episodeId": "S03E11",
+      "file": "ar-improved/S03E11_blink.improved.ar.srt",
+      "cue": 127,
+      "start": "00:14:47,178",
+      "end": "00:14:48,971",
+      "before": "ستتذكرين.",
+      "after": "ستتذكر.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E11-I-128",
+      "episodeId": "S03E11",
+      "file": "ar-improved/S03E11_blink.improved.ar.srt",
+      "cue": 128,
+      "start": "00:14:50,014",
+      "end": "00:14:52,517",
+      "before": "- يا إلهي.\n- ها قد تذكرتِ.",
+      "after": "- يا إلهي.\n- ها قد تذكرتَ.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E11-I-129",
+      "episodeId": "S03E11",
+      "file": "ar-improved/S03E11_blink.improved.ar.srt",
+      "cue": 129,
+      "start": "00:14:52,642",
+      "end": "00:14:55,478",
+      "before": "آسفة. آسفة مرة أخرى بشأن كل...",
+      "after": "آسف. آسف مرة أخرى بشأن كل...",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E11-I-409",
+      "episodeId": "S03E11",
+      "file": "ar-improved/S03E11_blink.improved.ar.srt",
+      "cue": 409,
+      "start": "00:33:32,636",
+      "end": "00:33:36,556",
+      "before": "- لا ترفعي عينيك عن ذلك.\n- لهذا يغطون عيونهم.",
+      "after": "- لا ترفع عينيك عن ذلك.\n- لهذا يغطون عيونهم.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E11-I-484",
+      "episodeId": "S03E11",
+      "file": "ar-improved/S03E11_blink.improved.ar.srt",
+      "cue": 484,
+      "start": "00:38:54,332",
+      "end": "00:38:57,252",
+      "before": "- إنهم يحاولون الدخول!\n- إذن أسرعي!",
+      "after": "- إنهم يحاولون الدخول!\n- إذن أسرع!",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E11-I-493",
+      "episodeId": "S03E11",
+      "file": "ar-improved/S03E11_blink.improved.ar.srt",
+      "cue": 493,
+      "start": "00:40:34,682",
+      "end": "00:40:36,309",
+      "before": "نعم، لا تقلقي.",
+      "after": "نعم، لا تقلق.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E12-I-69",
+      "episodeId": "S03E12",
+      "file": "ar-improved/S03E12_utopia.improved.ar.srt",
+      "cue": 69,
+      "start": "00:06:02,612",
+      "end": "00:06:08,535",
+      "before": "لكنه... أنا آسف، لا توجد\nنبضات قلب. لا شيء. إنه ميت.",
+      "after": "لكنه... أنا آسفة، لا توجد\nنبضات قلب. لا شيء. إنه ميت.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E12-I-180",
+      "episodeId": "S03E12",
+      "file": "ar-improved/S03E12_utopia.improved.ar.srt",
+      "cue": 180,
+      "start": "00:13:50,538",
+      "end": "00:13:54,500",
+      "before": "رائحته كريهة.\nآسفة. لا أقصد الإساءة. ليس أنت.",
+      "after": "رائحته كريهة.\nآسف. لا أقصد الإساءة. ليس أنت.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E12-I-250",
+      "episodeId": "S03E12",
+      "file": "ar-improved/S03E12_utopia.improved.ar.srt",
+      "cue": 250,
+      "start": "00:17:47,525",
+      "end": "00:17:50,278",
+      "before": "- يفترض أن تقولي آسفة.\n- آه، نعم.",
+      "after": "- يفترض أن تقول آسف.\n- آه، نعم.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E12-I-251",
+      "episodeId": "S03E12",
+      "file": "ar-improved/S03E12_utopia.improved.ar.srt",
+      "cue": 251,
+      "start": "00:17:50,861",
+      "end": "00:17:53,948",
+      "before": "- آسفة.\n- تشان، ممتنة جداً، ثو.",
+      "after": "- آسف.\n- تشان، ممتنة جداً، ثو.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E12-I-253",
+      "episodeId": "S03E12",
+      "file": "ar-improved/S03E12_utopia.improved.ar.srt",
+      "cue": 253,
+      "start": "00:17:56,993",
+      "end": "00:18:01,622",
+      "before": "مرحباً مجدداً. لا بأس.\nانظر، حقاً، إنه أنا.",
+      "after": "مرحباً مجدداً. لا بأس.\nانظري، حقاً، إنه أنا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E12-I-408",
+      "episodeId": "S03E12",
+      "file": "ar-improved/S03E12_utopia.improved.ar.srt",
+      "cue": 408,
+      "start": "00:29:34,898",
+      "end": "00:29:36,733",
+      "before": "أنا آسفة جداً.",
+      "after": "أنا آسف جداً.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E12-I-437",
+      "episodeId": "S03E12",
+      "file": "ar-improved/S03E12_utopia.improved.ar.srt",
+      "cue": 437,
+      "start": "00:31:20,087",
+      "end": "00:31:24,633",
+      "before": "- يسافر عبر الزمن؟\n- لا تطلبي مني تفسير ذلك.",
+      "after": "- يسافر عبر الزمن؟\n- لا تطلب مني تفسير ذلك.",
+      "decision": "approved"
+    }
+  ]
+}

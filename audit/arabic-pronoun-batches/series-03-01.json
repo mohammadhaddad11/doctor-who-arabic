@@ -1,0 +1,1090 @@
+{
+  "id": "series-03-01",
+  "date": "2026-12-05",
+  "type": "completed_targeted_correction",
+  "episodes": [
+    {
+      "episodeId": "S03E01",
+      "title": "Smith and Jones",
+      "file": "ar-improved/S03E01_smith_and_jones.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E01_smith_and_jones.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/29-1.htm",
+      "transcriptAlignment": {
+        "high": 154,
+        "medium": 80,
+        "unmatched": 139,
+        "low": 255
+      },
+      "automaticCues": 628,
+      "contextualCues": 101,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          12
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          63,
+          67
+        ],
+        [
+          97,
+          97
+        ],
+        [
+          121,
+          121
+        ],
+        [
+          124,
+          128
+        ],
+        [
+          152,
+          152
+        ],
+        [
+          165,
+          165
+        ],
+        [
+          186,
+          190
+        ],
+        [
+          194,
+          194
+        ],
+        [
+          204,
+          204
+        ],
+        [
+          206,
+          206
+        ],
+        [
+          209,
+          209
+        ],
+        [
+          222,
+          222
+        ],
+        [
+          226,
+          226
+        ],
+        [
+          228,
+          228
+        ],
+        [
+          241,
+          241
+        ],
+        [
+          260,
+          260
+        ],
+        [
+          282,
+          282
+        ],
+        [
+          289,
+          289
+        ],
+        [
+          309,
+          309
+        ],
+        [
+          316,
+          316
+        ],
+        [
+          320,
+          320
+        ],
+        [
+          330,
+          330
+        ],
+        [
+          332,
+          332
+        ],
+        [
+          351,
+          351
+        ],
+        [
+          361,
+          361
+        ],
+        [
+          378,
+          378
+        ],
+        [
+          415,
+          415
+        ],
+        [
+          422,
+          422
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          443,
+          443
+        ],
+        [
+          456,
+          456
+        ],
+        [
+          473,
+          473
+        ],
+        [
+          504,
+          504
+        ],
+        [
+          512,
+          512
+        ],
+        [
+          525,
+          528
+        ],
+        [
+          540,
+          540
+        ],
+        [
+          552,
+          552
+        ],
+        [
+          556,
+          556
+        ],
+        [
+          565,
+          565
+        ],
+        [
+          567,
+          567
+        ],
+        [
+          596,
+          628
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 2,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "169d6b0d05263440afdfb14a25c7bdc7b2f9fc012c3921b2d82f0952480451cf",
+      "currentSha256": "6d8c079b2d22a6c15633d83be9c9505a87d9f6fe1e494926ead128d423dd83cc"
+    },
+    {
+      "episodeId": "S03E02",
+      "title": "The Shakespeare Code",
+      "file": "ar-improved/S03E02_the_shakespeare_code.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E02_the_shakespeare_code.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/29-2.htm",
+      "transcriptAlignment": {
+        "medium": 126,
+        "high": 295,
+        "unmatched": 86,
+        "low": 212
+      },
+      "automaticCues": 719,
+      "contextualCues": 84,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          12
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          35,
+          36
+        ],
+        [
+          39,
+          39
+        ],
+        [
+          55,
+          55
+        ],
+        [
+          74,
+          74
+        ],
+        [
+          112,
+          112
+        ],
+        [
+          114,
+          114
+        ],
+        [
+          122,
+          122
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          130,
+          130
+        ],
+        [
+          135,
+          135
+        ],
+        [
+          142,
+          142
+        ],
+        [
+          162,
+          162
+        ],
+        [
+          179,
+          179
+        ],
+        [
+          228,
+          228
+        ],
+        [
+          232,
+          232
+        ],
+        [
+          251,
+          255
+        ],
+        [
+          265,
+          265
+        ],
+        [
+          289,
+          289
+        ],
+        [
+          323,
+          324
+        ],
+        [
+          373,
+          373
+        ],
+        [
+          382,
+          382
+        ],
+        [
+          429,
+          429
+        ],
+        [
+          431,
+          432
+        ],
+        [
+          460,
+          460
+        ],
+        [
+          466,
+          466
+        ],
+        [
+          478,
+          478
+        ],
+        [
+          496,
+          496
+        ],
+        [
+          501,
+          501
+        ],
+        [
+          571,
+          571
+        ],
+        [
+          584,
+          584
+        ],
+        [
+          643,
+          643
+        ],
+        [
+          649,
+          649
+        ],
+        [
+          688,
+          719
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 3,
+      "pendingVerificationIds": [
+        "S03E02-I-382"
+      ],
+      "preCorrectionSha256": "fd908c9370809037602a796ebae6f96cc34f4638e31d3dfeb51d5dba2a018d3b",
+      "currentSha256": "40b7d8bd405d826b4f5113c1e20e04251b33abffe9b137153d0409db2e6db39a"
+    },
+    {
+      "episodeId": "S03E03",
+      "title": "Gridlock",
+      "file": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E03_gridlock.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/29-3.htm",
+      "transcriptAlignment": {
+        "medium": 168,
+        "low": 50,
+        "high": 418,
+        "unmatched": 88
+      },
+      "automaticCues": 724,
+      "contextualCues": 111,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          12
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          77,
+          77
+        ],
+        [
+          82,
+          84
+        ],
+        [
+          86,
+          90
+        ],
+        [
+          92,
+          107
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          124,
+          124
+        ],
+        [
+          129,
+          129
+        ],
+        [
+          138,
+          138
+        ],
+        [
+          146,
+          150
+        ],
+        [
+          156,
+          156
+        ],
+        [
+          178,
+          182
+        ],
+        [
+          195,
+          195
+        ],
+        [
+          209,
+          209
+        ],
+        [
+          226,
+          226
+        ],
+        [
+          244,
+          244
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          304,
+          304
+        ],
+        [
+          307,
+          307
+        ],
+        [
+          341,
+          341
+        ],
+        [
+          343,
+          343
+        ],
+        [
+          361,
+          361
+        ],
+        [
+          378,
+          378
+        ],
+        [
+          385,
+          385
+        ],
+        [
+          388,
+          388
+        ],
+        [
+          425,
+          425
+        ],
+        [
+          489,
+          489
+        ],
+        [
+          493,
+          493
+        ],
+        [
+          497,
+          497
+        ],
+        [
+          504,
+          504
+        ],
+        [
+          545,
+          545
+        ],
+        [
+          576,
+          576
+        ],
+        [
+          609,
+          609
+        ],
+        [
+          633,
+          633
+        ],
+        [
+          647,
+          648
+        ],
+        [
+          678,
+          679
+        ],
+        [
+          693,
+          724
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 14,
+      "pendingVerificationIds": [
+        "S03E03-I-102"
+      ],
+      "preCorrectionSha256": "c477a7132b97d8fb78ba953069380cb556036fc112a65c36ddd8b57f03d99e5f",
+      "currentSha256": "b6e3b8244d8ae7feeeacff1f38b38116ec3d8fcef0ac44d4a33ed30557cce167"
+    }
+  ],
+  "approval": "audit/arabic-pronoun-batches/series-03-01-approval.json",
+  "backup": ".recovery-backups/2026-12-05-arabic-pronouns-series-03-01/original",
+  "reviewPacket": ".subtitle-audit-cache/pronoun-hybrid/project-001.json",
+  "targetedPacket": ".subtitle-audit-cache/pronoun-hybrid/project-001-targeted.json",
+  "findings": [
+    {
+      "id": "S03E01-I-188",
+      "episodeId": "S03E01",
+      "title": "Smith and Jones",
+      "subtitleFile": "ar-improved/S03E01_smith_and_jones.improved.ar.srt",
+      "cue": 188,
+      "start": "00:13:15,253",
+      "end": "00:13:16,879",
+      "currentArabic": "انتبهوا! اسألوه بأنفسكم.",
+      "proposedArabic": "انتبهي! اسأليه بنفسك.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Martha Jones",
+      "explanation": "A singular question from Martha prompts the Doctor’s reply. Martha responds to the sight of the Judoon in the following cue.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E01_smith_and_jones.srt",
+        "cue": 198,
+        "text": "Heads up! Ask him yourself.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-1.htm"
+      ]
+    },
+    {
+      "id": "S03E01-I-599",
+      "episodeId": "S03E01",
+      "title": "Smith and Jones",
+      "subtitleFile": "ar-improved/S03E01_smith_and_jones.improved.ar.srt",
+      "cue": 599,
+      "start": "00:43:56,634",
+      "end": "00:43:59,053",
+      "currentArabic": "حسناً، أنتِ من قبّلتِني.",
+      "proposedArabic": "حسناً، أنت من قبّلني.",
+      "speaker": "Martha Jones",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Martha reminds the Doctor about the hospital kiss. He replies that the kiss was a genetic transfer.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E01_smith_and_jones.srt",
+        "cue": 619,
+        "text": "Well, you're the one that kissed me.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-1.htm"
+      ]
+    },
+    {
+      "id": "S03E02-I-253",
+      "episodeId": "S03E02",
+      "title": "The Shakespeare Code",
+      "subtitleFile": "ar-improved/S03E02_the_shakespeare_code.improved.ar.srt",
+      "cue": 253,
+      "start": "00:16:54,597",
+      "end": "00:16:56,933",
+      "currentArabic": "آسف، لا توجد مساحة كبيرة.",
+      "proposedArabic": "آسفة، لا توجد مساحة كبيرة.",
+      "speaker": "Martha Jones",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Martha asks the Doctor to move over and apologizes for the lack of room.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E02_the_shakespeare_code.srt",
+        "cue": 264,
+        "text": "Sorry, there's not much room.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-2.htm"
+      ]
+    },
+    {
+      "id": "S03E02-I-710",
+      "episodeId": "S03E02",
+      "title": "The Shakespeare Code",
+      "subtitleFile": "ar-improved/S03E02_the_shakespeare_code.improved.ar.srt",
+      "cue": 710,
+      "start": "00:46:14,897",
+      "end": "00:46:16,857",
+      "currentArabic": "يجب أن تتركوها!",
+      "proposedArabic": "يجب أن تتركاها!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Milo and Cheen",
+      "explanation": "The Gridlock preview uses the Doctor’s plea during the abduction. The scene shows Milo holding Martha and Cheen covering the Doctor.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E02_the_shakespeare_code.srt",
+        "cue": 746,
+        "text": "You've got to let her go!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-2.htm",
+        "https://www.chakoteya.net/DoctorWho/29-3.htm"
+      ]
+    },
+    {
+      "id": "S03E02-I-714",
+      "episodeId": "S03E02",
+      "title": "The Shakespeare Code",
+      "subtitleFile": "ar-improved/S03E02_the_shakespeare_code.improved.ar.srt",
+      "cue": 714,
+      "start": "00:46:25,199",
+      "end": "00:46:26,701",
+      "currentArabic": "كم تريد من النسيان؟",
+      "proposedArabic": "كم تريدين من النسيان؟",
+      "speaker": "Pharmacist 3",
+      "recipientOrReferent": "The woman buying Forget",
+      "explanation": "The Gridlock preview repeats the pharmacist’s question to the woman who has lost her parents.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E02_the_shakespeare_code.srt",
+        "cue": 750,
+        "text": "How much do you want forgetting?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-2.htm",
+        "https://www.chakoteya.net/DoctorWho/29-3.htm"
+      ]
+    },
+    {
+      "id": "S03E03-I-82",
+      "episodeId": "S03E03",
+      "title": "Gridlock",
+      "subtitleFile": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 82,
+      "start": "00:05:17,609",
+      "end": "00:05:20,487",
+      "currentArabic": "تعال إلى هنا، نعم.\nوماذا أحضر لك يا حبيبي؟",
+      "proposedArabic": "تعالي إلى هنا، نعم.\nوماذا أحضر لك يا حبيبتي؟",
+      "speaker": "Pharmacist 3",
+      "recipientOrReferent": "The woman buying Forget",
+      "explanation": "This vendor calls over the woman, who answers by requesting Forget.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_gridlock.srt",
+        "cue": 86,
+        "text": "Come over here, yeah.\nAnd what can I get you, my love?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-3.htm"
+      ]
+    },
+    {
+      "id": "S03E03-I-83",
+      "episodeId": "S03E03",
+      "title": "Gridlock",
+      "subtitleFile": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 83,
+      "start": "00:05:20,612",
+      "end": "00:05:23,240",
+      "currentArabic": "- أريد شراء نسيان.\n- لدي نسيان يا عزيزي.",
+      "proposedArabic": "- أريد شراء نسيان.\n- لدي نسيان يا عزيزتي.",
+      "speaker": "Pharmacist 3 (second line)",
+      "recipientOrReferent": "The woman buying Forget",
+      "explanation": "The woman requests Forget in the first line. The vendor’s reply is directly to her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_gridlock.srt",
+        "cue": 87,
+        "text": "-I want to buy forget.\n-I've got forget, my darling.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-3.htm"
+      ]
+    },
+    {
+      "id": "S03E03-I-84",
+      "episodeId": "S03E03",
+      "title": "Gridlock",
+      "subtitleFile": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 84,
+      "start": "00:05:23,323",
+      "end": "00:05:25,826",
+      "currentArabic": "أي درجة؟\nكم تريد من النسيان؟",
+      "proposedArabic": "أي درجة؟\nكم تريدين من النسيان؟",
+      "speaker": "Pharmacist 3",
+      "recipientOrReferent": "The woman buying Forget",
+      "explanation": "The vendor asks the same customer what strength she wants. She answers by describing her parents.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_gridlock.srt",
+        "cue": 88,
+        "text": "What strength?\nHow much do you want forgetting?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-3.htm"
+      ]
+    },
+    {
+      "id": "S03E03-I-87",
+      "episodeId": "S03E03",
+      "title": "Gridlock",
+      "subtitleFile": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 87,
+      "start": "00:05:32,165",
+      "end": "00:05:35,585",
+      "currentArabic": "جرب هذا. نسيان 43. ثمنه رصيدان.",
+      "proposedArabic": "جرّبي هذا. نسيان 43. ثمنه رصيدان.",
+      "speaker": "Pharmacist 3",
+      "recipientOrReferent": "The woman buying Forget",
+      "explanation": "The vendor recommends Forget 43 to the same customer. She applies it moments later.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_gridlock.srt",
+        "cue": 91,
+        "text": "Try this. Forget 43. That's 2 credits.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-3.htm"
+      ]
+    },
+    {
+      "id": "S03E03-I-88",
+      "episodeId": "S03E03",
+      "title": "Gridlock",
+      "subtitleFile": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 88,
+      "start": "00:05:35,669",
+      "end": "00:05:39,089",
+      "currentArabic": "آسف، لكن انتظر لحظة.\nماذا حدث لوالديك؟",
+      "proposedArabic": "آسف، لكن انتظري لحظة.\nماذا حدث لوالديك؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "The woman buying Forget",
+      "explanation": "The Doctor interrupts the transaction to ask the woman about her parents.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_gridlock.srt",
+        "cue": 92,
+        "text": "Sorry, but hold on a minute.\nWhat happened to your parents?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-3.htm"
+      ]
+    },
+    {
+      "id": "S03E03-I-93",
+      "episodeId": "S03E03",
+      "title": "Gridlock",
+      "subtitleFile": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 93,
+      "start": "00:05:52,894",
+      "end": "00:05:54,604",
+      "currentArabic": "لا. لا، لا تفعل!",
+      "proposedArabic": "لا. لا، لا تفعلي!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "The woman buying Forget",
+      "explanation": "The Doctor tries to stop the woman as she applies the Forget patch.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_gridlock.srt",
+        "cue": 97,
+        "text": "No. No, no, don't!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-3.htm"
+      ]
+    },
+    {
+      "id": "S03E03-I-94",
+      "episodeId": "S03E03",
+      "title": "Gridlock",
+      "subtitleFile": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 94,
+      "start": "00:05:58,358",
+      "end": "00:06:01,278",
+      "currentArabic": "- آسف، ماذا كنت تقول؟\n- والداك.",
+      "proposedArabic": "- آسفة، ماذا كنت تقول؟\n- والداك.",
+      "speaker": "The woman buying Forget (first line)",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "The woman forgets the conversation and apologizes. The Doctor answers in the second line.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_gridlock.srt",
+        "cue": 98,
+        "text": "-I'm sorry, what were you saying?\n-Your parents.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-3.htm"
+      ]
+    },
+    {
+      "id": "S03E03-I-98",
+      "episodeId": "S03E03",
+      "title": "Gridlock",
+      "subtitleFile": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 98,
+      "start": "00:06:08,952",
+      "end": "00:06:11,204",
+      "currentArabic": "آسف، لن أعطلكما.",
+      "proposedArabic": "آسفة، لن أعطلكما.",
+      "speaker": "The woman buying Forget",
+      "recipientOrReferent": "The Doctor and Martha Jones",
+      "explanation": "The woman apologizes again and takes her leave. The dual suffix referring to the pair is correct.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_gridlock.srt",
+        "cue": 102,
+        "text": "I'm sorry, I won't keep you.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-3.htm"
+      ]
+    },
+    {
+      "id": "S03E03-I-104",
+      "episodeId": "S03E03",
+      "title": "Gridlock",
+      "subtitleFile": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 104,
+      "start": "00:06:29,139",
+      "end": "00:06:31,933",
+      "currentArabic": "- لكن أولاً يجب أن تتركاها!\n- آسف.",
+      "proposedArabic": "- لكن أولاً يجب أن تتركاها!\n- آسفة.",
+      "speaker": "Cheen (second line)",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Cheen apologizes after the Doctor tells both kidnappers to release Martha. The next shot shows Cheen locking the door.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_gridlock.srt",
+        "cue": 108,
+        "text": "-But first you've got to let her go!\n-Sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-3.htm"
+      ]
+    },
+    {
+      "id": "S03E03-I-106",
+      "episodeId": "S03E03",
+      "title": "Gridlock",
+      "subtitleFile": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 106,
+      "start": "00:06:46,656",
+      "end": "00:06:49,117",
+      "currentArabic": "- اتركني!\n- أعطها بعض النوم.",
+      "proposedArabic": "- اتركني!\n- أعطيها بعض النوم.",
+      "speaker": "Milo (second line)",
+      "recipientOrReferent": "Cheen",
+      "explanation": "Milo instructs Cheen to give Martha Sleep. Martha’s first-line plea is addressed to Milo, who seized her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_gridlock.srt",
+        "cue": 112,
+        "text": "-Let go of me!\n-Give her some sleep.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-3.htm"
+      ]
+    },
+    {
+      "id": "S03E03-I-107",
+      "episodeId": "S03E03",
+      "title": "Gridlock",
+      "subtitleFile": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 107,
+      "start": "00:06:49,200",
+      "end": "00:06:51,036",
+      "currentArabic": "لا تجرؤ! لا تقرب ذلك مني.",
+      "proposedArabic": "لا تجرئي! لا تقرّبي ذلك مني.",
+      "speaker": "Martha Jones",
+      "recipientOrReferent": "Cheen",
+      "explanation": "Martha protests as Cheen administers Sleep and Cheen tells her to stop resisting.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_gridlock.srt",
+        "cue": 113,
+        "text": "Don't you dare! Don't put that near me.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-3.htm"
+      ]
+    },
+    {
+      "id": "S03E03-I-148",
+      "episodeId": "S03E03",
+      "title": "Gridlock",
+      "subtitleFile": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 148,
+      "start": "00:09:18,058",
+      "end": "00:09:20,769",
+      "currentArabic": "أنا آسف. هذا ليس مسدساً حقيقياً.",
+      "proposedArabic": "أنا آسفة. هذا ليس مسدساً حقيقياً.",
+      "speaker": "Cheen",
+      "recipientOrReferent": "Martha Jones",
+      "explanation": "Cheen explains the gun was fake in her reply to Martha.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_gridlock.srt",
+        "cue": 155,
+        "text": "I'm sorry. That's not a real gun.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-3.htm"
+      ]
+    },
+    {
+      "id": "S03E03-I-149",
+      "episodeId": "S03E03",
+      "title": "Gridlock",
+      "subtitleFile": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 149,
+      "start": "00:09:21,603",
+      "end": "00:09:25,148",
+      "currentArabic": "- هذا ما ستقوله طبعاً.\n- من أين يحصل المرء على مسدس هذه الأيام؟",
+      "proposedArabic": "- هذا ما ستقولينه طبعاً.\n- من أين يحصل المرء على مسدس هذه الأيام؟",
+      "speaker": "Martha Jones (first line)",
+      "recipientOrReferent": "Cheen",
+      "explanation": "Martha responds to Cheen’s claim the gun was fake. Cheen continues speaking about the gun in the second line.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_gridlock.srt",
+        "cue": 156,
+        "text": "-Well, you would say that.\n-Where do you get a gun from these days?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-3.htm"
+      ]
+    },
+    {
+      "id": "S03E03-I-180",
+      "episodeId": "S03E03",
+      "title": "Gridlock",
+      "subtitleFile": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 180,
+      "start": "00:10:46,938",
+      "end": "00:10:49,774",
+      "currentArabic": "لا، آسفة، انتظر. ست سنوات؟",
+      "proposedArabic": "لا، آسفة، مهلاً. ست سنوات؟",
+      "speaker": "Martha Jones",
+      "recipientOrReferent": "Cheen, who has just answered; Milo is also present",
+      "explanation": "Cheen gives the journey time and Martha interjects. The brief interjection leaves its audience open without adding a masculine singular imperative.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_gridlock.srt",
+        "cue": 187,
+        "text": "No, sorry, hold on. Six years?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-3.htm"
+      ]
+    },
+    {
+      "id": "S03E02-I-382",
+      "episodeId": "S03E02",
+      "title": "The Shakespeare Code",
+      "subtitleFile": "ar-improved/S03E02_the_shakespeare_code.improved.ar.srt",
+      "cue": 382,
+      "start": "00:25:59,349",
+      "end": "00:26:03,145",
+      "currentArabic": "إنه كما كان.\nلن تحصلوا منه على شيء.",
+      "proposedArabic": "إنه كما كان.\nلن تحصل منه على شيء.",
+      "speaker": "Shakespeare",
+      "recipientOrReferent": "The Doctor or the group",
+      "explanation": "He replies after the Doctor calls to Peter, while Martha is also present. The plural could include her.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E02_the_shakespeare_code.srt",
+        "cue": 401,
+        "text": "He's the same as he was.\nYou'll get nothing out of him.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-2.htm"
+      ]
+    },
+    {
+      "id": "S03E03-I-102",
+      "episodeId": "S03E03",
+      "title": "Gridlock",
+      "subtitleFile": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 102,
+      "start": "00:06:23,675",
+      "end": "00:06:26,428",
+      "currentArabic": "- اتركها! أحذرك!\n- ليس ذنبنا!",
+      "proposedArabic": "- اتركاها! أحذركما!\n- ليس ذنبنا!",
+      "speaker": "The Doctor (first line)",
+      "recipientOrReferent": "Milo or both kidnappers",
+      "explanation": "Milo holds Martha and Cheen covers the Doctor. His subsequent plea is dual, but the initial command could be directed at Milo alone.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E03_gridlock.srt",
+        "cue": 106,
+        "text": "-Let her go! I'm warning you!\n-It's not our fault!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-3.htm"
+      ]
+    }
+  ],
+  "validation": {
+    "productionCheck": "Passed with zero failures and warnings.",
+    "improvedArabic": "Passed for 207 Doctor Who and 40 Torchwood mappings.",
+    "torrent": "Passed. Eight accepted, zero rejected, zero warnings. Generated output stored with the batch backup.",
+    "scopedModeration": "Three files and 2,071 cues verified. Zero failures and zero additional warnings.",
+    "gitWhitespace": "CRLF-aware diff check passed.",
+    "cueVerification": "Only 19 approved cues differ from the originals. Numbering, times, count, text-line segmentation, UTF-8, BOM, line endings and BiDi controls were verified.",
+    "warningEvidence": "Three Arabic source hashes refreshed. Evidence, terms, cue IDs and timestamps preserved.",
+    "resume": "Verified that all 119 earlier corrections still match their approval manifest. A post-correction resume check loaded all three cached timelines and skipped recorded cue decisions."
+  }
+}

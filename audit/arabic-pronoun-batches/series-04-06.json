@@ -1,0 +1,1413 @@
+{
+  "id": "series-04-06",
+  "date": "2026-12-05",
+  "type": "completed_targeted_correction",
+  "episodes": [
+    {
+      "episodeId": "S04E15",
+      "title": "The Next Doctor (Special)",
+      "file": "ar-improved/S04E15_the_next_doctor_special.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E15_the_next_doctor_special.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/30-14.htm",
+      "transcriptAlignment": {
+        "unmatched": 22,
+        "low": 44,
+        "medium": 244,
+        "high": 518
+      },
+      "automaticCues": 828,
+      "contextualCues": 370,
+      "contextuallyReviewedCueRanges": [
+        [
+          8,
+          8
+        ],
+        [
+          13,
+          33
+        ],
+        [
+          37,
+          37
+        ],
+        [
+          46,
+          46
+        ],
+        [
+          53,
+          54
+        ],
+        [
+          66,
+          66
+        ],
+        [
+          75,
+          76
+        ],
+        [
+          78,
+          78
+        ],
+        [
+          87,
+          87
+        ],
+        [
+          93,
+          93
+        ],
+        [
+          124,
+          124
+        ],
+        [
+          127,
+          158
+        ],
+        [
+          163,
+          164
+        ],
+        [
+          168,
+          168
+        ],
+        [
+          172,
+          172
+        ],
+        [
+          188,
+          188
+        ],
+        [
+          229,
+          229
+        ],
+        [
+          232,
+          233
+        ],
+        [
+          235,
+          235
+        ],
+        [
+          240,
+          240
+        ],
+        [
+          249,
+          249
+        ],
+        [
+          252,
+          252
+        ],
+        [
+          254,
+          254
+        ],
+        [
+          272,
+          272
+        ],
+        [
+          277,
+          277
+        ],
+        [
+          279,
+          279
+        ],
+        [
+          282,
+          282
+        ],
+        [
+          287,
+          287
+        ],
+        [
+          290,
+          290
+        ],
+        [
+          293,
+          293
+        ],
+        [
+          298,
+          298
+        ],
+        [
+          302,
+          340
+        ],
+        [
+          351,
+          351
+        ],
+        [
+          355,
+          355
+        ],
+        [
+          363,
+          363
+        ],
+        [
+          370,
+          370
+        ],
+        [
+          372,
+          372
+        ],
+        [
+          375,
+          376
+        ],
+        [
+          423,
+          423
+        ],
+        [
+          435,
+          436
+        ],
+        [
+          466,
+          466
+        ],
+        [
+          469,
+          469
+        ],
+        [
+          474,
+          474
+        ],
+        [
+          488,
+          510
+        ],
+        [
+          514,
+          541
+        ],
+        [
+          556,
+          556
+        ],
+        [
+          560,
+          560
+        ],
+        [
+          570,
+          600
+        ],
+        [
+          609,
+          650
+        ],
+        [
+          663,
+          681
+        ],
+        [
+          696,
+          696
+        ],
+        [
+          699,
+          699
+        ],
+        [
+          704,
+          705
+        ],
+        [
+          707,
+          708
+        ],
+        [
+          712,
+          762
+        ],
+        [
+          765,
+          793
+        ],
+        [
+          824,
+          824
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 8,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "767733ca91307ac92bec99f9da870fc6d26fd614a4733c8ca464b192a85c1d0a",
+      "currentSha256": "133356ec16b6d86f948606e44f69f3568ce49236e3ae83d0d9d594000bea0fb0"
+    },
+    {
+      "episodeId": "S04E16",
+      "title": "Planet of the Dead (Special)",
+      "file": "ar-improved/S04E16_planet_of_the_dead_special.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E16_planet_of_the_dead_special.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/30-15.htm",
+      "transcriptAlignment": {
+        "medium": 247,
+        "high": 502,
+        "low": 56,
+        "unmatched": 15
+      },
+      "automaticCues": 820,
+      "contextualCues": 320,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          16
+        ],
+        [
+          18,
+          31
+        ],
+        [
+          40,
+          40
+        ],
+        [
+          46,
+          46
+        ],
+        [
+          52,
+          53
+        ],
+        [
+          56,
+          56
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          72,
+          72
+        ],
+        [
+          75,
+          75
+        ],
+        [
+          84,
+          84
+        ],
+        [
+          97,
+          97
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          116,
+          116
+        ],
+        [
+          134,
+          134
+        ],
+        [
+          164,
+          164
+        ],
+        [
+          175,
+          175
+        ],
+        [
+          178,
+          190
+        ],
+        [
+          195,
+          195
+        ],
+        [
+          200,
+          200
+        ],
+        [
+          216,
+          216
+        ],
+        [
+          227,
+          228
+        ],
+        [
+          237,
+          237
+        ],
+        [
+          254,
+          254
+        ],
+        [
+          260,
+          260
+        ],
+        [
+          264,
+          276
+        ],
+        [
+          286,
+          286
+        ],
+        [
+          288,
+          288
+        ],
+        [
+          291,
+          291
+        ],
+        [
+          316,
+          316
+        ],
+        [
+          321,
+          321
+        ],
+        [
+          338,
+          338
+        ],
+        [
+          340,
+          340
+        ],
+        [
+          343,
+          345
+        ],
+        [
+          354,
+          354
+        ],
+        [
+          373,
+          390
+        ],
+        [
+          402,
+          402
+        ],
+        [
+          407,
+          407
+        ],
+        [
+          414,
+          414
+        ],
+        [
+          417,
+          417
+        ],
+        [
+          429,
+          429
+        ],
+        [
+          445,
+          445
+        ],
+        [
+          450,
+          450
+        ],
+        [
+          480,
+          480
+        ],
+        [
+          483,
+          483
+        ],
+        [
+          490,
+          490
+        ],
+        [
+          498,
+          498
+        ],
+        [
+          500,
+          500
+        ],
+        [
+          517,
+          517
+        ],
+        [
+          535,
+          544
+        ],
+        [
+          551,
+          577
+        ],
+        [
+          586,
+          586
+        ],
+        [
+          589,
+          589
+        ],
+        [
+          592,
+          618
+        ],
+        [
+          631,
+          679
+        ],
+        [
+          682,
+          682
+        ],
+        [
+          684,
+          696
+        ],
+        [
+          700,
+          700
+        ],
+        [
+          704,
+          704
+        ],
+        [
+          713,
+          713
+        ],
+        [
+          742,
+          742
+        ],
+        [
+          745,
+          745
+        ],
+        [
+          748,
+          749
+        ],
+        [
+          756,
+          818
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 9,
+      "pendingVerificationIds": [
+        "S04E16-I-815"
+      ],
+      "preCorrectionSha256": "22fd690ef355934d2f42d3ba7342e17740665e4a20d620928664c15c31b48e8d",
+      "currentSha256": "53b382aa38dcbe3c8cd7f7b95f571fb51ffbc3ed85925834455165ad95a8e7be"
+    },
+    {
+      "episodeId": "S04E17",
+      "title": "The Waters of Mars (Special)",
+      "file": "ar-improved/S04E17_the_waters_of_mars_special.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E17_the_waters_of_mars_special.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/30-16.htm",
+      "transcriptAlignment": {
+        "medium": 245,
+        "high": 445,
+        "low": 52,
+        "unmatched": 27
+      },
+      "automaticCues": 769,
+      "contextualCues": 337,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          15
+        ],
+        [
+          29,
+          29
+        ],
+        [
+          38,
+          38
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          64,
+          88
+        ],
+        [
+          115,
+          116
+        ],
+        [
+          126,
+          126
+        ],
+        [
+          130,
+          130
+        ],
+        [
+          136,
+          136
+        ],
+        [
+          138,
+          138
+        ],
+        [
+          142,
+          142
+        ],
+        [
+          145,
+          145
+        ],
+        [
+          154,
+          154
+        ],
+        [
+          158,
+          158
+        ],
+        [
+          163,
+          174
+        ],
+        [
+          177,
+          177
+        ],
+        [
+          179,
+          179
+        ],
+        [
+          194,
+          194
+        ],
+        [
+          196,
+          196
+        ],
+        [
+          201,
+          201
+        ],
+        [
+          207,
+          207
+        ],
+        [
+          220,
+          220
+        ],
+        [
+          228,
+          228
+        ],
+        [
+          233,
+          233
+        ],
+        [
+          238,
+          238
+        ],
+        [
+          266,
+          266
+        ],
+        [
+          270,
+          270
+        ],
+        [
+          280,
+          292
+        ],
+        [
+          309,
+          341
+        ],
+        [
+          343,
+          343
+        ],
+        [
+          345,
+          345
+        ],
+        [
+          347,
+          347
+        ],
+        [
+          351,
+          351
+        ],
+        [
+          372,
+          372
+        ],
+        [
+          395,
+          395
+        ],
+        [
+          419,
+          449
+        ],
+        [
+          454,
+          455
+        ],
+        [
+          457,
+          457
+        ],
+        [
+          470,
+          470
+        ],
+        [
+          474,
+          474
+        ],
+        [
+          476,
+          476
+        ],
+        [
+          483,
+          483
+        ],
+        [
+          488,
+          488
+        ],
+        [
+          490,
+          490
+        ],
+        [
+          503,
+          530
+        ],
+        [
+          553,
+          554
+        ],
+        [
+          563,
+          563
+        ],
+        [
+          565,
+          566
+        ],
+        [
+          569,
+          570
+        ],
+        [
+          578,
+          578
+        ],
+        [
+          585,
+          617
+        ],
+        [
+          623,
+          623
+        ],
+        [
+          627,
+          627
+        ],
+        [
+          630,
+          630
+        ],
+        [
+          646,
+          660
+        ],
+        [
+          665,
+          686
+        ],
+        [
+          699,
+          756
+        ],
+        [
+          763,
+          763
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 6,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "cbbe31c026e4508bdca943d133eda9d1934049bd4d7024ec7bcb60767fda334c",
+      "currentSha256": "0406d1ce33cbec708b54e9e23fb4be5fde63b4b0cb7cd0da0f1137eb0f69f597"
+    }
+  ],
+  "approval": "audit/arabic-pronoun-batches/series-04-06-approval.json",
+  "backup": ".recovery-backups/2026-12-05-arabic-pronouns-series-04-06/original",
+  "reviewPacket": ".subtitle-audit-cache/pronoun-hybrid/project-011.json",
+  "targetedPacket": ".subtitle-audit-cache/pronoun-hybrid/project-011-targeted.json",
+  "expandedSceneCues": ".subtitle-audit-cache/pronoun-hybrid/project-011-scene-cues.json",
+  "findings": [
+    {
+      "id": "S04E15-I-16",
+      "episodeId": "S04E15",
+      "title": "The Next Doctor (Special)",
+      "subtitleFile": "ar-improved/S04E15_the_next_doctor_special.improved.ar.srt",
+      "cue": 16,
+      "start": "00:01:23,850",
+      "end": "00:01:26,353",
+      "currentArabic": "لا تقلقي! لا تقلقي! ابتعدوا.\nماذا لدينا هنا؟",
+      "proposedArabic": "لا تقلقي! لا تقلقي! ابتعدي.\nماذا لدينا هنا؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Rosita",
+      "explanation": "Only Rosita is with the Doctor at the door when he tells her to stand back.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E15_the_next_doctor_special.srt",
+        "cue": 18,
+        "text": "Don't worry! Don't worry! Stand back.\nWhat have we got here?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-14.htm"
+      ]
+    },
+    {
+      "id": "S04E15-I-504",
+      "episodeId": "S04E15",
+      "title": "The Next Doctor (Special)",
+      "subtitleFile": "ar-improved/S04E15_the_next_doctor_special.improved.ar.srt",
+      "cue": 504,
+      "start": "00:34:39,844",
+      "end": "00:34:43,315",
+      "currentArabic": "نعم، ذلك لأن قاعدة بياناتكم\nتلفت. أوه، انظري، انظري، انظري.",
+      "proposedArabic": "نعم، ذلك لأن قاعدة بياناتكم\nتلفت. أوه، انظر، انظر، انظر.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "The Cyberman who challenges his identity",
+      "explanation": "The Doctor answers the individual Cyberman, then draws its attention to his infostamp. The database belongs to the Cybermen collectively.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E15_the_next_doctor_special.srt",
+        "cue": 536,
+        "text": "Yeah, that's 'cause your database\ngot corrupted. Oh, look, look, look.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-14.htm"
+      ]
+    },
+    {
+      "id": "S04E15-I-505",
+      "episodeId": "S04E15",
+      "title": "The Next Doctor (Special)",
+      "subtitleFile": "ar-improved/S04E15_the_next_doctor_special.improved.ar.srt",
+      "cue": 505,
+      "start": "00:34:43,381",
+      "end": "00:34:44,583",
+      "currentArabic": "افحصي هذا.",
+      "proposedArabic": "افحص هذا.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "The Cyberman who challenges his identity",
+      "explanation": "The Doctor offers his infostamp to the Cyberman he is answering.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E15_the_next_doctor_special.srt",
+        "cue": 537,
+        "text": "Check this.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-14.htm"
+      ]
+    },
+    {
+      "id": "S04E15-I-507",
+      "episodeId": "S04E15",
+      "title": "The Next Doctor (Special)",
+      "subtitleFile": "ar-improved/S04E15_the_next_doctor_special.improved.ar.srt",
+      "cue": 507,
+      "start": "00:34:48,053",
+      "end": "00:34:49,921",
+      "currentArabic": "وصليه. هيا، حمّلي.",
+      "proposedArabic": "صله. هيا، حمّل.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "The Cyberman holding the infostamp",
+      "explanation": "The Doctor has thrown the infostamp to one Cyberman, which plugs it into its chest.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E15_the_next_doctor_special.srt",
+        "cue": 539,
+        "text": "Plug it in. Go on, download.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-14.htm"
+      ]
+    },
+    {
+      "id": "S04E15-I-535",
+      "episodeId": "S04E15",
+      "title": "The Next Doctor (Special)",
+      "subtitleFile": "ar-improved/S04E15_the_next_doctor_special.improved.ar.srt",
+      "cue": 535,
+      "start": "00:36:17,108",
+      "end": "00:36:19,444",
+      "currentArabic": "ابتعد عني! قلت ابتعد!",
+      "proposedArabic": "ابتعدا عني! قلت ابتعدا!",
+      "speaker": "Mercy Hartigan",
+      "recipientOrReferent": "The two Cybershades",
+      "explanation": "The two Cybershades rush to Hartigan after she falls. She continues addressing the same pair in the dual in the following cue.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E15_the_next_doctor_special.srt",
+        "cue": 569,
+        "text": "Get off me! I said get off!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-14.htm"
+      ]
+    },
+    {
+      "id": "S04E15-I-573",
+      "episodeId": "S04E15",
+      "title": "The Next Doctor (Special)",
+      "subtitleFile": "ar-improved/S04E15_the_next_doctor_special.improved.ar.srt",
+      "cue": 573,
+      "start": "00:39:22,527",
+      "end": "00:39:25,763",
+      "currentArabic": "وهذا عرش لا بأس به.\nأوه، ستبدين متألقة.",
+      "proposedArabic": "وهذا عرش لا بأس به.\nأوه، ستبدو متألقًا.",
+      "speaker": "Mercy Hartigan",
+      "recipientOrReferent": "The CyberLeader",
+      "explanation": "The CyberLeader replies that the throne Hartigan expects him to occupy is not intended for him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E15_the_next_doctor_special.srt",
+        "cue": 609,
+        "text": "And that's quite a throne.\nOh, you will look resplendent.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-14.htm"
+      ]
+    },
+    {
+      "id": "S04E15-I-735",
+      "episodeId": "S04E15",
+      "title": "The Next Doctor (Special)",
+      "subtitleFile": "ar-improved/S04E15_the_next_doctor_special.improved.ar.srt",
+      "cue": 735,
+      "start": "00:52:45,496",
+      "end": "00:52:47,498",
+      "currentArabic": "أنتم جعلتموني هكذا.",
+      "proposedArabic": "أنتِ جعلتني هكذا.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Mercy Hartigan",
+      "explanation": "He answers Hartigan after she orders his destruction, fires the infostamps into her, and she responds that she has made him a failure.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E15_the_next_doctor_special.srt",
+        "cue": 779,
+        "text": "You make me into this.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-14.htm"
+      ]
+    },
+    {
+      "id": "S04E15-I-736",
+      "episodeId": "S04E15",
+      "title": "The Next Doctor (Special)",
+      "subtitleFile": "ar-improved/S04E15_the_next_doctor_special.improved.ar.srt",
+      "cue": 736,
+      "start": "00:53:05,182",
+      "end": "00:53:07,217",
+      "currentArabic": "إذن جعلتك فاشلة.",
+      "proposedArabic": "إذن جعلتك فاشلًا.",
+      "speaker": "Mercy Hartigan",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Hartigan addresses the Doctor as sir in the same reply and calls him a failure.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E15_the_next_doctor_special.srt",
+        "cue": 780,
+        "text": "Then I have made you a failure.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-14.htm"
+      ]
+    },
+    {
+      "id": "S04E16-I-5",
+      "episodeId": "S04E16",
+      "title": "Planet of the Dead (Special)",
+      "subtitleFile": "ar-improved/S04E16_planet_of_the_dead_special.improved.ar.srt",
+      "cue": 5,
+      "start": "00:02:49,703",
+      "end": "00:02:51,505",
+      "currentArabic": "مرحبًا. أنا آسف جدًا.",
+      "proposedArabic": "مرحبًا. أنا آسفة جدًا.",
+      "speaker": "Christina de Souza",
+      "recipientOrReferent": "The bus driver",
+      "explanation": "Christina apologizes as she boards and asks the driver how the card reader works.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_planet_of_the_dead_special.srt",
+        "cue": 12,
+        "text": "Hello. I'm so terribly sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-15.htm"
+      ]
+    },
+    {
+      "id": "S04E16-I-6",
+      "episodeId": "S04E16",
+      "title": "Planet of the Dead (Special)",
+      "subtitleFile": "ar-improved/S04E16_planet_of_the_dead_special.improved.ar.srt",
+      "cue": 6,
+      "start": "00:02:51,605",
+      "end": "00:02:54,374",
+      "currentArabic": "ذلك الشيء الخاص بجهاز دفع البطاقات،\nإنها بطاقة لوبستر، أأنا محق؟",
+      "proposedArabic": "ذلك الشيء الخاص بجهاز دفع البطاقات،\nإنها بطاقة لوبستر، أأنا محقة؟",
+      "speaker": "Christina de Souza",
+      "recipientOrReferent": "The bus driver",
+      "explanation": "Christina asks whether her own guess about the card is correct.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_planet_of_the_dead_special.srt",
+        "cue": 13,
+        "text": "That card-paying-device thing,\nthat's a Lobster card, am I right?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-15.htm"
+      ]
+    },
+    {
+      "id": "S04E16-I-7",
+      "episodeId": "S04E16",
+      "title": "Planet of the Dead (Special)",
+      "subtitleFile": "ar-improved/S04E16_planet_of_the_dead_special.improved.ar.srt",
+      "cue": 7,
+      "start": "00:02:54,474",
+      "end": "00:02:56,910",
+      "currentArabic": "-بطاقة أويستر.\n-آه، حسنًا، هذه هي المشكلة كما ترين.",
+      "proposedArabic": "-بطاقة أويستر.\n-آه، حسنًا، هذه هي المشكلة كما ترى.",
+      "speaker": "Christina de Souza (second line)",
+      "recipientOrReferent": "The bus driver",
+      "explanation": "The driver corrects Christina about the name of the card. Her reply is addressed to him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_planet_of_the_dead_special.srt",
+        "cue": 14,
+        "text": "-Oyster card.\n-Ah, well, that's the problem, you see.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-15.htm"
+      ]
+    },
+    {
+      "id": "S04E16-I-25",
+      "episodeId": "S04E16",
+      "title": "Planet of the Dead (Special)",
+      "subtitleFile": "ar-improved/S04E16_planet_of_the_dead_special.improved.ar.srt",
+      "cue": 25,
+      "start": "00:04:46,186",
+      "end": "00:04:47,954",
+      "currentArabic": "أوه، آسف، أمسك بهذا من أجلي.",
+      "proposedArabic": "أوه، آسف، أمسكي بهذا من أجلي.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Christina de Souza",
+      "explanation": "The Doctor sits next to Christina and asks her to hold the chocolate when his device signals.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_planet_of_the_dead_special.srt",
+        "cue": 38,
+        "text": "Oh, sorry, hold on to that for me.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-15.htm"
+      ]
+    },
+    {
+      "id": "S04E16-I-26",
+      "episodeId": "S04E16",
+      "title": "Planet of the Dead (Special)",
+      "subtitleFile": "ar-improved/S04E16_planet_of_the_dead_special.improved.ar.srt",
+      "cue": 26,
+      "start": "00:04:48,889",
+      "end": "00:04:50,423",
+      "currentArabic": "في الواقع، تفضل، خذه، أنهه.",
+      "proposedArabic": "في الواقع، تفضلي، خذيه، أنهيه.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Christina de Souza",
+      "explanation": "He continues the same exchange by offering Christina the rest of the chocolate.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_planet_of_the_dead_special.srt",
+        "cue": 39,
+        "text": "Actually, go on, have it, finish it.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-15.htm"
+      ]
+    },
+    {
+      "id": "S04E16-I-379",
+      "episodeId": "S04E16",
+      "title": "Planet of the Dead (Special)",
+      "subtitleFile": "ar-improved/S04E16_planet_of_the_dead_special.improved.ar.srt",
+      "cue": 379,
+      "start": "00:25:13,245",
+      "end": "00:25:16,548",
+      "currentArabic": "هناك شيء في تلك الغيوم.\nشيء يلمع، انظري.",
+      "proposedArabic": "هناك شيء في تلك الغيوم.\nشيء يلمع، انظر.",
+      "speaker": "Christina de Souza",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Christina directs the Doctor to look at the clouds. He responds about what she sees.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_planet_of_the_dead_special.srt",
+        "cue": 418,
+        "text": "There's something in those clouds.\nSomething shining, look.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-15.htm"
+      ]
+    },
+    {
+      "id": "S04E16-I-560",
+      "episodeId": "S04E16",
+      "title": "Planet of the Dead (Special)",
+      "subtitleFile": "ar-improved/S04E16_planet_of_the_dead_special.improved.ar.srt",
+      "cue": 560,
+      "start": "00:36:25,417",
+      "end": "00:36:28,687",
+      "currentArabic": "آه! الاتصالات الداخلية، شغّل ذلك!",
+      "proposedArabic": "آه! الاتصالات الداخلية، شغّلي ذلك!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Christina de Souza",
+      "explanation": "The Doctor hands Christina the communications unit and tells her to put it on.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_planet_of_the_dead_special.srt",
+        "cue": 640,
+        "text": "Ah! Internal comms, put that on!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-15.htm"
+      ]
+    },
+    {
+      "id": "S04E16-I-561",
+      "episodeId": "S04E16",
+      "title": "Planet of the Dead (Special)",
+      "subtitleFile": "ar-improved/S04E16_planet_of_the_dead_special.improved.ar.srt",
+      "cue": 561,
+      "start": "00:36:28,787",
+      "end": "00:36:32,991",
+      "currentArabic": "ابق هنا! راقب الفتحة!\nأخبرني إذا حدث أي شيء!",
+      "proposedArabic": "ابقي هنا! راقبي الفتحة!\nأخبريني إذا حدث أي شيء!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Christina de Souza",
+      "explanation": "He tells Christina to stay at the shaft and report back while he goes to activate the maintenance system.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_planet_of_the_dead_special.srt",
+        "cue": 641,
+        "text": "You stay here! Keep an eye on the shaft!\nTell me if anything happens!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-15.htm"
+      ]
+    },
+    {
+      "id": "S04E16-I-649",
+      "episodeId": "S04E16",
+      "title": "Planet of the Dead (Special)",
+      "subtitleFile": "ar-improved/S04E16_planet_of_the_dead_special.improved.ar.srt",
+      "cue": 649,
+      "start": "00:42:03,021",
+      "end": "00:42:04,822",
+      "currentArabic": "لا شيء نستطيع فعله. اركضا!",
+      "proposedArabic": "لا شيء نستطيع فعله. اركضي!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Christina de Souza",
+      "explanation": "Both Tritovores have just been killed, leaving Christina as the Doctor’s only addressee as they flee.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_planet_of_the_dead_special.srt",
+        "cue": 741,
+        "text": "There's nothing we can do. Run!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-15.htm"
+      ]
+    },
+    {
+      "id": "S04E16-I-815",
+      "episodeId": "S04E16",
+      "title": "Planet of the Dead (Special)",
+      "subtitleFile": "ar-improved/S04E16_planet_of_the_dead_special.improved.ar.srt",
+      "cue": 815,
+      "start": "00:56:51,708",
+      "end": "00:56:53,377",
+      "currentArabic": "اخرجي! الآن!",
+      "proposedArabic": null,
+      "speaker": "Detective Inspector McMillan",
+      "recipientOrReferent": "The Doctor or Christina de Souza",
+      "explanation": "The Doctor has just entered the police box while Christina is on the bus. The transcript does not establish whom McMillan orders out in this turn.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_planet_of_the_dead_special.srt",
+        "cue": 936,
+        "text": "Out! Now!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-15.htm"
+      ]
+    },
+    {
+      "id": "S04E17-I-9",
+      "episodeId": "S04E17",
+      "title": "The Waters of Mars (Special)",
+      "subtitleFile": "ar-improved/S04E17_the_waters_of_mars_special.improved.ar.srt",
+      "cue": 9,
+      "start": "00:00:32,399",
+      "end": "00:00:33,534",
+      "currentArabic": "تكلم بسرعة أكبر.",
+      "proposedArabic": "تكلمي بسرعة أكبر.",
+      "speaker": "Adelaide Brooke",
+      "recipientOrReferent": "Emily",
+      "explanation": "Adelaide addresses her daughter on the failing video link.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E17_the_waters_of_mars_special.srt",
+        "cue": 9,
+        "text": "Talk faster.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-16.htm"
+      ]
+    },
+    {
+      "id": "S04E17-I-68",
+      "episodeId": "S04E17",
+      "title": "The Waters of Mars (Special)",
+      "subtitleFile": "ar-improved/S04E17_the_waters_of_mars_special.improved.ar.srt",
+      "cue": 68,
+      "start": "00:05:04,137",
+      "end": "00:05:05,472",
+      "currentArabic": "انظر إلى هذا.",
+      "proposedArabic": "انظري إلى هذا.",
+      "speaker": "Andy Stone",
+      "recipientOrReferent": "Maggie Cain",
+      "explanation": "Andy holds up his carrots to show Maggie, the other person in the biodome.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E17_the_waters_of_mars_special.srt",
+        "cue": 75,
+        "text": "Look at this.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-16.htm"
+      ]
+    },
+    {
+      "id": "S04E17-I-612",
+      "episodeId": "S04E17",
+      "title": "The Waters of Mars (Special)",
+      "subtitleFile": "ar-improved/S04E17_the_waters_of_mars_special.improved.ar.srt",
+      "cue": 612,
+      "start": "00:45:06,437",
+      "end": "00:45:08,306",
+      "currentArabic": "اخرجوا. اخرجوا.",
+      "proposedArabic": "اخرجي. اخرجي.",
+      "speaker": "Adelaide Brooke",
+      "recipientOrReferent": "Mia Bennett",
+      "explanation": "Adelaide orders Mia out after Steffi is transformed. Mia leaves immediately.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E17_the_waters_of_mars_special.srt",
+        "cue": 657,
+        "text": "Out. Get out.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-16.htm"
+      ]
+    },
+    {
+      "id": "S04E17-I-676",
+      "episodeId": "S04E17",
+      "title": "The Waters of Mars (Special)",
+      "subtitleFile": "ar-improved/S04E17_the_waters_of_mars_special.improved.ar.srt",
+      "cue": 676,
+      "start": "00:50:03,434",
+      "end": "00:50:05,903",
+      "currentArabic": "آسف يا دكتور، لكن يبدو أن\nللتاريخ أفكارًا أخرى.",
+      "proposedArabic": "آسفة يا دكتور، لكن يبدو أن\nللتاريخ أفكارًا أخرى.",
+      "speaker": "Adelaide Brooke",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Adelaide reports the controls are down and apologizes to the Doctor in the same turn.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E17_the_waters_of_mars_special.srt",
+        "cue": 732,
+        "text": "Sorry, Doc, but it looks like\nhistory's got other ideas.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-16.htm"
+      ]
+    },
+    {
+      "id": "S04E17-I-715",
+      "episodeId": "S04E17",
+      "title": "The Waters of Mars (Special)",
+      "subtitleFile": "ar-improved/S04E17_the_waters_of_mars_special.improved.ar.srt",
+      "cue": 715,
+      "start": "00:55:17,314",
+      "end": "00:55:18,982",
+      "currentArabic": "ألا تفهم؟",
+      "proposedArabic": "ألا تفهمين؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Adelaide Brooke",
+      "explanation": "The Doctor directly answers Adelaide after she recognizes her house.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E17_the_waters_of_mars_special.srt",
+        "cue": 780,
+        "text": "Don't you get it?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-16.htm"
+      ]
+    },
+    {
+      "id": "S04E17-I-722",
+      "episodeId": "S04E17",
+      "title": "The Waters of Mars (Special)",
+      "subtitleFile": "ar-improved/S04E17_the_waters_of_mars_special.improved.ar.srt",
+      "cue": 722,
+      "start": "00:55:49,446",
+      "end": "00:55:51,982",
+      "currentArabic": "-اعتني بها.\n-نعم يا سيدتي.",
+      "proposedArabic": "-اعتنِ بها.\n-نعم يا سيدتي.",
+      "speaker": "Adelaide Brooke (first line)",
+      "recipientOrReferent": "Yuri Kerenski",
+      "explanation": "Yuri acknowledges the order and goes after Mia.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E17_the_waters_of_mars_special.srt",
+        "cue": 787,
+        "text": "-Look after her.\n-Yes, ma'am.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-16.htm"
+      ]
+    }
+  ],
+  "validation": {
+    "syntax": "Passed.",
+    "productionCheck": "Passed with zero failures and warnings.",
+    "improvedArabic": "Passed with zero failures and warnings.",
+    "torrent": "Passed, eight accepted with zero warnings. Generated report saved under the batch backup.",
+    "scopedModeration": "2,417 cues, zero failures. No new advisories. The advisory count was 2,398 both before and after.",
+    "repositoryModeration": "52,672 Torchwood cues, zero failures and 44,402 existing advisories across 80 files.",
+    "gitWhitespace": "The batch passed the default diff check. The full diff passed the CRLF-aware check. The default full diff flags pre-existing CRLF lines.",
+    "cueVerification": "Production bytes matched staged approvals for all 23 edits. Cue segmentation, numbering, timing, BOM, UTF-8, line endings and BiDi controls verified.",
+    "warningEvidence": "Exactly three Arabic source hashes refreshed, with all existing warning evidence preserved.",
+    "preservation": "Verified production hashes for all 60 previously completed files.",
+    "resume": "Three post-correction cache hits with no reviewed cue selected again."
+  }
+}

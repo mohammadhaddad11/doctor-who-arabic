@@ -1,0 +1,2536 @@
+{
+  "id": "series-06-04",
+  "date": "2026-12-06",
+  "type": "completed_targeted_correction",
+  "episodes": [
+    {
+      "episodeId": "S06E21",
+      "title": "The God Complex",
+      "file": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E21_the_god_complex.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/32-11.htm",
+      "transcriptAlignment": {
+        "high": 376,
+        "low": 51,
+        "medium": 176,
+        "unmatched": 18
+      },
+      "automaticCues": 621,
+      "contextualCues": 369,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          4
+        ],
+        [
+          6,
+          17
+        ],
+        [
+          19,
+          21
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          28,
+          29
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          43,
+          50
+        ],
+        [
+          52,
+          55
+        ],
+        [
+          57,
+          59
+        ],
+        [
+          61,
+          61
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          69,
+          69
+        ],
+        [
+          71,
+          71
+        ],
+        [
+          75,
+          75
+        ],
+        [
+          78,
+          78
+        ],
+        [
+          81,
+          85
+        ],
+        [
+          90,
+          90
+        ],
+        [
+          96,
+          96
+        ],
+        [
+          101,
+          103
+        ],
+        [
+          105,
+          105
+        ],
+        [
+          107,
+          107
+        ],
+        [
+          109,
+          114
+        ],
+        [
+          120,
+          120
+        ],
+        [
+          124,
+          126
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          130,
+          131
+        ],
+        [
+          133,
+          133
+        ],
+        [
+          137,
+          140
+        ],
+        [
+          143,
+          144
+        ],
+        [
+          146,
+          147
+        ],
+        [
+          149,
+          152
+        ],
+        [
+          155,
+          155
+        ],
+        [
+          157,
+          157
+        ],
+        [
+          162,
+          163
+        ],
+        [
+          165,
+          168
+        ],
+        [
+          170,
+          173
+        ],
+        [
+          177,
+          182
+        ],
+        [
+          184,
+          188
+        ],
+        [
+          190,
+          194
+        ],
+        [
+          196,
+          199
+        ],
+        [
+          209,
+          211
+        ],
+        [
+          216,
+          216
+        ],
+        [
+          218,
+          223
+        ],
+        [
+          225,
+          225
+        ],
+        [
+          227,
+          227
+        ],
+        [
+          229,
+          238
+        ],
+        [
+          248,
+          253
+        ],
+        [
+          256,
+          260
+        ],
+        [
+          262,
+          264
+        ],
+        [
+          266,
+          271
+        ],
+        [
+          276,
+          280
+        ],
+        [
+          282,
+          282
+        ],
+        [
+          285,
+          287
+        ],
+        [
+          289,
+          291
+        ],
+        [
+          294,
+          294
+        ],
+        [
+          298,
+          298
+        ],
+        [
+          300,
+          303
+        ],
+        [
+          309,
+          311
+        ],
+        [
+          314,
+          317
+        ],
+        [
+          319,
+          319
+        ],
+        [
+          326,
+          328
+        ],
+        [
+          331,
+          349
+        ],
+        [
+          351,
+          355
+        ],
+        [
+          358,
+          359
+        ],
+        [
+          361,
+          363
+        ],
+        [
+          365,
+          366
+        ],
+        [
+          369,
+          373
+        ],
+        [
+          375,
+          375
+        ],
+        [
+          377,
+          386
+        ],
+        [
+          390,
+          390
+        ],
+        [
+          392,
+          392
+        ],
+        [
+          398,
+          401
+        ],
+        [
+          404,
+          405
+        ],
+        [
+          407,
+          409
+        ],
+        [
+          411,
+          411
+        ],
+        [
+          413,
+          413
+        ],
+        [
+          415,
+          416
+        ],
+        [
+          418,
+          418
+        ],
+        [
+          420,
+          420
+        ],
+        [
+          424,
+          426
+        ],
+        [
+          429,
+          430
+        ],
+        [
+          432,
+          435
+        ],
+        [
+          437,
+          437
+        ],
+        [
+          442,
+          442
+        ],
+        [
+          444,
+          455
+        ],
+        [
+          457,
+          457
+        ],
+        [
+          459,
+          459
+        ],
+        [
+          461,
+          461
+        ],
+        [
+          463,
+          473
+        ],
+        [
+          480,
+          484
+        ],
+        [
+          486,
+          486
+        ],
+        [
+          489,
+          490
+        ],
+        [
+          492,
+          492
+        ],
+        [
+          496,
+          500
+        ],
+        [
+          502,
+          507
+        ],
+        [
+          509,
+          509
+        ],
+        [
+          512,
+          515
+        ],
+        [
+          517,
+          520
+        ],
+        [
+          522,
+          530
+        ],
+        [
+          532,
+          534
+        ],
+        [
+          536,
+          536
+        ],
+        [
+          540,
+          540
+        ],
+        [
+          544,
+          544
+        ],
+        [
+          546,
+          547
+        ],
+        [
+          550,
+          551
+        ],
+        [
+          556,
+          556
+        ],
+        [
+          558,
+          559
+        ],
+        [
+          566,
+          566
+        ],
+        [
+          570,
+          571
+        ],
+        [
+          574,
+          575
+        ],
+        [
+          578,
+          578
+        ],
+        [
+          580,
+          583
+        ],
+        [
+          586,
+          586
+        ],
+        [
+          588,
+          590
+        ],
+        [
+          592,
+          592
+        ],
+        [
+          594,
+          594
+        ],
+        [
+          596,
+          597
+        ],
+        [
+          599,
+          599
+        ],
+        [
+          601,
+          601
+        ],
+        [
+          603,
+          608
+        ],
+        [
+          613,
+          617
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 12,
+      "pendingVerificationIds": [
+        "S06E21-I-482"
+      ],
+      "preCorrectionSha256": "8d2297ea693d69b86c2d7d8ff66c4b6ea58fbe3224ddd18a0479dee7f37cc55d",
+      "currentSha256": "228702f942bab15e60c644c56dc9dd31e63b58c0ebcf0c14662953155cf4645c"
+    },
+    {
+      "episodeId": "S06E23",
+      "title": "Closing Time",
+      "file": "ar-improved/S06E12_closing_time.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E23_closing_time.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/32-12.htm",
+      "transcriptAlignment": {
+        "medium": 267,
+        "high": 467,
+        "low": 56,
+        "unmatched": 37
+      },
+      "automaticCues": 827,
+      "contextualCues": 461,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          14,
+          22
+        ],
+        [
+          24,
+          27
+        ],
+        [
+          29,
+          29
+        ],
+        [
+          33,
+          35
+        ],
+        [
+          37,
+          38
+        ],
+        [
+          40,
+          40
+        ],
+        [
+          42,
+          45
+        ],
+        [
+          48,
+          50
+        ],
+        [
+          53,
+          55
+        ],
+        [
+          59,
+          59
+        ],
+        [
+          62,
+          63
+        ],
+        [
+          65,
+          70
+        ],
+        [
+          73,
+          74
+        ],
+        [
+          76,
+          77
+        ],
+        [
+          79,
+          91
+        ],
+        [
+          93,
+          97
+        ],
+        [
+          100,
+          101
+        ],
+        [
+          103,
+          103
+        ],
+        [
+          105,
+          105
+        ],
+        [
+          108,
+          110
+        ],
+        [
+          112,
+          112
+        ],
+        [
+          115,
+          117
+        ],
+        [
+          121,
+          123
+        ],
+        [
+          125,
+          125
+        ],
+        [
+          127,
+          132
+        ],
+        [
+          134,
+          134
+        ],
+        [
+          136,
+          141
+        ],
+        [
+          144,
+          145
+        ],
+        [
+          147,
+          150
+        ],
+        [
+          152,
+          153
+        ],
+        [
+          155,
+          157
+        ],
+        [
+          159,
+          163
+        ],
+        [
+          166,
+          171
+        ],
+        [
+          174,
+          176
+        ],
+        [
+          178,
+          179
+        ],
+        [
+          181,
+          181
+        ],
+        [
+          184,
+          185
+        ],
+        [
+          188,
+          189
+        ],
+        [
+          192,
+          193
+        ],
+        [
+          195,
+          196
+        ],
+        [
+          202,
+          202
+        ],
+        [
+          206,
+          206
+        ],
+        [
+          208,
+          214
+        ],
+        [
+          218,
+          219
+        ],
+        [
+          224,
+          227
+        ],
+        [
+          229,
+          233
+        ],
+        [
+          235,
+          235
+        ],
+        [
+          237,
+          237
+        ],
+        [
+          240,
+          241
+        ],
+        [
+          243,
+          243
+        ],
+        [
+          246,
+          246
+        ],
+        [
+          248,
+          248
+        ],
+        [
+          251,
+          251
+        ],
+        [
+          254,
+          255
+        ],
+        [
+          259,
+          262
+        ],
+        [
+          264,
+          265
+        ],
+        [
+          275,
+          278
+        ],
+        [
+          281,
+          282
+        ],
+        [
+          291,
+          291
+        ],
+        [
+          296,
+          298
+        ],
+        [
+          300,
+          304
+        ],
+        [
+          306,
+          306
+        ],
+        [
+          315,
+          315
+        ],
+        [
+          317,
+          317
+        ],
+        [
+          326,
+          328
+        ],
+        [
+          330,
+          330
+        ],
+        [
+          333,
+          338
+        ],
+        [
+          340,
+          341
+        ],
+        [
+          343,
+          343
+        ],
+        [
+          345,
+          348
+        ],
+        [
+          350,
+          350
+        ],
+        [
+          352,
+          359
+        ],
+        [
+          361,
+          362
+        ],
+        [
+          364,
+          364
+        ],
+        [
+          368,
+          368
+        ],
+        [
+          373,
+          373
+        ],
+        [
+          377,
+          377
+        ],
+        [
+          379,
+          380
+        ],
+        [
+          382,
+          384
+        ],
+        [
+          386,
+          387
+        ],
+        [
+          389,
+          389
+        ],
+        [
+          391,
+          396
+        ],
+        [
+          399,
+          399
+        ],
+        [
+          401,
+          402
+        ],
+        [
+          404,
+          410
+        ],
+        [
+          414,
+          414
+        ],
+        [
+          424,
+          424
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          435,
+          435
+        ],
+        [
+          438,
+          441
+        ],
+        [
+          443,
+          444
+        ],
+        [
+          446,
+          446
+        ],
+        [
+          448,
+          449
+        ],
+        [
+          451,
+          451
+        ],
+        [
+          455,
+          456
+        ],
+        [
+          458,
+          458
+        ],
+        [
+          461,
+          461
+        ],
+        [
+          464,
+          466
+        ],
+        [
+          468,
+          468
+        ],
+        [
+          470,
+          470
+        ],
+        [
+          476,
+          477
+        ],
+        [
+          479,
+          480
+        ],
+        [
+          482,
+          485
+        ],
+        [
+          487,
+          490
+        ],
+        [
+          492,
+          495
+        ],
+        [
+          497,
+          501
+        ],
+        [
+          503,
+          504
+        ],
+        [
+          506,
+          510
+        ],
+        [
+          512,
+          514
+        ],
+        [
+          519,
+          519
+        ],
+        [
+          537,
+          539
+        ],
+        [
+          544,
+          552
+        ],
+        [
+          554,
+          560
+        ],
+        [
+          566,
+          568
+        ],
+        [
+          576,
+          579
+        ],
+        [
+          584,
+          585
+        ],
+        [
+          587,
+          593
+        ],
+        [
+          602,
+          605
+        ],
+        [
+          608,
+          608
+        ],
+        [
+          610,
+          615
+        ],
+        [
+          628,
+          631
+        ],
+        [
+          634,
+          635
+        ],
+        [
+          639,
+          643
+        ],
+        [
+          645,
+          649
+        ],
+        [
+          651,
+          652
+        ],
+        [
+          655,
+          655
+        ],
+        [
+          657,
+          658
+        ],
+        [
+          661,
+          662
+        ],
+        [
+          664,
+          670
+        ],
+        [
+          672,
+          674
+        ],
+        [
+          678,
+          680
+        ],
+        [
+          683,
+          685
+        ],
+        [
+          688,
+          690
+        ],
+        [
+          692,
+          692
+        ],
+        [
+          695,
+          695
+        ],
+        [
+          701,
+          705
+        ],
+        [
+          707,
+          707
+        ],
+        [
+          711,
+          711
+        ],
+        [
+          713,
+          716
+        ],
+        [
+          718,
+          718
+        ],
+        [
+          720,
+          725
+        ],
+        [
+          727,
+          731
+        ],
+        [
+          733,
+          734
+        ],
+        [
+          736,
+          738
+        ],
+        [
+          740,
+          740
+        ],
+        [
+          742,
+          742
+        ],
+        [
+          744,
+          751
+        ],
+        [
+          754,
+          754
+        ],
+        [
+          757,
+          757
+        ],
+        [
+          759,
+          759
+        ],
+        [
+          761,
+          763
+        ],
+        [
+          768,
+          773
+        ],
+        [
+          775,
+          775
+        ],
+        [
+          781,
+          781
+        ],
+        [
+          783,
+          788
+        ],
+        [
+          792,
+          792
+        ],
+        [
+          795,
+          798
+        ],
+        [
+          800,
+          804
+        ],
+        [
+          809,
+          809
+        ],
+        [
+          811,
+          814
+        ],
+        [
+          818,
+          818
+        ],
+        [
+          820,
+          820
+        ],
+        [
+          823,
+          823
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 3,
+      "pendingVerificationIds": [
+        "S06E23-I-59"
+      ],
+      "preCorrectionSha256": "c844ddc51b59a8df5d91188fd35876cba658a974884c6824258fa948f30506cc",
+      "currentSha256": "d9e5becee8532f568336b38d3bd64e24cb243a9b64276ca2a02f599ba3b64634"
+    },
+    {
+      "episodeId": "S06E25",
+      "title": "The Wedding of River Song",
+      "file": "ar-improved/S06E13_the_wedding_of_river_song.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E25_the_wedding_of_river_song.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/32-13.htm",
+      "transcriptAlignment": {
+        "unmatched": 50,
+        "high": 304,
+        "low": 254,
+        "medium": 158
+      },
+      "automaticCues": 766,
+      "contextualCues": 472,
+      "contextuallyReviewedCueRanges": [
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          21,
+          24
+        ],
+        [
+          35,
+          39
+        ],
+        [
+          41,
+          44
+        ],
+        [
+          46,
+          46
+        ],
+        [
+          48,
+          49
+        ],
+        [
+          52,
+          52
+        ],
+        [
+          55,
+          55
+        ],
+        [
+          58,
+          58
+        ],
+        [
+          60,
+          65
+        ],
+        [
+          68,
+          69
+        ],
+        [
+          71,
+          71
+        ],
+        [
+          73,
+          73
+        ],
+        [
+          82,
+          91
+        ],
+        [
+          94,
+          99
+        ],
+        [
+          101,
+          103
+        ],
+        [
+          105,
+          106
+        ],
+        [
+          108,
+          112
+        ],
+        [
+          114,
+          116
+        ],
+        [
+          122,
+          123
+        ],
+        [
+          127,
+          130
+        ],
+        [
+          132,
+          132
+        ],
+        [
+          135,
+          141
+        ],
+        [
+          143,
+          143
+        ],
+        [
+          145,
+          149
+        ],
+        [
+          151,
+          151
+        ],
+        [
+          153,
+          156
+        ],
+        [
+          158,
+          159
+        ],
+        [
+          167,
+          167
+        ],
+        [
+          170,
+          173
+        ],
+        [
+          176,
+          178
+        ],
+        [
+          180,
+          181
+        ],
+        [
+          183,
+          183
+        ],
+        [
+          185,
+          187
+        ],
+        [
+          189,
+          189
+        ],
+        [
+          191,
+          192
+        ],
+        [
+          194,
+          194
+        ],
+        [
+          198,
+          200
+        ],
+        [
+          202,
+          202
+        ],
+        [
+          204,
+          205
+        ],
+        [
+          207,
+          208
+        ],
+        [
+          213,
+          213
+        ],
+        [
+          215,
+          215
+        ],
+        [
+          217,
+          217
+        ],
+        [
+          219,
+          223
+        ],
+        [
+          227,
+          228
+        ],
+        [
+          231,
+          232
+        ],
+        [
+          237,
+          237
+        ],
+        [
+          239,
+          239
+        ],
+        [
+          241,
+          241
+        ],
+        [
+          245,
+          245
+        ],
+        [
+          247,
+          251
+        ],
+        [
+          253,
+          258
+        ],
+        [
+          261,
+          261
+        ],
+        [
+          263,
+          266
+        ],
+        [
+          268,
+          269
+        ],
+        [
+          271,
+          272
+        ],
+        [
+          274,
+          275
+        ],
+        [
+          277,
+          277
+        ],
+        [
+          280,
+          280
+        ],
+        [
+          285,
+          286
+        ],
+        [
+          288,
+          288
+        ],
+        [
+          291,
+          295
+        ],
+        [
+          299,
+          302
+        ],
+        [
+          304,
+          308
+        ],
+        [
+          310,
+          310
+        ],
+        [
+          312,
+          312
+        ],
+        [
+          315,
+          315
+        ],
+        [
+          319,
+          319
+        ],
+        [
+          323,
+          326
+        ],
+        [
+          331,
+          334
+        ],
+        [
+          336,
+          339
+        ],
+        [
+          341,
+          342
+        ],
+        [
+          345,
+          346
+        ],
+        [
+          349,
+          355
+        ],
+        [
+          357,
+          360
+        ],
+        [
+          364,
+          366
+        ],
+        [
+          369,
+          369
+        ],
+        [
+          372,
+          377
+        ],
+        [
+          379,
+          384
+        ],
+        [
+          386,
+          386
+        ],
+        [
+          388,
+          390
+        ],
+        [
+          392,
+          394
+        ],
+        [
+          396,
+          398
+        ],
+        [
+          402,
+          402
+        ],
+        [
+          404,
+          405
+        ],
+        [
+          408,
+          409
+        ],
+        [
+          411,
+          411
+        ],
+        [
+          416,
+          417
+        ],
+        [
+          419,
+          419
+        ],
+        [
+          425,
+          425
+        ],
+        [
+          427,
+          428
+        ],
+        [
+          430,
+          430
+        ],
+        [
+          432,
+          433
+        ],
+        [
+          436,
+          436
+        ],
+        [
+          438,
+          439
+        ],
+        [
+          441,
+          449
+        ],
+        [
+          452,
+          454
+        ],
+        [
+          456,
+          457
+        ],
+        [
+          459,
+          467
+        ],
+        [
+          470,
+          472
+        ],
+        [
+          474,
+          475
+        ],
+        [
+          477,
+          478
+        ],
+        [
+          482,
+          483
+        ],
+        [
+          488,
+          495
+        ],
+        [
+          497,
+          497
+        ],
+        [
+          499,
+          500
+        ],
+        [
+          502,
+          506
+        ],
+        [
+          508,
+          509
+        ],
+        [
+          511,
+          515
+        ],
+        [
+          519,
+          523
+        ],
+        [
+          534,
+          534
+        ],
+        [
+          536,
+          536
+        ],
+        [
+          538,
+          543
+        ],
+        [
+          546,
+          547
+        ],
+        [
+          549,
+          562
+        ],
+        [
+          567,
+          569
+        ],
+        [
+          572,
+          576
+        ],
+        [
+          579,
+          584
+        ],
+        [
+          586,
+          588
+        ],
+        [
+          590,
+          591
+        ],
+        [
+          594,
+          594
+        ],
+        [
+          596,
+          597
+        ],
+        [
+          599,
+          601
+        ],
+        [
+          604,
+          605
+        ],
+        [
+          607,
+          608
+        ],
+        [
+          610,
+          618
+        ],
+        [
+          620,
+          623
+        ],
+        [
+          626,
+          630
+        ],
+        [
+          633,
+          634
+        ],
+        [
+          636,
+          637
+        ],
+        [
+          639,
+          649
+        ],
+        [
+          651,
+          658
+        ],
+        [
+          660,
+          661
+        ],
+        [
+          663,
+          664
+        ],
+        [
+          666,
+          667
+        ],
+        [
+          669,
+          669
+        ],
+        [
+          671,
+          672
+        ],
+        [
+          680,
+          681
+        ],
+        [
+          683,
+          690
+        ],
+        [
+          697,
+          705
+        ],
+        [
+          707,
+          707
+        ],
+        [
+          709,
+          713
+        ],
+        [
+          715,
+          715
+        ],
+        [
+          717,
+          717
+        ],
+        [
+          719,
+          720
+        ],
+        [
+          723,
+          725
+        ],
+        [
+          732,
+          738
+        ],
+        [
+          740,
+          740
+        ],
+        [
+          743,
+          743
+        ],
+        [
+          745,
+          747
+        ],
+        [
+          749,
+          756
+        ],
+        [
+          758,
+          758
+        ],
+        [
+          760,
+          761
+        ],
+        [
+          763,
+          763
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 7,
+      "pendingVerificationIds": [
+        "S06E25-I-223",
+        "S06E25-I-557"
+      ],
+      "preCorrectionSha256": "0a06bd4a50823adc4d75400ed65a2c9853ba46ca1d02d9ddb48a0748c7635698",
+      "currentSha256": "a78315cb85dde1aed92c14129cd7b980cdb88cdb94942b11ddc116fa2403e179"
+    }
+  ],
+  "approval": "audit/arabic-pronoun-batches/series-06-04-approval.json",
+  "backup": ".recovery-backups/2026-12-06-arabic-pronouns-series-06-04/original",
+  "reviewPacket": ".subtitle-audit-cache/pronoun-hybrid/project-021.json",
+  "targetedPacket": ".subtitle-audit-cache/pronoun-hybrid/project-021-targeted.json",
+  "expandedSceneCues": ".subtitle-audit-cache/pronoun-hybrid/project-021-scene-cues.json",
+  "findings": [
+    {
+      "id": "S06E21-I-20",
+      "episodeId": "S06E21",
+      "title": "The God Complex",
+      "subtitleFile": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 20,
+      "start": "00:03:08,760",
+      "end": "00:03:11,880",
+      "currentArabic": "الحرفية المستخدمة في ذلك.\nهل تتخيلين؟",
+      "proposedArabic": "الحرفية المستخدمة في ذلك.\nهل تتخيلان؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "The Doctor marvels at the hotel's construction while addressing both of the travelling companions he just called the assembled Ponds.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E21_the_god_complex.srt",
+        "cue": 36,
+        "text": "The craftsmanship involved.\nCan you imagine?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-11.htm"
+      ]
+    },
+    {
+      "id": "S06E21-I-57",
+      "episodeId": "S06E21",
+      "title": "The God Complex",
+      "subtitleFile": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 57,
+      "start": "00:04:45,960",
+      "end": "00:04:48,560",
+      "currentArabic": "أفهم من نزعتكم المرضية\nإلى الاستسلام",
+      "proposedArabic": "أفهم من نزعتك المرضية\nإلى الاستسلام",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Gibbis",
+      "explanation": "The Doctor identifies Gibbis by his tendency to surrender. Gibbis is the sole Tivolian among the group and replies directly.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E21_the_god_complex.srt",
+        "cue": 75,
+        "text": "I take it from the pathological\ncompulsion to surrender",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-11.htm"
+      ]
+    },
+    {
+      "id": "S06E21-I-58",
+      "episodeId": "S06E21",
+      "title": "The God Complex",
+      "subtitleFile": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 58,
+      "start": "00:04:48,640",
+      "end": "00:04:49,760",
+      "currentArabic": "أنكم من تيفولي؟",
+      "proposedArabic": "أنك من تيفولي؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Gibbis",
+      "explanation": "The Doctor completes the question to Gibbis, who confirms that he is from Tivoli.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E21_the_god_complex.srt",
+        "cue": 76,
+        "text": "you're from Tivoli?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-11.htm"
+      ]
+    },
+    {
+      "id": "S06E21-I-263",
+      "episodeId": "S06E21",
+      "title": "The God Complex",
+      "subtitleFile": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 263,
+      "start": "00:18:12,080",
+      "end": "00:18:14,640",
+      "currentArabic": "- آسفة.\n- حسنًا. سأضع ذلك تحت بند",
+      "proposedArabic": "- آسف.\n- حسنًا. سأضع ذلك تحت بند",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Rita",
+      "explanation": "The Doctor apologizes in the first line, and Rita answers him in the second.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E21_the_god_complex.srt",
+        "cue": 313,
+        "text": "-Sorry.\n-Okay. I'm going to file that under",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-11.htm"
+      ]
+    },
+    {
+      "id": "S06E21-I-359",
+      "episodeId": "S06E21",
+      "title": "The God Complex",
+      "subtitleFile": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 359,
+      "start": "00:24:22,800",
+      "end": "00:24:26,080",
+      "currentArabic": "تأخذون أعمق مخاوف الناس\nوتضعونها في غرفة.",
+      "proposedArabic": "تأخذ أعمق مخاوف الناس\nوتضعها في غرفة.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "The Minotaur",
+      "explanation": "The Doctor is speaking directly to the sole Minotaur and initially attributes the hotel rooms to it. The next line corrects his assumption after the creature responds.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E21_the_god_complex.srt",
+        "cue": 414,
+        "text": "You take people's most primal fears\nand pop it in a room.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-11.htm"
+      ]
+    },
+    {
+      "id": "S06E21-I-398",
+      "episodeId": "S06E21",
+      "title": "The God Complex",
+      "subtitleFile": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 398,
+      "start": "00:27:20,600",
+      "end": "00:27:21,640",
+      "currentArabic": "ما كان ينبغي أن تفعل ذلك.",
+      "proposedArabic": "ما كان ينبغي أن تفعلي ذلك.",
+      "speaker": "Rita",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "Rita pulls Amy away from the room and tells her she should not have opened it.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E21_the_god_complex.srt",
+        "cue": 458,
+        "text": "You shouldn't have done that.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-11.htm"
+      ]
+    },
+    {
+      "id": "S06E21-I-413",
+      "episodeId": "S06E21",
+      "title": "The God Complex",
+      "subtitleFile": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 413,
+      "start": "00:28:58,000",
+      "end": "00:29:00,600",
+      "currentArabic": "أتعرفين، كان هاوي يخضع لعلاج النطق.",
+      "proposedArabic": "أتعرف، كان هاوي يخضع لعلاج النطق.",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Rory is in conversation with the Doctor and changes the subject to Howie's speech therapy.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E21_the_god_complex.srt",
+        "cue": 473,
+        "text": "You know,\nHowie had been in speech therapy.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-11.htm"
+      ]
+    },
+    {
+      "id": "S06E21-I-415",
+      "episodeId": "S06E21",
+      "title": "The God Complex",
+      "subtitleFile": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 415,
+      "start": "00:29:04,920",
+      "end": "00:29:08,120",
+      "currentArabic": "يا له من إنجاز.\nأعني، هل تتخيلين؟",
+      "proposedArabic": "يا له من إنجاز.\nأعني، هل تتخيل؟",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Rory continues telling the Doctor about Howie's achievement.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E21_the_god_complex.srt",
+        "cue": 475,
+        "text": "What an achievement.\nI mean, can you imagine?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-11.htm"
+      ]
+    },
+    {
+      "id": "S06E21-I-454",
+      "episodeId": "S06E21",
+      "title": "The God Complex",
+      "subtitleFile": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 454,
+      "start": "00:32:26,040",
+      "end": "00:32:27,520",
+      "currentArabic": "وحينها ستضعين نفسك في طريقه.",
+      "proposedArabic": "وحينها ستضع نفسك في طريقه.",
+      "speaker": "Rita",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Rita warns the Doctor over the monitor that he will put himself in the creature's way if he comes for her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E21_the_god_complex.srt",
+        "cue": 517,
+        "text": "And then you'll put yourself in its way.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-11.htm"
+      ]
+    },
+    {
+      "id": "S06E21-I-482",
+      "episodeId": "S06E21",
+      "title": "The God Complex",
+      "subtitleFile": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 482,
+      "start": "00:34:46,360",
+      "end": "00:34:49,320",
+      "currentArabic": "فقط دعه يرتجل، وأبعدوا\nأي شيء ثمين عن طريقه.",
+      "proposedArabic": null,
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Gibbis or everyone present",
+      "explanation": "Amy answers Gibbis directly, but the advice to move expensive things away from the Doctor can include everyone present.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E21_the_god_complex.srt",
+        "cue": 552,
+        "text": "Just let him riff and move\nanything expensive out of his way.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-11.htm"
+      ]
+    },
+    {
+      "id": "S06E21-I-596",
+      "episodeId": "S06E21",
+      "title": "The God Complex",
+      "subtitleFile": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 596,
+      "start": "00:44:10,040",
+      "end": "00:44:13,200",
+      "currentArabic": "آه، أنت محق. لا يزال هناك\nالكثير من الأشياء في الخارج لنراها.",
+      "proposedArabic": "آه، أنتِ محقة. لا يزال هناك\nالكثير من الأشياء في الخارج لنراها.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The Doctor replies to Amy while they are speaking alone outside her new home.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E21_the_god_complex.srt",
+        "cue": 677,
+        "text": "Oh, you're right. There's still\nheaps of stuff out there to look at.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-11.htm"
+      ]
+    },
+    {
+      "id": "S06E21-I-597",
+      "episodeId": "S06E21",
+      "title": "The God Complex",
+      "subtitleFile": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 597,
+      "start": "00:44:13,280",
+      "end": "00:44:14,960",
+      "currentArabic": "أتعلم، هناك كوكب",
+      "proposedArabic": "أتعلمين، هناك كوكب",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The Doctor continues his farewell conversation with Amy and starts to describe a planet.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E21_the_god_complex.srt",
+        "cue": 678,
+        "text": "Do you know, there's a planet",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-11.htm"
+      ]
+    },
+    {
+      "id": "S06E21-I-607",
+      "episodeId": "S06E21",
+      "title": "The God Complex",
+      "subtitleFile": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 607,
+      "start": "00:45:27,520",
+      "end": "00:45:28,800",
+      "currentArabic": "اعتنِ به.",
+      "proposedArabic": "اعتني به.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The Doctor asks Amy to look after Rory during their farewell. Amy replies by telling the Doctor to look after himself.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E21_the_god_complex.srt",
+        "cue": 688,
+        "text": "Look after him.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-11.htm"
+      ]
+    },
+    {
+      "id": "S06E23-I-59",
+      "episodeId": "S06E23",
+      "title": "Closing Time",
+      "subtitleFile": "ar-improved/S06E12_closing_time.improved.ar.srt",
+      "cue": 59,
+      "start": "00:03:06,040",
+      "end": "00:03:07,640",
+      "currentArabic": "أيًا كنت، ارحل عن هذا الكوكب.",
+      "proposedArabic": null,
+      "speaker": "The Doctor",
+      "recipientOrReferent": "An unseen presence or Alfie Owens",
+      "explanation": "The Doctor has not identified the presence in the house when he gives the order. Alfie cries immediately, but the directed identity is still uncertain at that moment.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E23_closing_time.srt",
+        "cue": 68,
+        "text": "Whoever you are, get off this planet.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-12.htm"
+      ]
+    },
+    {
+      "id": "S06E23-I-301",
+      "episodeId": "S06E23",
+      "title": "Closing Time",
+      "subtitleFile": "ar-improved/S06E12_closing_time.improved.ar.srt",
+      "cue": 301,
+      "start": "00:14:43,200",
+      "end": "00:14:45,120",
+      "currentArabic": "هل تمانع إن سألتك بعض الأسئلة؟",
+      "proposedArabic": "هل تمانعين إن سألتك بعض الأسئلة؟",
+      "speaker": "Craig Owens",
+      "recipientOrReferent": "Kelly",
+      "explanation": "Craig addresses the shop assistant Kelly, who has just asked whether she can help him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E23_closing_time.srt",
+        "cue": 324,
+        "text": "Do you mind if I ask you some questions?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-12.htm"
+      ]
+    },
+    {
+      "id": "S06E23-I-352",
+      "episodeId": "S06E23",
+      "title": "Closing Time",
+      "subtitleFile": "ar-improved/S06E12_closing_time.improved.ar.srt",
+      "cue": 352,
+      "start": "00:16:43,200",
+      "end": "00:16:45,080",
+      "currentArabic": "آه! آسفة يا سيدتي.",
+      "proposedArabic": "آه! آسف يا سيدتي.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "A customer in a changing room",
+      "explanation": "The Doctor looks through the curtain. A woman screams, and the Doctor apologizes to her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E23_closing_time.srt",
+        "cue": 375,
+        "text": "-(WOMAN SCREAMS)\n-Ah! Sorry, madam.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-12.htm"
+      ]
+    },
+    {
+      "id": "S06E23-I-787",
+      "episodeId": "S06E23",
+      "title": "Closing Time",
+      "subtitleFile": "ar-improved/S06E12_closing_time.improved.ar.srt",
+      "cue": 787,
+      "start": "00:41:17,080",
+      "end": "00:41:21,000",
+      "currentArabic": "كنت مجرد طفلة، فظننت ربما\nأنه راعي بقر في طريقه إلى مبارزة.",
+      "proposedArabic": "كنت مجرد طفل، فظننت ربما\nأنه راعي بقر في طريقه إلى مبارزة.",
+      "speaker": "The dark-haired boy",
+      "recipientOrReferent": "Interview audience",
+      "explanation": "The transcript assigns this memory of the Doctor to the dark-haired boy.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E23_closing_time.srt",
+        "cue": 877,
+        "text": "I was just a kid, I thought maybe he\nwas a cowboy on his way to a gunfight.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-12.htm"
+      ]
+    },
+    {
+      "id": "S06E25-I-223",
+      "episodeId": "S06E25",
+      "title": "The Wedding of River Song",
+      "subtitleFile": "ar-improved/S06E13_the_wedding_of_river_song.improved.ar.srt",
+      "cue": 223,
+      "start": "00:14:18,880",
+      "end": "00:14:21,360",
+      "currentArabic": "مرحبًا! أنا. أحضره. قل له\nإننا سنخرج وكل شيء على حسابي",
+      "proposedArabic": null,
+      "speaker": "The Doctor",
+      "recipientOrReferent": "The nursing home employee answering the phone",
+      "explanation": "The Doctor orders someone at the other end of the phone to fetch the Brigadier. The nurse is identified in the later reply, but the transcript does not establish who first answers.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E25_the_wedding_of_river_song.srt",
+        "cue": 240,
+        "text": "Hello! It's me. Get him. Tell him\nwe're going out and it's all on me",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-13.htm"
+      ]
+    },
+    {
+      "id": "S06E25-I-231",
+      "episodeId": "S06E25",
+      "title": "The Wedding of River Song",
+      "subtitleFile": "ar-improved/S06E13_the_wedding_of_river_song.improved.ar.srt",
+      "cue": 231,
+      "start": "00:14:40,440",
+      "end": "00:14:42,520",
+      "currentArabic": "- مرحبًا؟\n- دكتور، أنا آسف جدًا.",
+      "proposedArabic": "- مرحبًا؟\n- دكتور، أنا آسفة جدًا.",
+      "speaker": "The nurse (second line)",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "The nurse who tells the Doctor that the Brigadier has died speaks the second line. The official cast lists Katharine Burford as the nurse.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E25_the_wedding_of_river_song.srt",
+        "cue": 248,
+        "text": "-Hello?\n-Doctor, I'm so sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-13.htm"
+      ]
+    },
+    {
+      "id": "S06E25-I-373",
+      "episodeId": "S06E25",
+      "title": "The Wedding of River Song",
+      "subtitleFile": "ar-improved/S06E13_the_wedding_of_river_song.improved.ar.srt",
+      "cue": 373,
+      "start": "00:23:03,440",
+      "end": "00:23:06,320",
+      "currentArabic": "- لست متأكدة بشأن رقعة العين.\n- إنها ليست رقعة عين.",
+      "proposedArabic": "- لست متأكدًا بشأن رقعة العين.\n- إنها ليست رقعة عين.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The Doctor comments on Amy's eye patch. She replies that it is an eye drive.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E25_the_wedding_of_river_song.srt",
+        "cue": 397,
+        "text": "-Not sure about the eye patch, though.\n-It's not an eye patch.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-13.htm"
+      ]
+    },
+    {
+      "id": "S06E25-I-447",
+      "episodeId": "S06E25",
+      "title": "The Wedding of River Song",
+      "subtitleFile": "ar-improved/S06E13_the_wedding_of_river_song.improved.ar.srt",
+      "cue": 447,
+      "start": "00:26:26,200",
+      "end": "00:26:28,240",
+      "currentArabic": "ثم الطوابق الأعلى.\nاجعلوا الجميع يفحصون.",
+      "proposedArabic": "ثم الطوابق الأعلى.\nاجعلا الجميع يفحصون.",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "The two soldiers",
+      "explanation": "Rory explicitly addresses two soldiers in the preceding cue and continues assigning them the checks.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E25_the_wedding_of_river_song.srt",
+        "cue": 473,
+        "text": "Then the floors above.\nGet everyone checking.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-13.htm"
+      ]
+    },
+    {
+      "id": "S06E25-I-499",
+      "episodeId": "S06E25",
+      "title": "The Wedding of River Song",
+      "subtitleFile": "ar-improved/S06E13_the_wedding_of_river_song.improved.ar.srt",
+      "cue": 499,
+      "start": "00:28:45,080",
+      "end": "00:28:46,880",
+      "currentArabic": "لا أحد يملك الوقت.\nلأنه ما دمت حية،",
+      "proposedArabic": "لا أحد يملك الوقت.\nلأنني ما دمت حيًا،",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "River Song",
+      "explanation": "The Doctor explains to River that his own continued survival is causing time to die.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E25_the_wedding_of_river_song.srt",
+        "cue": 526,
+        "text": "Nobody has the time.\nBecause as long as I'm alive,",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-13.htm"
+      ]
+    },
+    {
+      "id": "S06E25-I-503",
+      "episodeId": "S06E25",
+      "title": "The Wedding of River Song",
+      "subtitleFile": "ar-improved/S06E13_the_wedding_of_river_song.improved.ar.srt",
+      "cue": 503,
+      "start": "00:28:53,840",
+      "end": "00:28:55,840",
+      "currentArabic": "- أمسكوا به!\n- تعال هنا.",
+      "proposedArabic": "- أمسكوا به!\n- تعالي هنا.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "River Song",
+      "explanation": "The Doctor tells River to come closer in the second line. The first is Amy's order for soldiers to restrain the Doctor.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E25_the_wedding_of_river_song.srt",
+        "cue": 530,
+        "text": "-Get him!\n-Come here, you.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-13.htm"
+      ]
+    },
+    {
+      "id": "S06E25-I-557",
+      "episodeId": "S06E25",
+      "title": "The Wedding of River Song",
+      "subtitleFile": "ar-improved/S06E13_the_wedding_of_river_song.improved.ar.srt",
+      "cue": 557,
+      "start": "00:32:20,200",
+      "end": "00:32:21,320",
+      "currentArabic": "انزعه عني!",
+      "proposedArabic": null,
+      "speaker": "Madame Kovarian",
+      "recipientOrReferent": "The Doctor, Amy Pond, or nearby allies",
+      "explanation": "Kovarian asks for her eye drive to be removed. The Doctor has addressed her, and Amy is nearby, but the plea has no explicit addressee.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E25_the_wedding_of_river_song.srt",
+        "cue": 594,
+        "text": "Get it off me!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-13.htm"
+      ]
+    },
+    {
+      "id": "S06E25-I-683",
+      "episodeId": "S06E25",
+      "title": "The Wedding of River Song",
+      "subtitleFile": "ar-improved/S06E13_the_wedding_of_river_song.improved.ar.srt",
+      "cue": 683,
+      "start": "00:40:05,520",
+      "end": "00:40:07,640",
+      "currentArabic": "كنت هناك. صغيرًا جدًا.",
+      "proposedArabic": "كنت هناك. صغيرة جدًا.",
+      "speaker": "River Song",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "In the garden, River tells Amy that she saw a younger version of Amy aboard the Byzantium.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E25_the_wedding_of_river_song.srt",
+        "cue": 729,
+        "text": "You were there. So young.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-13.htm"
+      ]
+    },
+    {
+      "id": "S06E25-I-685",
+      "episodeId": "S06E25",
+      "title": "The Wedding of River Song",
+      "subtitleFile": "ar-improved/S06E13_the_wedding_of_river_song.improved.ar.srt",
+      "cue": 685,
+      "start": "00:40:10,800",
+      "end": "00:40:12,920",
+      "currentArabic": "- هم؟\n- أنت مضحك هكذا.",
+      "proposedArabic": "- هم؟\n- أنتِ مضحكة هكذا.",
+      "speaker": "River Song",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "River continues teasing Amy for not knowing who River was when they met earlier in Amy's timeline.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E25_the_wedding_of_river_song.srt",
+        "cue": 731,
+        "text": "-Hmm?\n-You're funny like that.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-13.htm"
+      ]
+    }
+  ],
+  "validation": {
+    "syntax": "Passed.",
+    "productionCheck": "Passed with zero failures and warnings.",
+    "improvedArabic": "Passed with zero failures and warnings.",
+    "torrent": "Passed, eight accepted with zero warnings. Generated report saved under the batch backup.",
+    "scopedModeration": "2,214 cues, zero failures. The 1,963 existing advisories were identical before and after.",
+    "repositoryModeration": "52,672 Torchwood cues, zero failures and 44,402 existing advisories across 80 files.",
+    "gitWhitespace": "The batch passed the default diff check. The full diff passed the CRLF-aware check. The default full diff flags pre-existing CRLF lines.",
+    "cueVerification": "Production bytes matched staged approvals for all 22 edits. Cue segmentation, numbering, timing, BOM, UTF-8, line endings and BiDi controls verified.",
+    "warningEvidence": "Exactly three Arabic source hashes refreshed, with all existing warning evidence preserved.",
+    "preservation": "Verified production hashes for all 90 previously completed files.",
+    "resume": "Three post-correction cache hits with no reviewed cue selected again."
+  }
+}

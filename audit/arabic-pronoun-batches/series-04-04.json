@@ -1,0 +1,1557 @@
+{
+  "id": "series-04-04",
+  "date": "2026-12-05",
+  "type": "completed_targeted_correction",
+  "episodes": [
+    {
+      "episodeId": "S04E09",
+      "title": "Forest of the Dead",
+      "file": "ar-improved/S04E09_forest_of_the_dead.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E09_forest_of_the_dead.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/30-9.htm",
+      "transcriptAlignment": {
+        "unmatched": 40,
+        "medium": 163,
+        "high": 415,
+        "low": 53
+      },
+      "automaticCues": 671,
+      "contextualCues": 202,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          12
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          32,
+          34
+        ],
+        [
+          39,
+          39
+        ],
+        [
+          58,
+          75
+        ],
+        [
+          78,
+          78
+        ],
+        [
+          84,
+          84
+        ],
+        [
+          93,
+          93
+        ],
+        [
+          110,
+          110
+        ],
+        [
+          113,
+          113
+        ],
+        [
+          116,
+          116
+        ],
+        [
+          122,
+          123
+        ],
+        [
+          139,
+          139
+        ],
+        [
+          154,
+          154
+        ],
+        [
+          164,
+          164
+        ],
+        [
+          170,
+          170
+        ],
+        [
+          181,
+          181
+        ],
+        [
+          187,
+          187
+        ],
+        [
+          193,
+          193
+        ],
+        [
+          201,
+          212
+        ],
+        [
+          217,
+          217
+        ],
+        [
+          224,
+          224
+        ],
+        [
+          227,
+          227
+        ],
+        [
+          232,
+          232
+        ],
+        [
+          254,
+          254
+        ],
+        [
+          256,
+          276
+        ],
+        [
+          283,
+          283
+        ],
+        [
+          290,
+          292
+        ],
+        [
+          295,
+          295
+        ],
+        [
+          319,
+          319
+        ],
+        [
+          326,
+          326
+        ],
+        [
+          334,
+          336
+        ],
+        [
+          340,
+          341
+        ],
+        [
+          357,
+          357
+        ],
+        [
+          364,
+          364
+        ],
+        [
+          375,
+          375
+        ],
+        [
+          386,
+          386
+        ],
+        [
+          393,
+          393
+        ],
+        [
+          395,
+          395
+        ],
+        [
+          416,
+          418
+        ],
+        [
+          428,
+          439
+        ],
+        [
+          467,
+          467
+        ],
+        [
+          479,
+          479
+        ],
+        [
+          500,
+          501
+        ],
+        [
+          513,
+          513
+        ],
+        [
+          517,
+          517
+        ],
+        [
+          522,
+          522
+        ],
+        [
+          525,
+          564
+        ],
+        [
+          568,
+          568
+        ],
+        [
+          577,
+          587
+        ],
+        [
+          598,
+          598
+        ],
+        [
+          611,
+          611
+        ],
+        [
+          631,
+          631
+        ],
+        [
+          634,
+          634
+        ],
+        [
+          636,
+          636
+        ],
+        [
+          641,
+          642
+        ],
+        [
+          655,
+          655
+        ],
+        [
+          658,
+          671
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 7,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "9083ce85f2f6645221d32641229926a4f347b74dcef10d34265c97fba8727553",
+      "currentSha256": "4a9f29b485f124533460a5722d0b669cabee008df53ef5a78a560caa9f3c8deb"
+    },
+    {
+      "episodeId": "S04E10",
+      "title": "Midnight",
+      "file": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E10_midnight.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/30-10.htm",
+      "transcriptAlignment": {
+        "medium": 180,
+        "low": 105,
+        "high": 262,
+        "unmatched": 210
+      },
+      "automaticCues": 757,
+      "contextualCues": 258,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          12
+        ],
+        [
+          14,
+          14
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          29,
+          29
+        ],
+        [
+          39,
+          39
+        ],
+        [
+          41,
+          41
+        ],
+        [
+          45,
+          47
+        ],
+        [
+          49,
+          49
+        ],
+        [
+          51,
+          51
+        ],
+        [
+          83,
+          84
+        ],
+        [
+          89,
+          89
+        ],
+        [
+          113,
+          113
+        ],
+        [
+          118,
+          118
+        ],
+        [
+          139,
+          151
+        ],
+        [
+          155,
+          156
+        ],
+        [
+          158,
+          158
+        ],
+        [
+          168,
+          168
+        ],
+        [
+          178,
+          178
+        ],
+        [
+          182,
+          182
+        ],
+        [
+          187,
+          187
+        ],
+        [
+          194,
+          194
+        ],
+        [
+          196,
+          196
+        ],
+        [
+          206,
+          206
+        ],
+        [
+          214,
+          215
+        ],
+        [
+          219,
+          242
+        ],
+        [
+          250,
+          262
+        ],
+        [
+          268,
+          268
+        ],
+        [
+          277,
+          292
+        ],
+        [
+          296,
+          297
+        ],
+        [
+          303,
+          304
+        ],
+        [
+          306,
+          306
+        ],
+        [
+          316,
+          317
+        ],
+        [
+          320,
+          320
+        ],
+        [
+          325,
+          325
+        ],
+        [
+          327,
+          327
+        ],
+        [
+          344,
+          344
+        ],
+        [
+          357,
+          357
+        ],
+        [
+          367,
+          367
+        ],
+        [
+          369,
+          370
+        ],
+        [
+          374,
+          374
+        ],
+        [
+          377,
+          377
+        ],
+        [
+          384,
+          384
+        ],
+        [
+          393,
+          393
+        ],
+        [
+          395,
+          395
+        ],
+        [
+          399,
+          399
+        ],
+        [
+          404,
+          404
+        ],
+        [
+          411,
+          411
+        ],
+        [
+          416,
+          416
+        ],
+        [
+          418,
+          432
+        ],
+        [
+          440,
+          440
+        ],
+        [
+          449,
+          450
+        ],
+        [
+          452,
+          452
+        ],
+        [
+          456,
+          457
+        ],
+        [
+          459,
+          460
+        ],
+        [
+          462,
+          462
+        ],
+        [
+          468,
+          468
+        ],
+        [
+          470,
+          470
+        ],
+        [
+          473,
+          474
+        ],
+        [
+          477,
+          485
+        ],
+        [
+          489,
+          490
+        ],
+        [
+          497,
+          497
+        ],
+        [
+          499,
+          499
+        ],
+        [
+          501,
+          501
+        ],
+        [
+          507,
+          507
+        ],
+        [
+          510,
+          510
+        ],
+        [
+          517,
+          518
+        ],
+        [
+          522,
+          522
+        ],
+        [
+          527,
+          536
+        ],
+        [
+          538,
+          538
+        ],
+        [
+          543,
+          543
+        ],
+        [
+          546,
+          546
+        ],
+        [
+          549,
+          550
+        ],
+        [
+          562,
+          562
+        ],
+        [
+          573,
+          573
+        ],
+        [
+          580,
+          580
+        ],
+        [
+          584,
+          614
+        ],
+        [
+          620,
+          620
+        ],
+        [
+          632,
+          632
+        ],
+        [
+          650,
+          650
+        ],
+        [
+          658,
+          658
+        ],
+        [
+          661,
+          661
+        ],
+        [
+          664,
+          664
+        ],
+        [
+          680,
+          680
+        ],
+        [
+          687,
+          687
+        ],
+        [
+          689,
+          689
+        ],
+        [
+          691,
+          691
+        ],
+        [
+          693,
+          693
+        ],
+        [
+          702,
+          703
+        ],
+        [
+          740,
+          757
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 11,
+      "pendingVerificationIds": [
+        "S04E10-I-289"
+      ],
+      "preCorrectionSha256": "7c367b37ca5e4c44ca25898ffebc1c77a58a557eb1ace0ac74245176bb52ad32",
+      "currentSha256": "7a8fbbea735c98c8bcc7e35c0947b14ac4f1f40b184776f7a42eec829b256a71"
+    },
+    {
+      "episodeId": "S04E11",
+      "title": "Turn Left",
+      "file": "ar-improved/S04E11_turn_left.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E11_turn_left.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/30-11.htm",
+      "transcriptAlignment": {
+        "low": 48,
+        "medium": 243,
+        "unmatched": 23,
+        "high": 462
+      },
+      "automaticCues": 776,
+      "contextualCues": 208,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          12
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          26,
+          26
+        ],
+        [
+          33,
+          33
+        ],
+        [
+          51,
+          51
+        ],
+        [
+          53,
+          53
+        ],
+        [
+          55,
+          56
+        ],
+        [
+          59,
+          59
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          75,
+          75
+        ],
+        [
+          77,
+          77
+        ],
+        [
+          83,
+          83
+        ],
+        [
+          105,
+          105
+        ],
+        [
+          117,
+          117
+        ],
+        [
+          133,
+          149
+        ],
+        [
+          152,
+          152
+        ],
+        [
+          156,
+          156
+        ],
+        [
+          160,
+          160
+        ],
+        [
+          162,
+          163
+        ],
+        [
+          167,
+          167
+        ],
+        [
+          176,
+          176
+        ],
+        [
+          193,
+          203
+        ],
+        [
+          209,
+          209
+        ],
+        [
+          229,
+          229
+        ],
+        [
+          238,
+          238
+        ],
+        [
+          240,
+          240
+        ],
+        [
+          247,
+          247
+        ],
+        [
+          249,
+          249
+        ],
+        [
+          255,
+          256
+        ],
+        [
+          262,
+          262
+        ],
+        [
+          276,
+          292
+        ],
+        [
+          312,
+          312
+        ],
+        [
+          334,
+          334
+        ],
+        [
+          362,
+          362
+        ],
+        [
+          377,
+          377
+        ],
+        [
+          388,
+          388
+        ],
+        [
+          392,
+          392
+        ],
+        [
+          399,
+          399
+        ],
+        [
+          407,
+          407
+        ],
+        [
+          409,
+          433
+        ],
+        [
+          448,
+          448
+        ],
+        [
+          453,
+          453
+        ],
+        [
+          468,
+          468
+        ],
+        [
+          488,
+          490
+        ],
+        [
+          493,
+          494
+        ],
+        [
+          496,
+          496
+        ],
+        [
+          513,
+          513
+        ],
+        [
+          519,
+          519
+        ],
+        [
+          534,
+          534
+        ],
+        [
+          542,
+          558
+        ],
+        [
+          561,
+          561
+        ],
+        [
+          575,
+          575
+        ],
+        [
+          579,
+          579
+        ],
+        [
+          588,
+          588
+        ],
+        [
+          590,
+          592
+        ],
+        [
+          595,
+          595
+        ],
+        [
+          615,
+          615
+        ],
+        [
+          645,
+          645
+        ],
+        [
+          673,
+          673
+        ],
+        [
+          675,
+          675
+        ],
+        [
+          683,
+          683
+        ],
+        [
+          701,
+          703
+        ],
+        [
+          710,
+          733
+        ],
+        [
+          741,
+          741
+        ],
+        [
+          747,
+          747
+        ],
+        [
+          756,
+          756
+        ],
+        [
+          758,
+          758
+        ],
+        [
+          760,
+          760
+        ],
+        [
+          765,
+          776
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 3,
+      "pendingVerificationIds": [
+        "S04E11-I-713"
+      ],
+      "preCorrectionSha256": "806604ce956b29985b8643c4a45b4647b980d02990d473884bae231d3283ecfe",
+      "currentSha256": "33b348437b32dce99b6487106d2073a5663e2141c7903a6fb63db4711ea7d42e"
+    }
+  ],
+  "approval": "audit/arabic-pronoun-batches/series-04-04-approval.json",
+  "backup": ".recovery-backups/2026-12-05-arabic-pronouns-series-04-04/original",
+  "reviewPacket": ".subtitle-audit-cache/pronoun-hybrid/project-009.json",
+  "targetedPacket": ".subtitle-audit-cache/pronoun-hybrid/project-009-targeted.json",
+  "expandedSceneCues": ".subtitle-audit-cache/pronoun-hybrid/project-009-scene-cues.json",
+  "findings": [
+    {
+      "id": "S04E09-I-67",
+      "episodeId": "S04E09",
+      "title": "Forest of the Dead",
+      "subtitleFile": "ar-improved/S04E09_forest_of_the_dead.improved.ar.srt",
+      "cue": 67,
+      "start": "00:05:25,450",
+      "end": "00:05:27,452",
+      "currentArabic": "عفوًا، آسفة.",
+      "proposedArabic": "عفوًا، آسف.",
+      "speaker": "Dr Moon",
+      "recipientOrReferent": "Donna Noble",
+      "explanation": "Dr Moon reappears and apologizes before mentioning Mrs Angelo’s rhubarb dessert.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_forest_of_the_dead.srt",
+        "cue": 74,
+        "text": "Oops, sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-9.htm"
+      ]
+    },
+    {
+      "id": "S04E09-I-267",
+      "episodeId": "S04E09",
+      "title": "Forest of the Dead",
+      "subtitleFile": "ar-improved/S04E09_forest_of_the_dead.improved.ar.srt",
+      "cue": 267,
+      "start": "00:17:33,219",
+      "end": "00:17:35,221",
+      "currentArabic": "آه يا ديف، أنا آسفة جدًا!",
+      "proposedArabic": "آه يا ديف، أنا آسف جدًا!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Other Dave",
+      "explanation": "The Doctor realizes Other Dave has been killed and apologizes to him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_forest_of_the_dead.srt",
+        "cue": 277,
+        "text": "Oh, Dave, I'm so sorry!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-9.htm"
+      ]
+    },
+    {
+      "id": "S04E09-I-438",
+      "episodeId": "S04E09",
+      "title": "Forest of the Dead",
+      "subtitleFile": "ar-improved/S04E09_forest_of_the_dead.improved.ar.srt",
+      "cue": 438,
+      "start": "00:28:28,248",
+      "end": "00:28:30,000",
+      "currentArabic": "لماذا تقول ذلك؟",
+      "proposedArabic": "لماذا تقولين ذلك؟",
+      "speaker": "Donna Noble",
+      "recipientOrReferent": "Ella",
+      "explanation": "Ella has just asked whether she and Joshua are real. Donna asks her why she said it.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_forest_of_the_dead.srt",
+        "cue": 450,
+        "text": "Why do you say that?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-9.htm"
+      ]
+    },
+    {
+      "id": "S04E09-I-531",
+      "episodeId": "S04E09",
+      "title": "Forest of the Dead",
+      "subtitleFile": "ar-improved/S04E09_forest_of_the_dead.improved.ar.srt",
+      "cue": 531,
+      "start": "00:34:42,372",
+      "end": "00:34:45,500",
+      "currentArabic": "أنا آسفة، إنها ميتة منذ فترة الآن.\nقلت لك أن تذهب.",
+      "proposedArabic": "أنا آسف، إنها ميتة منذ فترة الآن.\nقلت لك أن تذهبي.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "River Song",
+      "explanation": "The Doctor tells River that Anita is already dead and reminds River he told her to leave.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_forest_of_the_dead.srt",
+        "cue": 544,
+        "text": "I'm sorry, she's been dead a while now.\nI told you to go.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-9.htm"
+      ]
+    },
+    {
+      "id": "S04E09-I-557",
+      "episodeId": "S04E09",
+      "title": "Forest of the Dead",
+      "subtitleFile": "ar-improved/S04E09_forest_of_the_dead.improved.ar.srt",
+      "cue": 557,
+      "start": "00:36:15,715",
+      "end": "00:36:18,385",
+      "currentArabic": "إن متِ هنا،\nفهذا يعني أنني لم أقابلك قط.",
+      "proposedArabic": "إن متَ هنا،\nفهذا يعني أنني لم أقابلك قط.",
+      "speaker": "River Song",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "River explains why the Doctor cannot sacrifice himself here.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_forest_of_the_dead.srt",
+        "cue": 570,
+        "text": "If you die here,\nit'll mean I've never met you.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-9.htm"
+      ]
+    },
+    {
+      "id": "S04E09-I-667",
+      "episodeId": "S04E09",
+      "title": "Forest of the Dead",
+      "subtitleFile": "ar-improved/S04E09_forest_of_the_dead.improved.ar.srt",
+      "cue": 667,
+      "start": "00:46:28,035",
+      "end": "00:46:30,371",
+      "currentArabic": "إن كنا سنخرج من هذا،\nفأنت تحتاج إليّ.",
+      "proposedArabic": "إن كنا سنخرج من هذا،\nفأنتم تحتاجون إليّ.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "The passengers",
+      "explanation": "The preview repeats his appeal to all the passengers. The full exchange in Midnight explicitly includes everyone.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_forest_of_the_dead.srt",
+        "cue": 683,
+        "text": "If we're gonna get out of this,\nthen you need me.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-9.htm",
+        "https://www.chakoteya.net/DoctorWho/30-10.htm"
+      ]
+    },
+    {
+      "id": "S04E09-I-671",
+      "episodeId": "S04E09",
+      "title": "Forest of the Dead",
+      "subtitleFile": "ar-improved/S04E09_forest_of_the_dead.improved.ar.srt",
+      "cue": 671,
+      "start": "00:46:39,880",
+      "end": "00:46:41,007",
+      "currentArabic": "اخرج من هناك!",
+      "proposedArabic": "اخرجي من هناك!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Sky Silvestry",
+      "explanation": "The preview repeats the command the Doctor gives Sky as she backs up against the driver’s door in Midnight.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_forest_of_the_dead.srt",
+        "cue": 687,
+        "text": "Get out of there!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-9.htm",
+        "https://www.chakoteya.net/DoctorWho/30-10.htm"
+      ]
+    },
+    {
+      "id": "S04E10-I-14",
+      "episodeId": "S04E10",
+      "title": "Midnight",
+      "subtitleFile": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "cue": 14,
+      "start": "00:00:54,555",
+      "end": "00:00:58,767",
+      "currentArabic": "إنه موعد. حسنًا، ليس موعدًا.\nآه، تعرفين ما أعنيه. اغرب عني.",
+      "proposedArabic": "إنه موعد. حسنًا، ليس موعدًا.\nآه، تعرف ما أعنيه. اغرب عني.",
+      "speaker": "Donna Noble",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Donna clarifies her suggestion as the Doctor leaves her at the spa.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E10_midnight.srt",
+        "cue": 15,
+        "text": "That's a date. Well, not a date.\nOh, you know what I mean. Oh, get off.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-10.htm"
+      ]
+    },
+    {
+      "id": "S04E10-I-146",
+      "episodeId": "S04E10",
+      "title": "Midnight",
+      "subtitleFile": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "cue": 146,
+      "start": "00:09:39,287",
+      "end": "00:09:41,998",
+      "currentArabic": "-لا، أنا آسف يا سيدتي، أنا...\n-ها أنت. خبير محركات. لحظتان.",
+      "proposedArabic": "-لا، أنا آسفة يا سيدي، أنا...\n-ها أنت. خبير محركات. لحظتان.",
+      "speaker": "The Hostess (first line)",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "The hostess intercepts the Doctor approaching the driver’s door and addresses him as sir.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E10_midnight.srt",
+        "cue": 154,
+        "text": "-No, I'm sorry, sir, I...\n-There you go. Engine expert. Two ticks.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-10.htm"
+      ]
+    },
+    {
+      "id": "S04E10-I-149",
+      "episodeId": "S04E10",
+      "title": "Midnight",
+      "subtitleFile": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "cue": 149,
+      "start": "00:09:45,960",
+      "end": "00:09:47,337",
+      "currentArabic": "آسفة. لو عدت إلى مقعدك يا سيدي.",
+      "proposedArabic": "آسف. لو عدت إلى مقعدك يا سيدي.",
+      "speaker": "Driver Joe",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Joe addresses the Doctor when he enters the cockpit.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E10_midnight.srt",
+        "cue": 157,
+        "text": "Sorry. If you could return\nto your seat, sir.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-10.htm"
+      ]
+    },
+    {
+      "id": "S04E10-I-221",
+      "episodeId": "S04E10",
+      "title": "Midnight",
+      "subtitleFile": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "cue": 221,
+      "start": "00:13:48,411",
+      "end": "00:13:50,121",
+      "currentArabic": "-هناك شخص في الخارج.\n-لا تكن سخيفًا.",
+      "proposedArabic": "-هناك شخص في الخارج.\n-لا تكوني سخيفة.",
+      "speaker": "Professor Hobbes (second line)",
+      "recipientOrReferent": "Val Cane",
+      "explanation": "Hobbes dismisses Val’s claim that a person is outside.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E10_midnight.srt",
+        "cue": 233,
+        "text": "-There's someone out there.\n-Don't be ridiculous.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-10.htm"
+      ]
+    },
+    {
+      "id": "S04E10-I-227",
+      "episodeId": "S04E10",
+      "title": "Midnight",
+      "subtitleFile": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "cue": 227,
+      "start": "00:14:14,103",
+      "end": "00:14:17,398",
+      "currentArabic": "أنا آسفة، لكن الضوء\nفي الخارج إكستوني.",
+      "proposedArabic": "أنا آسف، لكن الضوء\nفي الخارج إكستوني.",
+      "speaker": "Professor Hobbes",
+      "recipientOrReferent": "The passengers",
+      "explanation": "Hobbes explains to the cabin why he thinks nobody could survive outside.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E10_midnight.srt",
+        "cue": 241,
+        "text": "I'm sorry, but the light\nout there is extonic.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-10.htm"
+      ]
+    },
+    {
+      "id": "S04E10-I-238",
+      "episodeId": "S04E10",
+      "title": "Midnight",
+      "subtitleFile": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "cue": 238,
+      "start": "00:15:19,544",
+      "end": "00:15:23,297",
+      "currentArabic": "-توقف. لا تشجعهم.\n-حسنًا، ما رأيك أنه يكون؟",
+      "proposedArabic": "-توقفي. لا تشجعيهم.\n-حسنًا، ما رأيك أنه يكون؟",
+      "speaker": "Professor Hobbes (first line)",
+      "recipientOrReferent": "Dee Dee Blasco",
+      "explanation": "Hobbes tells Dee Dee to stop encouraging the others after she explains the door hydraulics.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E10_midnight.srt",
+        "cue": 258,
+        "text": "-Stop it. Don't encourage them.\n-Well, what do you think it is?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-10.htm"
+      ]
+    },
+    {
+      "id": "S04E10-I-259",
+      "episodeId": "S04E10",
+      "title": "Midnight",
+      "subtitleFile": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "cue": 259,
+      "start": "00:16:39,957",
+      "end": "00:16:41,751",
+      "currentArabic": "اخرج من هناك!",
+      "proposedArabic": "اخرجي من هناك!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Sky Silvestry",
+      "explanation": "The Doctor warns Sky as she backs up against the driver’s door.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E10_midnight.srt",
+        "cue": 284,
+        "text": "Get out of there!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-10.htm"
+      ]
+    },
+    {
+      "id": "S04E10-I-279",
+      "episodeId": "S04E10",
+      "title": "Midnight",
+      "subtitleFile": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "cue": 279,
+      "start": "00:18:15,428",
+      "end": "00:18:17,430",
+      "currentArabic": "-المقصورة اختفت.\n-لا تكن سخيفًا.",
+      "proposedArabic": "-المقصورة اختفت.\n-لا تكوني سخيفة.",
+      "speaker": "Professor Hobbes (second line)",
+      "recipientOrReferent": "The Hostess",
+      "explanation": "Hobbes rejects the hostess’s report that the cockpit is gone.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E10_midnight.srt",
+        "cue": 305,
+        "text": "-The cabin's gone.\n-Don't be ridiculous.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-10.htm"
+      ]
+    },
+    {
+      "id": "S04E10-I-289",
+      "episodeId": "S04E10",
+      "title": "Midnight",
+      "subtitleFile": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "cue": 289,
+      "start": "00:18:40,453",
+      "end": "00:18:43,289",
+      "currentArabic": "-أنت محق، المقصورة اختفت.\n-لكن إن انفصلت...",
+      "proposedArabic": "-أنت محقة، المقصورة اختفت.\n-لكن إن انفصلت...",
+      "speaker": "The Doctor (first line)",
+      "recipientOrReferent": "The Hostess or Biff Cane",
+      "explanation": "The Hostess first reports the missing cockpit and Biff repeats the report. The transcript does not say which of them the Doctor acknowledges.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E10_midnight.srt",
+        "cue": 315,
+        "text": "-You're right, the cabin's gone.\n-But if it gets separated...",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-10.htm"
+      ]
+    },
+    {
+      "id": "S04E10-I-424",
+      "episodeId": "S04E10",
+      "title": "Midnight",
+      "subtitleFile": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "cue": 424,
+      "start": "00:27:16,051",
+      "end": "00:27:17,928",
+      "currentArabic": "-هل يمكننا فعل ذلك؟\n-لا تكن سخيفًا.",
+      "proposedArabic": "-هل يمكننا فعل ذلك؟\n-لا تكوني سخيفة.",
+      "speaker": "The Doctor (second line)",
+      "recipientOrReferent": "Val Cane",
+      "explanation": "The Doctor dismisses Val’s question about throwing Sky out.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E10_midnight.srt",
+        "cue": 454,
+        "text": "-Can we do that?\n-Don't be ridiculous.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-10.htm"
+      ]
+    },
+    {
+      "id": "S04E10-I-611",
+      "episodeId": "S04E10",
+      "title": "Midnight",
+      "subtitleFile": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "cue": 611,
+      "start": "00:36:43,326",
+      "end": "00:36:45,161",
+      "currentArabic": "-أنا آسفة.\n-أنا آسفة.",
+      "proposedArabic": "-أنا آسفة.\n-أنا آسف.",
+      "speaker": "Sky Silvestry (first line), then the Doctor",
+      "recipientOrReferent": "The passengers",
+      "explanation": "Sky says the first apology and the Doctor echoes it. The scene transcript records the lines in that order.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E10_midnight.srt",
+        "cue": 641,
+        "text": "-I'm sorry.\n-I'm sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-10.htm"
+      ]
+    },
+    {
+      "id": "S04E10-I-750",
+      "episodeId": "S04E10",
+      "title": "Midnight",
+      "subtitleFile": "ar-improved/S04E10_midnight.improved.ar.srt",
+      "cue": 750,
+      "start": "00:44:51,939",
+      "end": "00:44:53,608",
+      "currentArabic": "استدر! أرني وجهك!",
+      "proposedArabic": "استديري! أريني وجهك!",
+      "speaker": "UNIT soldier",
+      "recipientOrReferent": "Donna Noble",
+      "explanation": "The preview uses the soldier’s command directed at Donna. The full scene confirms he is addressing her. The preview’s wording about her face is retained.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E10_midnight.srt",
+        "cue": 781,
+        "text": "Turn around! Show me your face!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-10.htm",
+        "https://www.chakoteya.net/DoctorWho/30-11.htm"
+      ]
+    },
+    {
+      "id": "S04E11-I-137",
+      "episodeId": "S04E11",
+      "title": "Turn Left",
+      "subtitleFile": "ar-improved/S04E11_turn_left.improved.ar.srt",
+      "cue": 137,
+      "start": "00:09:58,890",
+      "end": "00:10:00,892",
+      "currentArabic": "أنا آسف. هل كنت تعرفينه؟",
+      "proposedArabic": "أنا آسفة. هل كنت تعرفينه؟",
+      "speaker": "Donna Noble",
+      "recipientOrReferent": "Rose Tyler",
+      "explanation": "Donna apologizes after telling Rose that the Doctor is dead.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_turn_left.srt",
+        "cue": 145,
+        "text": "I'm sorry. Did you know him?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-11.htm"
+      ]
+    },
+    {
+      "id": "S04E11-I-198",
+      "episodeId": "S04E11",
+      "title": "Turn Left",
+      "subtitleFile": "ar-improved/S04E11_turn_left.improved.ar.srt",
+      "cue": 198,
+      "start": "00:13:23,803",
+      "end": "00:13:26,306",
+      "currentArabic": "بصراحة، أنتما الاثنان.\nهناك كائنات فضائية في الأخبار.",
+      "proposedArabic": "بصراحة، أنتما الاثنتان.\nهناك كائنات فضائية في الأخبار.",
+      "speaker": "Wilfred Mott",
+      "recipientOrReferent": "Donna Noble and Sylvia Noble",
+      "explanation": "Wilf interrupts the two women while they are talking about raffle tickets.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_turn_left.srt",
+        "cue": 209,
+        "text": "Honestly, you two.\nThere's aliens on the news.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-11.htm"
+      ]
+    },
+    {
+      "id": "S04E11-I-285",
+      "episodeId": "S04E11",
+      "title": "Turn Left",
+      "subtitleFile": "ar-improved/S04E11_turn_left.improved.ar.srt",
+      "cue": 285,
+      "start": "00:18:30,818",
+      "end": "00:18:33,237",
+      "currentArabic": "-لا أفهم ما تقول.\n-دونا، انظري إلى التلفاز.",
+      "proposedArabic": "-لا أفهم ما تقولين.\n-دونا، انظري إلى التلفاز.",
+      "speaker": "Donna Noble (first line)",
+      "recipientOrReferent": "The Spanish-speaking maid",
+      "explanation": "Donna says she cannot understand the maid’s Spanish. Sylvia interjects on the second line.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_turn_left.srt",
+        "cue": 304,
+        "text": "-I don't know what you're saying.\n-Donna, look at the TV.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-11.htm"
+      ]
+    },
+    {
+      "id": "S04E11-I-713",
+      "episodeId": "S04E11",
+      "title": "Turn Left",
+      "subtitleFile": "ar-improved/S04E11_turn_left.improved.ar.srt",
+      "cue": 713,
+      "start": "00:46:18,025",
+      "end": "00:46:21,279",
+      "currentArabic": "-مهلًا. ارجعي.\n-أوي، تحركي!",
+      "proposedArabic": "-مهلًا. ارجع.\n-أوي، تحرك!",
+      "speaker": "Van driver and taxi driver",
+      "recipientOrReferent": "Each other",
+      "explanation": "The transcript establishes that the van driver and the taxi driver exchange commands but does not identify both by gender.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_turn_left.srt",
+        "cue": 754,
+        "text": "-Hold on. Back up.\n-0}, get a move on!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-11.htm"
+      ]
+    }
+  ],
+  "validation": {
+    "syntax": "Passed.",
+    "productionCheck": "Passed with zero failures and warnings.",
+    "improvedArabic": "Passed with zero failures and warnings.",
+    "torrent": "Passed, eight accepted with zero warnings. Generated report saved under the batch backup.",
+    "scopedModeration": "2,204 cues, zero failures. The 2,228 existing advisories were identical before and after.",
+    "repositoryModeration": "52,672 Torchwood cues, zero failures and 44,402 existing advisories across 80 files.",
+    "gitWhitespace": "CRLF-aware full diff check passed. Default diff check flags pre-existing CRLF lines.",
+    "cueVerification": "Production bytes matched staged approvals for all 21 edits. Cue segmentation, numbering, timing, BOM, UTF-8, line endings and BiDi controls verified.",
+    "warningEvidence": "Exactly three Arabic source hashes refreshed, with all existing warning evidence preserved.",
+    "preservation": "Verified production hashes for all 54 previously completed files.",
+    "resume": "Three post-correction cache hits with no reviewed cue selected again."
+  }
+}

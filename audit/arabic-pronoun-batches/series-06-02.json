@@ -1,0 +1,2626 @@
+{
+  "id": "series-06-02",
+  "date": "2026-12-06",
+  "type": "completed_targeted_correction",
+  "episodes": [
+    {
+      "episodeId": "S06E11",
+      "title": "The Rebel Flesh",
+      "file": "ar-improved/S06E05_the_rebel_flesh.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E11_the_rebel_flesh.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/32-5.htm",
+      "transcriptAlignment": {
+        "low": 214,
+        "high": 211,
+        "medium": 99,
+        "unmatched": 31
+      },
+      "automaticCues": 555,
+      "contextualCues": 320,
+      "contextuallyReviewedCueRanges": [
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          24,
+          26
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          30,
+          30
+        ],
+        [
+          35,
+          35
+        ],
+        [
+          37,
+          38
+        ],
+        [
+          40,
+          43
+        ],
+        [
+          45,
+          45
+        ],
+        [
+          48,
+          48
+        ],
+        [
+          50,
+          50
+        ],
+        [
+          52,
+          52
+        ],
+        [
+          54,
+          55
+        ],
+        [
+          58,
+          59
+        ],
+        [
+          63,
+          64
+        ],
+        [
+          70,
+          70
+        ],
+        [
+          74,
+          76
+        ],
+        [
+          78,
+          82
+        ],
+        [
+          84,
+          84
+        ],
+        [
+          87,
+          87
+        ],
+        [
+          89,
+          91
+        ],
+        [
+          93,
+          94
+        ],
+        [
+          96,
+          98
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          104,
+          113
+        ],
+        [
+          115,
+          117
+        ],
+        [
+          127,
+          132
+        ],
+        [
+          134,
+          137
+        ],
+        [
+          143,
+          147
+        ],
+        [
+          150,
+          150
+        ],
+        [
+          153,
+          160
+        ],
+        [
+          164,
+          165
+        ],
+        [
+          171,
+          171
+        ],
+        [
+          174,
+          179
+        ],
+        [
+          181,
+          181
+        ],
+        [
+          184,
+          184
+        ],
+        [
+          188,
+          193
+        ],
+        [
+          198,
+          200
+        ],
+        [
+          205,
+          209
+        ],
+        [
+          212,
+          213
+        ],
+        [
+          215,
+          217
+        ],
+        [
+          219,
+          219
+        ],
+        [
+          221,
+          222
+        ],
+        [
+          229,
+          229
+        ],
+        [
+          237,
+          239
+        ],
+        [
+          241,
+          241
+        ],
+        [
+          244,
+          244
+        ],
+        [
+          246,
+          247
+        ],
+        [
+          250,
+          250
+        ],
+        [
+          252,
+          256
+        ],
+        [
+          258,
+          259
+        ],
+        [
+          261,
+          269
+        ],
+        [
+          271,
+          271
+        ],
+        [
+          273,
+          274
+        ],
+        [
+          277,
+          281
+        ],
+        [
+          283,
+          283
+        ],
+        [
+          287,
+          287
+        ],
+        [
+          289,
+          289
+        ],
+        [
+          291,
+          292
+        ],
+        [
+          294,
+          297
+        ],
+        [
+          299,
+          300
+        ],
+        [
+          304,
+          304
+        ],
+        [
+          306,
+          311
+        ],
+        [
+          313,
+          314
+        ],
+        [
+          316,
+          316
+        ],
+        [
+          327,
+          327
+        ],
+        [
+          329,
+          335
+        ],
+        [
+          338,
+          339
+        ],
+        [
+          344,
+          346
+        ],
+        [
+          348,
+          355
+        ],
+        [
+          357,
+          358
+        ],
+        [
+          361,
+          366
+        ],
+        [
+          368,
+          369
+        ],
+        [
+          372,
+          373
+        ],
+        [
+          376,
+          376
+        ],
+        [
+          378,
+          380
+        ],
+        [
+          382,
+          383
+        ],
+        [
+          387,
+          388
+        ],
+        [
+          392,
+          399
+        ],
+        [
+          402,
+          402
+        ],
+        [
+          404,
+          406
+        ],
+        [
+          408,
+          409
+        ],
+        [
+          411,
+          419
+        ],
+        [
+          424,
+          424
+        ],
+        [
+          429,
+          436
+        ],
+        [
+          438,
+          439
+        ],
+        [
+          441,
+          442
+        ],
+        [
+          445,
+          445
+        ],
+        [
+          447,
+          449
+        ],
+        [
+          451,
+          453
+        ],
+        [
+          456,
+          456
+        ],
+        [
+          458,
+          461
+        ],
+        [
+          471,
+          471
+        ],
+        [
+          476,
+          477
+        ],
+        [
+          479,
+          483
+        ],
+        [
+          487,
+          490
+        ],
+        [
+          492,
+          493
+        ],
+        [
+          495,
+          499
+        ],
+        [
+          502,
+          502
+        ],
+        [
+          505,
+          506
+        ],
+        [
+          508,
+          518
+        ],
+        [
+          525,
+          528
+        ],
+        [
+          532,
+          532
+        ],
+        [
+          534,
+          534
+        ],
+        [
+          537,
+          537
+        ],
+        [
+          539,
+          541
+        ],
+        [
+          544,
+          544
+        ],
+        [
+          546,
+          550
+        ],
+        [
+          553,
+          553
+        ],
+        [
+          555,
+          555
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 5,
+      "pendingVerificationIds": [
+        "S06E11-I-134"
+      ],
+      "preCorrectionSha256": "0a476450f0b1d54986f6d3dbd9191715fa65ef25427ee87f677c6d017470872d",
+      "currentSha256": "570deaa344824760ca9d7dfe6eb5d87e6fb72037b54e581e7fa3808a83bf6bd2"
+    },
+    {
+      "episodeId": "S06E12",
+      "title": "The Almost People",
+      "file": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E12_the_almost_people.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/32-6.htm",
+      "transcriptAlignment": {
+        "unmatched": 31,
+        "low": 51,
+        "medium": 233,
+        "high": 403
+      },
+      "automaticCues": 718,
+      "contextualCues": 415,
+      "contextuallyReviewedCueRanges": [
+        [
+          4,
+          7
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          27,
+          29
+        ],
+        [
+          32,
+          34
+        ],
+        [
+          36,
+          36
+        ],
+        [
+          38,
+          39
+        ],
+        [
+          41,
+          41
+        ],
+        [
+          43,
+          43
+        ],
+        [
+          46,
+          47
+        ],
+        [
+          49,
+          49
+        ],
+        [
+          51,
+          51
+        ],
+        [
+          53,
+          59
+        ],
+        [
+          61,
+          64
+        ],
+        [
+          66,
+          66
+        ],
+        [
+          68,
+          75
+        ],
+        [
+          81,
+          81
+        ],
+        [
+          83,
+          83
+        ],
+        [
+          85,
+          85
+        ],
+        [
+          88,
+          88
+        ],
+        [
+          91,
+          93
+        ],
+        [
+          95,
+          96
+        ],
+        [
+          103,
+          103
+        ],
+        [
+          105,
+          107
+        ],
+        [
+          109,
+          109
+        ],
+        [
+          111,
+          111
+        ],
+        [
+          113,
+          114
+        ],
+        [
+          120,
+          121
+        ],
+        [
+          123,
+          126
+        ],
+        [
+          130,
+          130
+        ],
+        [
+          132,
+          136
+        ],
+        [
+          139,
+          142
+        ],
+        [
+          144,
+          144
+        ],
+        [
+          147,
+          147
+        ],
+        [
+          149,
+          149
+        ],
+        [
+          151,
+          151
+        ],
+        [
+          154,
+          157
+        ],
+        [
+          159,
+          159
+        ],
+        [
+          161,
+          161
+        ],
+        [
+          164,
+          164
+        ],
+        [
+          166,
+          166
+        ],
+        [
+          168,
+          169
+        ],
+        [
+          171,
+          173
+        ],
+        [
+          175,
+          183
+        ],
+        [
+          187,
+          188
+        ],
+        [
+          197,
+          197
+        ],
+        [
+          203,
+          203
+        ],
+        [
+          205,
+          205
+        ],
+        [
+          207,
+          207
+        ],
+        [
+          212,
+          213
+        ],
+        [
+          217,
+          217
+        ],
+        [
+          219,
+          223
+        ],
+        [
+          225,
+          226
+        ],
+        [
+          228,
+          232
+        ],
+        [
+          235,
+          235
+        ],
+        [
+          237,
+          244
+        ],
+        [
+          248,
+          248
+        ],
+        [
+          252,
+          252
+        ],
+        [
+          254,
+          254
+        ],
+        [
+          257,
+          257
+        ],
+        [
+          261,
+          269
+        ],
+        [
+          272,
+          272
+        ],
+        [
+          274,
+          274
+        ],
+        [
+          276,
+          281
+        ],
+        [
+          284,
+          285
+        ],
+        [
+          288,
+          289
+        ],
+        [
+          293,
+          296
+        ],
+        [
+          299,
+          308
+        ],
+        [
+          310,
+          314
+        ],
+        [
+          317,
+          317
+        ],
+        [
+          319,
+          326
+        ],
+        [
+          331,
+          331
+        ],
+        [
+          333,
+          333
+        ],
+        [
+          336,
+          336
+        ],
+        [
+          338,
+          339
+        ],
+        [
+          341,
+          341
+        ],
+        [
+          343,
+          345
+        ],
+        [
+          348,
+          348
+        ],
+        [
+          350,
+          354
+        ],
+        [
+          357,
+          357
+        ],
+        [
+          360,
+          361
+        ],
+        [
+          368,
+          368
+        ],
+        [
+          370,
+          370
+        ],
+        [
+          374,
+          374
+        ],
+        [
+          376,
+          376
+        ],
+        [
+          379,
+          379
+        ],
+        [
+          381,
+          384
+        ],
+        [
+          388,
+          388
+        ],
+        [
+          390,
+          403
+        ],
+        [
+          405,
+          409
+        ],
+        [
+          417,
+          419
+        ],
+        [
+          430,
+          432
+        ],
+        [
+          434,
+          439
+        ],
+        [
+          442,
+          442
+        ],
+        [
+          444,
+          444
+        ],
+        [
+          449,
+          459
+        ],
+        [
+          469,
+          470
+        ],
+        [
+          472,
+          474
+        ],
+        [
+          478,
+          480
+        ],
+        [
+          485,
+          485
+        ],
+        [
+          488,
+          488
+        ],
+        [
+          490,
+          493
+        ],
+        [
+          495,
+          496
+        ],
+        [
+          500,
+          503
+        ],
+        [
+          506,
+          507
+        ],
+        [
+          514,
+          514
+        ],
+        [
+          517,
+          518
+        ],
+        [
+          524,
+          528
+        ],
+        [
+          530,
+          530
+        ],
+        [
+          534,
+          535
+        ],
+        [
+          537,
+          538
+        ],
+        [
+          540,
+          543
+        ],
+        [
+          545,
+          547
+        ],
+        [
+          549,
+          554
+        ],
+        [
+          556,
+          557
+        ],
+        [
+          561,
+          561
+        ],
+        [
+          563,
+          564
+        ],
+        [
+          568,
+          568
+        ],
+        [
+          571,
+          571
+        ],
+        [
+          573,
+          577
+        ],
+        [
+          579,
+          579
+        ],
+        [
+          581,
+          586
+        ],
+        [
+          588,
+          589
+        ],
+        [
+          591,
+          594
+        ],
+        [
+          596,
+          599
+        ],
+        [
+          602,
+          602
+        ],
+        [
+          604,
+          605
+        ],
+        [
+          607,
+          608
+        ],
+        [
+          610,
+          611
+        ],
+        [
+          613,
+          615
+        ],
+        [
+          617,
+          625
+        ],
+        [
+          627,
+          627
+        ],
+        [
+          630,
+          633
+        ],
+        [
+          635,
+          636
+        ],
+        [
+          638,
+          641
+        ],
+        [
+          644,
+          647
+        ],
+        [
+          649,
+          649
+        ],
+        [
+          651,
+          651
+        ],
+        [
+          655,
+          655
+        ],
+        [
+          660,
+          671
+        ],
+        [
+          674,
+          677
+        ],
+        [
+          681,
+          685
+        ],
+        [
+          689,
+          689
+        ],
+        [
+          691,
+          691
+        ],
+        [
+          694,
+          694
+        ],
+        [
+          697,
+          697
+        ],
+        [
+          699,
+          699
+        ],
+        [
+          701,
+          701
+        ],
+        [
+          703,
+          703
+        ],
+        [
+          705,
+          706
+        ],
+        [
+          708,
+          713
+        ],
+        [
+          715,
+          716
+        ],
+        [
+          718,
+          718
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 14,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "969587a15f7e9e39294974954643370539efc0c91df568631b42ffa5c02264fc",
+      "currentSha256": "27453cad9b5fbe1dcee132f4358cd4990cd25b210c0612befa8eeb31628c8235"
+    },
+    {
+      "episodeId": "S06E14",
+      "title": "A Good Man Goes to War",
+      "file": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E14_a_good_man_goes_to_war.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/32-7.htm",
+      "transcriptAlignment": {
+        "unmatched": 30,
+        "low": 55,
+        "high": 452,
+        "medium": 190
+      },
+      "automaticCues": 727,
+      "contextualCues": 431,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          5
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          25,
+          27
+        ],
+        [
+          30,
+          32
+        ],
+        [
+          34,
+          42
+        ],
+        [
+          44,
+          44
+        ],
+        [
+          46,
+          47
+        ],
+        [
+          49,
+          51
+        ],
+        [
+          53,
+          53
+        ],
+        [
+          55,
+          56
+        ],
+        [
+          61,
+          61
+        ],
+        [
+          70,
+          70
+        ],
+        [
+          75,
+          75
+        ],
+        [
+          77,
+          77
+        ],
+        [
+          80,
+          83
+        ],
+        [
+          87,
+          88
+        ],
+        [
+          90,
+          96
+        ],
+        [
+          100,
+          101
+        ],
+        [
+          103,
+          103
+        ],
+        [
+          109,
+          111
+        ],
+        [
+          113,
+          113
+        ],
+        [
+          115,
+          118
+        ],
+        [
+          121,
+          121
+        ],
+        [
+          130,
+          132
+        ],
+        [
+          136,
+          140
+        ],
+        [
+          142,
+          143
+        ],
+        [
+          145,
+          145
+        ],
+        [
+          147,
+          149
+        ],
+        [
+          151,
+          152
+        ],
+        [
+          155,
+          157
+        ],
+        [
+          161,
+          161
+        ],
+        [
+          163,
+          164
+        ],
+        [
+          166,
+          170
+        ],
+        [
+          173,
+          175
+        ],
+        [
+          177,
+          179
+        ],
+        [
+          181,
+          183
+        ],
+        [
+          185,
+          185
+        ],
+        [
+          187,
+          187
+        ],
+        [
+          189,
+          189
+        ],
+        [
+          194,
+          196
+        ],
+        [
+          198,
+          200
+        ],
+        [
+          202,
+          202
+        ],
+        [
+          204,
+          207
+        ],
+        [
+          210,
+          211
+        ],
+        [
+          213,
+          220
+        ],
+        [
+          224,
+          226
+        ],
+        [
+          230,
+          231
+        ],
+        [
+          235,
+          241
+        ],
+        [
+          243,
+          246
+        ],
+        [
+          248,
+          248
+        ],
+        [
+          250,
+          254
+        ],
+        [
+          256,
+          263
+        ],
+        [
+          269,
+          269
+        ],
+        [
+          271,
+          271
+        ],
+        [
+          273,
+          273
+        ],
+        [
+          276,
+          276
+        ],
+        [
+          284,
+          284
+        ],
+        [
+          286,
+          286
+        ],
+        [
+          289,
+          290
+        ],
+        [
+          292,
+          297
+        ],
+        [
+          299,
+          299
+        ],
+        [
+          301,
+          304
+        ],
+        [
+          306,
+          313
+        ],
+        [
+          325,
+          325
+        ],
+        [
+          333,
+          333
+        ],
+        [
+          335,
+          335
+        ],
+        [
+          337,
+          337
+        ],
+        [
+          339,
+          341
+        ],
+        [
+          344,
+          344
+        ],
+        [
+          346,
+          348
+        ],
+        [
+          350,
+          353
+        ],
+        [
+          355,
+          358
+        ],
+        [
+          360,
+          360
+        ],
+        [
+          363,
+          365
+        ],
+        [
+          367,
+          370
+        ],
+        [
+          372,
+          372
+        ],
+        [
+          374,
+          379
+        ],
+        [
+          382,
+          384
+        ],
+        [
+          386,
+          386
+        ],
+        [
+          388,
+          388
+        ],
+        [
+          390,
+          393
+        ],
+        [
+          397,
+          397
+        ],
+        [
+          399,
+          399
+        ],
+        [
+          401,
+          403
+        ],
+        [
+          405,
+          405
+        ],
+        [
+          408,
+          408
+        ],
+        [
+          412,
+          412
+        ],
+        [
+          419,
+          422
+        ],
+        [
+          424,
+          424
+        ],
+        [
+          426,
+          428
+        ],
+        [
+          430,
+          436
+        ],
+        [
+          438,
+          439
+        ],
+        [
+          441,
+          443
+        ],
+        [
+          445,
+          445
+        ],
+        [
+          447,
+          450
+        ],
+        [
+          454,
+          454
+        ],
+        [
+          456,
+          457
+        ],
+        [
+          459,
+          463
+        ],
+        [
+          465,
+          472
+        ],
+        [
+          474,
+          475
+        ],
+        [
+          477,
+          477
+        ],
+        [
+          479,
+          488
+        ],
+        [
+          491,
+          493
+        ],
+        [
+          495,
+          500
+        ],
+        [
+          502,
+          502
+        ],
+        [
+          504,
+          504
+        ],
+        [
+          506,
+          506
+        ],
+        [
+          510,
+          510
+        ],
+        [
+          513,
+          513
+        ],
+        [
+          515,
+          516
+        ],
+        [
+          520,
+          521
+        ],
+        [
+          529,
+          529
+        ],
+        [
+          536,
+          538
+        ],
+        [
+          542,
+          542
+        ],
+        [
+          544,
+          546
+        ],
+        [
+          548,
+          557
+        ],
+        [
+          560,
+          560
+        ],
+        [
+          566,
+          566
+        ],
+        [
+          574,
+          579
+        ],
+        [
+          581,
+          586
+        ],
+        [
+          589,
+          599
+        ],
+        [
+          612,
+          613
+        ],
+        [
+          615,
+          616
+        ],
+        [
+          619,
+          619
+        ],
+        [
+          621,
+          622
+        ],
+        [
+          624,
+          626
+        ],
+        [
+          628,
+          629
+        ],
+        [
+          631,
+          637
+        ],
+        [
+          639,
+          641
+        ],
+        [
+          647,
+          655
+        ],
+        [
+          657,
+          667
+        ],
+        [
+          669,
+          674
+        ],
+        [
+          676,
+          677
+        ],
+        [
+          680,
+          683
+        ],
+        [
+          685,
+          691
+        ],
+        [
+          694,
+          695
+        ],
+        [
+          697,
+          698
+        ],
+        [
+          700,
+          705
+        ],
+        [
+          707,
+          709
+        ],
+        [
+          712,
+          712
+        ],
+        [
+          714,
+          714
+        ],
+        [
+          718,
+          720
+        ],
+        [
+          722,
+          727
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 12,
+      "pendingVerificationIds": [
+        "S06E14-I-299",
+        "S06E14-I-594"
+      ],
+      "preCorrectionSha256": "52520a3f7b606d7722cbff5a18b9fc4c4936e603cf0ddb8a52844babd77fc50b",
+      "currentSha256": "ffd6da0b1fdceaf22b1bde035bec3d6553f3961b0656d6b443e556b865ee8f6c"
+    }
+  ],
+  "approval": "audit/arabic-pronoun-batches/series-06-02-approval.json",
+  "backup": ".recovery-backups/2026-12-06-arabic-pronouns-series-06-02/original",
+  "reviewPacket": ".subtitle-audit-cache/pronoun-hybrid/project-019.json",
+  "targetedPacket": ".subtitle-audit-cache/pronoun-hybrid/project-019-targeted.json",
+  "expandedSceneCues": ".subtitle-audit-cache/pronoun-hybrid/project-019-scene-cues.json",
+  "findings": [
+    {
+      "id": "S06E11-I-58",
+      "episodeId": "S06E11",
+      "title": "The Rebel Flesh",
+      "subtitleFile": "ar-improved/S06E05_the_rebel_flesh.improved.ar.srt",
+      "cue": 58,
+      "start": "00:05:22,320",
+      "end": "00:05:25,680",
+      "currentArabic": "-لست متأكدة من ذلك.\n-حقًا؟ أأنت خبيرة بالعصور الوسطى؟",
+      "proposedArabic": "-لست متأكدًا من ذلك.\n-حقًا؟ أأنت خبير بالعصور الوسطى؟",
+      "speaker": "Rory Williams and Amy Pond",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "Rory doubts Amy's claim that they have landed in the Middle Ages. Amy responds by asking him if he is an expert.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_the_rebel_flesh.srt",
+        "cue": 68,
+        "text": "-I'm not sure about that.\n-Really? Medieval expert, are you?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-5.htm"
+      ]
+    },
+    {
+      "id": "S06E11-I-134",
+      "episodeId": "S06E11",
+      "title": "The Rebel Flesh",
+      "subtitleFile": "ar-improved/S06E05_the_rebel_flesh.improved.ar.srt",
+      "cue": 134,
+      "start": "00:09:49,160",
+      "end": "00:09:52,920",
+      "currentArabic": "لا تخافي. هذا الشيء\nمثل تشغيل رافعة شوكية تمامًا.",
+      "proposedArabic": null,
+      "speaker": "Miranda Cleaves",
+      "recipientOrReferent": "Rory Williams, Amy Pond, or the visitors",
+      "explanation": "Cleaves reassures the visitors after answering Rory's question, but the transcript does not establish whom she addresses with the reassurance.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_the_rebel_flesh.srt",
+        "cue": 151,
+        "text": "Don't be scared. This thing,\njust like operating a forklift truck.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-5.htm"
+      ]
+    },
+    {
+      "id": "S06E11-I-278",
+      "episodeId": "S06E11",
+      "title": "The Rebel Flesh",
+      "subtitleFile": "ar-improved/S06E05_the_rebel_flesh.improved.ar.srt",
+      "cue": 278,
+      "start": "00:20:26,920",
+      "end": "00:20:30,160",
+      "currentArabic": "القاعدة الأولى معه في الواقع،\nلا تبتعدوا.",
+      "proposedArabic": "القاعدة الأولى معه في الواقع،\nلا تبتعدي.",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "Jennifer Lucas",
+      "explanation": "Rory repeats the rule to Jennifer in the washroom. Alone with him, she responds that she needs a minute.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_the_rebel_flesh.srt",
+        "cue": 315,
+        "text": "First rule with him, actually,\ndon't wander off.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-5.htm"
+      ]
+    },
+    {
+      "id": "S06E11-I-287",
+      "episodeId": "S06E11",
+      "title": "The Rebel Flesh",
+      "subtitleFile": "ar-improved/S06E05_the_rebel_flesh.improved.ar.srt",
+      "cue": 287,
+      "start": "00:21:16,480",
+      "end": "00:21:21,120",
+      "currentArabic": "دعونا نعيش فقط!",
+      "proposedArabic": "دعنا نعيش فقط!",
+      "speaker": "Jennifer Lucas",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "Jennifer pleads with Rory while he is the only person in the washroom with her. The plural object refers to the Gangers.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_the_rebel_flesh.srt",
+        "cue": 326,
+        "text": "Just let us live! (GRUNTING)",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-5.htm"
+      ]
+    },
+    {
+      "id": "S06E11-I-344",
+      "episodeId": "S06E11",
+      "title": "The Rebel Flesh",
+      "subtitleFile": "ar-improved/S06E05_the_rebel_flesh.improved.ar.srt",
+      "cue": 344,
+      "start": "00:25:45,880",
+      "end": "00:25:48,480",
+      "currentArabic": "-المخرج؟\n-تابعوا السير مباشرة. لن تفوتوه.",
+      "proposedArabic": "-المخرج؟\n-تابع السير مباشرة. لن تفوّته.",
+      "speaker": "Jimmy (second line)",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Jimmy gives the Doctor directions after the Doctor asks for the exit, then says he will not get his vehicle inside.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_the_rebel_flesh.srt",
+        "cue": 386,
+        "text": "-Exit?\n-Keep going straight. Can't miss it.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-5.htm"
+      ]
+    },
+    {
+      "id": "S06E11-I-351",
+      "episodeId": "S06E11",
+      "title": "The Rebel Flesh",
+      "subtitleFile": "ar-improved/S06E05_the_rebel_flesh.improved.ar.srt",
+      "cue": 351,
+      "start": "00:26:06,880",
+      "end": "00:26:08,640",
+      "currentArabic": "وماذا تستطيعين أن تفعلي؟",
+      "proposedArabic": "وماذا تستطيع أن تفعل؟",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Jimmy",
+      "explanation": "Amy replies to Jimmy's warning about looking for Rory. Jimmy then tells Amy to wait for an acid suit.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_the_rebel_flesh.srt",
+        "cue": 393,
+        "text": "What can you do, eh?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-5.htm"
+      ]
+    },
+    {
+      "id": "S06E12-I-28",
+      "episodeId": "S06E12",
+      "title": "The Almost People",
+      "subtitleFile": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 28,
+      "start": "00:01:17,040",
+      "end": "00:01:19,480",
+      "currentArabic": "اللحم يكافح للتعامل\nمع تجدداتنا السابقة. تماسكا!",
+      "proposedArabic": "اللحم يكافح للتعامل\nمع تجدداتنا السابقة. تماسك!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "The Ganger Doctor",
+      "explanation": "The Doctor tells his lone Ganger counterpart to hold on as the Ganger struggles with past regenerations.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E12_the_almost_people.srt",
+        "cue": 30,
+        "text": "The Flesh is struggling to cope\nwith our past regenerations. Hold on!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-6.htm"
+      ]
+    },
+    {
+      "id": "S06E12-I-70",
+      "episodeId": "S06E12",
+      "title": "The Almost People",
+      "subtitleFile": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 70,
+      "start": "00:04:09,960",
+      "end": "00:04:11,040",
+      "currentArabic": "-تنفسا.\n-ماذا؟",
+      "proposedArabic": "-تنفسي.\n-ماذا؟",
+      "speaker": "Both Doctors",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "Both Doctors tell Amy to breathe after commenting on her sarcasm. Amy responds and later asks about the instruction.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E12_the_almost_people.srt",
+        "cue": 77,
+        "text": "-BOTH: Breathe.\n-What?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-6.htm"
+      ]
+    },
+    {
+      "id": "S06E12-I-72",
+      "episodeId": "S06E12",
+      "title": "The Almost People",
+      "subtitleFile": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 72,
+      "start": "00:04:12,880",
+      "end": "00:04:14,720",
+      "currentArabic": "آسف. هل تريدين مذكرة\nمن الاجتماع السابق؟",
+      "proposedArabic": "آسفة. هل تريد مذكرة\nمن الاجتماع السابق؟",
+      "speaker": "Miranda Cleaves",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Cleaves speaks after the Doctor says they must save the Gangers as well. Her retort is directed at the Doctor.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E12_the_almost_people.srt",
+        "cue": 79,
+        "text": "Sorry. Would you like a memo\nfrom the last meeting?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-6.htm"
+      ]
+    },
+    {
+      "id": "S06E12-I-83",
+      "episodeId": "S06E12",
+      "title": "The Almost People",
+      "subtitleFile": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 83,
+      "start": "00:04:40,080",
+      "end": "00:04:43,400",
+      "currentArabic": "-هل تميل إلى قول \"يا للروعة\"؟\n-كفى. دعي الأمر، حسنًا؟",
+      "proposedArabic": "-هل تميل إلى قول \"يا للروعة\"؟\n-كفى. دع الأمر، حسنًا؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "The Ganger Doctor",
+      "explanation": "The reply tells the Ganger Doctor to drop the question about whether the Doctor says 'yowza'.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E12_the_almost_people.srt",
+        "cue": 90,
+        "text": "-Do you tend to say \"yowza\"?\n-That's enough. Let it go, okay?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-6.htm"
+      ]
+    },
+    {
+      "id": "S06E12-I-136",
+      "episodeId": "S06E12",
+      "title": "The Almost People",
+      "subtitleFile": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 136,
+      "start": "00:08:22,400",
+      "end": "00:08:25,040",
+      "currentArabic": "ألا تتذكر كل المرات\nالتي أُخرجت فيها من الخدمة؟",
+      "proposedArabic": "ألا تتذكرين كل المرات\nالتي أُخرجت فيها من الخدمة؟",
+      "speaker": "The Ganger Jennifer",
+      "recipientOrReferent": "The Ganger Miranda Cleaves",
+      "explanation": "Jennifer continues addressing the Ganger Cleaves, who just told her she wants to live in peace.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E12_the_almost_people.srt",
+        "cue": 153,
+        "text": "Don't you remember all the times\nyou were decommissioned?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-6.htm"
+      ]
+    },
+    {
+      "id": "S06E12-I-313",
+      "episodeId": "S06E12",
+      "title": "The Almost People",
+      "subtitleFile": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 313,
+      "start": "00:18:06,960",
+      "end": "00:18:08,440",
+      "currentArabic": "لماذا لا تخبرينني بالحقيقة فحسب؟",
+      "proposedArabic": "لماذا لا تخبرانني بالحقيقة فحسب؟",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "Both Jennifers",
+      "explanation": "Rory has just described one Jennifer and then the other, and now asks both to tell him the truth.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E12_the_almost_people.srt",
+        "cue": 337,
+        "text": "Why can't you just tell me the truth?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-6.htm"
+      ]
+    },
+    {
+      "id": "S06E12-I-314",
+      "episodeId": "S06E12",
+      "title": "The Almost People",
+      "subtitleFile": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 314,
+      "start": "00:18:09,440",
+      "end": "00:18:12,000",
+      "currentArabic": "الدكتور يريدكم أن تعيشوا،\nوأنا معه تمامًا.",
+      "proposedArabic": "الدكتور يريدكما أن تعيشا،\nوأنا معه تمامًا.",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "Both Jennifers",
+      "explanation": "Rory continues the appeal to both Jennifers before one responds.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E12_the_almost_people.srt",
+        "cue": 338,
+        "text": "The Doctor wants you to live\nand I'm with him all the way.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-6.htm"
+      ]
+    },
+    {
+      "id": "S06E12-I-417",
+      "episodeId": "S06E12",
+      "title": "The Almost People",
+      "subtitleFile": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 417,
+      "start": "00:23:50,960",
+      "end": "00:23:53,240",
+      "currentArabic": "رُمي فحسب. انظروا إليهم.",
+      "proposedArabic": "رُمي فحسب. انظر إليهم.",
+      "speaker": "Jennifer Lucas",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "Jennifer shows Rory the discarded Flesh. The two of them are alone in the sealed room.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E12_the_almost_people.srt",
+        "cue": 453,
+        "text": "Just thrown away. Look at them.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-6.htm"
+      ]
+    },
+    {
+      "id": "S06E12-I-438",
+      "episodeId": "S06E12",
+      "title": "The Almost People",
+      "subtitleFile": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 438,
+      "start": "00:24:59,360",
+      "end": "00:25:01,840",
+      "currentArabic": "جينيفر، أنا آسفة جدًا.",
+      "proposedArabic": "جينيفر، أنا آسف جدًا.",
+      "speaker": "The Ganger Doctor",
+      "recipientOrReferent": "Jennifer Lucas",
+      "explanation": "The Ganger Doctor speaks after finding Jennifer's body and realizing that she has died.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E12_the_almost_people.srt",
+        "cue": 475,
+        "text": "(SIGHS) Jennifer, I'm so sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-6.htm"
+      ]
+    },
+    {
+      "id": "S06E12-I-490",
+      "episodeId": "S06E12",
+      "title": "The Almost People",
+      "subtitleFile": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 490,
+      "start": "00:28:25,240",
+      "end": "00:28:26,960",
+      "currentArabic": "هل أنت متأكد من هذا؟",
+      "proposedArabic": "هل أنت متأكدة من هذا؟",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "The Ganger Jennifer",
+      "explanation": "Outside the locked room, Rory asks Jennifer to reconsider. The second part of the same turn tells her to let everyone out.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E12_the_almost_people.srt",
+        "cue": 533,
+        "text": "Are you sure about this?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-6.htm"
+      ]
+    },
+    {
+      "id": "S06E12-I-503",
+      "episodeId": "S06E12",
+      "title": "The Almost People",
+      "subtitleFile": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 503,
+      "start": "00:28:59,480",
+      "end": "00:29:00,560",
+      "currentArabic": "أنا آسفة!",
+      "proposedArabic": "أنا آسف!",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "The Ganger Jennifer",
+      "explanation": "Rory apologizes as Jennifer drags him away.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E12_the_almost_people.srt",
+        "cue": 546,
+        "text": "I'm sorry!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-6.htm"
+      ]
+    },
+    {
+      "id": "S06E12-I-535",
+      "episodeId": "S06E12",
+      "title": "The Almost People",
+      "subtitleFile": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 535,
+      "start": "00:31:01,120",
+      "end": "00:31:03,400",
+      "currentArabic": "-ابقي!\n-حسنًا.",
+      "proposedArabic": "-ابقَ!\n-حسنًا.",
+      "speaker": "The Ganger Doctor",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "The Ganger Doctor stops Rory from going back to the others and tells Rory to stay. Rory agrees.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E12_the_almost_people.srt",
+        "cue": 581,
+        "text": "-Stay!\n-Okay.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-6.htm"
+      ]
+    },
+    {
+      "id": "S06E12-I-665",
+      "episodeId": "S06E12",
+      "title": "The Almost People",
+      "subtitleFile": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 665,
+      "start": "00:41:08,400",
+      "end": "00:41:10,440",
+      "currentArabic": "اجعلوهم يفهمون ما\nيفعلونه باللحم.",
+      "proposedArabic": "اجعلاهم يفهمون ما\nيفعلونه باللحم.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Miranda Cleaves and the Ganger Dicken",
+      "explanation": "The Doctor directs both people to explain what the company is doing to the Flesh, before addressing Dicken individually.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E12_the_almost_people.srt",
+        "cue": 729,
+        "text": "Make them understand what\nthey're doing to the Flesh.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-6.htm"
+      ]
+    },
+    {
+      "id": "S06E12-I-666",
+      "episodeId": "S06E12",
+      "title": "The Almost People",
+      "subtitleFile": "ar-improved/S06E06_the_almost_people.improved.ar.srt",
+      "cue": 666,
+      "start": "00:41:10,520",
+      "end": "00:41:12,080",
+      "currentArabic": "اجعلوهم يتوقفون.",
+      "proposedArabic": "اجعلاهم يتوقفون.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Miranda Cleaves and the Ganger Dicken",
+      "explanation": "The Doctor continues the instruction to both delegates before calling Dicken by name.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E12_the_almost_people.srt",
+        "cue": 730,
+        "text": "Make them stop.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-6.htm"
+      ]
+    },
+    {
+      "id": "S06E14-I-139",
+      "episodeId": "S06E14",
+      "title": "A Good Man Goes to War",
+      "subtitleFile": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 139,
+      "start": "00:09:29,800",
+      "end": "00:09:32,200",
+      "currentArabic": "-شكرا يا ممرضة.\n-بكل سرور.",
+      "proposedArabic": "-شكرا يا ممرض.\n-بكل سرور.",
+      "speaker": "Arthur (first line)",
+      "recipientOrReferent": "Strax",
+      "explanation": "Arthur thanks Strax for his medical care, and Strax answers.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_a_good_man_goes_to_war.srt",
+        "cue": 145,
+        "text": "-Thanks, nurse.\n-Pleasure.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-7.htm"
+      ]
+    },
+    {
+      "id": "S06E14-I-140",
+      "episodeId": "S06E14",
+      "title": "A Good Man Goes to War",
+      "subtitleFile": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 140,
+      "start": "00:09:35,760",
+      "end": "00:09:40,720",
+      "currentArabic": "أيها القائد ستراكس،\nلا بد أن أسأل، ممرضة من السونتاران؟",
+      "proposedArabic": "أيها القائد ستراكس،\nلا بد أن أسأل، ممرض من السونتاران؟",
+      "speaker": "Captain Harcourt",
+      "recipientOrReferent": "Strax",
+      "explanation": "Harcourt addresses Strax by title and asks about Strax serving as a nurse.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_a_good_man_goes_to_war.srt",
+        "cue": 147,
+        "text": "Commander Strax,\nI just have to ask, a Sontaran nurse?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-7.htm"
+      ]
+    },
+    {
+      "id": "S06E14-I-156",
+      "episodeId": "S06E14",
+      "title": "A Good Man Goes to War",
+      "subtitleFile": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 156,
+      "start": "00:10:52,880",
+      "end": "00:10:54,240",
+      "currentArabic": "آسفة، هل التقينا بعد؟",
+      "proposedArabic": "آسف، هل التقينا بعد؟",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "River Song",
+      "explanation": "Rory has just identified himself and asks River whether they have met.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_a_good_man_goes_to_war.srt",
+        "cue": 166,
+        "text": "Sorry, have we met yet?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-7.htm"
+      ]
+    },
+    {
+      "id": "S06E14-I-157",
+      "episodeId": "S06E14",
+      "title": "A Good Man Goes to War",
+      "subtitleFile": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 157,
+      "start": "00:10:54,320",
+      "end": "00:10:56,720",
+      "currentArabic": "مجاري الزمن، لست واثقة تمامًا أين نحن.",
+      "proposedArabic": "مجاري الزمن، لست واثقًا تمامًا أين نحن.",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "River Song",
+      "explanation": "Rory explains to River why he is unsure where their meetings fall in time.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_a_good_man_goes_to_war.srt",
+        "cue": 167,
+        "text": "The time streams,\nI'm not quite sure where we are.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-7.htm"
+      ]
+    },
+    {
+      "id": "S06E14-I-167",
+      "episodeId": "S06E14",
+      "title": "A Good Man Goes to War",
+      "subtitleFile": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 167,
+      "start": "00:11:29,400",
+      "end": "00:11:30,800",
+      "currentArabic": "أنا آتية من عند الدكتور أيضًا.",
+      "proposedArabic": "أنا آتٍ من عند الدكتور أيضًا.",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "River Song",
+      "explanation": "Rory says he has also come from the Doctor and that he needs River.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_a_good_man_goes_to_war.srt",
+        "cue": 177,
+        "text": "I've come from the Doctor, too.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-7.htm"
+      ]
+    },
+    {
+      "id": "S06E14-I-205",
+      "episodeId": "S06E14",
+      "title": "A Good Man Goes to War",
+      "subtitleFile": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 205,
+      "start": "00:13:49,040",
+      "end": "00:13:50,040",
+      "currentArabic": "أتظنين أنه لا يفعل؟",
+      "proposedArabic": "أتظن أنه لا يفعل؟",
+      "speaker": "Dorium Maldovar",
+      "recipientOrReferent": "Colonel Manton",
+      "explanation": "Dorium replies directly to Colonel Manton's question about the Doctor raising an army.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_a_good_man_goes_to_war.srt",
+        "cue": 216,
+        "text": "You think he isn't?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-7.htm"
+      ]
+    },
+    {
+      "id": "S06E14-I-299",
+      "episodeId": "S06E14",
+      "title": "A Good Man Goes to War",
+      "subtitleFile": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 299,
+      "start": "00:20:29,840",
+      "end": "00:20:31,440",
+      "currentArabic": "اتبعيني.",
+      "proposedArabic": null,
+      "speaker": "Madame Kovarian",
+      "recipientOrReferent": "A nearby guard or other personnel",
+      "explanation": "Kovarian gives the order while the Doctor's appearance disrupts the assembly. The speaker transcript provides no specific addressee.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_a_good_man_goes_to_war.srt",
+        "cue": 319,
+        "text": "Follow me.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-7.htm"
+      ]
+    },
+    {
+      "id": "S06E14-I-347",
+      "episodeId": "S06E14",
+      "title": "A Good Man Goes to War",
+      "subtitleFile": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 347,
+      "start": "00:23:56,480",
+      "end": "00:23:59,000",
+      "currentArabic": "كيف تتوقعون أن تسيطروا على سفينتي؟",
+      "proposedArabic": "كيف تتوقع أن تسيطر على سفينتي؟",
+      "speaker": "Madame Kovarian",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "Kovarian challenges Rory outside the airlock after he says no. Avery and Toby emerge only after she asks.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_a_good_man_goes_to_war.srt",
+        "cue": 376,
+        "text": "How do you expect\nto gain control of my ship?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-7.htm"
+      ]
+    },
+    {
+      "id": "S06E14-I-388",
+      "episodeId": "S06E14",
+      "title": "A Good Man Goes to War",
+      "subtitleFile": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 388,
+      "start": "00:26:51,000",
+      "end": "00:26:52,480",
+      "currentArabic": "تعالي إلى هنا، أنت.",
+      "proposedArabic": "تعال إلى هنا، أنت.",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "Amy comforts Rory and calls him closer after he brings Melody back.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_a_good_man_goes_to_war.srt",
+        "cue": 421,
+        "text": "Come here, you.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-7.htm"
+      ]
+    },
+    {
+      "id": "S06E14-I-510",
+      "episodeId": "S06E14",
+      "title": "A Good Man Goes to War",
+      "subtitleFile": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 510,
+      "start": "00:33:04,320",
+      "end": "00:33:06,760",
+      "currentArabic": "أحاول أن أكون لبقًا. أعرف أنكما قد تحمران خجلًا.",
+      "proposedArabic": "أحاول أن أكون لبقة. أعرف أنك قد تحمر خجلًا.",
+      "speaker": "Madame Vastra",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Vastra is speaking privately with the Doctor about when Melody was conceived. He responds directly.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_a_good_man_goes_to_war.srt",
+        "cue": 548,
+        "text": "I am trying to be delicate.\nI know how you can blush.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-7.htm"
+      ]
+    },
+    {
+      "id": "S06E14-I-594",
+      "episodeId": "S06E14",
+      "title": "A Good Man Goes to War",
+      "subtitleFile": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 594,
+      "start": "00:37:57,760",
+      "end": "00:37:59,800",
+      "currentArabic": "إلا أنكم خسرتموها بالفعل،\nوأقسم",
+      "proposedArabic": null,
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Madame Kovarian or her faction",
+      "explanation": "The Doctor speaks directly to Kovarian on the screen, but she has just answered on behalf of her faction. The plural can refer to that faction.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_a_good_man_goes_to_war.srt",
+        "cue": 643,
+        "text": "Except you've already lost her,\nand I swear",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-7.htm"
+      ]
+    },
+    {
+      "id": "S06E14-I-659",
+      "episodeId": "S06E14",
+      "title": "A Good Man Goes to War",
+      "subtitleFile": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 659,
+      "start": "00:42:44,400",
+      "end": "00:42:48,080",
+      "currentArabic": "حسنا إذن، أيتها الجندية،\nكيف يمضي اليوم؟",
+      "proposedArabic": "حسنا إذن، أيها الجندي،\nكيف يمضي اليوم؟",
+      "speaker": "River Song",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "River greets the Doctor as she arrives. He immediately asks where she has been.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_a_good_man_goes_to_war.srt",
+        "cue": 717,
+        "text": "RIVER: Well, then, soldier,\nhow goes the day?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-7.htm"
+      ]
+    },
+    {
+      "id": "S06E14-I-663",
+      "episodeId": "S06E14",
+      "title": "A Good Man Goes to War",
+      "subtitleFile": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 663,
+      "start": "00:43:01,680",
+      "end": "00:43:04,640",
+      "currentArabic": "-ما كنت لأستطيع منع هذا.\n-كان يمكنك أن تحاول.",
+      "proposedArabic": "-ما كنت لأستطيع منع هذا.\n-كان يمكنك أن تحاولي.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "River Song",
+      "explanation": "The Doctor tells River she could have tried to prevent what happened. River answers him directly.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_a_good_man_goes_to_war.srt",
+        "cue": 721,
+        "text": "-I couldn't have prevented this.\n-You could have tried.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-7.htm"
+      ]
+    },
+    {
+      "id": "S06E14-I-700",
+      "episodeId": "S06E14",
+      "title": "A Good Man Goes to War",
+      "subtitleFile": "ar-improved/S06E07_a_good_man_goes_to_war.improved.ar.srt",
+      "cue": 700,
+      "start": "00:45:43,080",
+      "end": "00:45:45,000",
+      "currentArabic": "-من الأفضل أن أكون كذلك.\n-نعم، من الأفضل أن تكوني كذلك.",
+      "proposedArabic": "-من الأفضل أن أكون كذلك.\n-نعم، من الأفضل أن تكون كذلك.",
+      "speaker": "River Song",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "River responds to the Doctor's remark about his appearance.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E14_a_good_man_goes_to_war.srt",
+        "cue": 759,
+        "text": "-I'd better be.\n-Yes, you'd better be.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-7.htm"
+      ]
+    }
+  ],
+  "validation": {
+    "syntax": "Passed.",
+    "productionCheck": "Passed with zero failures and warnings.",
+    "improvedArabic": "Passed with zero failures and warnings.",
+    "torrent": "Passed, eight accepted with zero warnings. Generated report saved under the batch backup.",
+    "scopedModeration": "2,000 cues, zero failures. The 1,852 existing advisories were identical before and after.",
+    "repositoryModeration": "52,672 Torchwood cues, zero failures and 44,402 existing advisories across 80 files.",
+    "gitWhitespace": "The batch passed the default diff check. The full diff passed the CRLF-aware check. The default full diff flags pre-existing CRLF lines.",
+    "cueVerification": "Production bytes matched staged approvals for all 31 edits. Cue segmentation, numbering, timing, BOM, UTF-8, line endings and BiDi controls verified.",
+    "warningEvidence": "Exactly three Arabic source hashes refreshed, with all existing warning evidence preserved.",
+    "preservation": "Verified production hashes for all 84 previously completed files.",
+    "resume": "Three post-correction cache hits with no reviewed cue selected again."
+  }
+}

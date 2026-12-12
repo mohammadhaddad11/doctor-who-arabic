@@ -1,0 +1,2997 @@
+{
+  "id": "series-06-01",
+  "date": "2026-12-06",
+  "type": "completed_targeted_correction",
+  "episodes": [
+    {
+      "episodeId": "S06E05",
+      "title": "Day of the Moon",
+      "file": "ar-improved/S06E02_day_of_the_moon.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E05_day_of_the_moon.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/32-2.htm",
+      "transcriptAlignment": {
+        "unmatched": 39,
+        "low": 42,
+        "medium": 181,
+        "high": 380
+      },
+      "automaticCues": 642,
+      "contextualCues": 359,
+      "contextuallyReviewedCueRanges": [
+        [
+          8,
+          8
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          18,
+          23
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          30,
+          34
+        ],
+        [
+          37,
+          41
+        ],
+        [
+          47,
+          47
+        ],
+        [
+          49,
+          49
+        ],
+        [
+          51,
+          51
+        ],
+        [
+          53,
+          54
+        ],
+        [
+          56,
+          57
+        ],
+        [
+          61,
+          64
+        ],
+        [
+          67,
+          67
+        ],
+        [
+          74,
+          76
+        ],
+        [
+          90,
+          92
+        ],
+        [
+          95,
+          97
+        ],
+        [
+          100,
+          102
+        ],
+        [
+          106,
+          108
+        ],
+        [
+          112,
+          113
+        ],
+        [
+          118,
+          119
+        ],
+        [
+          122,
+          132
+        ],
+        [
+          134,
+          134
+        ],
+        [
+          136,
+          136
+        ],
+        [
+          138,
+          139
+        ],
+        [
+          141,
+          144
+        ],
+        [
+          146,
+          147
+        ],
+        [
+          149,
+          153
+        ],
+        [
+          157,
+          160
+        ],
+        [
+          162,
+          163
+        ],
+        [
+          167,
+          167
+        ],
+        [
+          169,
+          170
+        ],
+        [
+          179,
+          179
+        ],
+        [
+          182,
+          182
+        ],
+        [
+          184,
+          184
+        ],
+        [
+          187,
+          190
+        ],
+        [
+          192,
+          195
+        ],
+        [
+          199,
+          199
+        ],
+        [
+          202,
+          204
+        ],
+        [
+          206,
+          207
+        ],
+        [
+          209,
+          209
+        ],
+        [
+          211,
+          214
+        ],
+        [
+          216,
+          219
+        ],
+        [
+          221,
+          224
+        ],
+        [
+          226,
+          228
+        ],
+        [
+          230,
+          233
+        ],
+        [
+          240,
+          251
+        ],
+        [
+          259,
+          259
+        ],
+        [
+          266,
+          266
+        ],
+        [
+          268,
+          269
+        ],
+        [
+          273,
+          283
+        ],
+        [
+          286,
+          293
+        ],
+        [
+          295,
+          298
+        ],
+        [
+          300,
+          300
+        ],
+        [
+          311,
+          313
+        ],
+        [
+          315,
+          315
+        ],
+        [
+          318,
+          320
+        ],
+        [
+          328,
+          328
+        ],
+        [
+          344,
+          344
+        ],
+        [
+          346,
+          346
+        ],
+        [
+          348,
+          348
+        ],
+        [
+          356,
+          357
+        ],
+        [
+          362,
+          362
+        ],
+        [
+          371,
+          373
+        ],
+        [
+          375,
+          376
+        ],
+        [
+          378,
+          379
+        ],
+        [
+          381,
+          389
+        ],
+        [
+          392,
+          392
+        ],
+        [
+          396,
+          396
+        ],
+        [
+          399,
+          412
+        ],
+        [
+          416,
+          417
+        ],
+        [
+          419,
+          421
+        ],
+        [
+          423,
+          424
+        ],
+        [
+          428,
+          431
+        ],
+        [
+          434,
+          435
+        ],
+        [
+          437,
+          438
+        ],
+        [
+          440,
+          450
+        ],
+        [
+          452,
+          452
+        ],
+        [
+          454,
+          481
+        ],
+        [
+          486,
+          486
+        ],
+        [
+          488,
+          491
+        ],
+        [
+          493,
+          497
+        ],
+        [
+          509,
+          512
+        ],
+        [
+          514,
+          515
+        ],
+        [
+          522,
+          538
+        ],
+        [
+          540,
+          541
+        ],
+        [
+          543,
+          549
+        ],
+        [
+          553,
+          553
+        ],
+        [
+          558,
+          559
+        ],
+        [
+          561,
+          562
+        ],
+        [
+          564,
+          564
+        ],
+        [
+          570,
+          574
+        ],
+        [
+          576,
+          582
+        ],
+        [
+          585,
+          585
+        ],
+        [
+          587,
+          587
+        ],
+        [
+          590,
+          590
+        ],
+        [
+          593,
+          596
+        ],
+        [
+          598,
+          598
+        ],
+        [
+          600,
+          603
+        ],
+        [
+          605,
+          607
+        ],
+        [
+          609,
+          610
+        ],
+        [
+          612,
+          613
+        ],
+        [
+          617,
+          617
+        ],
+        [
+          619,
+          620
+        ],
+        [
+          622,
+          624
+        ],
+        [
+          626,
+          627
+        ],
+        [
+          634,
+          634
+        ],
+        [
+          638,
+          640
+        ],
+        [
+          642,
+          642
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 6,
+      "pendingVerificationIds": [
+        "S06E05-I-429"
+      ],
+      "preCorrectionSha256": "24de0188c4c14ddcb4b0fc8e3cb086dfe23db468f137429d54ff8b2e6d1a5451",
+      "currentSha256": "8b1b1542fd6e631a3fca34769cb872bde9af4a2ac1a569ee1fa08d9915f97553"
+    },
+    {
+      "episodeId": "S06E07",
+      "title": "The Curse of the Black Spot",
+      "file": "ar-improved/S06E03_the_curse_of_the_black_spot.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E07_the_curse_of_the_black_spot.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/32-3.htm",
+      "transcriptAlignment": {
+        "medium": 146,
+        "high": 356,
+        "low": 27,
+        "unmatched": 18
+      },
+      "automaticCues": 547,
+      "contextualCues": 321,
+      "contextuallyReviewedCueRanges": [
+        [
+          6,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          25,
+          25
+        ],
+        [
+          27,
+          33
+        ],
+        [
+          35,
+          36
+        ],
+        [
+          38,
+          41
+        ],
+        [
+          43,
+          47
+        ],
+        [
+          49,
+          52
+        ],
+        [
+          55,
+          57
+        ],
+        [
+          60,
+          64
+        ],
+        [
+          66,
+          67
+        ],
+        [
+          69,
+          69
+        ],
+        [
+          73,
+          74
+        ],
+        [
+          78,
+          79
+        ],
+        [
+          83,
+          83
+        ],
+        [
+          85,
+          94
+        ],
+        [
+          96,
+          97
+        ],
+        [
+          99,
+          106
+        ],
+        [
+          108,
+          108
+        ],
+        [
+          110,
+          113
+        ],
+        [
+          115,
+          115
+        ],
+        [
+          117,
+          118
+        ],
+        [
+          123,
+          125
+        ],
+        [
+          128,
+          131
+        ],
+        [
+          134,
+          143
+        ],
+        [
+          146,
+          146
+        ],
+        [
+          148,
+          150
+        ],
+        [
+          152,
+          154
+        ],
+        [
+          156,
+          164
+        ],
+        [
+          166,
+          166
+        ],
+        [
+          172,
+          172
+        ],
+        [
+          174,
+          174
+        ],
+        [
+          176,
+          182
+        ],
+        [
+          184,
+          188
+        ],
+        [
+          190,
+          191
+        ],
+        [
+          193,
+          193
+        ],
+        [
+          195,
+          199
+        ],
+        [
+          201,
+          201
+        ],
+        [
+          214,
+          217
+        ],
+        [
+          220,
+          223
+        ],
+        [
+          225,
+          226
+        ],
+        [
+          228,
+          233
+        ],
+        [
+          236,
+          236
+        ],
+        [
+          238,
+          238
+        ],
+        [
+          240,
+          240
+        ],
+        [
+          243,
+          246
+        ],
+        [
+          248,
+          250
+        ],
+        [
+          252,
+          253
+        ],
+        [
+          255,
+          256
+        ],
+        [
+          261,
+          261
+        ],
+        [
+          263,
+          263
+        ],
+        [
+          265,
+          268
+        ],
+        [
+          270,
+          277
+        ],
+        [
+          280,
+          282
+        ],
+        [
+          284,
+          290
+        ],
+        [
+          292,
+          292
+        ],
+        [
+          314,
+          317
+        ],
+        [
+          320,
+          333
+        ],
+        [
+          337,
+          337
+        ],
+        [
+          339,
+          339
+        ],
+        [
+          343,
+          343
+        ],
+        [
+          345,
+          345
+        ],
+        [
+          347,
+          347
+        ],
+        [
+          349,
+          349
+        ],
+        [
+          351,
+          351
+        ],
+        [
+          353,
+          354
+        ],
+        [
+          356,
+          359
+        ],
+        [
+          362,
+          362
+        ],
+        [
+          364,
+          364
+        ],
+        [
+          366,
+          366
+        ],
+        [
+          371,
+          375
+        ],
+        [
+          377,
+          381
+        ],
+        [
+          390,
+          390
+        ],
+        [
+          405,
+          405
+        ],
+        [
+          410,
+          410
+        ],
+        [
+          412,
+          413
+        ],
+        [
+          415,
+          415
+        ],
+        [
+          417,
+          417
+        ],
+        [
+          423,
+          423
+        ],
+        [
+          426,
+          426
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          431,
+          431
+        ],
+        [
+          434,
+          436
+        ],
+        [
+          438,
+          443
+        ],
+        [
+          445,
+          447
+        ],
+        [
+          450,
+          451
+        ],
+        [
+          453,
+          457
+        ],
+        [
+          459,
+          460
+        ],
+        [
+          463,
+          487
+        ],
+        [
+          489,
+          491
+        ],
+        [
+          493,
+          493
+        ],
+        [
+          495,
+          500
+        ],
+        [
+          505,
+          507
+        ],
+        [
+          509,
+          510
+        ],
+        [
+          512,
+          522
+        ],
+        [
+          524,
+          527
+        ],
+        [
+          530,
+          531
+        ],
+        [
+          533,
+          534
+        ],
+        [
+          538,
+          538
+        ],
+        [
+          543,
+          543
+        ],
+        [
+          546,
+          546
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 9,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "6c652ac2df7ccb758e5356d70a6e9da34c5b3b5514f3b9de90fbcaae75f1cb8a",
+      "currentSha256": "1dc13293b3e2e4260763fb4595f541a204f79897a409e7728f429c72ea2e88fb"
+    },
+    {
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "file": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/32-4.htm",
+      "transcriptAlignment": {
+        "medium": 194,
+        "high": 468,
+        "unmatched": 13,
+        "low": 48
+      },
+      "automaticCues": 723,
+      "contextualCues": 440,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          2
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          14,
+          20
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          27,
+          28
+        ],
+        [
+          30,
+          30
+        ],
+        [
+          36,
+          36
+        ],
+        [
+          40,
+          43
+        ],
+        [
+          45,
+          45
+        ],
+        [
+          50,
+          51
+        ],
+        [
+          54,
+          54
+        ],
+        [
+          59,
+          62
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          67,
+          67
+        ],
+        [
+          69,
+          71
+        ],
+        [
+          75,
+          77
+        ],
+        [
+          79,
+          79
+        ],
+        [
+          81,
+          85
+        ],
+        [
+          87,
+          94
+        ],
+        [
+          96,
+          105
+        ],
+        [
+          109,
+          111
+        ],
+        [
+          113,
+          115
+        ],
+        [
+          119,
+          121
+        ],
+        [
+          125,
+          125
+        ],
+        [
+          127,
+          127
+        ],
+        [
+          132,
+          137
+        ],
+        [
+          139,
+          141
+        ],
+        [
+          143,
+          148
+        ],
+        [
+          152,
+          153
+        ],
+        [
+          172,
+          172
+        ],
+        [
+          175,
+          175
+        ],
+        [
+          181,
+          181
+        ],
+        [
+          185,
+          185
+        ],
+        [
+          187,
+          200
+        ],
+        [
+          202,
+          203
+        ],
+        [
+          206,
+          206
+        ],
+        [
+          213,
+          216
+        ],
+        [
+          219,
+          219
+        ],
+        [
+          221,
+          221
+        ],
+        [
+          223,
+          235
+        ],
+        [
+          238,
+          239
+        ],
+        [
+          241,
+          242
+        ],
+        [
+          244,
+          244
+        ],
+        [
+          250,
+          254
+        ],
+        [
+          256,
+          257
+        ],
+        [
+          262,
+          273
+        ],
+        [
+          276,
+          280
+        ],
+        [
+          282,
+          285
+        ],
+        [
+          287,
+          289
+        ],
+        [
+          292,
+          295
+        ],
+        [
+          297,
+          297
+        ],
+        [
+          299,
+          299
+        ],
+        [
+          301,
+          304
+        ],
+        [
+          309,
+          316
+        ],
+        [
+          318,
+          323
+        ],
+        [
+          326,
+          328
+        ],
+        [
+          331,
+          332
+        ],
+        [
+          334,
+          335
+        ],
+        [
+          337,
+          342
+        ],
+        [
+          344,
+          344
+        ],
+        [
+          346,
+          348
+        ],
+        [
+          350,
+          350
+        ],
+        [
+          352,
+          355
+        ],
+        [
+          357,
+          363
+        ],
+        [
+          368,
+          368
+        ],
+        [
+          371,
+          371
+        ],
+        [
+          375,
+          375
+        ],
+        [
+          378,
+          378
+        ],
+        [
+          380,
+          385
+        ],
+        [
+          387,
+          387
+        ],
+        [
+          391,
+          391
+        ],
+        [
+          393,
+          394
+        ],
+        [
+          397,
+          402
+        ],
+        [
+          405,
+          411
+        ],
+        [
+          413,
+          424
+        ],
+        [
+          438,
+          438
+        ],
+        [
+          440,
+          440
+        ],
+        [
+          443,
+          445
+        ],
+        [
+          447,
+          454
+        ],
+        [
+          457,
+          461
+        ],
+        [
+          465,
+          466
+        ],
+        [
+          469,
+          470
+        ],
+        [
+          476,
+          477
+        ],
+        [
+          480,
+          482
+        ],
+        [
+          485,
+          487
+        ],
+        [
+          490,
+          492
+        ],
+        [
+          494,
+          494
+        ],
+        [
+          496,
+          496
+        ],
+        [
+          498,
+          500
+        ],
+        [
+          505,
+          505
+        ],
+        [
+          510,
+          512
+        ],
+        [
+          514,
+          514
+        ],
+        [
+          517,
+          518
+        ],
+        [
+          520,
+          524
+        ],
+        [
+          527,
+          533
+        ],
+        [
+          535,
+          535
+        ],
+        [
+          537,
+          540
+        ],
+        [
+          546,
+          546
+        ],
+        [
+          548,
+          555
+        ],
+        [
+          562,
+          581
+        ],
+        [
+          583,
+          589
+        ],
+        [
+          591,
+          594
+        ],
+        [
+          597,
+          599
+        ],
+        [
+          601,
+          601
+        ],
+        [
+          603,
+          605
+        ],
+        [
+          610,
+          610
+        ],
+        [
+          615,
+          619
+        ],
+        [
+          621,
+          624
+        ],
+        [
+          626,
+          632
+        ],
+        [
+          635,
+          636
+        ],
+        [
+          638,
+          651
+        ],
+        [
+          653,
+          655
+        ],
+        [
+          672,
+          672
+        ],
+        [
+          674,
+          674
+        ],
+        [
+          676,
+          677
+        ],
+        [
+          679,
+          686
+        ],
+        [
+          688,
+          694
+        ],
+        [
+          696,
+          697
+        ],
+        [
+          699,
+          700
+        ],
+        [
+          702,
+          704
+        ],
+        [
+          706,
+          707
+        ],
+        [
+          710,
+          716
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 1,
+      "fullyContextuallyReviewed": false,
+      "applied": 45,
+      "pendingVerificationIds": [
+        "S06E09-I-393"
+      ],
+      "preCorrectionSha256": "57890a5b574c03799454c9ea63b25be82d32aa40626e5f3524f4d2176cf7a3cf",
+      "currentSha256": "4730d2ba95bdbaf5d50a782b6bb2c99dba0feb129757ccbd510c0fbe2f1cc212"
+    }
+  ],
+  "approval": "audit/arabic-pronoun-batches/series-06-01-approval.json",
+  "backup": ".recovery-backups/2026-12-06-arabic-pronouns-series-06-01/original",
+  "reviewPacket": ".subtitle-audit-cache/pronoun-hybrid/project-018.json",
+  "targetedPacket": ".subtitle-audit-cache/pronoun-hybrid/project-018-targeted.json",
+  "expandedSceneCues": ".subtitle-audit-cache/pronoun-hybrid/project-018-scene-cues.json",
+  "findings": [
+    {
+      "id": "S06E05-I-290",
+      "episodeId": "S06E05",
+      "title": "Day of the Moon",
+      "subtitleFile": "ar-improved/S06E02_day_of_the_moon.improved.ar.srt",
+      "cue": 290,
+      "start": "00:23:00,640",
+      "end": "00:23:02,720",
+      "currentArabic": "أنا آسفة جدًا. إنه باتجاه واحد.",
+      "proposedArabic": "أنا آسف جدًا. إنه باتجاه واحد.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "The Doctor apologizes to Rory when explaining that Amy cannot hear him through the recorder.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_day_of_the_moon.srt",
+        "cue": 320,
+        "text": "I'm so sorry. It's one-way.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-2.htm"
+      ]
+    },
+    {
+      "id": "S06E05-I-344",
+      "episodeId": "S06E05",
+      "title": "Day of the Moon",
+      "subtitleFile": "ar-improved/S06E02_day_of_the_moon.improved.ar.srt",
+      "cue": 344,
+      "start": "00:26:24,960",
+      "end": "00:26:27,320",
+      "currentArabic": "- لم يكن هذا ما سألت عنه حقًا.\n- اسألي شيئًا آخر إذن.",
+      "proposedArabic": "- لم يكن هذا ما سألت عنه حقًا.\n- اسأل شيئًا آخر إذن.",
+      "speaker": "River Song",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "River tells the Doctor to ask something else. He immediately asks what the Silence are doing with the child.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_day_of_the_moon.srt",
+        "cue": 374,
+        "text": "-Not really what I asked.\n-Ask something else, then.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-2.htm"
+      ]
+    },
+    {
+      "id": "S06E05-I-429",
+      "episodeId": "S06E05",
+      "title": "Day of the Moon",
+      "subtitleFile": "ar-improved/S06E02_day_of_the_moon.improved.ar.srt",
+      "cue": 429,
+      "start": "00:31:21,000",
+      "end": "00:31:23,840",
+      "currentArabic": "أرجوكم، أرجوكم، أرجوكم تعالوا وخذوني.",
+      "proposedArabic": null,
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Rory Williams or the rescue party",
+      "explanation": "Amy calls out through the recorder. Rory is her addressee earlier in the scene, but the repeated plea can address everyone coming for her.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_day_of_the_moon.srt",
+        "cue": 461,
+        "text": "Please, please, please come and get me.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-2.htm"
+      ]
+    },
+    {
+      "id": "S06E05-I-543",
+      "episodeId": "S06E05",
+      "title": "Day of the Moon",
+      "subtitleFile": "ar-improved/S06E02_day_of_the_moon.improved.ar.srt",
+      "cue": 543,
+      "start": "00:38:27,720",
+      "end": "00:38:29,360",
+      "currentArabic": "لم أكن متأكدة عمن كنت تتحدثين.",
+      "proposedArabic": "لم أكن متأكدًا عمن كنت تتحدثين.",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "Rory shows Amy the recorder and says he was unsure whom she meant.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_day_of_the_moon.srt",
+        "cue": 581,
+        "text": "I wasn't sure who you\nwere talking about.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-2.htm"
+      ]
+    },
+    {
+      "id": "S06E05-I-580",
+      "episodeId": "S06E05",
+      "title": "Day of the Moon",
+      "subtitleFile": "ar-improved/S06E02_day_of_the_moon.improved.ar.srt",
+      "cue": 580,
+      "start": "00:40:33,200",
+      "end": "00:40:37,080",
+      "currentArabic": "- أراك المرة القادمة. اتصل بي.\n- ماذا، هذا كل شيء؟",
+      "proposedArabic": "- أراك المرة القادمة. اتصلي بي.\n- ماذا، هذا كل شيء؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "River Song",
+      "explanation": "The Doctor says goodbye to River and asks her to call him. River protests.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_day_of_the_moon.srt",
+        "cue": 619,
+        "text": "-See you next time. Call me.\n-What, that's it?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-2.htm"
+      ]
+    },
+    {
+      "id": "S06E05-I-587",
+      "episodeId": "S06E05",
+      "title": "Day of the Moon",
+      "subtitleFile": "ar-improved/S06E02_day_of_the_moon.improved.ar.srt",
+      "cue": 587,
+      "start": "00:41:12,520",
+      "end": "00:41:14,560",
+      "currentArabic": "- لم نفعل؟\n- أوه، انظر إلى الوقت، يجب أن أذهب.",
+      "proposedArabic": "- لم نفعل؟\n- أوه، انظري إلى الوقت، يجب أن أذهب.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "River Song",
+      "explanation": "The second line is the Doctor's reply to River after she asks whether they have kissed before.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_day_of_the_moon.srt",
+        "cue": 626,
+        "text": "-We haven't?\n-Oh, look at the time, must be off.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-2.htm"
+      ]
+    },
+    {
+      "id": "S06E05-I-590",
+      "episodeId": "S06E05",
+      "title": "Day of the Moon",
+      "subtitleFile": "ar-improved/S06E02_day_of_the_moon.improved.ar.srt",
+      "cue": 590,
+      "start": "00:41:24,240",
+      "end": "00:41:28,000",
+      "currentArabic": "تعرف ما يقولون،\nهناك مرة أولى لكل شيء.",
+      "proposedArabic": "تعرفين ما يقولون،\nهناك مرة أولى لكل شيء.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "River Song",
+      "explanation": "The Doctor is still alone with River and continues the explanation of why the kiss surprised him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_day_of_the_moon.srt",
+        "cue": 629,
+        "text": "You know what they say,\nthere's a first time for everything.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-2.htm"
+      ]
+    },
+    {
+      "id": "S06E07-I-117",
+      "episodeId": "S06E07",
+      "title": "The Curse of the Black Spot",
+      "subtitleFile": "ar-improved/S06E03_the_curse_of_the_black_spot.improved.ar.srt",
+      "cue": 117,
+      "start": "00:09:54,800",
+      "end": "00:09:57,280",
+      "currentArabic": "-أريكته مريحة.\n-اتركوا الملعون يا قبطان.",
+      "proposedArabic": "-أريكته مريحة.\n-اترك الملعون يا قبطان.",
+      "speaker": "De Florres (second line)",
+      "recipientOrReferent": "Captain Henry Avery",
+      "explanation": "De Florres explicitly addresses the captain when urging him to leave Rory behind.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E07_the_curse_of_the_black_spot.srt",
+        "cue": 140,
+        "text": "-Comfy sofa.\n-Leave the cursed one, Captain.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-3.htm"
+      ]
+    },
+    {
+      "id": "S06E07-I-184",
+      "episodeId": "S06E07",
+      "title": "The Curse of the Black Spot",
+      "subtitleFile": "ar-improved/S06E03_the_curse_of_the_black_spot.improved.ar.srt",
+      "cue": 184,
+      "start": "00:14:26,640",
+      "end": "00:14:29,720",
+      "currentArabic": "-انتظري مع الفتى.\n-قبطان، نحن جميعًا في خطر هنا.",
+      "proposedArabic": "-انتظر مع الفتى.\n-قبطان، نحن جميعًا في خطر هنا.",
+      "speaker": "Captain Henry Avery",
+      "recipientOrReferent": "The boatswain",
+      "explanation": "The boatswain responds to Avery's order to wait with Toby, and Avery repeats the order directly to him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E07_the_curse_of_the_black_spot.srt",
+        "cue": 213,
+        "text": "-AVERY: Wait with the boy.\n-Captain, we're all in danger here.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-3.htm"
+      ]
+    },
+    {
+      "id": "S06E07-I-185",
+      "episodeId": "S06E07",
+      "title": "The Curse of the Black Spot",
+      "subtitleFile": "ar-improved/S06E03_the_curse_of_the_black_spot.improved.ar.srt",
+      "cue": 185,
+      "start": "00:14:29,800",
+      "end": "00:14:32,840",
+      "currentArabic": "قلت انتظري وحصني الباب\nبعد أن نغادر.",
+      "proposedArabic": "قلت انتظر وحصّن الباب\nبعد أن نغادر.",
+      "speaker": "Captain Henry Avery",
+      "recipientOrReferent": "The boatswain",
+      "explanation": "Avery repeats the order in answer to the boatswain's protest and tells him to barricade the door.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E07_the_curse_of_the_black_spot.srt",
+        "cue": 214,
+        "text": "I said wait and barricade\nthe door after we've gone.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-3.htm"
+      ]
+    },
+    {
+      "id": "S06E07-I-186",
+      "episodeId": "S06E07",
+      "title": "The Curse of the Black Spot",
+      "subtitleFile": "ar-improved/S06E03_the_curse_of_the_black_spot.improved.ar.srt",
+      "cue": 186,
+      "start": "00:14:32,920",
+      "end": "00:14:36,120",
+      "currentArabic": "-متأكدة أنك تريدين الذهاب؟\n-علينا إبعاد روري وتوبي.",
+      "proposedArabic": "-متأكد أنك تريد الذهاب؟\n-علينا إبعاد روري وتوبي.",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Amy asks the Doctor whether he is sure about going. He answers that they have to get Rory and Toby away.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E07_the_curse_of_the_black_spot.srt",
+        "cue": 215,
+        "text": "-Sure you want to go?\n-We have to get Rory and Toby away.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-3.htm"
+      ]
+    },
+    {
+      "id": "S06E07-I-188",
+      "episodeId": "S06E07",
+      "title": "The Curse of the Black Spot",
+      "subtitleFile": "ar-improved/S06E03_the_curse_of_the_black_spot.improved.ar.srt",
+      "cue": 188,
+      "start": "00:14:41,400",
+      "end": "00:14:44,280",
+      "currentArabic": "حسنًا. تذكري إن شعرت بحكة،\nفلا تحكيها بقوة.",
+      "proposedArabic": "حسنًا. تذكّر إن شعرت بحكة،\nفلا تحكّها بقوة.",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Amy continues her exchange with the Doctor, warning him about a scratch. He replies with another joke about the Siren.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E07_the_curse_of_the_black_spot.srt",
+        "cue": 217,
+        "text": "Okay. Well, remember if you get an itch,\ndon't scratch too hard.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-3.htm"
+      ]
+    },
+    {
+      "id": "S06E07-I-331",
+      "episodeId": "S06E07",
+      "title": "The Curse of the Black Spot",
+      "subtitleFile": "ar-improved/S06E03_the_curse_of_the_black_spot.improved.ar.srt",
+      "cue": 331,
+      "start": "00:25:12,560",
+      "end": "00:25:14,920",
+      "currentArabic": "لا بأس.\nأنت تبلي بلاءً حسنًا.",
+      "proposedArabic": "لا بأس.\nأنت تبلين بلاءً حسنًا.",
+      "speaker": "The eye-patch woman",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The woman speaks through the hatch as Amy opens her eyes and sees her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E07_the_curse_of_the_black_spot.srt",
+        "cue": 371,
+        "text": "FEMALE VOICE: It's fine.\nYou're doing fine.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-3.htm"
+      ]
+    },
+    {
+      "id": "S06E07-I-332",
+      "episodeId": "S06E07",
+      "title": "The Curse of the Black Spot",
+      "subtitleFile": "ar-improved/S06E03_the_curse_of_the_black_spot.improved.ar.srt",
+      "cue": 332,
+      "start": "00:25:15,920",
+      "end": "00:25:18,000",
+      "currentArabic": "ابق هادئًا فحسب.",
+      "proposedArabic": "ابقي هادئة فحسب.",
+      "speaker": "The eye-patch woman",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The woman continues addressing Amy through the hatch, which closes as Amy looks up.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E07_the_curse_of_the_black_spot.srt",
+        "cue": 372,
+        "text": "Just stay calm.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-3.htm"
+      ]
+    },
+    {
+      "id": "S06E07-I-526",
+      "episodeId": "S06E07",
+      "title": "The Curse of the Black Spot",
+      "subtitleFile": "ar-improved/S06E03_the_curse_of_the_black_spot.improved.ar.srt",
+      "cue": 526,
+      "start": "00:42:46,920",
+      "end": "00:42:49,640",
+      "currentArabic": "ظننت أنني كنت قرصانًا ممتازًا.",
+      "proposedArabic": "ظننت أنني كنت قرصانة ممتازة.",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "Amy describes herself as a pirate after Rory wakes.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E07_the_curse_of_the_black_spot.srt",
+        "cue": 589,
+        "text": "I thought I was an excellent pirate.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-3.htm"
+      ]
+    },
+    {
+      "id": "S06E07-I-527",
+      "episodeId": "S06E07",
+      "title": "The Curse of the Black Spot",
+      "subtitleFile": "ar-improved/S06E03_the_curse_of_the_black_spot.improved.ar.srt",
+      "cue": 527,
+      "start": "00:42:49,720",
+      "end": "00:42:52,320",
+      "currentArabic": "-وظننت أنك كنت ممرضًا ممتازًا.\n-على مهلك يا نمرة.",
+      "proposedArabic": "-وظننت أنك كنت ممرضة ممتازة.\n-على مهلك يا نمر.",
+      "speaker": "Rory Williams and Amy Pond",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "Rory teases Amy about her nursing, and Amy answers him with the nickname 'tiger'.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E07_the_curse_of_the_black_spot.srt",
+        "cue": 590,
+        "text": "-I thought you were an excellent nurse.\n-Easy, tiger.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-3.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-14",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 14,
+      "start": "00:01:02,240",
+      "end": "00:01:05,240",
+      "currentArabic": "-هل تصدق شيئا من هذه الأشياء؟\n-كنت هناك.",
+      "proposedArabic": "-هل تصدقين شيئا من هذه الأشياء؟\n-كنت هناك.",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "Rory asks Amy whether she believes the Doctor's story. Amy says she was there.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 15,
+        "text": "-Do you believe any of this stuff?\n-I was there.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-18",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 18,
+      "start": "00:01:12,000",
+      "end": "00:01:13,320",
+      "currentArabic": "أنت لا تزال تفكر في ذلك،\nأليس كذلك؟",
+      "proposedArabic": "أنت لا تزالين تفكرين في ذلك،\nأليس كذلك؟",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "Rory asks Amy whether she is still thinking about seeing the Doctor die. Amy answers him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 19,
+        "text": "You're still thinking about it,\naren't you?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-19",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 19,
+      "start": "00:01:13,400",
+      "end": "00:01:14,640",
+      "currentArabic": "اهدئي قليلًا!",
+      "proposedArabic": "اهدأ قليلًا!",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "Amy hushes Rory before reminding him that they saw the Doctor die.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 20,
+        "text": "Oh, shh!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-88",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 88,
+      "start": "00:05:41,800",
+      "end": "00:05:43,560",
+      "currentArabic": "أنا. هل ستسرقني؟\nلا، لقد سرقتني.",
+      "proposedArabic": "أنا. هل ستسرقينني؟\nلا، لقد سرقتني.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Idris / the TARDIS",
+      "explanation": "The Doctor asks Idris whether she plans to steal him, and she corrects his tense.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 95,
+        "text": "Me. Are you going to steal me?\nNo, you have stolen me.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-110",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 110,
+      "start": "00:06:43,680",
+      "end": "00:06:46,080",
+      "currentArabic": "لا لا إدريس.\nأعتقد أنك يجب أن تأخذ قسطا من الراحة.",
+      "proposedArabic": "لا لا إدريس.\nأعتقد أنك يجب أن تأخذي قسطا من الراحة.",
+      "speaker": "Auntie",
+      "recipientOrReferent": "Idris / the TARDIS",
+      "explanation": "Auntie addresses Idris by name, and Idris acknowledges the advice.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 117,
+        "text": "AUNTIE: No. No, Idris.\nI think you should have a rest.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-199",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 199,
+      "start": "00:11:57,120",
+      "end": "00:11:58,920",
+      "currentArabic": "روري، اعتني به.",
+      "proposedArabic": "روري، اعتنِ به.",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "Amy asks Rory by name to look after the Doctor.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 208,
+        "text": "Rory, look after him.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-200",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 200,
+      "start": "00:11:59,960",
+      "end": "00:12:01,760",
+      "currentArabic": "روري، اعتني بها.",
+      "proposedArabic": "روري، اعتنِ بها.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "The Doctor asks Rory by name to look after Amy.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 209,
+        "text": "Rory, look after her.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-216",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 216,
+      "start": "00:13:46,040",
+      "end": "00:13:49,200",
+      "currentArabic": "مجرد الإعجاب بسيدك الزمن\nجمع إشارات الاستغاثة.",
+      "proposedArabic": "كنت أتأمل فقط مجموعتكما\nمن إشارات استغاثة أسياد الزمن.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Auntie and Uncle",
+      "explanation": "Auntie and Uncle both approach the Doctor in the room with the distress signals. He responds to them about their collection.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 231,
+        "text": "Just admiring your Time Lord\ndistress signal collection.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-221",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 221,
+      "start": "00:14:06,840",
+      "end": "00:14:09,840",
+      "currentArabic": "كم عدد أسياد الزمن الذي قمت بإغرائه هنا\nالطريقة التي جذبتني؟",
+      "proposedArabic": "كم سيدًا من أسياد الزمن استدرجتما إلى هنا\nكما استدرجتماني؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Auntie and Uncle",
+      "explanation": "The Doctor asks both Auntie and Uncle about the Time Lords they lured, continuing his address to them.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 236,
+        "text": "How many Time Lords have you lured here\nthe way you lured me?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-251",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 251,
+      "start": "00:15:27,720",
+      "end": "00:15:29,160",
+      "currentArabic": "أمور أسياد الزمن.\nاحتجت أن تبتعدوا.",
+      "proposedArabic": "أمور أسياد الزمن.\nاحتجت أن تبتعدا.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "The Doctor tells Amy and Rory why he sent both of them away.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 267,
+        "text": "Time Lord stuff.\nNeeded you out of the way.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-263",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 263,
+      "start": "00:16:04,240",
+      "end": "00:16:06,080",
+      "currentArabic": "أحيانًا أكره أن أكون محقًا.",
+      "proposedArabic": "أحيانًا أكره أن أكون محقة.",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "Amy says she hates being right after Rory confirms that the noise probably signals trouble.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 279,
+        "text": "Sometimes I hate being right.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-284",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 284,
+      "start": "00:17:19,720",
+      "end": "00:17:22,440",
+      "currentArabic": "-التارديس الخاص بي؟\n-الدكتور الخاص بي.",
+      "proposedArabic": "-التارديس الخاصة بي؟\n-الدكتور الخاص بي.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Idris / the TARDIS",
+      "explanation": "The Doctor recognizes Idris as his TARDIS. The following line is Idris calling him her Doctor.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 300,
+        "text": "-My Tardis?\n-My Doctor.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-335",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 335,
+      "start": "00:20:25,400",
+      "end": "00:20:28,000",
+      "currentArabic": "قف، قف، قف. يذهب؟ ماذا تقصد\nيذهب؟ إلى أين أنت ذاهب؟",
+      "proposedArabic": "مهلًا، مهلًا، مهلًا. تذهبان؟ ماذا تقصدان\nبذلك؟ إلى أين تذهبان؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Auntie and Uncle",
+      "explanation": "Auntie announces that both she and Uncle must go. The Doctor questions them both in the next turn.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 354,
+        "text": "Whoa, whoa, whoa. Go? What do you mean\ngo? Where are you going?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-350",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 350,
+      "start": "00:21:19,720",
+      "end": "00:21:21,400",
+      "currentArabic": "-أنت تموت.\n-نعم، بالطبع أنا أموت.",
+      "proposedArabic": "-أنتِ تموتين.\n-نعم، بالطبع أنا أموت.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Idris / the TARDIS",
+      "explanation": "The Doctor tells Idris she is dying. She affirms it.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 371,
+        "text": "-You're dying.\n-Yes, of course I'm dying.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-355",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 355,
+      "start": "00:21:35,160",
+      "end": "00:21:37,120",
+      "currentArabic": "أنا عالقة أسفل الثقب\nفي نهاية الكون",
+      "proposedArabic": "أنا عالق أسفل الثقب\nفي نهاية الكون",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Idris / the TARDIS",
+      "explanation": "The Doctor describes himself as stuck after Idris tells him to focus.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 376,
+        "text": "I'm stuck down the plughole\nat the end of the universe",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-359",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 359,
+      "start": "00:21:42,680",
+      "end": "00:21:44,880",
+      "currentArabic": "لأنها ليست ساحة للخردة.\nألا ترى؟ انها ليست ساحة للخردة.",
+      "proposedArabic": "لأنها ليست ساحة للخردة.\nألا ترين؟ إنها ليست ساحة للخردة.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Idris / the TARDIS",
+      "explanation": "The Doctor explains his realization to Idris, who asks what kind of place it is.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 380,
+        "text": "'Cause it's not a junkyard.\nDon't you see? It's not a junkyard.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-361",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 361,
+      "start": "00:21:46,560",
+      "end": "00:21:49,440",
+      "currentArabic": "تعال! أوه، آسف، هل لديك اسم؟",
+      "proposedArabic": "تعالي! أوه، آسف، هل لديك اسم؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Idris / the TARDIS",
+      "explanation": "The Doctor asks Idris to come with him and then asks for her name.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 382,
+        "text": "Come on! Oh, sorry, do you have a name?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-380",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 380,
+      "start": "00:22:49,640",
+      "end": "00:22:52,600",
+      "currentArabic": "لذا ترفيه عني. يجري.",
+      "proposedArabic": "إذًا سلّياني. اركضا.",
+      "speaker": "House",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "House accepts Rory's argument that killing him and Amy quickly would be boring, then tells both of them to run.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 401,
+        "text": "So entertain me. Run.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-381",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 381,
+      "start": "00:23:06,080",
+      "end": "00:23:10,480",
+      "currentArabic": "وادي تارديسات نصف مأكول.\nهل تفكر فيما أفكر فيه؟",
+      "proposedArabic": "وادي تارديسات نصف مأكول.\nهل تفكرين فيما أفكر فيه؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Idris / the TARDIS",
+      "explanation": "The Doctor asks Idris what she is thinking, and she says she is looking at the remains of her sisters.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 402,
+        "text": "DOCTOR: A valley of half-eaten Tardises.\nYou thinking what I'm thinking?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-391",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 391,
+      "start": "00:23:47,800",
+      "end": "00:23:51,680",
+      "currentArabic": "أنا أستمتع بالأحرى بالإحساس\nمن وجودك يتجول بداخلي.",
+      "proposedArabic": "أنا أستمتع بالأحرى بإحساس\nتجولكما بداخلي.",
+      "speaker": "House",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "House taunts Amy and Rory while they run through his corridors together.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 412,
+        "text": "I'm rather enjoying the sensation\nof having you running around inside me.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-393",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 393,
+      "start": "00:23:53,840",
+      "end": "00:23:57,520",
+      "currentArabic": "لقد أغلقت الممر\nمضاد للجاذبية، لذا كن حذرًا.",
+      "proposedArabic": null,
+      "speaker": "House",
+      "recipientOrReferent": "Amy Pond or Amy Pond and Rory Williams",
+      "explanation": "Amy nearly falls when House turns off the corridor's artificial gravity. His preceding taunt targets both runners, so it remains uncertain whether this warning targets Amy or both.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 414,
+        "text": "I've turned off the corridor\nanti-grav, so do be careful.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-397",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 397,
+      "start": "00:24:19,520",
+      "end": "00:24:22,000",
+      "currentArabic": "نعم، لقد قمت بالفعل بإعادة بناء التارديس\nمن قبل، كما تعلمون.",
+      "proposedArabic": "نعم، لقد قمت بالفعل بإعادة بناء التارديس\nمن قبل، كما تعلمين.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Idris / the TARDIS",
+      "explanation": "The Doctor is building a console with Idris and tells her he has rebuilt one before.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 419,
+        "text": "Yes, I have actually rebuilt a Tardis\nbefore, you know.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-411",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 411,
+      "start": "00:24:53,000",
+      "end": "00:24:55,000",
+      "currentArabic": "أنت تعرف،\nوبما أننا نتحدث مع الأفواه،",
+      "proposedArabic": "أنتِ تعرفين،\nوبما أننا نتحدث مع الأفواه،",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Idris / the TARDIS",
+      "explanation": "The Doctor addresses Idris during their conversation about whether she is his mother.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 433,
+        "text": "You know,\nsince we're talking with mouths,",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-413",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 413,
+      "start": "00:24:57,280",
+      "end": "00:25:01,320",
+      "currentArabic": "أريد فقط أن أقول، كما تعلمون،\nلم تكن موثوقًا جدًا أبدًا.",
+      "proposedArabic": "أريد فقط أن أقول، كما تعلمين،\nلم تكوني موثوقة جدًا أبدًا.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Idris / the TARDIS",
+      "explanation": "The Doctor continues his complaint to Idris that she has never been very reliable.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 435,
+        "text": "I just want to say, you know,\nyou have never been very reliable.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-415",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 415,
+      "start": "00:25:02,800",
+      "end": "00:25:04,120",
+      "currentArabic": "أنت لم تأخذني دائما\nحيث أردت أن أذهب.",
+      "proposedArabic": "أنتِ لم تأخذيني دائما\nحيث أردت أن أذهب.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Idris / the TARDIS",
+      "explanation": "The Doctor complains that Idris did not always take him where he wanted to go.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 437,
+        "text": "You didn't always take me\nwhere I wanted to go.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-418",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 418,
+      "start": "00:25:10,120",
+      "end": "00:25:12,680",
+      "currentArabic": "انظر إلينا. نتحدث! ألن يكون مذهلًا\nلو استطعنا التحدث دائمًا؟",
+      "proposedArabic": "انظري إلينا. نتحدث! ألن يكون مذهلًا\nلو استطعنا التحدث دائمًا؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Idris / the TARDIS",
+      "explanation": "The Doctor invites Idris to consider that they are finally able to speak to each other.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 440,
+        "text": "Look at us. Talking! Wouldn't it\nbe amazing if we could always talk?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-419",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 419,
+      "start": "00:25:12,760",
+      "end": "00:25:13,960",
+      "currentArabic": "حتى عندما تكون عالقًا داخل الصندوق؟",
+      "proposedArabic": "حتى عندما تكونين عالقة داخل الصندوق؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Idris / the TARDIS",
+      "explanation": "The Doctor asks Idris whether they could keep talking after she returns to the TARDIS.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 441,
+        "text": "Even when you're stuck inside the box?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-421",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 421,
+      "start": "00:25:16,080",
+      "end": "00:25:17,240",
+      "currentArabic": "أنا موجود في كل المكان والزمان",
+      "proposedArabic": "أنا موجودة في كل المكان والزمان",
+      "speaker": "Idris / the TARDIS",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Idris explains her own existence across space and time.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 443,
+        "text": "I exist across all space and time",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-449",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 449,
+      "start": "00:27:05,880",
+      "end": "00:27:08,760",
+      "currentArabic": "-اخترت لك. لقد تم فتحك.\n-بالطبع كنت كذلك.",
+      "proposedArabic": "-اخترتكِ. لم تكوني مقفلة.\n-بالطبع كنت كذلك.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Idris / the TARDIS",
+      "explanation": "The Doctor replies that he chose Idris because the TARDIS was unlocked. She acknowledges having left herself unlocked.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 473,
+        "text": "-I chose you. You were unlocked.\n-Of course I was.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-452",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 452,
+      "start": "00:27:13,840",
+      "end": "00:27:17,160",
+      "currentArabic": "حسنًا. ممتاز. انظر إلى ذلك.\nما الذي يمكن أن يحدث بشكل خاطئ؟",
+      "proposedArabic": "حسنًا. ممتاز. انظري إلى ذلك.\nما الذي يمكن أن يحدث بشكل خاطئ؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Idris / the TARDIS",
+      "explanation": "The Doctor shows the console to Idris while the two of them work on assembling it.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 476,
+        "text": "Right. Perfect. Look at that.\nWhat could possibly go wrong?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-457",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 457,
+      "start": "00:27:42,520",
+      "end": "00:27:46,480",
+      "currentArabic": "لقد تركتني. كيف يمكنك أن تفعل ذلك؟\nكيف يمكنك أن تتركني؟",
+      "proposedArabic": "لقد تركتني. كيف يمكنك أن تفعلي ذلك؟\nكيف يمكنك أن تتركيني؟",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "House's apparition of Rory accuses Amy of leaving him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 481,
+        "text": "You left me. How could you do that?\nHow could you leave me?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-460",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 460,
+      "start": "00:27:52,400",
+      "end": "00:27:55,200",
+      "currentArabic": "لم أقصد ذلك. لم أقصد ذلك.\nأنا آسف.",
+      "proposedArabic": "لم أقصد ذلك. لم أقصد ذلك.\nأنا آسفة.",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "Amy apologizes to the apparition of Rory.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 484,
+        "text": "I didn't mean to. I didn't mean to.\nI'm sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-465",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 465,
+      "start": "00:28:08,880",
+      "end": "00:28:12,040",
+      "currentArabic": "-روري.\n-كيف يمكنك أن تتركني؟",
+      "proposedArabic": "-روري.\n-كيف يمكنك أن تتركيني؟",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The second line repeats the apparition's accusation to Amy.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 490,
+        "text": "-Rory.\n-(SHOUTING) How could you leave me?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-466",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 466,
+      "start": "00:28:12,720",
+      "end": "00:28:15,440",
+      "currentArabic": "كيف يمكنك أن تفعل ذلك بي؟",
+      "proposedArabic": "كيف يمكنك أن تفعلي ذلك بي؟",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The apparition of Rory continues addressing Amy.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 491,
+        "text": "How could you do that to me?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-469",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 469,
+      "start": "00:28:25,160",
+      "end": "00:28:28,640",
+      "currentArabic": "أوه، لا، هيا. هناك طاقة الصدع\nفي كل مكان، يمكنك أن تفعل ذلك.",
+      "proposedArabic": "أوه، لا، هيا. هناك طاقة الصدع\nفي كل مكان، يمكنك أن تفعلي ذلك.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "The improvised TARDIS",
+      "explanation": "The Doctor urges the improvised TARDIS to get moving and then diverts power to thrust.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 495,
+        "text": "Oh, no, come on. There's rift energy\neverywhere, you can do it.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-480",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 480,
+      "start": "00:29:36,840",
+      "end": "00:29:38,480",
+      "currentArabic": "أنا آسف جدًا!",
+      "proposedArabic": "أنا آسفة جدًا!",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "Amy apologizes again after the apparition accuses her of abandoning him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 511,
+        "text": "I'm so, so sorry!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-490",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 490,
+      "start": "00:30:26,600",
+      "end": "00:30:29,960",
+      "currentArabic": "لا تقلق. الرسائل التخاطرية.\nلا، هذا روري.",
+      "proposedArabic": "لا تقلقي. الرسائل التخاطرية.\nلا، هذا روري.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Idris / the TARDIS",
+      "explanation": "The Doctor corrects Idris when she sends the message intended for Amy to Rory.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 522,
+        "text": "Don't worry. Telepathic messaging.\nNo, that's Rory.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-512",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 512,
+      "start": "00:31:40,000",
+      "end": "00:31:44,040",
+      "currentArabic": "-حسنًا. ابق هناك لحظة.\n-ما هذا؟ ماذا؟",
+      "proposedArabic": "-حسنًا. ابقي هناك لحظة.\n-ما هذا؟ ماذا؟",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "Rory tells Amy to stay where she is, and she asks what he sees.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 545,
+        "text": "-(WHISPERING) Okay. Stay there a second.\n-What is it? What?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-517",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 517,
+      "start": "00:31:58,400",
+      "end": "00:32:01,240",
+      "currentArabic": "أنا بخير. تعال نحو صوتي.",
+      "proposedArabic": "أنا بخير. تعالي نحو صوتي.",
+      "speaker": "The voice imitating Rory",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The voice calls Amy through the dark corridor as she searches for Rory.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 552,
+        "text": "I'm fine. Come towards my voice.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-520",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 520,
+      "start": "00:32:13,040",
+      "end": "00:32:14,800",
+      "currentArabic": "مد يدك.",
+      "proposedArabic": "مدّي يدك.",
+      "speaker": "The voice imitating Rory",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The voice instructs Amy to reach out just before her hand touches Nephew.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 555,
+        "text": "Reach out your hand.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-524",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 524,
+      "start": "00:32:37,360",
+      "end": "00:32:40,120",
+      "currentArabic": "-أنت تراهن أنه اسمك!\n-ووو!",
+      "proposedArabic": "-أنتِ تراهنين أنه اسمك!\n-ووو!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Idris / the TARDIS",
+      "explanation": "The Doctor answers Idris directly when she asks if he calls her 'Sexy'.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 559,
+        "text": "-You bet it's your name!\n-Whoo!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-535",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 535,
+      "start": "00:33:16,160",
+      "end": "00:33:20,000",
+      "currentArabic": "قالت لك ماذا يعني ذلك.\nرائحة الغبار الرطب، أتذكرين؟ لذا...",
+      "proposedArabic": "قالت لك ماذا يعني ذلك.\nرائحة الغبار الرطب، أتتذكر؟ لذا...",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "Amy asks Rory to remember the meaning Idris supplied through his telepathic link.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 572,
+        "text": "She told you what it meant.\nThe smell of wet dust, remember? So...",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-549",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 549,
+      "start": "00:34:05,160",
+      "end": "00:34:08,960",
+      "currentArabic": "كيف وجدت هذا المكان؟\nانها ليست على الخطط الداخلية الخاصة بي.",
+      "proposedArabic": "كيف وجدتما هذا المكان؟\nإنها ليست على الخطط الداخلية الخاصة بي.",
+      "speaker": "House",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "House confronts Amy and Rory together in the old control room.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 587,
+        "text": "HOUSE: How did you find this place?\nIt's not on my internal schematics.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-550",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 550,
+      "start": "00:34:09,560",
+      "end": "00:34:12,920",
+      "currentArabic": "كنت أتمنى أن تنضموا إلى ابن الأخ\nكعبادي.",
+      "proposedArabic": "كنت أتمنى أن تنضما إلى ابن الأخ\nكعبادي.",
+      "speaker": "House",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "House refers explicitly to the two people it had hoped would join Nephew.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 588,
+        "text": "I had hoped you two could join Nephew\nas my servants.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-569",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 569,
+      "start": "00:35:32,280",
+      "end": "00:35:33,680",
+      "currentArabic": "اسكت! ليس هكذا.",
+      "proposedArabic": "اسكتي! ليس هكذا.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The Doctor tells Amy to stop teasing him directly after she asks if he wished for the TARDIS to be a woman.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 610,
+        "text": "Shut up! Not like that.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    },
+    {
+      "id": "S06E09-I-674",
+      "episodeId": "S06E09",
+      "title": "The Doctor's Wife",
+      "subtitleFile": "ar-improved/S06E04_the_doctors_wife.improved.ar.srt",
+      "cue": 674,
+      "start": "00:41:29,720",
+      "end": "00:41:31,480",
+      "currentArabic": "أنا لا أريدك أن تفعل ذلك.",
+      "proposedArabic": "أنا لا أريدك أن تفعلي ذلك.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Idris / the TARDIS",
+      "explanation": "The Doctor asks Idris not to disappear as she says goodbye.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_the_doctors_wife.srt",
+        "cue": 721,
+        "text": "I don't want you to.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-4.htm"
+      ]
+    }
+  ],
+  "validation": {
+    "syntax": "Passed.",
+    "productionCheck": "Passed with zero failures and warnings.",
+    "improvedArabic": "Passed with zero failures and warnings.",
+    "torrent": "Passed, eight accepted with zero warnings. Generated report saved under the batch backup.",
+    "scopedModeration": "1,912 cues, zero failures. The 1,851 existing advisories were identical before and after.",
+    "repositoryModeration": "52,672 Torchwood cues, zero failures and 44,402 existing advisories across 80 files.",
+    "gitWhitespace": "The batch passed the default diff check. The full diff passed the CRLF-aware check. The default full diff flags pre-existing CRLF lines.",
+    "cueVerification": "Production bytes matched staged approvals for all 60 edits. Cue segmentation, numbering, timing, BOM, UTF-8, line endings and BiDi controls verified.",
+    "warningEvidence": "Exactly three Arabic source hashes refreshed, with all existing warning evidence preserved.",
+    "preservation": "Verified production hashes for all 81 previously completed files.",
+    "resume": "Three post-correction cache hits with no reviewed cue selected again."
+  }
+}

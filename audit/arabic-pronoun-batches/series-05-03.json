@@ -1,0 +1,2278 @@
+{
+  "id": "series-05-03",
+  "date": "2026-12-06",
+  "type": "completed_targeted_correction",
+  "episodes": [
+    {
+      "episodeId": "S05E09",
+      "title": "Amy's Choice",
+      "file": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E09_amys_choice.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/31-7.htm",
+      "transcriptAlignment": {
+        "unmatched": 22,
+        "medium": 181,
+        "high": 385,
+        "low": 32
+      },
+      "automaticCues": 620,
+      "contextualCues": 342,
+      "contextuallyReviewedCueRanges": [
+        [
+          12,
+          13
+        ],
+        [
+          15,
+          15
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          19,
+          24
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          34,
+          34
+        ],
+        [
+          37,
+          37
+        ],
+        [
+          39,
+          39
+        ],
+        [
+          41,
+          42
+        ],
+        [
+          45,
+          46
+        ],
+        [
+          48,
+          50
+        ],
+        [
+          52,
+          55
+        ],
+        [
+          57,
+          58
+        ],
+        [
+          60,
+          65
+        ],
+        [
+          67,
+          71
+        ],
+        [
+          77,
+          77
+        ],
+        [
+          82,
+          82
+        ],
+        [
+          84,
+          84
+        ],
+        [
+          86,
+          87
+        ],
+        [
+          91,
+          91
+        ],
+        [
+          95,
+          96
+        ],
+        [
+          104,
+          104
+        ],
+        [
+          108,
+          108
+        ],
+        [
+          110,
+          111
+        ],
+        [
+          114,
+          116
+        ],
+        [
+          118,
+          120
+        ],
+        [
+          124,
+          124
+        ],
+        [
+          126,
+          128
+        ],
+        [
+          131,
+          138
+        ],
+        [
+          140,
+          141
+        ],
+        [
+          152,
+          152
+        ],
+        [
+          159,
+          159
+        ],
+        [
+          165,
+          167
+        ],
+        [
+          172,
+          172
+        ],
+        [
+          175,
+          178
+        ],
+        [
+          181,
+          181
+        ],
+        [
+          183,
+          183
+        ],
+        [
+          185,
+          185
+        ],
+        [
+          187,
+          191
+        ],
+        [
+          194,
+          196
+        ],
+        [
+          198,
+          207
+        ],
+        [
+          209,
+          210
+        ],
+        [
+          212,
+          212
+        ],
+        [
+          214,
+          218
+        ],
+        [
+          220,
+          225
+        ],
+        [
+          232,
+          232
+        ],
+        [
+          237,
+          239
+        ],
+        [
+          246,
+          246
+        ],
+        [
+          248,
+          248
+        ],
+        [
+          251,
+          253
+        ],
+        [
+          256,
+          261
+        ],
+        [
+          263,
+          263
+        ],
+        [
+          266,
+          277
+        ],
+        [
+          281,
+          281
+        ],
+        [
+          285,
+          287
+        ],
+        [
+          292,
+          294
+        ],
+        [
+          296,
+          299
+        ],
+        [
+          307,
+          308
+        ],
+        [
+          311,
+          311
+        ],
+        [
+          313,
+          313
+        ],
+        [
+          317,
+          317
+        ],
+        [
+          324,
+          324
+        ],
+        [
+          326,
+          327
+        ],
+        [
+          331,
+          332
+        ],
+        [
+          335,
+          335
+        ],
+        [
+          337,
+          337
+        ],
+        [
+          339,
+          341
+        ],
+        [
+          343,
+          346
+        ],
+        [
+          348,
+          361
+        ],
+        [
+          363,
+          367
+        ],
+        [
+          369,
+          371
+        ],
+        [
+          373,
+          376
+        ],
+        [
+          380,
+          382
+        ],
+        [
+          385,
+          385
+        ],
+        [
+          389,
+          389
+        ],
+        [
+          391,
+          393
+        ],
+        [
+          395,
+          395
+        ],
+        [
+          397,
+          399
+        ],
+        [
+          401,
+          404
+        ],
+        [
+          412,
+          412
+        ],
+        [
+          417,
+          418
+        ],
+        [
+          420,
+          420
+        ],
+        [
+          422,
+          423
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          430,
+          433
+        ],
+        [
+          436,
+          436
+        ],
+        [
+          441,
+          441
+        ],
+        [
+          443,
+          445
+        ],
+        [
+          447,
+          455
+        ],
+        [
+          457,
+          457
+        ],
+        [
+          460,
+          460
+        ],
+        [
+          462,
+          462
+        ],
+        [
+          464,
+          464
+        ],
+        [
+          466,
+          466
+        ],
+        [
+          468,
+          469
+        ],
+        [
+          472,
+          477
+        ],
+        [
+          479,
+          479
+        ],
+        [
+          481,
+          487
+        ],
+        [
+          490,
+          490
+        ],
+        [
+          492,
+          499
+        ],
+        [
+          502,
+          507
+        ],
+        [
+          509,
+          510
+        ],
+        [
+          512,
+          513
+        ],
+        [
+          515,
+          515
+        ],
+        [
+          518,
+          519
+        ],
+        [
+          522,
+          525
+        ],
+        [
+          527,
+          528
+        ],
+        [
+          531,
+          533
+        ],
+        [
+          536,
+          537
+        ],
+        [
+          540,
+          540
+        ],
+        [
+          543,
+          546
+        ],
+        [
+          548,
+          551
+        ],
+        [
+          554,
+          555
+        ],
+        [
+          559,
+          559
+        ],
+        [
+          561,
+          561
+        ],
+        [
+          563,
+          563
+        ],
+        [
+          568,
+          569
+        ],
+        [
+          571,
+          572
+        ],
+        [
+          574,
+          575
+        ],
+        [
+          582,
+          582
+        ],
+        [
+          585,
+          590
+        ],
+        [
+          592,
+          598
+        ],
+        [
+          600,
+          605
+        ],
+        [
+          607,
+          608
+        ],
+        [
+          610,
+          610
+        ],
+        [
+          612,
+          615
+        ],
+        [
+          618,
+          618
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 13,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "e111d5dd464f897da1f1c410a2a58105be82e0eded6da6a850d1db2f3f3f5168",
+      "currentSha256": "af1cc604c60508c12b96b629729bf460469cc3779f4ed4b8bb36ce4b647d1f43"
+    },
+    {
+      "episodeId": "S05E10",
+      "title": "The Hungry Earth",
+      "file": "ar-improved/S05E08_the_hungry_earth.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E10_the_hungry_earth.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/31-8.htm",
+      "transcriptAlignment": {
+        "high": 380,
+        "medium": 192,
+        "unmatched": 18,
+        "low": 30
+      },
+      "automaticCues": 620,
+      "contextualCues": 291,
+      "contextuallyReviewedCueRanges": [
+        [
+          3,
+          3
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          9,
+          11
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          31,
+          31
+        ],
+        [
+          35,
+          35
+        ],
+        [
+          41,
+          43
+        ],
+        [
+          45,
+          46
+        ],
+        [
+          48,
+          49
+        ],
+        [
+          51,
+          52
+        ],
+        [
+          56,
+          56
+        ],
+        [
+          58,
+          59
+        ],
+        [
+          63,
+          63
+        ],
+        [
+          71,
+          71
+        ],
+        [
+          73,
+          73
+        ],
+        [
+          76,
+          77
+        ],
+        [
+          82,
+          82
+        ],
+        [
+          85,
+          85
+        ],
+        [
+          89,
+          89
+        ],
+        [
+          91,
+          96
+        ],
+        [
+          102,
+          106
+        ],
+        [
+          108,
+          109
+        ],
+        [
+          111,
+          112
+        ],
+        [
+          116,
+          116
+        ],
+        [
+          120,
+          122
+        ],
+        [
+          126,
+          126
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          131,
+          133
+        ],
+        [
+          135,
+          138
+        ],
+        [
+          140,
+          141
+        ],
+        [
+          143,
+          143
+        ],
+        [
+          145,
+          146
+        ],
+        [
+          150,
+          150
+        ],
+        [
+          152,
+          152
+        ],
+        [
+          154,
+          159
+        ],
+        [
+          161,
+          166
+        ],
+        [
+          168,
+          180
+        ],
+        [
+          185,
+          185
+        ],
+        [
+          194,
+          196
+        ],
+        [
+          198,
+          198
+        ],
+        [
+          201,
+          201
+        ],
+        [
+          207,
+          207
+        ],
+        [
+          214,
+          214
+        ],
+        [
+          222,
+          224
+        ],
+        [
+          226,
+          228
+        ],
+        [
+          231,
+          233
+        ],
+        [
+          236,
+          237
+        ],
+        [
+          239,
+          242
+        ],
+        [
+          244,
+          244
+        ],
+        [
+          246,
+          250
+        ],
+        [
+          252,
+          253
+        ],
+        [
+          257,
+          260
+        ],
+        [
+          262,
+          262
+        ],
+        [
+          271,
+          271
+        ],
+        [
+          282,
+          282
+        ],
+        [
+          286,
+          286
+        ],
+        [
+          294,
+          294
+        ],
+        [
+          297,
+          303
+        ],
+        [
+          305,
+          313
+        ],
+        [
+          316,
+          322
+        ],
+        [
+          324,
+          325
+        ],
+        [
+          327,
+          327
+        ],
+        [
+          330,
+          333
+        ],
+        [
+          335,
+          335
+        ],
+        [
+          337,
+          337
+        ],
+        [
+          339,
+          340
+        ],
+        [
+          345,
+          345
+        ],
+        [
+          348,
+          348
+        ],
+        [
+          350,
+          350
+        ],
+        [
+          352,
+          358
+        ],
+        [
+          360,
+          360
+        ],
+        [
+          363,
+          366
+        ],
+        [
+          369,
+          370
+        ],
+        [
+          372,
+          372
+        ],
+        [
+          375,
+          375
+        ],
+        [
+          377,
+          377
+        ],
+        [
+          383,
+          383
+        ],
+        [
+          397,
+          397
+        ],
+        [
+          404,
+          404
+        ],
+        [
+          422,
+          422
+        ],
+        [
+          430,
+          430
+        ],
+        [
+          434,
+          434
+        ],
+        [
+          436,
+          436
+        ],
+        [
+          438,
+          438
+        ],
+        [
+          447,
+          458
+        ],
+        [
+          460,
+          460
+        ],
+        [
+          467,
+          467
+        ],
+        [
+          469,
+          472
+        ],
+        [
+          475,
+          475
+        ],
+        [
+          477,
+          478
+        ],
+        [
+          480,
+          484
+        ],
+        [
+          486,
+          490
+        ],
+        [
+          493,
+          495
+        ],
+        [
+          497,
+          498
+        ],
+        [
+          500,
+          500
+        ],
+        [
+          504,
+          505
+        ],
+        [
+          507,
+          507
+        ],
+        [
+          509,
+          509
+        ],
+        [
+          512,
+          514
+        ],
+        [
+          516,
+          516
+        ],
+        [
+          518,
+          519
+        ],
+        [
+          521,
+          521
+        ],
+        [
+          527,
+          527
+        ],
+        [
+          536,
+          536
+        ],
+        [
+          539,
+          539
+        ],
+        [
+          541,
+          541
+        ],
+        [
+          543,
+          543
+        ],
+        [
+          545,
+          545
+        ],
+        [
+          551,
+          552
+        ],
+        [
+          556,
+          561
+        ],
+        [
+          564,
+          566
+        ],
+        [
+          572,
+          580
+        ],
+        [
+          582,
+          583
+        ],
+        [
+          587,
+          589
+        ],
+        [
+          591,
+          592
+        ],
+        [
+          594,
+          599
+        ],
+        [
+          601,
+          606
+        ],
+        [
+          609,
+          611
+        ],
+        [
+          615,
+          615
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 4,
+      "pendingVerificationIds": [
+        "S05E10-I-578"
+      ],
+      "preCorrectionSha256": "a23119d7b94e718a9a196f8d200ba69ef221489e6bb53be8d5b4f425e8664ac6",
+      "currentSha256": "b8c412c387bb3b33e51b9f96a969afd658fce7d9201a4ce06b652dc86522fc2d"
+    },
+    {
+      "episodeId": "S05E11",
+      "title": "Cold Blood",
+      "file": "ar-improved/S05E09_cold_blood.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E11_cold_blood.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/31-9.htm",
+      "transcriptAlignment": {
+        "low": 27,
+        "unmatched": 24,
+        "high": 449,
+        "medium": 175
+      },
+      "automaticCues": 675,
+      "contextualCues": 373,
+      "contextuallyReviewedCueRanges": [
+        [
+          2,
+          2
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          35,
+          36
+        ],
+        [
+          38,
+          38
+        ],
+        [
+          42,
+          44
+        ],
+        [
+          48,
+          48
+        ],
+        [
+          50,
+          55
+        ],
+        [
+          61,
+          61
+        ],
+        [
+          65,
+          65
+        ],
+        [
+          73,
+          73
+        ],
+        [
+          77,
+          77
+        ],
+        [
+          80,
+          81
+        ],
+        [
+          87,
+          87
+        ],
+        [
+          92,
+          97
+        ],
+        [
+          99,
+          103
+        ],
+        [
+          105,
+          112
+        ],
+        [
+          114,
+          114
+        ],
+        [
+          123,
+          125
+        ],
+        [
+          127,
+          127
+        ],
+        [
+          129,
+          135
+        ],
+        [
+          137,
+          137
+        ],
+        [
+          140,
+          141
+        ],
+        [
+          143,
+          146
+        ],
+        [
+          148,
+          150
+        ],
+        [
+          153,
+          155
+        ],
+        [
+          160,
+          161
+        ],
+        [
+          168,
+          168
+        ],
+        [
+          179,
+          179
+        ],
+        [
+          182,
+          182
+        ],
+        [
+          185,
+          185
+        ],
+        [
+          187,
+          192
+        ],
+        [
+          194,
+          195
+        ],
+        [
+          197,
+          199
+        ],
+        [
+          201,
+          208
+        ],
+        [
+          210,
+          214
+        ],
+        [
+          217,
+          221
+        ],
+        [
+          223,
+          228
+        ],
+        [
+          230,
+          230
+        ],
+        [
+          233,
+          234
+        ],
+        [
+          237,
+          238
+        ],
+        [
+          241,
+          241
+        ],
+        [
+          243,
+          243
+        ],
+        [
+          250,
+          250
+        ],
+        [
+          252,
+          253
+        ],
+        [
+          255,
+          270
+        ],
+        [
+          272,
+          288
+        ],
+        [
+          290,
+          293
+        ],
+        [
+          298,
+          300
+        ],
+        [
+          303,
+          303
+        ],
+        [
+          305,
+          307
+        ],
+        [
+          309,
+          315
+        ],
+        [
+          317,
+          317
+        ],
+        [
+          319,
+          319
+        ],
+        [
+          321,
+          323
+        ],
+        [
+          326,
+          327
+        ],
+        [
+          331,
+          331
+        ],
+        [
+          344,
+          346
+        ],
+        [
+          352,
+          366
+        ],
+        [
+          369,
+          369
+        ],
+        [
+          371,
+          378
+        ],
+        [
+          382,
+          385
+        ],
+        [
+          387,
+          387
+        ],
+        [
+          391,
+          391
+        ],
+        [
+          404,
+          405
+        ],
+        [
+          407,
+          407
+        ],
+        [
+          409,
+          409
+        ],
+        [
+          414,
+          415
+        ],
+        [
+          417,
+          420
+        ],
+        [
+          423,
+          423
+        ],
+        [
+          426,
+          426
+        ],
+        [
+          428,
+          434
+        ],
+        [
+          436,
+          446
+        ],
+        [
+          452,
+          464
+        ],
+        [
+          468,
+          471
+        ],
+        [
+          473,
+          473
+        ],
+        [
+          475,
+          477
+        ],
+        [
+          479,
+          481
+        ],
+        [
+          484,
+          484
+        ],
+        [
+          488,
+          488
+        ],
+        [
+          500,
+          500
+        ],
+        [
+          509,
+          509
+        ],
+        [
+          517,
+          522
+        ],
+        [
+          524,
+          527
+        ],
+        [
+          530,
+          531
+        ],
+        [
+          533,
+          533
+        ],
+        [
+          535,
+          537
+        ],
+        [
+          542,
+          546
+        ],
+        [
+          548,
+          548
+        ],
+        [
+          550,
+          554
+        ],
+        [
+          556,
+          556
+        ],
+        [
+          558,
+          558
+        ],
+        [
+          561,
+          561
+        ],
+        [
+          563,
+          564
+        ],
+        [
+          566,
+          566
+        ],
+        [
+          568,
+          568
+        ],
+        [
+          573,
+          573
+        ],
+        [
+          585,
+          585
+        ],
+        [
+          587,
+          587
+        ],
+        [
+          590,
+          590
+        ],
+        [
+          593,
+          595
+        ],
+        [
+          598,
+          598
+        ],
+        [
+          600,
+          615
+        ],
+        [
+          617,
+          618
+        ],
+        [
+          623,
+          624
+        ],
+        [
+          626,
+          628
+        ],
+        [
+          630,
+          636
+        ],
+        [
+          638,
+          645
+        ],
+        [
+          647,
+          652
+        ],
+        [
+          656,
+          659
+        ],
+        [
+          661,
+          661
+        ],
+        [
+          663,
+          668
+        ],
+        [
+          670,
+          671
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 11,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "4eec3250d586a8d8840f6eab2c4b7c70336bb69e4b20f64ae91c455343df5d7a",
+      "currentSha256": "f473c6d6aaa704397cd86986388272cd7243f3f1bdc45ae7d0bdcaddab3217c4"
+    }
+  ],
+  "approval": "audit/arabic-pronoun-batches/series-05-03-approval.json",
+  "backup": ".recovery-backups/2026-12-06-arabic-pronouns-series-05-03/original",
+  "reviewPacket": ".subtitle-audit-cache/pronoun-hybrid/project-015.json",
+  "targetedPacket": ".subtitle-audit-cache/pronoun-hybrid/project-015-targeted.json",
+  "expandedSceneCues": ".subtitle-audit-cache/pronoun-hybrid/project-015-scene-cues.json",
+  "findings": [
+    {
+      "id": "S05E09-I-32",
+      "episodeId": "S05E09",
+      "title": "Amy's Choice",
+      "subtitleFile": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 32,
+      "start": "00:02:16,200",
+      "end": "00:02:17,800",
+      "currentArabic": "حسنًا، لا تدع ذلك يحبطك.",
+      "proposedArabic": "حسنًا، لا تدعي ذلك يحبطك.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The Doctor responds to Amy's description of Leadworth and Amy answers that she is not discouraged.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_amys_choice.srt",
+        "cue": 36,
+        "text": "DOCTOR: Well, don't let that get you down.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-7.htm"
+      ]
+    },
+    {
+      "id": "S05E09-I-114",
+      "episodeId": "S05E09",
+      "title": "Amy's Choice",
+      "subtitleFile": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 114,
+      "start": "00:06:59,760",
+      "end": "00:07:01,600",
+      "currentArabic": "- ونحلم بهذا. ألا تفهم؟\n- لا.",
+      "proposedArabic": "- ونحلم بهذا. ألا تفهمين؟\n- لا.",
+      "speaker": "The Doctor (first line)",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "Amy disagrees with the Doctor about the dream and he continues the explanation directly to her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_amys_choice.srt",
+        "cue": 119,
+        "text": "- dreaming of this. Don't you get it?\n- No.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-7.htm"
+      ]
+    },
+    {
+      "id": "S05E09-I-138",
+      "episodeId": "S05E09",
+      "title": "Amy's Choice",
+      "subtitleFile": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 138,
+      "start": "00:08:26,560",
+      "end": "00:08:29,280",
+      "currentArabic": "طبيب، لا ممرض.\nتمامًا كما حلمتِ دائمًا.",
+      "proposedArabic": "طبيب، لا ممرض.\nتمامًا كما حلمتَ دائمًا.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "The Doctor tells Rory that his job as a doctor is what he has always dreamed of.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_amys_choice.srt",
+        "cue": 147,
+        "text": "A doctor, not a nurse.\nJust like you've always dreamed.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-7.htm"
+      ]
+    },
+    {
+      "id": "S05E09-I-263",
+      "episodeId": "S05E09",
+      "title": "Amy's Choice",
+      "subtitleFile": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 263,
+      "start": "00:15:44,920",
+      "end": "00:15:46,760",
+      "currentArabic": "أمسكه، وسأقصه.",
+      "proposedArabic": "أمسكيه، وسأقصه.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The Doctor jokes about Rory's ponytail and asks Amy to hold Rory down.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_amys_choice.srt",
+        "cue": 273,
+        "text": "You hold him down, I'll cut it off.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-7.htm"
+      ]
+    },
+    {
+      "id": "S05E09-I-273",
+      "episodeId": "S05E09",
+      "title": "Amy's Choice",
+      "subtitleFile": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 273,
+      "start": "00:16:23,200",
+      "end": "00:16:25,680",
+      "currentArabic": "آسفة. آسفة. أم...",
+      "proposedArabic": "آسف. آسف. أم...",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The Doctor apologizes after dismissing Amy's question about warm clothing.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_amys_choice.srt",
+        "cue": 284,
+        "text": "Sorry. Sorry. Um...",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-7.htm"
+      ]
+    },
+    {
+      "id": "S05E09-I-276",
+      "episodeId": "S05E09",
+      "title": "Amy's Choice",
+      "subtitleFile": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 276,
+      "start": "00:16:50,720",
+      "end": "00:16:56,600",
+      "currentArabic": "تعرف، حيث نكون سعيدين ومستقرين\nوعلى وشك إنجاب طفل.",
+      "proposedArabic": "تعرفين، حيث نكون سعيدين ومستقرين\nوعلى وشك إنجاب طفل.",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "Rory tells Amy alone that he wants their alternate life together.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_amys_choice.srt",
+        "cue": 287,
+        "text": "you know, where we're happy and settled\nand about to have a baby.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-7.htm"
+      ]
+    },
+    {
+      "id": "S05E09-I-277",
+      "episodeId": "S05E09",
+      "title": "Amy's Choice",
+      "subtitleFile": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 277,
+      "start": "00:16:56,680",
+      "end": "00:16:59,480",
+      "currentArabic": "لكن ألا تتساءلين،\nإن كانت تلك الحياة حقيقية،",
+      "proposedArabic": "لكن ألا تتساءل،\nإن كانت تلك الحياة حقيقية،",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "Amy responds directly to Rory about their life in the other world.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_amys_choice.srt",
+        "cue": 288,
+        "text": "But don't you wonder,\nif that life is real,",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-7.htm"
+      ]
+    },
+    {
+      "id": "S05E09-I-374",
+      "episodeId": "S05E09",
+      "title": "Amy's Choice",
+      "subtitleFile": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 374,
+      "start": "00:22:31,760",
+      "end": "00:22:34,720",
+      "currentArabic": "اركضوا! ...حسنًا، اتركوهم.\nتحدثوا إليّ. تحدثوا إليّ.",
+      "proposedArabic": "اركضا! ...حسنًا، اتركوهما.\nتحدثوا إليّ. تحدثوا إليّ.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy and Rory, then the Eknodines",
+      "explanation": "Amy and Rory both run at the Doctor's first order. His subsequent orders address their pursuers.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_amys_choice.srt",
+        "cue": 386,
+        "text": "Run! ...OK, leave them.\nTalk to me. Talk to me.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-7.htm"
+      ]
+    },
+    {
+      "id": "S05E09-I-391",
+      "episodeId": "S05E09",
+      "title": "Amy's Choice",
+      "subtitleFile": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 391,
+      "start": "00:23:32,280",
+      "end": "00:23:34,760",
+      "currentArabic": "سأتولى هذه يا بدين. والآن...",
+      "proposedArabic": "سأتولى هذه يا بدينة. والآن...",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "Rory uses the nickname for Amy. She objects to being called it a moment later.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_amys_choice.srt",
+        "cue": 405,
+        "text": "I'll deal with this one, Chubs. Now...",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-7.htm"
+      ]
+    },
+    {
+      "id": "S05E09-I-395",
+      "episodeId": "S05E09",
+      "title": "Amy's Choice",
+      "subtitleFile": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 395,
+      "start": "00:24:05,520",
+      "end": "00:24:10,480",
+      "currentArabic": "تركنا الدكتور للتو.\nلا تنادني بدينًا مرة أخرى أبدًا.",
+      "proposedArabic": "تركنا الدكتور للتو.\nلا تنادني بدينة مرة أخرى أبدًا.",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "Amy repeats the nickname Rory has just applied to her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_amys_choice.srt",
+        "cue": 410,
+        "text": "We just abandoned the Doctor.\nDon't ever call me Chubs again. (PANTS)",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-7.htm"
+      ]
+    },
+    {
+      "id": "S05E09-I-422",
+      "episodeId": "S05E09",
+      "title": "Amy's Choice",
+      "subtitleFile": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 422,
+      "start": "00:25:54,800",
+      "end": "00:25:56,400",
+      "currentArabic": "حسنًا، أي عالم تظنين أنه حقيقي؟",
+      "proposedArabic": "حسنًا، أي عالم تظنان أنه حقيقي؟",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "The Doctor and Rory Williams",
+      "explanation": "Amy asks both men for their judgment, and each immediately gives a different answer.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_amys_choice.srt",
+        "cue": 439,
+        "text": "OK, which world do you think is real?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-7.htm"
+      ]
+    },
+    {
+      "id": "S05E09-I-518",
+      "episodeId": "S05E09",
+      "title": "Amy's Choice",
+      "subtitleFile": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 518,
+      "start": "00:34:13,960",
+      "end": "00:34:17,600",
+      "currentArabic": "- لا! لست مستعدة.\n- ابقي.",
+      "proposedArabic": "- لا! لست مستعدًا.\n- ابقَ.",
+      "speaker": "Rory Williams (first line) and Amy Pond (second line)",
+      "recipientOrReferent": "Amy Pond and Rory Williams, respectively",
+      "explanation": "Rory says he is not ready as he begins to turn to dust. Amy asks him to stay.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_amys_choice.srt",
+        "cue": 541,
+        "text": "- No! I'm not ready.\n- Stay.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-7.htm"
+      ]
+    },
+    {
+      "id": "S05E09-I-571",
+      "episodeId": "S05E09",
+      "title": "Amy's Choice",
+      "subtitleFile": "ar-improved/S05E07_amys_choice.improved.ar.srt",
+      "cue": 571,
+      "start": "00:39:29,240",
+      "end": "00:39:31,360",
+      "currentArabic": "- بلى، إنه الحلم!\n- أوقفاه.",
+      "proposedArabic": "- بلى، إنه الحلم!\n- أوقفه.",
+      "speaker": "Amy Pond (second line)",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "Amy asks Rory to stop the Doctor. Rory is the only other person with them.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E09_amys_choice.srt",
+        "cue": 599,
+        "text": "- Yes, it is!\n- Stop him.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-7.htm"
+      ]
+    },
+    {
+      "id": "S05E10-I-73",
+      "episodeId": "S05E10",
+      "title": "The Hungry Earth",
+      "subtitleFile": "ar-improved/S05E08_the_hungry_earth.improved.ar.srt",
+      "cue": 73,
+      "start": "00:06:22,680",
+      "end": "00:06:24,640",
+      "currentArabic": "ألم تري ما هناك؟\nكل شيء سينتهي بخير.",
+      "proposedArabic": "ألم ترَ ما هناك؟\nكل شيء سينتهي بخير.",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "Amy answers Rory's concern about getting home by pointing out their future selves.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E10_the_hungry_earth.srt",
+        "cue": 76,
+        "text": "Did you not see, over there?\nIt all works out fine.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-8.htm"
+      ]
+    },
+    {
+      "id": "S05E10-I-103",
+      "episodeId": "S05E10",
+      "title": "The Hungry Earth",
+      "subtitleFile": "ar-improved/S05E08_the_hungry_earth.improved.ar.srt",
+      "cue": 103,
+      "start": "00:08:23,120",
+      "end": "00:08:25,000",
+      "currentArabic": "هل أنت متأكد أن روري سيلحق بنا؟",
+      "proposedArabic": "هل أنتِ متأكدة أن روري سيلحق بنا؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "Only Amy is with the Doctor as he asks whether Rory will catch up.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E10_the_hungry_earth.srt",
+        "cue": 106,
+        "text": "You're sure Rory'll catch us up?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-8.htm"
+      ]
+    },
+    {
+      "id": "S05E10-I-116",
+      "episodeId": "S05E10",
+      "title": "The Hungry Earth",
+      "subtitleFile": "ar-improved/S05E08_the_hungry_earth.improved.ar.srt",
+      "cue": 116,
+      "start": "00:09:07,520",
+      "end": "00:09:09,680",
+      "currentArabic": "آسفة، لا أفهم.",
+      "proposedArabic": "آسف، لا أفهم.",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "Ambrose Northover",
+      "explanation": "Rory responds to Ambrose's report of the missing body.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E10_the_hungry_earth.srt",
+        "cue": 119,
+        "text": "I'm sorry, I don't understand.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-8.htm"
+      ]
+    },
+    {
+      "id": "S05E10-I-565",
+      "episodeId": "S05E10",
+      "title": "The Hungry Earth",
+      "subtitleFile": "ar-improved/S05E08_the_hungry_earth.improved.ar.srt",
+      "cue": 565,
+      "start": "00:37:41,320",
+      "end": "00:37:44,360",
+      "currentArabic": "- مهلًا... عد سالمًا.\n- بالطبع.",
+      "proposedArabic": "- مهلًا... عودي سالمة.\n- بالطبع.",
+      "speaker": "Tony Mack (first line)",
+      "recipientOrReferent": "Nasreen Chaudhry",
+      "explanation": "Tony asks Nasreen to come back safely and she responds.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E10_the_hungry_earth.srt",
+        "cue": 596,
+        "text": "- Hey... Come back safe.\n- Of course.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-8.htm"
+      ]
+    },
+    {
+      "id": "S05E10-I-578",
+      "episodeId": "S05E10",
+      "title": "The Hungry Earth",
+      "subtitleFile": "ar-improved/S05E08_the_hungry_earth.improved.ar.srt",
+      "cue": 578,
+      "start": "00:38:35,520",
+      "end": "00:38:37,560",
+      "currentArabic": "كان لا بد أن تأتين لتراني.",
+      "proposedArabic": null,
+      "speaker": "Alaya",
+      "recipientOrReferent": "Ambrose, Tony Mack, or the group",
+      "explanation": "Rory and Ambrose both address Alaya immediately afterward. The transcript does not specify whom she is looking at for this first line.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E10_the_hungry_earth.srt",
+        "cue": 609,
+        "text": "You had to come and see me.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-8.htm"
+      ]
+    },
+    {
+      "id": "S05E11-I-102",
+      "episodeId": "S05E11",
+      "title": "Cold Blood",
+      "subtitleFile": "ar-improved/S05E09_cold_blood.improved.ar.srt",
+      "cue": 102,
+      "start": "00:06:40,480",
+      "end": "00:06:45,080",
+      "currentArabic": "أترين؟ تتوسل\nوتعرض الخيانة سريعًا!",
+      "proposedArabic": "أترى؟ تتوسل\nوتعرض الخيانة سريعًا!",
+      "speaker": "Alaya",
+      "recipientOrReferent": "Tony Mack",
+      "explanation": "Alaya accuses Tony of betrayal after he offers to help her escape in exchange for a cure.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_cold_blood.srt",
+        "cue": 115,
+        "text": "You see? You beg\nand offer betrayal so early!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-9.htm"
+      ]
+    },
+    {
+      "id": "S05E11-I-140",
+      "episodeId": "S05E11",
+      "title": "Cold Blood",
+      "subtitleFile": "ar-improved/S05E09_cold_blood.improved.ar.srt",
+      "cue": 140,
+      "start": "00:08:55,520",
+      "end": "00:08:57,960",
+      "currentArabic": "أوه! أطفئه بسرعة!",
+      "proposedArabic": "أوه! أطفئيه بسرعة!",
+      "speaker": "Mo Northover",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "Mo asks Amy to switch off the light she has just activated in the cryo-chamber.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_cold_blood.srt",
+        "cue": 154,
+        "text": "Uh! Turn it off quick!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-9.htm"
+      ]
+    },
+    {
+      "id": "S05E11-I-148",
+      "episodeId": "S05E11",
+      "title": "Cold Blood",
+      "subtitleFile": "ar-improved/S05E09_cold_blood.improved.ar.srt",
+      "cue": 148,
+      "start": "00:09:36,560",
+      "end": "00:09:37,840",
+      "currentArabic": "مهلًا، انظر.",
+      "proposedArabic": "مهلًا، انظري.",
+      "speaker": "Mo Northover",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "Mo draws Amy's attention to the tunnels above the Silurians.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_cold_blood.srt",
+        "cue": 162,
+        "text": "Hey, look.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-9.htm"
+      ]
+    },
+    {
+      "id": "S05E11-I-233",
+      "episodeId": "S05E11",
+      "title": "Cold Blood",
+      "subtitleFile": "ar-improved/S05E09_cold_blood.improved.ar.srt",
+      "cue": 233,
+      "start": "00:15:57,040",
+      "end": "00:16:01,080",
+      "currentArabic": "حسنًا، آسف، كعمليات إنقاذ،\nلم ترقَ هذه إلى إمكاناتها.",
+      "proposedArabic": "حسنًا، آسفة، كعمليات إنقاذ،\nلم ترقَ هذه إلى إمكاناتها.",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "The Doctor and the other captives",
+      "explanation": "Amy apologizes for the rescue attempt after it is thwarted.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_cold_blood.srt",
+        "cue": 252,
+        "text": "OK, sorry, as rescues go,\ndidn't live up to its potential.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-9.htm"
+      ]
+    },
+    {
+      "id": "S05E11-I-234",
+      "episodeId": "S05E11",
+      "title": "Cold Blood",
+      "subtitleFile": "ar-improved/S05E09_cold_blood.improved.ar.srt",
+      "cue": 234,
+      "start": "00:16:01,160",
+      "end": "00:16:03,520",
+      "currentArabic": "- أنا سعيدة أنك بخير.\n- وأنا أيضًا!",
+      "proposedArabic": "- أنا سعيد أنكِ بخير.\n- وأنا أيضًا!",
+      "speaker": "The Doctor (first line)",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The Doctor says he is glad Amy is okay. Amy answers that she is too.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_cold_blood.srt",
+        "cue": 253,
+        "text": "- I'm glad you're OK.\n- Me too!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-9.htm"
+      ]
+    },
+    {
+      "id": "S05E11-I-382",
+      "episodeId": "S05E11",
+      "title": "Cold Blood",
+      "subtitleFile": "ar-improved/S05E09_cold_blood.improved.ar.srt",
+      "cue": 382,
+      "start": "00:24:55,080",
+      "end": "00:24:59,000",
+      "currentArabic": "إليوت، أنا آسفة.",
+      "proposedArabic": "إليوت، أنا آسف.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Elliot Northover",
+      "explanation": "The Doctor apologizes to Elliot for losing track of him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_cold_blood.srt",
+        "cue": 403,
+        "text": "Elliot, I'm sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-9.htm"
+      ]
+    },
+    {
+      "id": "S05E11-I-432",
+      "episodeId": "S05E11",
+      "title": "Cold Blood",
+      "subtitleFile": "ar-improved/S05E09_cold_blood.improved.ar.srt",
+      "cue": 432,
+      "start": "00:28:47,520",
+      "end": "00:28:48,680",
+      "currentArabic": "أردت استعادتم فقط.",
+      "proposedArabic": "أردت استعادتكما فقط.",
+      "speaker": "Ambrose Northover",
+      "recipientOrReferent": "Mo and Elliot Northover",
+      "explanation": "Ambrose explains herself to her husband and son, the two members of her family who were taken.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_cold_blood.srt",
+        "cue": 454,
+        "text": "I just wanted you back.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-9.htm"
+      ]
+    },
+    {
+      "id": "S05E11-I-433",
+      "episodeId": "S05E11",
+      "title": "Cold Blood",
+      "subtitleFile": "ar-improved/S05E09_cold_blood.improved.ar.srt",
+      "cue": 433,
+      "start": "00:28:57,720",
+      "end": "00:28:59,000",
+      "currentArabic": "أنا آسفة. لم أكن أعلم.",
+      "proposedArabic": "أنا آسف. لم أكن أعلم.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Eldane and the other Silurians present",
+      "explanation": "The Doctor apologizes as Alaya's body is brought in, after Ambrose acknowledges responsibility.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_cold_blood.srt",
+        "cue": 455,
+        "text": "I'm sorry. I didn't know.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-9.htm"
+      ]
+    },
+    {
+      "id": "S05E11-I-658",
+      "episodeId": "S05E11",
+      "title": "Cold Blood",
+      "subtitleFile": "ar-improved/S05E09_cold_blood.improved.ar.srt",
+      "cue": 658,
+      "start": "00:42:44,040",
+      "end": "00:42:47,000",
+      "currentArabic": "كان بإمكانك أن تدعي\nتلك الأشياء تطلق النار علي.",
+      "proposedArabic": "كان بإمكانك أن تدع\nتلك الأشياء تطلق النار علي.",
+      "speaker": "Ambrose Northover",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Ambrose thanks the Doctor for saving her. He answers that retaliation is never the way.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_cold_blood.srt",
+        "cue": 686,
+        "text": "You could've let\nthose things shoot me.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-9.htm"
+      ]
+    },
+    {
+      "id": "S05E11-I-665",
+      "episodeId": "S05E11",
+      "title": "Cold Blood",
+      "subtitleFile": "ar-improved/S05E09_cold_blood.improved.ar.srt",
+      "cue": 665,
+      "start": "00:43:30,000",
+      "end": "00:43:31,440",
+      "currentArabic": "أنتِ هادئة جدًا.",
+      "proposedArabic": "أنت هادئ جدًا.",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Amy remarks on the Doctor's silence as they return to the TARDIS alone.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_cold_blood.srt",
+        "cue": 693,
+        "text": "You're very quiet.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-9.htm"
+      ]
+    },
+    {
+      "id": "S05E11-I-670",
+      "episodeId": "S05E11",
+      "title": "Cold Blood",
+      "subtitleFile": "ar-improved/S05E09_cold_blood.improved.ar.srt",
+      "cue": 670,
+      "start": "00:43:51,640",
+      "end": "00:43:56,880",
+      "currentArabic": "ادخل أنت.\nسأصلح هذا القفل فقط، يعلق باستمرار.",
+      "proposedArabic": "ادخلي أنتِ.\nسأصلح هذا القفل فقط، يعلق باستمرار.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The Doctor tells Amy to go into the TARDIS while he stays outside at the lock.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_cold_blood.srt",
+        "cue": 698,
+        "text": "You go in.\nJust fix this lock, keeps jamming.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-9.htm"
+      ]
+    }
+  ],
+  "validation": {
+    "syntax": "Passed.",
+    "productionCheck": "Passed with zero failures and warnings.",
+    "improvedArabic": "Passed with zero failures and warnings.",
+    "torrent": "Passed, eight accepted with zero warnings. Generated report saved under the batch backup.",
+    "scopedModeration": "1,915 cues, zero failures. The 1,830 existing advisories were identical before and after.",
+    "repositoryModeration": "52,672 Torchwood cues, zero failures and 44,402 existing advisories across 80 files.",
+    "gitWhitespace": "The batch passed the default diff check. The full diff passed the CRLF-aware check. The default full diff flags pre-existing CRLF lines.",
+    "cueVerification": "Production bytes matched staged approvals for all 28 edits. Cue segmentation, numbering, timing, BOM, UTF-8, line endings and BiDi controls verified.",
+    "warningEvidence": "Exactly three Arabic source hashes refreshed, with all existing warning evidence preserved.",
+    "preservation": "Verified production hashes for all 72 previously completed files.",
+    "resume": "Three post-correction cache hits with no reviewed cue selected again."
+  }
+}

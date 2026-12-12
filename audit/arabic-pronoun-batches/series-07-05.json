@@ -1,0 +1,1241 @@
+{
+  "id": "series-07-05",
+  "date": "2026-12-08",
+  "type": "completed_targeted_correction",
+  "episodes": [
+    {
+      "episodeId": "S07E28",
+      "title": "The Night of the Doctor (Minisode)",
+      "file": "ar-improved/S07E15_the_night_of_the_doctor_minisode.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E28_the_night_of_the_doctor_minisode.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/34-05.html",
+      "transcriptAlignment": {
+        "high": 78,
+        "medium": 25,
+        "low": 4,
+        "unmatched": 2
+      },
+      "automaticCues": 109,
+      "contextualCues": 109,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          109
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": true,
+      "applied": 0,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "0bf24528c0e8d4c17b41db6b92000b38b998674aaeac05d002a6ac4c533e38fb",
+      "currentSha256": "0bf24528c0e8d4c17b41db6b92000b38b998674aaeac05d002a6ac4c533e38fb"
+    },
+    {
+      "episodeId": "S07E29",
+      "title": "The Last Day (Minisode)",
+      "file": "ar-improved/S07E16_the_last_day_minisode.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E29_the_last_day_minisode.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/33-15.html",
+      "transcriptAlignment": {
+        "high": 30,
+        "medium": 15,
+        "unmatched": 6,
+        "low": 4
+      },
+      "automaticCues": 55,
+      "contextualCues": 55,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          55
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": true,
+      "applied": 1,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "f52ebb3a05600a3872735ad859ca46608c19dbc5fbc2a145aa9c5652bbaa7767",
+      "currentSha256": "505a5ac3e1595065292c918798dbddd935dc15f932cd52ef9c15a5ea7be72afa"
+    },
+    {
+      "episodeId": "S07E30",
+      "title": "The Day of the Doctor (Special)",
+      "file": "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E30_the_day_of_the_doctor_special.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/34-1.htm",
+      "transcriptAlignment": {
+        "unmatched": 17,
+        "high": 692,
+        "medium": 308,
+        "low": 78
+      },
+      "automaticCues": 1095,
+      "contextualCues": 555,
+      "contextuallyReviewedCueRanges": [
+        [
+          5,
+          8
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          21,
+          26
+        ],
+        [
+          28,
+          29
+        ],
+        [
+          31,
+          34
+        ],
+        [
+          36,
+          44
+        ],
+        [
+          46,
+          46
+        ],
+        [
+          48,
+          48
+        ],
+        [
+          50,
+          54
+        ],
+        [
+          58,
+          61
+        ],
+        [
+          63,
+          68
+        ],
+        [
+          86,
+          87
+        ],
+        [
+          90,
+          91
+        ],
+        [
+          107,
+          107
+        ],
+        [
+          125,
+          125
+        ],
+        [
+          127,
+          127
+        ],
+        [
+          130,
+          130
+        ],
+        [
+          132,
+          132
+        ],
+        [
+          145,
+          145
+        ],
+        [
+          150,
+          150
+        ],
+        [
+          152,
+          152
+        ],
+        [
+          157,
+          158
+        ],
+        [
+          167,
+          167
+        ],
+        [
+          183,
+          184
+        ],
+        [
+          186,
+          186
+        ],
+        [
+          188,
+          195
+        ],
+        [
+          197,
+          205
+        ],
+        [
+          207,
+          210
+        ],
+        [
+          213,
+          217
+        ],
+        [
+          219,
+          221
+        ],
+        [
+          223,
+          223
+        ],
+        [
+          227,
+          227
+        ],
+        [
+          229,
+          235
+        ],
+        [
+          237,
+          237
+        ],
+        [
+          243,
+          243
+        ],
+        [
+          246,
+          247
+        ],
+        [
+          249,
+          249
+        ],
+        [
+          251,
+          251
+        ],
+        [
+          253,
+          263
+        ],
+        [
+          265,
+          265
+        ],
+        [
+          267,
+          271
+        ],
+        [
+          273,
+          273
+        ],
+        [
+          275,
+          275
+        ],
+        [
+          281,
+          283
+        ],
+        [
+          286,
+          288
+        ],
+        [
+          290,
+          290
+        ],
+        [
+          292,
+          292
+        ],
+        [
+          294,
+          295
+        ],
+        [
+          299,
+          304
+        ],
+        [
+          307,
+          308
+        ],
+        [
+          310,
+          311
+        ],
+        [
+          313,
+          314
+        ],
+        [
+          316,
+          320
+        ],
+        [
+          330,
+          331
+        ],
+        [
+          339,
+          346
+        ],
+        [
+          348,
+          352
+        ],
+        [
+          354,
+          355
+        ],
+        [
+          357,
+          357
+        ],
+        [
+          359,
+          359
+        ],
+        [
+          361,
+          361
+        ],
+        [
+          364,
+          364
+        ],
+        [
+          369,
+          371
+        ],
+        [
+          375,
+          375
+        ],
+        [
+          380,
+          383
+        ],
+        [
+          385,
+          390
+        ],
+        [
+          392,
+          392
+        ],
+        [
+          394,
+          394
+        ],
+        [
+          396,
+          397
+        ],
+        [
+          400,
+          401
+        ],
+        [
+          403,
+          410
+        ],
+        [
+          412,
+          414
+        ],
+        [
+          416,
+          416
+        ],
+        [
+          418,
+          418
+        ],
+        [
+          420,
+          421
+        ],
+        [
+          423,
+          424
+        ],
+        [
+          427,
+          429
+        ],
+        [
+          432,
+          434
+        ],
+        [
+          436,
+          437
+        ],
+        [
+          439,
+          443
+        ],
+        [
+          447,
+          447
+        ],
+        [
+          449,
+          450
+        ],
+        [
+          452,
+          454
+        ],
+        [
+          456,
+          456
+        ],
+        [
+          458,
+          458
+        ],
+        [
+          460,
+          460
+        ],
+        [
+          463,
+          469
+        ],
+        [
+          471,
+          474
+        ],
+        [
+          477,
+          477
+        ],
+        [
+          479,
+          481
+        ],
+        [
+          484,
+          484
+        ],
+        [
+          493,
+          493
+        ],
+        [
+          496,
+          496
+        ],
+        [
+          503,
+          504
+        ],
+        [
+          506,
+          506
+        ],
+        [
+          508,
+          508
+        ],
+        [
+          511,
+          511
+        ],
+        [
+          516,
+          516
+        ],
+        [
+          518,
+          518
+        ],
+        [
+          523,
+          523
+        ],
+        [
+          525,
+          528
+        ],
+        [
+          537,
+          537
+        ],
+        [
+          539,
+          539
+        ],
+        [
+          542,
+          546
+        ],
+        [
+          551,
+          552
+        ],
+        [
+          555,
+          558
+        ],
+        [
+          574,
+          574
+        ],
+        [
+          576,
+          576
+        ],
+        [
+          580,
+          582
+        ],
+        [
+          584,
+          584
+        ],
+        [
+          586,
+          587
+        ],
+        [
+          589,
+          589
+        ],
+        [
+          591,
+          594
+        ],
+        [
+          596,
+          596
+        ],
+        [
+          598,
+          603
+        ],
+        [
+          606,
+          609
+        ],
+        [
+          611,
+          615
+        ],
+        [
+          617,
+          618
+        ],
+        [
+          623,
+          623
+        ],
+        [
+          628,
+          628
+        ],
+        [
+          637,
+          638
+        ],
+        [
+          645,
+          646
+        ],
+        [
+          648,
+          649
+        ],
+        [
+          651,
+          651
+        ],
+        [
+          653,
+          656
+        ],
+        [
+          659,
+          661
+        ],
+        [
+          672,
+          673
+        ],
+        [
+          680,
+          681
+        ],
+        [
+          686,
+          686
+        ],
+        [
+          692,
+          695
+        ],
+        [
+          697,
+          698
+        ],
+        [
+          700,
+          702
+        ],
+        [
+          705,
+          711
+        ],
+        [
+          714,
+          716
+        ],
+        [
+          718,
+          721
+        ],
+        [
+          723,
+          725
+        ],
+        [
+          727,
+          728
+        ],
+        [
+          730,
+          737
+        ],
+        [
+          742,
+          750
+        ],
+        [
+          752,
+          755
+        ],
+        [
+          758,
+          758
+        ],
+        [
+          766,
+          766
+        ],
+        [
+          768,
+          772
+        ],
+        [
+          774,
+          775
+        ],
+        [
+          777,
+          778
+        ],
+        [
+          780,
+          784
+        ],
+        [
+          786,
+          786
+        ],
+        [
+          788,
+          793
+        ],
+        [
+          795,
+          796
+        ],
+        [
+          798,
+          803
+        ],
+        [
+          805,
+          806
+        ],
+        [
+          808,
+          808
+        ],
+        [
+          813,
+          819
+        ],
+        [
+          822,
+          826
+        ],
+        [
+          829,
+          829
+        ],
+        [
+          831,
+          831
+        ],
+        [
+          834,
+          834
+        ],
+        [
+          838,
+          839
+        ],
+        [
+          841,
+          841
+        ],
+        [
+          843,
+          843
+        ],
+        [
+          845,
+          845
+        ],
+        [
+          847,
+          848
+        ],
+        [
+          850,
+          850
+        ],
+        [
+          854,
+          856
+        ],
+        [
+          858,
+          868
+        ],
+        [
+          870,
+          871
+        ],
+        [
+          875,
+          875
+        ],
+        [
+          879,
+          882
+        ],
+        [
+          884,
+          886
+        ],
+        [
+          888,
+          894
+        ],
+        [
+          898,
+          903
+        ],
+        [
+          905,
+          906
+        ],
+        [
+          908,
+          908
+        ],
+        [
+          913,
+          913
+        ],
+        [
+          916,
+          922
+        ],
+        [
+          926,
+          926
+        ],
+        [
+          937,
+          937
+        ],
+        [
+          942,
+          942
+        ],
+        [
+          948,
+          950
+        ],
+        [
+          955,
+          955
+        ],
+        [
+          957,
+          958
+        ],
+        [
+          963,
+          963
+        ],
+        [
+          973,
+          973
+        ],
+        [
+          979,
+          979
+        ],
+        [
+          987,
+          987
+        ],
+        [
+          989,
+          989
+        ],
+        [
+          994,
+          994
+        ],
+        [
+          997,
+          997
+        ],
+        [
+          1001,
+          1005
+        ],
+        [
+          1007,
+          1007
+        ],
+        [
+          1009,
+          1010
+        ],
+        [
+          1012,
+          1012
+        ],
+        [
+          1014,
+          1016
+        ],
+        [
+          1021,
+          1024
+        ],
+        [
+          1027,
+          1027
+        ],
+        [
+          1030,
+          1030
+        ],
+        [
+          1034,
+          1034
+        ],
+        [
+          1038,
+          1039
+        ],
+        [
+          1045,
+          1045
+        ],
+        [
+          1047,
+          1050
+        ],
+        [
+          1052,
+          1052
+        ],
+        [
+          1054,
+          1054
+        ],
+        [
+          1057,
+          1058
+        ],
+        [
+          1060,
+          1060
+        ],
+        [
+          1062,
+          1064
+        ],
+        [
+          1066,
+          1076
+        ],
+        [
+          1080,
+          1086
+        ],
+        [
+          1089,
+          1094
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 10,
+      "pendingVerificationIds": [
+        "S07E30-I-796"
+      ],
+      "preCorrectionSha256": "e7204ce529eec95bc7d8146d5d76a21c081f13aef6ca963e680391242c02b8d4",
+      "currentSha256": "dd4f376084e0b0273f397e22f79e70c8a32ed9ee871ad900f6faf8008960f333"
+    }
+  ],
+  "approval": "audit/arabic-pronoun-batches/series-07-05-approval.json",
+  "backup": ".recovery-backups/2026-12-08-arabic-pronouns-series-07-05/original",
+  "reviewPacket": ".subtitle-audit-cache/pronoun-hybrid/project-027.json",
+  "targetedPacket": ".subtitle-audit-cache/pronoun-hybrid/project-027-targeted.json",
+  "expandedSceneCues": ".subtitle-audit-cache/pronoun-hybrid/project-027-scene-cues.json",
+  "findings": [
+    {
+      "id": "S07E29-I-50",
+      "episodeId": "S07E29",
+      "title": "The Last Day (Minisode)",
+      "subtitleFile": "ar-improved/S07E16_the_last_day_minisode.improved.ar.srt",
+      "cue": 50,
+      "start": "00:03:20,033",
+      "end": "00:03:22,577",
+      "currentArabic": "هذه ليست هلوسة.\nإنها حقيقية. إنها حقيقية!",
+      "proposedArabic": "هذه ليست هلوسة.\nإنه حقيقي. إنه حقيقي!",
+      "speaker": "Gallifreyan soldier",
+      "recipientOrReferent": "The Dalek in the scanner",
+      "explanation": "The soldier has already identified the object as a Dalek. His next instruction uses masculine agreement for the same target.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E29_the_last_day_minisode.srt",
+        "cue": 53,
+        "text": "That's not an hallucination.\nThat's real. That's real!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/33-15.html"
+      ]
+    },
+    {
+      "id": "S07E30-I-5",
+      "episodeId": "S07E30",
+      "title": "The Day of the Doctor (Special)",
+      "subtitleFile": "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt",
+      "cue": 5,
+      "start": "00:00:46,129",
+      "end": "00:00:49,174",
+      "currentArabic": "- هل كنت تركضين؟\n- هل أنت بخير؟",
+      "proposedArabic": "- هل كنت تركض؟\n- هل أنت بخير؟",
+      "speaker": "Clara",
+      "recipientOrReferent": "Tom",
+      "explanation": "Clara asks Tom, the young man who rushes into her classroom. He asks whether she is all right in the next line.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E30_the_day_of_the_doctor_special.srt",
+        "cue": 6,
+        "text": "-Have you been running?\n-Are you okay?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/34-1.htm"
+      ]
+    },
+    {
+      "id": "S07E30-I-24",
+      "episodeId": "S07E30",
+      "title": "The Day of the Doctor (Special)",
+      "subtitleFile": "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt",
+      "cue": 24,
+      "start": "00:02:45,290",
+      "end": "00:02:47,668",
+      "currentArabic": "- أخبر مالكوم أننا نحتاج بطاريات جديدة.\n- إنه هو.",
+      "proposedArabic": "- أخبري مالكوم أننا نحتاج بطاريات جديدة.\n- إنه هو.",
+      "speaker": "Kate Stewart",
+      "recipientOrReferent": "Osgood",
+      "explanation": "Kate gives the instruction to Osgood, who interrupts her with news of the Doctor’s call.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E30_the_day_of_the_doctor_special.srt",
+        "cue": 29,
+        "text": "-Tell Malcolm we need new batteries.\n-It's him.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/34-1.htm"
+      ]
+    },
+    {
+      "id": "S07E30-I-301",
+      "episodeId": "S07E30",
+      "title": "The Day of the Doctor (Special)",
+      "subtitleFile": "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt",
+      "cue": 301,
+      "start": "00:22:40,609",
+      "end": "00:22:42,903",
+      "currentArabic": "وأحتاج إليك حية يوم زفافنا.",
+      "proposedArabic": "وأحتاج إليك حيًا يوم زفافنا.",
+      "speaker": "Elizabeth",
+      "recipientOrReferent": "The Tenth Doctor",
+      "explanation": "Elizabeth tells the Doctor she needs him alive for their wedding. She kisses him before running off.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E30_the_day_of_the_doctor_special.srt",
+        "cue": 317,
+        "text": "And I need you alive\nfor our wedding day.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/34-1.htm"
+      ]
+    },
+    {
+      "id": "S07E30-I-396",
+      "episodeId": "S07E30",
+      "title": "The Day of the Doctor (Special)",
+      "subtitleFile": "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt",
+      "cue": 396,
+      "start": "00:29:22,928",
+      "end": "00:29:25,180",
+      "currentArabic": "- بالطبع يا حبيبي.\n- ابقي حية يا حبيبتي.",
+      "proposedArabic": "- بالطبع يا حبيبي.\n- ابق حيًا يا حبيبي.",
+      "speaker": "Elizabeth",
+      "recipientOrReferent": "The Tenth Doctor",
+      "explanation": "After both Elizabeths answer the Doctor, one tells him to stay alive and kisses him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E30_the_day_of_the_doctor_special.srt",
+        "cue": 417,
+        "text": "-BOTH: Of course, my love.\n-Stay alive, my love.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/34-1.htm"
+      ]
+    },
+    {
+      "id": "S07E30-I-405",
+      "episodeId": "S07E30",
+      "title": "The Day of the Doctor (Special)",
+      "subtitleFile": "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt",
+      "cue": 405,
+      "start": "00:29:52,291",
+      "end": "00:29:54,876",
+      "currentArabic": "نعم، هذا أنا. نسمعك. أين أنت؟",
+      "proposedArabic": "نعم، هذه أنا. نسمعك. أين أنت؟",
+      "speaker": "Clara",
+      "recipientOrReferent": "Herself",
+      "explanation": "The Doctor calls out to Clara through the fissure. Clara confirms her identity and says she can hear him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E30_the_day_of_the_doctor_special.srt",
+        "cue": 426,
+        "text": "Yeah, it's me. We can hear you.\nWhere are you?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/34-1.htm"
+      ]
+    },
+    {
+      "id": "S07E30-I-732",
+      "episodeId": "S07E30",
+      "title": "The Day of the Doctor (Special)",
+      "subtitleFile": "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt",
+      "cue": 732,
+      "start": "00:51:07,648",
+      "end": "00:51:10,985",
+      "currentArabic": "لو كنت بشرية لقلت إنه عيد الميلاد.",
+      "proposedArabic": "لو كنت بشريًا لقلت إنه عيد الميلاد.",
+      "speaker": "McGillop’s Zygon duplicate",
+      "recipientOrReferent": "Himself",
+      "explanation": "The Zygon duplicate is speaking as McGillop, in his male form, when he jokes about Christmas.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E30_the_day_of_the_doctor_special.srt",
+        "cue": 767,
+        "text": "If I were human,\nI'd say it was Christmas.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/34-1.htm"
+      ]
+    },
+    {
+      "id": "S07E30-I-733",
+      "episodeId": "S07E30",
+      "title": "The Day of the Doctor (Special)",
+      "subtitleFile": "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt",
+      "cue": 733,
+      "start": "00:51:11,694",
+      "end": "00:51:15,531",
+      "currentArabic": "لا، أخشى أنك لن تقولي ذلك. لسنا مسلحين، فاسترخوا.",
+      "proposedArabic": "لا، أخشى أنك لن تقول ذلك. لسنا مسلحين، فاسترخوا.",
+      "speaker": "Kate Stewart",
+      "recipientOrReferent": "McGillop’s Zygon duplicate",
+      "explanation": "Kate answers McGillop’s Christmas joke in the singular, then addresses the Zygons as a group.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E30_the_day_of_the_doctor_special.srt",
+        "cue": 768,
+        "text": "No, I'm afraid you wouldn't.\nWe're not armed. You may relax.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/34-1.htm"
+      ]
+    },
+    {
+      "id": "S07E30-I-796",
+      "episodeId": "S07E30",
+      "title": "The Day of the Doctor (Special)",
+      "subtitleFile": "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt",
+      "cue": 796,
+      "start": "00:55:44,842",
+      "end": "00:55:49,638",
+      "currentArabic": "سأجعلك تفعلين الصواب.",
+      "proposedArabic": "سأجعلكما تفعلان الصواب.",
+      "speaker": "The Eleventh Doctor",
+      "recipientOrReferent": "Kate or both Kates",
+      "explanation": "The Doctor may be replying specifically to Kate before a different incarnation explicitly tells both Kates to stop the countdown.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E30_the_day_of_the_doctor_special.srt",
+        "cue": 835,
+        "text": "I'm going to make you get it right.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/34-1.htm"
+      ]
+    },
+    {
+      "id": "S07E30-I-806",
+      "episodeId": "S07E30",
+      "title": "The Day of the Doctor (Special)",
+      "subtitleFile": "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt",
+      "cue": 806,
+      "start": "00:56:25,966",
+      "end": "00:56:28,719",
+      "currentArabic": "ألغيا التفجير!",
+      "proposedArabic": "ألغ التفجير!",
+      "speaker": "Kate and her Zygon duplicate",
+      "recipientOrReferent": "The countdown system",
+      "explanation": "Both Kates give the same command simultaneously to the voice-activated system, which an earlier exchange addresses in the singular.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E30_the_day_of_the_doctor_special.srt",
+        "cue": 846,
+        "text": "BOTH: Cancel the detonation!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/34-1.htm"
+      ]
+    },
+    {
+      "id": "S07E30-I-823",
+      "episodeId": "S07E30",
+      "title": "The Day of the Doctor (Special)",
+      "subtitleFile": "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt",
+      "cue": 823,
+      "start": "00:58:14,783",
+      "end": "00:58:20,580",
+      "currentArabic": "انظر هناك. بشر وزايغون يعملون معًا بسلام.",
+      "proposedArabic": "انظري هناك. بشر وزايغون يعملون معًا بسلام.",
+      "speaker": "The War Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "The War Doctor asks Clara about his future regrets, then points out the people negotiating. Clara replies that she could tell from his eyes.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E30_the_day_of_the_doctor_special.srt",
+        "cue": 864,
+        "text": "Look over there. Humans and Zygons,\nworking together in peace.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/34-1.htm"
+      ]
+    },
+    {
+      "id": "S07E30-I-879",
+      "episodeId": "S07E30",
+      "title": "The Day of the Doctor (Special)",
+      "subtitleFile": "ar-improved/S07E17_the_day_of_the_doctor_special.improved.ar.srt",
+      "cue": 879,
+      "start": "01:02:52,519",
+      "end": "01:02:54,104",
+      "currentArabic": "ثمة شيء. أخبرني.",
+      "proposedArabic": "ثمة شيء. أخبريني.",
+      "speaker": "The Eleventh Doctor",
+      "recipientOrReferent": "Clara",
+      "explanation": "The Doctor notices Clara’s reaction and asks her what is wrong. Clara answers in the next cue.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E30_the_day_of_the_doctor_special.srt",
+        "cue": 922,
+        "text": "Something. Tell me.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/34-1.htm"
+      ]
+    }
+  ],
+  "validation": {
+    "syntax": "Passed.",
+    "productionCheck": "Passed with zero failures and warnings.",
+    "improvedArabic": "Passed with zero failures and warnings.",
+    "torrent": "Passed, eight accepted with zero warnings. Generated report saved under the batch backup.",
+    "scopedModeration": "1,259 cues, zero failures. All 1,106 existing advisories matched.",
+    "repositoryModeration": "52,672 Torchwood cues, zero failures and 44,402 existing advisories across 80 files.",
+    "gitWhitespace": "The batch passed the default diff check. The full diff passed the CRLF-aware check. The default full diff flags pre-existing CRLF lines.",
+    "cueVerification": "Production bytes matched staged approvals for all 11 edits. The Night of the Doctor matched its original hash. Cue segmentation, numbering, timing, BOM, UTF-8, line endings and BiDi controls verified.",
+    "warningEvidence": "Two Arabic source hashes refreshed. All existing warning evidence was preserved.",
+    "preservation": "Verified production hashes for all 108 previously completed files.",
+    "resume": "Three cache hits with no reviewed cue selected again."
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "backupId": "2026-12-05-arabic-pronouns-series-04-03",
+  "mappingHashes": {
+    "arabicImprovedSubtitles.json": "422124496b0f47e39f678bfd986834e9dbaf7a608b8cc33ff347ff3e8be2168e",
+    "arabicSubtitles.json": "31afd8d81275c26a5edb1d29ffbaae52efa54655c96ac8ec1c0b4a16e8e6341e",
+    "arabicSubtitleAlternatives.json": "8868a90489d8cb14080537e5902de586b452ef04aad1da4078f827345203b0da",
+    "contentLibrary.js": "03c5a907b0a075db3563017c99a77f33414bb06a8c51142467b99c3359499ce4",
+    "subtitleRegistry.js": "0b7b5da7136f48535b309b458b42143e979a1b4a678b474897aeddfa38c640ff",
+    "torchwoodArabicSubtitles.json": "57a69d5d0fa46748b7af93992bc38425c60b42ca8d7023d9d08b244f9395982f"
+  },
+  "originalHashes": {
+    "ar-improved/S04E06_the_doctors_daughter.improved.ar.srt": "dfe313af0dcc41585d87e07e2b578abdfa2094843318e4f7e68179ec557f92c0",
+    "ar-improved/S04E07_the_unicorn_and_the_wasp.improved.ar.srt": "80f1f1ce293f70e243ef7acde13a8408cae06b708f22e1272f306718cd8f7be4",
+    "ar-improved/S04E08_silence_in_the_library.improved.ar.srt": "dd74a9131a57527dcc7545c4b24df6597b889f3428795bbcd01c1503cc821d45"
+  },
+  "approved": [
+    {
+      "id": "S04E06-I-231",
+      "episodeId": "S04E06",
+      "file": "ar-improved/S04E06_the_doctors_daughter.improved.ar.srt",
+      "cue": 231,
+      "start": "00:15:51,826",
+      "end": "00:15:53,286",
+      "before": "-ماذا تريدني أن أفعل؟\n-ابق مكانك فقط.",
+      "after": "-ماذا تريدني أن أفعل؟\n-ابقي مكانك فقط.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E06-I-247",
+      "episodeId": "S04E06",
+      "file": "ar-improved/S04E06_the_doctors_daughter.improved.ar.srt",
+      "cue": 247,
+      "start": "00:16:48,216",
+      "end": "00:16:50,801",
+      "before": "-ماذا تفعل؟\n-لا بأس.",
+      "after": "-ماذا تفعلين؟\n-لا بأس.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E06-I-249",
+      "episodeId": "S04E06",
+      "file": "ar-improved/S04E06_the_doctors_daughter.improved.ar.srt",
+      "cue": 249,
+      "start": "00:17:00,978",
+      "end": "00:17:02,313",
+      "before": "تعالي إلى هنا.",
+      "after": "تعال إلى هنا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E06-I-250",
+      "episodeId": "S04E06",
+      "file": "ar-improved/S04E06_the_doctors_daughter.improved.ar.srt",
+      "cue": 250,
+      "start": "00:17:02,688",
+      "end": "00:17:06,275",
+      "before": "استمعي، ثم أخبريني\nإلى أين تنتمي.",
+      "after": "استمع، ثم أخبرني\nإلى أين تنتمي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E06-I-316",
+      "episodeId": "S04E06",
+      "file": "ar-improved/S04E06_the_doctors_daughter.improved.ar.srt",
+      "cue": 316,
+      "start": "00:23:09,638",
+      "end": "00:23:12,266",
+      "before": "لأنك، هل ترين؟\nالأرقام تتناقص.",
+      "after": "لأن الأرقام تتناقص،\nأترى؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E06-I-318",
+      "episodeId": "S04E06",
+      "file": "ar-improved/S04E06_the_doctors_daughter.improved.ar.srt",
+      "cue": 318,
+      "start": "00:23:16,770",
+      "end": "00:23:19,315",
+      "before": "تفكران دائمًا، كلاكما.\nمن أنتم؟",
+      "after": "تفكران دائمًا، كلاكما.\nمن أنتما؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E06-I-379",
+      "episodeId": "S04E06",
+      "file": "ar-improved/S04E06_the_doctors_daughter.improved.ar.srt",
+      "cue": 379,
+      "start": "00:28:47,809",
+      "end": "00:28:51,647",
+      "before": "إذن أنتم تسافرون معًا،\nلكن لستم معًا.",
+      "after": "إذن تسافران معًا،\nلكن لستما معًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E07-I-187",
+      "episodeId": "S04E07",
+      "file": "ar-improved/S04E07_the_unicorn_and_the_wasp.improved.ar.srt",
+      "cue": 187,
+      "start": "00:11:35,236",
+      "end": "00:11:39,073",
+      "before": "الرابعة والربع؟\nيا إلهي! دعيني أفكر.",
+      "after": "الرابعة والربع؟\nيا إلهي! دعني أفكر.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E07-I-542",
+      "episodeId": "S04E07",
+      "file": "ar-improved/S04E07_the_unicorn_and_the_wasp.improved.ar.srt",
+      "cue": 542,
+      "start": "00:35:49,397",
+      "end": "00:35:52,984",
+      "before": "لكن فكروا فقط. ليلة الخميس الماضي،\nماذا كنت تفعلين؟",
+      "after": "لكن فكري فقط. ليلة الخميس الماضي،\nماذا كنت تفعلين؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E07-I-679",
+      "episodeId": "S04E07",
+      "file": "ar-improved/S04E07_the_unicorn_and_the_wasp.improved.ar.srt",
+      "cue": 679,
+      "start": "00:45:41,781",
+      "end": "00:45:42,907",
+      "before": "اركضوا!",
+      "after": "اركضي!",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E08-I-121",
+      "episodeId": "S04E08",
+      "file": "ar-improved/S04E08_silence_in_the_library.improved.ar.srt",
+      "cue": 121,
+      "start": "00:09:03,668",
+      "end": "00:09:08,131",
+      "before": "آه، مرحبًا!\nآسف لأننا اقتحمنا عليكم هكذا.",
+      "after": "آه، مرحبًا!\nآسف لأننا اقتحمنا عليك هكذا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E08-I-193",
+      "episodeId": "S04E08",
+      "file": "ar-improved/S04E08_silence_in_the_library.improved.ar.srt",
+      "cue": 193,
+      "start": "00:13:30,893",
+      "end": "00:13:33,062",
+      "before": "دخلتم من الباب الشمالي؟\nكيف كان؟ هل الضرر كبير؟",
+      "after": "دخلتما من الباب الشمالي؟\nكيف كان؟ هل الضرر كبير؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E08-I-195",
+      "episodeId": "S04E08",
+      "file": "ar-improved/S04E08_silence_in_the_library.improved.ar.srt",
+      "cue": 195,
+      "start": "00:13:35,565",
+      "end": "00:13:37,859",
+      "before": "فقط... انتظري. هل قلت بعثة؟",
+      "after": "فقط... انتظر. هل قلت بعثة؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E08-I-266",
+      "episodeId": "S04E08",
+      "file": "ar-improved/S04E08_silence_in_the_library.improved.ar.srt",
+      "cue": 266,
+      "start": "00:17:27,463",
+      "end": "00:17:30,675",
+      "before": "ثق بي. أمضيت للتو أربعة أيام\nعلى سفينة مع تلك المرأة. إنها...",
+      "after": "ثقي بي. أمضيت للتو أربعة أيام\nعلى سفينة مع تلك المرأة. إنها...",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E08-I-382",
+      "episodeId": "S04E08",
+      "file": "ar-improved/S04E08_silence_in_the_library.improved.ar.srt",
+      "cue": 382,
+      "start": "00:28:16,778",
+      "end": "00:28:20,032",
+      "before": "-مرحبًا؟\n-آه، أنا آسف للجميع.",
+      "after": "-مرحبًا؟\n-آه، أنا آسفة للجميع.",
+      "decision": "approved"
+    },
+    {
+      "id": "S04E08-I-514",
+      "episodeId": "S04E08",
+      "file": "ar-improved/S04E08_silence_in_the_library.improved.ar.srt",
+      "cue": 514,
+      "start": "00:36:31,106",
+      "end": "00:36:34,067",
+      "before": "أنا آسفة. أنا آسفة جدًا جدًا.",
+      "after": "أنا آسف. أنا آسف جدًا جدًا.",
+      "decision": "approved"
+    }
+  ]
+}

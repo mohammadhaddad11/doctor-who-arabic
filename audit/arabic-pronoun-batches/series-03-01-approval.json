@@ -1,0 +1,227 @@
+{
+  "backupId": "2026-12-05-arabic-pronouns-series-03-01",
+  "mappingHashes": {
+    "arabicImprovedSubtitles.json": "422124496b0f47e39f678bfd986834e9dbaf7a608b8cc33ff347ff3e8be2168e",
+    "arabicSubtitles.json": "31afd8d81275c26a5edb1d29ffbaae52efa54655c96ac8ec1c0b4a16e8e6341e",
+    "arabicSubtitleAlternatives.json": "8868a90489d8cb14080537e5902de586b452ef04aad1da4078f827345203b0da",
+    "contentLibrary.js": "03c5a907b0a075db3563017c99a77f33414bb06a8c51142467b99c3359499ce4",
+    "subtitleRegistry.js": "0b7b5da7136f48535b309b458b42143e979a1b4a678b474897aeddfa38c640ff",
+    "torchwoodArabicSubtitles.json": "57a69d5d0fa46748b7af93992bc38425c60b42ca8d7023d9d08b244f9395982f"
+  },
+  "originalHashes": {
+    "ar-improved/S03E01_smith_and_jones.improved.ar.srt": "169d6b0d05263440afdfb14a25c7bdc7b2f9fc012c3921b2d82f0952480451cf",
+    "ar-improved/S03E02_the_shakespeare_code.improved.ar.srt": "fd908c9370809037602a796ebae6f96cc34f4638e31d3dfeb51d5dba2a018d3b",
+    "ar-improved/S03E03_gridlock.improved.ar.srt": "c477a7132b97d8fb78ba953069380cb556036fc112a65c36ddd8b57f03d99e5f"
+  },
+  "approved": [
+    {
+      "id": "S03E01-I-188",
+      "episodeId": "S03E01",
+      "file": "ar-improved/S03E01_smith_and_jones.improved.ar.srt",
+      "cue": 188,
+      "start": "00:13:15,253",
+      "end": "00:13:16,879",
+      "before": "انتبهوا! اسألوه بأنفسكم.",
+      "after": "انتبهي! اسأليه بنفسك.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E01-I-599",
+      "episodeId": "S03E01",
+      "file": "ar-improved/S03E01_smith_and_jones.improved.ar.srt",
+      "cue": 599,
+      "start": "00:43:56,634",
+      "end": "00:43:59,053",
+      "before": "حسناً، أنتِ من قبّلتِني.",
+      "after": "حسناً، أنت من قبّلني.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E02-I-253",
+      "episodeId": "S03E02",
+      "file": "ar-improved/S03E02_the_shakespeare_code.improved.ar.srt",
+      "cue": 253,
+      "start": "00:16:54,597",
+      "end": "00:16:56,933",
+      "before": "آسف، لا توجد مساحة كبيرة.",
+      "after": "آسفة، لا توجد مساحة كبيرة.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E02-I-710",
+      "episodeId": "S03E02",
+      "file": "ar-improved/S03E02_the_shakespeare_code.improved.ar.srt",
+      "cue": 710,
+      "start": "00:46:14,897",
+      "end": "00:46:16,857",
+      "before": "يجب أن تتركوها!",
+      "after": "يجب أن تتركاها!",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E02-I-714",
+      "episodeId": "S03E02",
+      "file": "ar-improved/S03E02_the_shakespeare_code.improved.ar.srt",
+      "cue": 714,
+      "start": "00:46:25,199",
+      "end": "00:46:26,701",
+      "before": "كم تريد من النسيان؟",
+      "after": "كم تريدين من النسيان؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E03-I-82",
+      "episodeId": "S03E03",
+      "file": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 82,
+      "start": "00:05:17,609",
+      "end": "00:05:20,487",
+      "before": "تعال إلى هنا، نعم.\nوماذا أحضر لك يا حبيبي؟",
+      "after": "تعالي إلى هنا، نعم.\nوماذا أحضر لك يا حبيبتي؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E03-I-83",
+      "episodeId": "S03E03",
+      "file": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 83,
+      "start": "00:05:20,612",
+      "end": "00:05:23,240",
+      "before": "- أريد شراء نسيان.\n- لدي نسيان يا عزيزي.",
+      "after": "- أريد شراء نسيان.\n- لدي نسيان يا عزيزتي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E03-I-84",
+      "episodeId": "S03E03",
+      "file": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 84,
+      "start": "00:05:23,323",
+      "end": "00:05:25,826",
+      "before": "أي درجة؟\nكم تريد من النسيان؟",
+      "after": "أي درجة؟\nكم تريدين من النسيان؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E03-I-87",
+      "episodeId": "S03E03",
+      "file": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 87,
+      "start": "00:05:32,165",
+      "end": "00:05:35,585",
+      "before": "جرب هذا. نسيان 43. ثمنه رصيدان.",
+      "after": "جرّبي هذا. نسيان 43. ثمنه رصيدان.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E03-I-88",
+      "episodeId": "S03E03",
+      "file": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 88,
+      "start": "00:05:35,669",
+      "end": "00:05:39,089",
+      "before": "آسف، لكن انتظر لحظة.\nماذا حدث لوالديك؟",
+      "after": "آسف، لكن انتظري لحظة.\nماذا حدث لوالديك؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E03-I-93",
+      "episodeId": "S03E03",
+      "file": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 93,
+      "start": "00:05:52,894",
+      "end": "00:05:54,604",
+      "before": "لا. لا، لا تفعل!",
+      "after": "لا. لا، لا تفعلي!",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E03-I-94",
+      "episodeId": "S03E03",
+      "file": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 94,
+      "start": "00:05:58,358",
+      "end": "00:06:01,278",
+      "before": "- آسف، ماذا كنت تقول؟\n- والداك.",
+      "after": "- آسفة، ماذا كنت تقول؟\n- والداك.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E03-I-98",
+      "episodeId": "S03E03",
+      "file": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 98,
+      "start": "00:06:08,952",
+      "end": "00:06:11,204",
+      "before": "آسف، لن أعطلكما.",
+      "after": "آسفة، لن أعطلكما.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E03-I-104",
+      "episodeId": "S03E03",
+      "file": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 104,
+      "start": "00:06:29,139",
+      "end": "00:06:31,933",
+      "before": "- لكن أولاً يجب أن تتركاها!\n- آسف.",
+      "after": "- لكن أولاً يجب أن تتركاها!\n- آسفة.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E03-I-106",
+      "episodeId": "S03E03",
+      "file": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 106,
+      "start": "00:06:46,656",
+      "end": "00:06:49,117",
+      "before": "- اتركني!\n- أعطها بعض النوم.",
+      "after": "- اتركني!\n- أعطيها بعض النوم.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E03-I-107",
+      "episodeId": "S03E03",
+      "file": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 107,
+      "start": "00:06:49,200",
+      "end": "00:06:51,036",
+      "before": "لا تجرؤ! لا تقرب ذلك مني.",
+      "after": "لا تجرئي! لا تقرّبي ذلك مني.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E03-I-148",
+      "episodeId": "S03E03",
+      "file": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 148,
+      "start": "00:09:18,058",
+      "end": "00:09:20,769",
+      "before": "أنا آسف. هذا ليس مسدساً حقيقياً.",
+      "after": "أنا آسفة. هذا ليس مسدساً حقيقياً.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E03-I-149",
+      "episodeId": "S03E03",
+      "file": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 149,
+      "start": "00:09:21,603",
+      "end": "00:09:25,148",
+      "before": "- هذا ما ستقوله طبعاً.\n- من أين يحصل المرء على مسدس هذه الأيام؟",
+      "after": "- هذا ما ستقولينه طبعاً.\n- من أين يحصل المرء على مسدس هذه الأيام؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E03-I-180",
+      "episodeId": "S03E03",
+      "file": "ar-improved/S03E03_gridlock.improved.ar.srt",
+      "cue": 180,
+      "start": "00:10:46,938",
+      "end": "00:10:49,774",
+      "before": "لا، آسفة، انتظر. ست سنوات؟",
+      "after": "لا، آسفة، مهلاً. ست سنوات؟",
+      "decision": "approved"
+    }
+  ]
+}

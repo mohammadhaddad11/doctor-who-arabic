@@ -1,0 +1,2645 @@
+{
+  "id": "series-05-05",
+  "date": "2026-12-06",
+  "type": "completed_targeted_correction",
+  "episodes": [
+    {
+      "episodeId": "S05E16",
+      "title": "The Big Bang",
+      "file": "ar-improved/S05E13_the_big_bang.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E16_the_big_bang.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/31-13.htm",
+      "transcriptAlignment": {
+        "low": 52,
+        "unmatched": 30,
+        "high": 446,
+        "medium": 226
+      },
+      "automaticCues": 754,
+      "contextualCues": 419,
+      "contextuallyReviewedCueRanges": [
+        [
+          3,
+          5
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          16,
+          16
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          23,
+          26
+        ],
+        [
+          30,
+          30
+        ],
+        [
+          33,
+          33
+        ],
+        [
+          37,
+          37
+        ],
+        [
+          39,
+          40
+        ],
+        [
+          42,
+          46
+        ],
+        [
+          49,
+          53
+        ],
+        [
+          55,
+          63
+        ],
+        [
+          66,
+          67
+        ],
+        [
+          69,
+          72
+        ],
+        [
+          74,
+          79
+        ],
+        [
+          81,
+          91
+        ],
+        [
+          93,
+          96
+        ],
+        [
+          101,
+          104
+        ],
+        [
+          107,
+          108
+        ],
+        [
+          110,
+          112
+        ],
+        [
+          114,
+          115
+        ],
+        [
+          117,
+          117
+        ],
+        [
+          119,
+          122
+        ],
+        [
+          124,
+          134
+        ],
+        [
+          136,
+          139
+        ],
+        [
+          141,
+          143
+        ],
+        [
+          145,
+          145
+        ],
+        [
+          147,
+          147
+        ],
+        [
+          159,
+          159
+        ],
+        [
+          162,
+          162
+        ],
+        [
+          166,
+          167
+        ],
+        [
+          170,
+          175
+        ],
+        [
+          177,
+          187
+        ],
+        [
+          190,
+          192
+        ],
+        [
+          211,
+          211
+        ],
+        [
+          214,
+          214
+        ],
+        [
+          217,
+          217
+        ],
+        [
+          219,
+          222
+        ],
+        [
+          224,
+          231
+        ],
+        [
+          233,
+          233
+        ],
+        [
+          237,
+          238
+        ],
+        [
+          240,
+          242
+        ],
+        [
+          245,
+          246
+        ],
+        [
+          248,
+          254
+        ],
+        [
+          256,
+          258
+        ],
+        [
+          261,
+          261
+        ],
+        [
+          263,
+          273
+        ],
+        [
+          275,
+          276
+        ],
+        [
+          278,
+          283
+        ],
+        [
+          286,
+          286
+        ],
+        [
+          299,
+          299
+        ],
+        [
+          301,
+          301
+        ],
+        [
+          307,
+          307
+        ],
+        [
+          314,
+          316
+        ],
+        [
+          319,
+          328
+        ],
+        [
+          333,
+          333
+        ],
+        [
+          335,
+          338
+        ],
+        [
+          343,
+          344
+        ],
+        [
+          347,
+          347
+        ],
+        [
+          351,
+          351
+        ],
+        [
+          353,
+          353
+        ],
+        [
+          359,
+          359
+        ],
+        [
+          361,
+          361
+        ],
+        [
+          366,
+          366
+        ],
+        [
+          372,
+          372
+        ],
+        [
+          375,
+          375
+        ],
+        [
+          378,
+          378
+        ],
+        [
+          380,
+          387
+        ],
+        [
+          389,
+          396
+        ],
+        [
+          398,
+          398
+        ],
+        [
+          401,
+          401
+        ],
+        [
+          403,
+          406
+        ],
+        [
+          408,
+          412
+        ],
+        [
+          414,
+          416
+        ],
+        [
+          418,
+          421
+        ],
+        [
+          438,
+          438
+        ],
+        [
+          443,
+          443
+        ],
+        [
+          449,
+          449
+        ],
+        [
+          457,
+          461
+        ],
+        [
+          463,
+          467
+        ],
+        [
+          469,
+          469
+        ],
+        [
+          471,
+          472
+        ],
+        [
+          474,
+          475
+        ],
+        [
+          477,
+          477
+        ],
+        [
+          479,
+          482
+        ],
+        [
+          484,
+          486
+        ],
+        [
+          488,
+          488
+        ],
+        [
+          493,
+          494
+        ],
+        [
+          496,
+          502
+        ],
+        [
+          504,
+          505
+        ],
+        [
+          507,
+          508
+        ],
+        [
+          521,
+          521
+        ],
+        [
+          525,
+          525
+        ],
+        [
+          535,
+          535
+        ],
+        [
+          537,
+          546
+        ],
+        [
+          549,
+          551
+        ],
+        [
+          560,
+          560
+        ],
+        [
+          562,
+          562
+        ],
+        [
+          566,
+          571
+        ],
+        [
+          574,
+          575
+        ],
+        [
+          580,
+          584
+        ],
+        [
+          587,
+          595
+        ],
+        [
+          597,
+          599
+        ],
+        [
+          602,
+          605
+        ],
+        [
+          608,
+          609
+        ],
+        [
+          611,
+          613
+        ],
+        [
+          615,
+          616
+        ],
+        [
+          619,
+          619
+        ],
+        [
+          621,
+          629
+        ],
+        [
+          632,
+          638
+        ],
+        [
+          640,
+          645
+        ],
+        [
+          647,
+          647
+        ],
+        [
+          650,
+          650
+        ],
+        [
+          652,
+          652
+        ],
+        [
+          655,
+          657
+        ],
+        [
+          660,
+          662
+        ],
+        [
+          664,
+          673
+        ],
+        [
+          675,
+          675
+        ],
+        [
+          680,
+          680
+        ],
+        [
+          682,
+          683
+        ],
+        [
+          687,
+          687
+        ],
+        [
+          689,
+          689
+        ],
+        [
+          698,
+          698
+        ],
+        [
+          704,
+          704
+        ],
+        [
+          706,
+          707
+        ],
+        [
+          710,
+          712
+        ],
+        [
+          715,
+          717
+        ],
+        [
+          722,
+          724
+        ],
+        [
+          728,
+          733
+        ],
+        [
+          738,
+          744
+        ],
+        [
+          747,
+          749
+        ],
+        [
+          753,
+          753
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 10,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "6cc141aa412835949b2eccdc0eabd2429787e18a1d6e97a1b0169c3e4428e43c",
+      "currentSha256": "9aa82967d7d8a0f4d221259f44ee8bcb170aecccca421b1c1f40deaacc3a6d3c"
+    },
+    {
+      "episodeId": "S05E18",
+      "title": "A Christmas Carol (Special)",
+      "file": "ar-improved/S05E14_a_christmas_carol_special.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E18_a_christmas_carol_special.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/32-0.htm",
+      "transcriptAlignment": {
+        "high": 568,
+        "medium": 327,
+        "unmatched": 53,
+        "low": 62
+      },
+      "automaticCues": 1010,
+      "contextualCues": 412,
+      "contextuallyReviewedCueRanges": [
+        [
+          6,
+          6
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          15,
+          17
+        ],
+        [
+          19,
+          24
+        ],
+        [
+          26,
+          28
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          38,
+          38
+        ],
+        [
+          43,
+          43
+        ],
+        [
+          49,
+          49
+        ],
+        [
+          53,
+          53
+        ],
+        [
+          57,
+          57
+        ],
+        [
+          59,
+          61
+        ],
+        [
+          65,
+          66
+        ],
+        [
+          68,
+          78
+        ],
+        [
+          80,
+          80
+        ],
+        [
+          82,
+          85
+        ],
+        [
+          89,
+          90
+        ],
+        [
+          94,
+          94
+        ],
+        [
+          97,
+          97
+        ],
+        [
+          101,
+          101
+        ],
+        [
+          104,
+          105
+        ],
+        [
+          107,
+          107
+        ],
+        [
+          131,
+          131
+        ],
+        [
+          133,
+          133
+        ],
+        [
+          138,
+          138
+        ],
+        [
+          141,
+          141
+        ],
+        [
+          147,
+          147
+        ],
+        [
+          149,
+          149
+        ],
+        [
+          151,
+          151
+        ],
+        [
+          156,
+          157
+        ],
+        [
+          159,
+          160
+        ],
+        [
+          163,
+          163
+        ],
+        [
+          165,
+          165
+        ],
+        [
+          167,
+          169
+        ],
+        [
+          171,
+          171
+        ],
+        [
+          173,
+          173
+        ],
+        [
+          175,
+          175
+        ],
+        [
+          177,
+          179
+        ],
+        [
+          181,
+          181
+        ],
+        [
+          183,
+          185
+        ],
+        [
+          187,
+          188
+        ],
+        [
+          191,
+          192
+        ],
+        [
+          199,
+          199
+        ],
+        [
+          201,
+          203
+        ],
+        [
+          208,
+          208
+        ],
+        [
+          211,
+          212
+        ],
+        [
+          216,
+          216
+        ],
+        [
+          221,
+          221
+        ],
+        [
+          225,
+          227
+        ],
+        [
+          229,
+          229
+        ],
+        [
+          236,
+          236
+        ],
+        [
+          239,
+          239
+        ],
+        [
+          247,
+          247
+        ],
+        [
+          252,
+          254
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          262,
+          262
+        ],
+        [
+          266,
+          267
+        ],
+        [
+          269,
+          274
+        ],
+        [
+          278,
+          279
+        ],
+        [
+          281,
+          286
+        ],
+        [
+          292,
+          292
+        ],
+        [
+          294,
+          298
+        ],
+        [
+          303,
+          305
+        ],
+        [
+          308,
+          308
+        ],
+        [
+          312,
+          312
+        ],
+        [
+          315,
+          315
+        ],
+        [
+          318,
+          318
+        ],
+        [
+          322,
+          322
+        ],
+        [
+          328,
+          329
+        ],
+        [
+          333,
+          334
+        ],
+        [
+          346,
+          346
+        ],
+        [
+          349,
+          350
+        ],
+        [
+          358,
+          358
+        ],
+        [
+          368,
+          371
+        ],
+        [
+          377,
+          379
+        ],
+        [
+          388,
+          388
+        ],
+        [
+          397,
+          397
+        ],
+        [
+          402,
+          402
+        ],
+        [
+          410,
+          412
+        ],
+        [
+          414,
+          416
+        ],
+        [
+          418,
+          418
+        ],
+        [
+          421,
+          422
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          431,
+          432
+        ],
+        [
+          434,
+          434
+        ],
+        [
+          436,
+          438
+        ],
+        [
+          440,
+          442
+        ],
+        [
+          445,
+          445
+        ],
+        [
+          447,
+          447
+        ],
+        [
+          450,
+          455
+        ],
+        [
+          457,
+          457
+        ],
+        [
+          459,
+          459
+        ],
+        [
+          461,
+          461
+        ],
+        [
+          470,
+          470
+        ],
+        [
+          473,
+          473
+        ],
+        [
+          482,
+          482
+        ],
+        [
+          484,
+          488
+        ],
+        [
+          492,
+          494
+        ],
+        [
+          497,
+          502
+        ],
+        [
+          528,
+          528
+        ],
+        [
+          538,
+          538
+        ],
+        [
+          546,
+          547
+        ],
+        [
+          551,
+          553
+        ],
+        [
+          555,
+          559
+        ],
+        [
+          562,
+          568
+        ],
+        [
+          578,
+          578
+        ],
+        [
+          581,
+          582
+        ],
+        [
+          588,
+          588
+        ],
+        [
+          590,
+          593
+        ],
+        [
+          597,
+          600
+        ],
+        [
+          602,
+          602
+        ],
+        [
+          605,
+          605
+        ],
+        [
+          608,
+          611
+        ],
+        [
+          613,
+          614
+        ],
+        [
+          617,
+          619
+        ],
+        [
+          621,
+          625
+        ],
+        [
+          630,
+          630
+        ],
+        [
+          633,
+          633
+        ],
+        [
+          635,
+          635
+        ],
+        [
+          638,
+          638
+        ],
+        [
+          641,
+          641
+        ],
+        [
+          644,
+          644
+        ],
+        [
+          654,
+          654
+        ],
+        [
+          656,
+          657
+        ],
+        [
+          661,
+          664
+        ],
+        [
+          666,
+          667
+        ],
+        [
+          669,
+          677
+        ],
+        [
+          679,
+          679
+        ],
+        [
+          683,
+          683
+        ],
+        [
+          688,
+          690
+        ],
+        [
+          694,
+          696
+        ],
+        [
+          702,
+          702
+        ],
+        [
+          704,
+          706
+        ],
+        [
+          709,
+          709
+        ],
+        [
+          711,
+          711
+        ],
+        [
+          719,
+          719
+        ],
+        [
+          723,
+          723
+        ],
+        [
+          732,
+          732
+        ],
+        [
+          734,
+          734
+        ],
+        [
+          736,
+          736
+        ],
+        [
+          738,
+          738
+        ],
+        [
+          742,
+          742
+        ],
+        [
+          744,
+          744
+        ],
+        [
+          746,
+          747
+        ],
+        [
+          749,
+          752
+        ],
+        [
+          757,
+          757
+        ],
+        [
+          761,
+          761
+        ],
+        [
+          763,
+          764
+        ],
+        [
+          767,
+          769
+        ],
+        [
+          771,
+          775
+        ],
+        [
+          777,
+          777
+        ],
+        [
+          779,
+          781
+        ],
+        [
+          783,
+          783
+        ],
+        [
+          792,
+          793
+        ],
+        [
+          796,
+          799
+        ],
+        [
+          805,
+          807
+        ],
+        [
+          809,
+          809
+        ],
+        [
+          812,
+          812
+        ],
+        [
+          814,
+          814
+        ],
+        [
+          818,
+          819
+        ],
+        [
+          822,
+          823
+        ],
+        [
+          825,
+          826
+        ],
+        [
+          829,
+          829
+        ],
+        [
+          831,
+          832
+        ],
+        [
+          836,
+          836
+        ],
+        [
+          838,
+          838
+        ],
+        [
+          843,
+          843
+        ],
+        [
+          845,
+          846
+        ],
+        [
+          848,
+          853
+        ],
+        [
+          855,
+          856
+        ],
+        [
+          862,
+          862
+        ],
+        [
+          866,
+          866
+        ],
+        [
+          868,
+          868
+        ],
+        [
+          874,
+          877
+        ],
+        [
+          881,
+          881
+        ],
+        [
+          885,
+          886
+        ],
+        [
+          888,
+          888
+        ],
+        [
+          891,
+          891
+        ],
+        [
+          893,
+          894
+        ],
+        [
+          897,
+          898
+        ],
+        [
+          900,
+          901
+        ],
+        [
+          903,
+          904
+        ],
+        [
+          907,
+          911
+        ],
+        [
+          915,
+          915
+        ],
+        [
+          917,
+          919
+        ],
+        [
+          922,
+          923
+        ],
+        [
+          937,
+          937
+        ],
+        [
+          941,
+          941
+        ],
+        [
+          944,
+          944
+        ],
+        [
+          949,
+          950
+        ],
+        [
+          952,
+          952
+        ],
+        [
+          954,
+          962
+        ],
+        [
+          965,
+          972
+        ],
+        [
+          978,
+          980
+        ],
+        [
+          983,
+          983
+        ],
+        [
+          986,
+          987
+        ],
+        [
+          989,
+          989
+        ],
+        [
+          994,
+          994
+        ],
+        [
+          997,
+          997
+        ],
+        [
+          1004,
+          1004
+        ],
+        [
+          1009,
+          1009
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 8,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "20707d254a40b1183434014195e16ffa16e9769d4aa8cd9031d824fd0be1d153",
+      "currentSha256": "869175933196e85a21ba4cb2ff1b396bd9cf854569d3cb19f63e072aee059e39"
+    },
+    {
+      "episodeId": "S06E04",
+      "title": "The Impossible Astronaut",
+      "file": "ar-improved/S06E01_the_impossible_astronaut.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E04_the_impossible_astronaut.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/32-1.htm",
+      "transcriptAlignment": {
+        "high": 427,
+        "low": 33,
+        "medium": 273,
+        "unmatched": 27
+      },
+      "automaticCues": 760,
+      "contextualCues": 380,
+      "contextuallyReviewedCueRanges": [
+        [
+          17,
+          17
+        ],
+        [
+          20,
+          22
+        ],
+        [
+          24,
+          26
+        ],
+        [
+          30,
+          32
+        ],
+        [
+          34,
+          36
+        ],
+        [
+          38,
+          45
+        ],
+        [
+          51,
+          51
+        ],
+        [
+          55,
+          55
+        ],
+        [
+          58,
+          58
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          62,
+          64
+        ],
+        [
+          66,
+          75
+        ],
+        [
+          77,
+          78
+        ],
+        [
+          83,
+          85
+        ],
+        [
+          89,
+          90
+        ],
+        [
+          92,
+          92
+        ],
+        [
+          94,
+          95
+        ],
+        [
+          98,
+          99
+        ],
+        [
+          103,
+          103
+        ],
+        [
+          111,
+          111
+        ],
+        [
+          114,
+          116
+        ],
+        [
+          119,
+          119
+        ],
+        [
+          121,
+          121
+        ],
+        [
+          123,
+          123
+        ],
+        [
+          125,
+          125
+        ],
+        [
+          129,
+          130
+        ],
+        [
+          134,
+          134
+        ],
+        [
+          136,
+          140
+        ],
+        [
+          142,
+          143
+        ],
+        [
+          149,
+          149
+        ],
+        [
+          152,
+          152
+        ],
+        [
+          166,
+          185
+        ],
+        [
+          187,
+          188
+        ],
+        [
+          190,
+          193
+        ],
+        [
+          197,
+          197
+        ],
+        [
+          202,
+          204
+        ],
+        [
+          208,
+          208
+        ],
+        [
+          215,
+          218
+        ],
+        [
+          220,
+          223
+        ],
+        [
+          228,
+          228
+        ],
+        [
+          234,
+          234
+        ],
+        [
+          239,
+          241
+        ],
+        [
+          244,
+          244
+        ],
+        [
+          246,
+          246
+        ],
+        [
+          253,
+          253
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          262,
+          263
+        ],
+        [
+          265,
+          267
+        ],
+        [
+          269,
+          270
+        ],
+        [
+          272,
+          273
+        ],
+        [
+          275,
+          275
+        ],
+        [
+          277,
+          278
+        ],
+        [
+          280,
+          287
+        ],
+        [
+          289,
+          289
+        ],
+        [
+          291,
+          296
+        ],
+        [
+          298,
+          298
+        ],
+        [
+          308,
+          308
+        ],
+        [
+          310,
+          310
+        ],
+        [
+          314,
+          318
+        ],
+        [
+          320,
+          320
+        ],
+        [
+          322,
+          325
+        ],
+        [
+          328,
+          328
+        ],
+        [
+          331,
+          332
+        ],
+        [
+          334,
+          334
+        ],
+        [
+          339,
+          339
+        ],
+        [
+          349,
+          349
+        ],
+        [
+          357,
+          357
+        ],
+        [
+          360,
+          360
+        ],
+        [
+          363,
+          363
+        ],
+        [
+          370,
+          370
+        ],
+        [
+          373,
+          376
+        ],
+        [
+          378,
+          380
+        ],
+        [
+          386,
+          386
+        ],
+        [
+          404,
+          406
+        ],
+        [
+          409,
+          409
+        ],
+        [
+          415,
+          415
+        ],
+        [
+          417,
+          420
+        ],
+        [
+          422,
+          424
+        ],
+        [
+          426,
+          429
+        ],
+        [
+          431,
+          441
+        ],
+        [
+          445,
+          447
+        ],
+        [
+          450,
+          450
+        ],
+        [
+          452,
+          452
+        ],
+        [
+          455,
+          455
+        ],
+        [
+          461,
+          461
+        ],
+        [
+          466,
+          482
+        ],
+        [
+          486,
+          488
+        ],
+        [
+          490,
+          492
+        ],
+        [
+          494,
+          494
+        ],
+        [
+          496,
+          498
+        ],
+        [
+          500,
+          501
+        ],
+        [
+          503,
+          503
+        ],
+        [
+          505,
+          506
+        ],
+        [
+          508,
+          518
+        ],
+        [
+          520,
+          521
+        ],
+        [
+          523,
+          524
+        ],
+        [
+          529,
+          530
+        ],
+        [
+          537,
+          541
+        ],
+        [
+          543,
+          559
+        ],
+        [
+          561,
+          562
+        ],
+        [
+          564,
+          565
+        ],
+        [
+          567,
+          572
+        ],
+        [
+          583,
+          583
+        ],
+        [
+          603,
+          603
+        ],
+        [
+          607,
+          607
+        ],
+        [
+          610,
+          613
+        ],
+        [
+          615,
+          615
+        ],
+        [
+          618,
+          618
+        ],
+        [
+          635,
+          639
+        ],
+        [
+          641,
+          645
+        ],
+        [
+          647,
+          649
+        ],
+        [
+          652,
+          658
+        ],
+        [
+          663,
+          664
+        ],
+        [
+          667,
+          669
+        ],
+        [
+          672,
+          672
+        ],
+        [
+          674,
+          675
+        ],
+        [
+          677,
+          682
+        ],
+        [
+          685,
+          685
+        ],
+        [
+          689,
+          690
+        ],
+        [
+          692,
+          694
+        ],
+        [
+          696,
+          698
+        ],
+        [
+          704,
+          704
+        ],
+        [
+          713,
+          715
+        ],
+        [
+          717,
+          717
+        ],
+        [
+          720,
+          734
+        ],
+        [
+          736,
+          741
+        ],
+        [
+          743,
+          744
+        ],
+        [
+          746,
+          747
+        ],
+        [
+          749,
+          751
+        ],
+        [
+          753,
+          754
+        ],
+        [
+          759,
+          759
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 7,
+      "pendingVerificationIds": [
+        "S06E04-I-172",
+        "S06E04-I-266"
+      ],
+      "preCorrectionSha256": "5054f96cda801783cd0d6457c7bd3ad874d8a87b3cc77392c779ed03af11100c",
+      "currentSha256": "9afafd917b272cae5bf3088a22529f66ad6e21e58515e58dd6c1fe80afadf383"
+    }
+  ],
+  "approval": "audit/arabic-pronoun-batches/series-05-05-approval.json",
+  "backup": ".recovery-backups/2026-12-06-arabic-pronouns-series-05-05/original",
+  "reviewPacket": ".subtitle-audit-cache/pronoun-hybrid/project-017.json",
+  "targetedPacket": ".subtitle-audit-cache/pronoun-hybrid/project-017-targeted.json",
+  "expandedSceneCues": ".subtitle-audit-cache/pronoun-hybrid/project-017-scene-cues.json",
+  "findings": [
+    {
+      "id": "S05E16-I-23",
+      "episodeId": "S05E16",
+      "title": "The Big Bang",
+      "subtitleFile": "ar-improved/S05E13_the_big_bang.improved.ar.srt",
+      "cue": 23,
+      "start": "00:01:11,640",
+      "end": "00:01:16,040",
+      "currentArabic": "الكون كله لن يكون قد وُجد أبدًا! اسمعيني!",
+      "proposedArabic": "الكون كله لن يكون قد وُجد أبدًا! اسمعوني!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "The assembled alliance",
+      "explanation": "The opening recap repeats the Doctor's plea to the assembled alliance from The Pandorica Opens, where he addresses the group.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_the_big_bang.srt",
+        "cue": 23,
+        "text": "The whole universe will never\nhave existed! Listen to me!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-13.htm"
+      ]
+    },
+    {
+      "id": "S05E16-I-147",
+      "episodeId": "S05E16",
+      "title": "The Big Bang",
+      "subtitleFile": "ar-improved/S05E13_the_big_bang.improved.ar.srt",
+      "cue": 147,
+      "start": "00:13:22,840",
+      "end": "00:13:26,360",
+      "currentArabic": "المتحف الوطني، صحيح؟ كنت هنا مرة عندما كنت صغيرة...",
+      "proposedArabic": "المتحف الوطني، صحيح؟ كنت هنا مرة عندما كنت صغيرًا...",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy and Amelia Pond",
+      "explanation": "The Doctor starts describing his own previous visit before he realizes what has happened.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_the_big_bang.srt",
+        "cue": 152,
+        "text": "National Museum, right? I was here\nonce when I was a little...",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-13.htm"
+      ]
+    },
+    {
+      "id": "S05E16-I-315",
+      "episodeId": "S05E16",
+      "title": "The Big Bang",
+      "subtitleFile": "ar-improved/S05E13_the_big_bang.improved.ar.srt",
+      "cue": 315,
+      "start": "00:23:24,440",
+      "end": "00:23:25,880",
+      "currentArabic": "أنا آسفة يا حبيبي.",
+      "proposedArabic": "أنا آسفة يا حبيبتي.",
+      "speaker": "River Song",
+      "recipientOrReferent": "The TARDIS",
+      "explanation": "River is alone in the TARDIS, speaking to the ship as the same moment repeats. The original occurrence in The Pandorica Opens uses the same feminine address.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_the_big_bang.srt",
+        "cue": 323,
+        "text": "RIVER: I'm sorry, my love.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-13.htm"
+      ]
+    },
+    {
+      "id": "S05E16-I-321",
+      "episodeId": "S05E16",
+      "title": "The Big Bang",
+      "subtitleFile": "ar-improved/S05E13_the_big_bang.improved.ar.srt",
+      "cue": 321,
+      "start": "00:23:40,560",
+      "end": "00:23:41,800",
+      "currentArabic": "أنا آسفة يا حبيبي.",
+      "proposedArabic": "أنا آسفة يا حبيبتي.",
+      "speaker": "River Song",
+      "recipientOrReferent": "The TARDIS",
+      "explanation": "River is alone in the TARDIS, speaking to the ship as the same moment repeats. The original occurrence in The Pandorica Opens uses the same feminine address.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_the_big_bang.srt",
+        "cue": 329,
+        "text": "I'm sorry, my love.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-13.htm"
+      ]
+    },
+    {
+      "id": "S05E16-I-322",
+      "episodeId": "S05E16",
+      "title": "The Big Bang",
+      "subtitleFile": "ar-improved/S05E13_the_big_bang.improved.ar.srt",
+      "cue": 322,
+      "start": "00:23:41,880",
+      "end": "00:23:43,560",
+      "currentArabic": "أنا آسفة يا حبيبي.",
+      "proposedArabic": "أنا آسفة يا حبيبتي.",
+      "speaker": "River Song",
+      "recipientOrReferent": "The TARDIS",
+      "explanation": "River is alone in the TARDIS, speaking to the ship as the same moment repeats. The original occurrence in The Pandorica Opens uses the same feminine address.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_the_big_bang.srt",
+        "cue": 330,
+        "text": "I'm sorry, my love.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-13.htm"
+      ]
+    },
+    {
+      "id": "S05E16-I-323",
+      "episodeId": "S05E16",
+      "title": "The Big Bang",
+      "subtitleFile": "ar-improved/S05E13_the_big_bang.improved.ar.srt",
+      "cue": 323,
+      "start": "00:23:54,760",
+      "end": "00:23:56,280",
+      "currentArabic": "أنا آسفة يا حبيبي.",
+      "proposedArabic": "أنا آسفة يا حبيبتي.",
+      "speaker": "River Song",
+      "recipientOrReferent": "The TARDIS",
+      "explanation": "River is alone in the TARDIS, speaking to the ship as the same moment repeats. The original occurrence in The Pandorica Opens uses the same feminine address.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_the_big_bang.srt",
+        "cue": 331,
+        "text": "I'm sorry, my love.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-13.htm"
+      ]
+    },
+    {
+      "id": "S05E16-I-324",
+      "episodeId": "S05E16",
+      "title": "The Big Bang",
+      "subtitleFile": "ar-improved/S05E13_the_big_bang.improved.ar.srt",
+      "cue": 324,
+      "start": "00:24:06,680",
+      "end": "00:24:09,160",
+      "currentArabic": "أنا آسفة يا حبيبي.",
+      "proposedArabic": "أنا آسفة يا حبيبتي.",
+      "speaker": "River Song",
+      "recipientOrReferent": "The TARDIS",
+      "explanation": "River is alone in the TARDIS, speaking to the ship as the same moment repeats. The original occurrence in The Pandorica Opens uses the same feminine address.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_the_big_bang.srt",
+        "cue": 332,
+        "text": "I'm sorry, my love.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-13.htm"
+      ]
+    },
+    {
+      "id": "S05E16-I-325",
+      "episodeId": "S05E16",
+      "title": "The Big Bang",
+      "subtitleFile": "ar-improved/S05E13_the_big_bang.improved.ar.srt",
+      "cue": 325,
+      "start": "00:24:15,400",
+      "end": "00:24:17,440",
+      "currentArabic": "مرحبًا يا عزيزي. لقد عدت إلى البيت.",
+      "proposedArabic": "مرحبًا يا عزيزتي. لقد عدت إلى البيت.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "River Song",
+      "explanation": "The Doctor enters the loop and greets River, who immediately replies.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_the_big_bang.srt",
+        "cue": 333,
+        "text": "Hi, honey. I'm home.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-13.htm"
+      ]
+    },
+    {
+      "id": "S05E16-I-689",
+      "episodeId": "S05E16",
+      "title": "The Big Bang",
+      "subtitleFile": "ar-improved/S05E13_the_big_bang.improved.ar.srt",
+      "cue": 689,
+      "start": "00:48:58,240",
+      "end": "00:49:01,040",
+      "currentArabic": "أنا صديقة إيمي الخيالية.",
+      "proposedArabic": "أنا صديق إيمي الخيالي.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Wedding guests",
+      "explanation": "The Doctor introduces himself when he appears at Amy's wedding.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_the_big_bang.srt",
+        "cue": 715,
+        "text": "- I'm Amy's imaginary friend.\n- (GUESTS EXCLAIM)",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-13.htm"
+      ]
+    },
+    {
+      "id": "S05E16-I-707",
+      "episodeId": "S05E16",
+      "title": "The Big Bang",
+      "subtitleFile": "ar-improved/S05E13_the_big_bang.improved.ar.srt",
+      "cue": 707,
+      "start": "00:50:29,520",
+      "end": "00:50:30,760",
+      "currentArabic": "أنت أخبرني.",
+      "proposedArabic": "أنتِ أخبريني.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "River Song",
+      "explanation": "The Doctor responds to River's question about dancing at weddings. River replies with 'Spoilers.'",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E16_the_big_bang.srt",
+        "cue": 738,
+        "text": "You tell me.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-13.htm"
+      ]
+    },
+    {
+      "id": "S05E18-I-26",
+      "episodeId": "S05E18",
+      "title": "A Christmas Carol (Special)",
+      "subtitleFile": "ar-improved/S05E14_a_christmas_carol_special.improved.ar.srt",
+      "cue": 26,
+      "start": "00:01:16,840",
+      "end": "00:01:19,720",
+      "currentArabic": "آسفة، هل يعني هذا أنه آت، أم يعني أن عليّ تغيير المصباح؟",
+      "proposedArabic": "آسف، هل يعني هذا أنه آت، أم يعني أن عليّ تغيير المصباح؟",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "Rory asks Amy about the bulb. She replies that the Doctor always comes.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E18_a_christmas_carol_special.srt",
+        "cue": 27,
+        "text": "I'm sorry, does this mean he's coming or\ndoes it mean I need to change the bulb?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-0.htm"
+      ]
+    },
+    {
+      "id": "S05E18-I-30",
+      "episodeId": "S05E18",
+      "title": "A Christmas Carol (Special)",
+      "subtitleFile": "ar-improved/S05E14_a_christmas_carol_special.improved.ar.srt",
+      "cue": 30,
+      "start": "00:01:25,600",
+      "end": "00:01:27,920",
+      "currentArabic": "لا يوجد شيء نثبت عليه.\nأنا أطير عمياء.",
+      "proposedArabic": "لا يوجد شيء نثبت عليه.\nأنا أطير أعمى.",
+      "speaker": "Co-pilot",
+      "recipientOrReferent": "Flight crew",
+      "explanation": "The speaker transcript assigns both sentences to the co-pilot. The timed source labels the flying-blind line as a man.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E18_a_christmas_carol_special.srt",
+        "cue": 31,
+        "text": "MAN 1: There's nothing to lock on to.\nMAN 2: I'm flying blind.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-0.htm"
+      ]
+    },
+    {
+      "id": "S05E18-I-90",
+      "episodeId": "S05E18",
+      "title": "A Christmas Carol (Special)",
+      "subtitleFile": "ar-improved/S05E14_a_christmas_carol_special.improved.ar.srt",
+      "cue": 90,
+      "start": "00:05:25,520",
+      "end": "00:05:28,640",
+      "currentArabic": "اسمعي يا عزيزتي، لدينا بالفعل فائض في السكان.",
+      "proposedArabic": "اسمع يا عزيزي، لدينا بالفعل فائض في السكان.",
+      "speaker": "Kazran Sardick",
+      "recipientOrReferent": "The President",
+      "explanation": "The servant gives Sardick the telephone after identifying the President. Sardick already refers to the President as 'him' before taking the call.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E18_a_christmas_carol_special.srt",
+        "cue": 97,
+        "text": "Look, petal, we already have\na surplus population.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-0.htm"
+      ]
+    },
+    {
+      "id": "S05E18-I-188",
+      "episodeId": "S05E18",
+      "title": "A Christmas Carol (Special)",
+      "subtitleFile": "ar-improved/S05E14_a_christmas_carol_special.improved.ar.srt",
+      "cue": 188,
+      "start": "00:10:39,240",
+      "end": "00:10:40,640",
+      "currentArabic": "ما زلت عمياء!",
+      "proposedArabic": "ما زلت أعمى!",
+      "speaker": "Flight crew member",
+      "recipientOrReferent": "Flight crew",
+      "explanation": "The timed English labels the voice as MAN 1. It is a cockpit report about flying without visibility.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E18_a_christmas_carol_special.srt",
+        "cue": 202,
+        "text": "MAN 1: I'm still blind!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-0.htm"
+      ]
+    },
+    {
+      "id": "S05E18-I-617",
+      "episodeId": "S05E18",
+      "title": "A Christmas Carol (Special)",
+      "subtitleFile": "ar-improved/S05E14_a_christmas_carol_special.improved.ar.srt",
+      "cue": 617,
+      "start": "00:36:15,080",
+      "end": "00:36:17,320",
+      "currentArabic": "- لا أفهم.\n- لست متأكدًا أنني أفهم.",
+      "proposedArabic": "- لا أفهم.\n- لست متأكدة أنني أفهم.",
+      "speaker": "Abigail Pettigrew (second line)",
+      "recipientOrReferent": "Isabella and family",
+      "explanation": "Isabella says she does not understand. Abigail replies that she is not sure she does either.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E18_a_christmas_carol_special.srt",
+        "cue": 664,
+        "text": "-I don't understand.\n-I'm not sure I do.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-0.htm"
+      ]
+    },
+    {
+      "id": "S05E18-I-619",
+      "episodeId": "S05E18",
+      "title": "A Christmas Carol (Special)",
+      "subtitleFile": "ar-improved/S05E14_a_christmas_carol_special.improved.ar.srt",
+      "cue": 619,
+      "start": "00:36:19,640",
+      "end": "00:36:21,120",
+      "currentArabic": "لا تدعيني أراها.",
+      "proposedArabic": "لا تدعني أراها.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Ben",
+      "explanation": "The Doctor performs the card trick for the youngest boy and tells him to conceal his card.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E18_a_christmas_carol_special.srt",
+        "cue": 666,
+        "text": "Don't let me see it.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-0.htm"
+      ]
+    },
+    {
+      "id": "S05E18-I-630",
+      "episodeId": "S05E18",
+      "title": "A Christmas Carol (Special)",
+      "subtitleFile": "ar-improved/S05E14_a_christmas_carol_special.improved.ar.srt",
+      "cue": 630,
+      "start": "00:36:43,920",
+      "end": "00:36:45,680",
+      "currentArabic": "هل أنت متأكدة؟\nلأنني بارع جدًا في خدع البطاقات.",
+      "proposedArabic": "هل أنت متأكد؟\nلأنني بارع جدًا في خدع البطاقات.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Ben",
+      "explanation": "The Doctor asks Ben after the boy rejects his guess of the three of clubs.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E18_a_christmas_carol_special.srt",
+        "cue": 677,
+        "text": "You sure?\nBecause I'm very good at card tricks.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-0.htm"
+      ]
+    },
+    {
+      "id": "S05E18-I-633",
+      "episodeId": "S05E18",
+      "title": "A Christmas Carol (Special)",
+      "subtitleFile": "ar-improved/S05E14_a_christmas_carol_special.improved.ar.srt",
+      "cue": 633,
+      "start": "00:36:50,400",
+      "end": "00:36:53,160",
+      "currentArabic": "- لا.\n- مهلاً، توقفي، تفعلينها خطأ.",
+      "proposedArabic": "- لا.\n- مهلاً، توقف، تفعلها خطأ.",
+      "speaker": "Ben and the Doctor",
+      "recipientOrReferent": "Ben (second line)",
+      "explanation": "Ben rejects the second guess. The Doctor tells the boy he is doing the trick wrong.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E18_a_christmas_carol_special.srt",
+        "cue": 680,
+        "text": "-No.\n-0i, stop it, you're doing it wrong.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-0.htm"
+      ]
+    },
+    {
+      "id": "S06E04-I-24",
+      "episodeId": "S06E04",
+      "title": "The Impossible Astronaut",
+      "subtitleFile": "ar-improved/S06E01_the_impossible_astronaut.improved.ar.srt",
+      "cue": 24,
+      "start": "00:01:19,000",
+      "end": "00:01:20,080",
+      "currentArabic": "هل تشاهدين هذا مجددًا؟",
+      "proposedArabic": "هل تشاهد هذا مجددًا؟",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "Rory Williams",
+      "explanation": "Amy asks Rory about the footage he is watching. He answers that he explained the jokes.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E04_the_impossible_astronaut.srt",
+        "cue": 28,
+        "text": "Are you watching this again?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-1.htm"
+      ]
+    },
+    {
+      "id": "S06E04-I-170",
+      "episodeId": "S06E04",
+      "title": "The Impossible Astronaut",
+      "subtitleFile": "ar-improved/S06E01_the_impossible_astronaut.improved.ar.srt",
+      "cue": 170,
+      "start": "00:11:16,600",
+      "end": "00:11:17,600",
+      "currentArabic": "آسفة، ماذا؟",
+      "proposedArabic": "آسف، ماذا؟",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "River Song",
+      "explanation": "Rory asks River to clarify what she means by four.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E04_the_impossible_astronaut.srt",
+        "cue": 181,
+        "text": "Sorry, what?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-1.htm"
+      ]
+    },
+    {
+      "id": "S06E04-I-172",
+      "episodeId": "S06E04",
+      "title": "The Impossible Astronaut",
+      "subtitleFile": "ar-improved/S06E01_the_impossible_astronaut.improved.ar.srt",
+      "cue": 172,
+      "start": "00:11:20,080",
+      "end": "00:11:22,800",
+      "currentArabic": "حصلتِ على 3، وكنت أنا 2، وكان السيد ديلاوير 4.",
+      "proposedArabic": null,
+      "speaker": "River Song",
+      "recipientOrReferent": "Amy Pond, Rory Williams, or both",
+      "explanation": "Amy opens invitation 3 earlier. Here River answers Rory's question with both Amy and Rory present. The turn alone cannot establish whether River redirects her gaze to Amy, addresses Rory, or means both.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E04_the_impossible_astronaut.srt",
+        "cue": 183,
+        "text": "You got 3, I was 2, Mr Delaware was 4.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-1.htm"
+      ]
+    },
+    {
+      "id": "S06E04-I-175",
+      "episodeId": "S06E04",
+      "title": "The Impossible Astronaut",
+      "subtitleFile": "ar-improved/S06E01_the_impossible_astronaut.improved.ar.srt",
+      "cue": 175,
+      "start": "00:11:26,240",
+      "end": "00:11:28,000",
+      "currentArabic": "ماذا، أتظن أنه دعا شخصًا آخر؟",
+      "proposedArabic": "ماذا، أتظنين أنه دعا شخصًا آخر؟",
+      "speaker": "Rory Williams",
+      "recipientOrReferent": "River Song",
+      "explanation": "Rory replies directly to River's question about the missing invitation. She confirms his inference.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E04_the_impossible_astronaut.srt",
+        "cue": 186,
+        "text": "What, you think he invited someone else?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-1.htm"
+      ]
+    },
+    {
+      "id": "S06E04-I-266",
+      "episodeId": "S06E04",
+      "title": "The Impossible Astronaut",
+      "subtitleFile": "ar-improved/S06E01_the_impossible_astronaut.improved.ar.srt",
+      "cue": 266,
+      "start": "00:15:37,600",
+      "end": "00:15:39,360",
+      "currentArabic": "ألا تريد أحيانًا أن تصفعه فقط؟",
+      "proposedArabic": null,
+      "speaker": "River Song",
+      "recipientOrReferent": "Amy Pond or the whole group",
+      "explanation": "Amy answers River immediately, but the Doctor has just addressed the whole group and River's aside does not establish whether she turns to Amy or speaks to everyone.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E04_the_impossible_astronaut.srt",
+        "cue": 277,
+        "text": "Couldn't you just slap him sometimes?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-1.htm"
+      ]
+    },
+    {
+      "id": "S06E04-I-373",
+      "episodeId": "S06E04",
+      "title": "The Impossible Astronaut",
+      "subtitleFile": "ar-improved/S06E01_the_impossible_astronaut.improved.ar.srt",
+      "cue": 373,
+      "start": "00:21:07,560",
+      "end": "00:21:09,200",
+      "currentArabic": "أنا خائف يا سيد الرئيس.",
+      "proposedArabic": "أشعر بالخوف يا سيد الرئيس.",
+      "speaker": "The child caller",
+      "recipientOrReferent": "President Nixon",
+      "explanation": "The caller is a girl. The ungendered wording preserves the uncertainty in the next exchange, where Canton guesses a girl and Nixon guesses a boy.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E04_the_impossible_astronaut.srt",
+        "cue": 385,
+        "text": "I'm scared, Mr President.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-1.htm"
+      ]
+    },
+    {
+      "id": "S06E04-I-374",
+      "episodeId": "S06E04",
+      "title": "The Impossible Astronaut",
+      "subtitleFile": "ar-improved/S06E01_the_impossible_astronaut.improved.ar.srt",
+      "cue": 374,
+      "start": "00:21:10,040",
+      "end": "00:21:11,680",
+      "currentArabic": "أنا خائف من رجل الفضاء.",
+      "proposedArabic": "أخاف من رجل الفضاء.",
+      "speaker": "The child caller",
+      "recipientOrReferent": "President Nixon",
+      "explanation": "The same girl explains what scares her. The wording uses an ungendered first-person verb before the characters discuss the caller's identity.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E04_the_impossible_astronaut.srt",
+        "cue": 386,
+        "text": "I'm scared of the spaceman.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-1.htm"
+      ]
+    },
+    {
+      "id": "S06E04-I-376",
+      "episodeId": "S06E04",
+      "title": "The Impossible Astronaut",
+      "subtitleFile": "ar-improved/S06E01_the_impossible_astronaut.improved.ar.srt",
+      "cue": 376,
+      "start": "00:21:13,480",
+      "end": "00:21:15,080",
+      "currentArabic": "كيف تتأكدين؟",
+      "proposedArabic": "كيف تتأكد؟",
+      "speaker": "Canton Everett Delaware III",
+      "recipientOrReferent": "President Nixon",
+      "explanation": "Canton questions Nixon immediately after Nixon guesses that the caller is a boy.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E04_the_impossible_astronaut.srt",
+        "cue": 388,
+        "text": "How can you be sure?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-1.htm"
+      ]
+    },
+    {
+      "id": "S06E04-I-607",
+      "episodeId": "S06E04",
+      "title": "The Impossible Astronaut",
+      "subtitleFile": "ar-improved/S06E01_the_impossible_astronaut.improved.ar.srt",
+      "cue": 607,
+      "start": "00:32:51,080",
+      "end": "00:32:52,880",
+      "currentArabic": "حسنًا، ماذا تسمونني؟",
+      "proposedArabic": "حسنًا، ماذا تسمينني؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The Doctor responds to Amy asking about cool aliens and asks how she would describe him. Amy replies that he is an alien.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E04_the_impossible_astronaut.srt",
+        "cue": 631,
+        "text": "Well, what would you call me?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/32-1.htm"
+      ]
+    }
+  ],
+  "validation": {
+    "syntax": "Passed.",
+    "productionCheck": "Passed with zero failures and warnings.",
+    "improvedArabic": "Passed with zero failures and warnings.",
+    "torrent": "Passed, eight accepted with zero warnings. Generated report saved under the batch backup.",
+    "scopedModeration": "2,524 cues, zero failures. The 2,085 existing advisories were identical before and after.",
+    "repositoryModeration": "52,672 Torchwood cues, zero failures and 44,402 existing advisories across 80 files.",
+    "gitWhitespace": "The batch passed the default diff check. The full diff passed the CRLF-aware check. The default full diff flags pre-existing CRLF lines.",
+    "cueVerification": "Production bytes matched staged approvals for all 25 edits. Cue segmentation, numbering, timing, BOM, UTF-8, line endings and BiDi controls verified.",
+    "warningEvidence": "Exactly three Arabic source hashes refreshed, with all existing warning evidence preserved.",
+    "preservation": "Verified production hashes for all 78 previously completed files.",
+    "resume": "Three post-correction cache hits with no reviewed cue selected again."
+  }
+}

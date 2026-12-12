@@ -1,0 +1,161 @@
+{
+  "backupId": "2026-12-05-arabic-pronouns-series-03-02",
+  "mappingHashes": {
+    "arabicImprovedSubtitles.json": "422124496b0f47e39f678bfd986834e9dbaf7a608b8cc33ff347ff3e8be2168e",
+    "arabicSubtitles.json": "31afd8d81275c26a5edb1d29ffbaae52efa54655c96ac8ec1c0b4a16e8e6341e",
+    "arabicSubtitleAlternatives.json": "8868a90489d8cb14080537e5902de586b452ef04aad1da4078f827345203b0da",
+    "contentLibrary.js": "03c5a907b0a075db3563017c99a77f33414bb06a8c51142467b99c3359499ce4",
+    "subtitleRegistry.js": "0b7b5da7136f48535b309b458b42143e979a1b4a678b474897aeddfa38c640ff",
+    "torchwoodArabicSubtitles.json": "57a69d5d0fa46748b7af93992bc38425c60b42ca8d7023d9d08b244f9395982f"
+  },
+  "originalHashes": {
+    "ar-improved/S03E04_daleks_in_manhattan.improved.ar.srt": "b8afff0608a86a2de775421c8c83d7407e4ff61bb159d81a5de0889c663fb3d4",
+    "ar-improved/S03E05_evolution_of_the_daleks.improved.ar.srt": "22f52f11e1c62295e1f34ffa283dc7a9ebc7cfd97e5bc286129ae61244971e89",
+    "ar-improved/S03E06_the_infinite_quest_animated_series.improved.ar.srt": "8fe552c35f57d8de441cc0581ab1ab93dc7ec41ce79eb4d61d1773c6f4c81555"
+  },
+  "approved": [
+    {
+      "id": "S03E04-I-5",
+      "episodeId": "S03E04",
+      "file": "ar-improved/S03E04_daleks_in_manhattan.improved.ar.srt",
+      "cue": 5,
+      "start": "00:00:29,488",
+      "end": "00:00:31,198",
+      "before": "عدني فقط\nبأن تأتي يوم الأحد، حسناً؟",
+      "after": "عديني فقط\nبأن تأتي يوم الأحد، حسناً؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E04-I-7",
+      "episodeId": "S03E04",
+      "file": "ar-improved/S03E04_daleks_in_manhattan.improved.ar.srt",
+      "cue": 7,
+      "start": "00:00:33,575",
+      "end": "00:00:35,327",
+      "before": "ماذا لو لم تعجب بها؟",
+      "after": "ماذا لو لم تعجب بي؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E04-I-13",
+      "episodeId": "S03E04",
+      "file": "ar-improved/S03E04_daleks_in_manhattan.improved.ar.srt",
+      "cue": 13,
+      "start": "00:00:57,140",
+      "end": "00:01:00,519",
+      "before": "- تالولا!\n- أنا قادمة! كف عن الصراخ!",
+      "after": "- تالولا!\n- أنا قادمة! كفّي عن الصراخ!",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E04-I-509",
+      "episodeId": "S03E04",
+      "file": "ar-improved/S03E04_daleks_in_manhattan.improved.ar.srt",
+      "cue": 509,
+      "start": "00:39:44,799",
+      "end": "00:39:48,553",
+      "before": "- هل تعرف أين هي؟\n- ابقَ بعيداً! لا تنظر إليّ.",
+      "after": "- هل تعرف أين هي؟\n- ابقي بعيدةً! لا تنظري إليّ.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E05-I-669",
+      "episodeId": "S03E05",
+      "file": "ar-improved/S03E05_evolution_of_the_daleks.improved.ar.srt",
+      "cue": 669,
+      "start": "00:46:34,583",
+      "end": "00:46:37,044",
+      "before": "كنت أريد أن أقول إنني آسف.",
+      "after": "كنت أريد أن أقول إنني آسفة.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E06-I-149",
+      "episodeId": "S03E06",
+      "file": "ar-improved/S03E06_the_infinite_quest_animated_series.improved.ar.srt",
+      "cue": 149,
+      "start": "00:09:09,200",
+      "end": "00:09:13,360",
+      "before": "قد ترغبون أنتما الاثنان في التمسك جيداً.",
+      "after": "قد ترغبان أنتما الاثنان في التمسك جيداً.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E06-I-227",
+      "episodeId": "S03E06",
+      "file": "ar-improved/S03E06_the_infinite_quest_animated_series.improved.ar.srt",
+      "cue": 227,
+      "start": "00:13:57,760",
+      "end": "00:14:00,560",
+      "before": "لا. لستم كذلك. لا!",
+      "after": "لا. لستما كذلك؟ لا!",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E06-I-461",
+      "episodeId": "S03E06",
+      "file": "ar-improved/S03E06_the_infinite_quest_animated_series.improved.ar.srt",
+      "cue": 461,
+      "start": "00:28:25,120",
+      "end": "00:28:27,320",
+      "before": "ظننت أنك لن تصل أبداً!",
+      "after": "ظننت أنك لن تصلي أبداً!",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E06-I-705",
+      "episodeId": "S03E06",
+      "file": "ar-improved/S03E06_the_infinite_quest_animated_series.improved.ar.srt",
+      "cue": 705,
+      "start": "00:42:49,280",
+      "end": "00:42:53,320",
+      "before": "أمسكت بكِ! قلت\n\"لا أصدق هذا!\"",
+      "after": "أمسكت بك! قلت\n\"لا أصدق هذا!\"",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E06-I-708",
+      "episodeId": "S03E06",
+      "file": "ar-improved/S03E06_the_infinite_quest_animated_series.improved.ar.srt",
+      "cue": 708,
+      "start": "00:43:03,280",
+      "end": "00:43:05,360",
+      "before": "مرحباً بكِ.",
+      "after": "مرحباً بك.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E06-I-709",
+      "episodeId": "S03E06",
+      "file": "ar-improved/S03E06_the_infinite_quest_animated_series.improved.ar.srt",
+      "cue": 709,
+      "start": "00:43:05,360",
+      "end": "00:43:08,120",
+      "before": "أنتِ الحقيقية.",
+      "after": "أنت الحقيقي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E06-I-710",
+      "episodeId": "S03E06",
+      "file": "ar-improved/S03E06_the_infinite_quest_animated_series.improved.ar.srt",
+      "cue": 710,
+      "start": "00:43:08,120",
+      "end": "00:43:11,840",
+      "before": "ألن تسأل كيف وصلت إلى هنا؟\nوعن مغامراتي في فولاغ نوك؟",
+      "after": "ألن تسألي كيف وصلت إلى هنا؟\nوعن مغامراتي في فولاغ نوك؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S03E06-I-712",
+      "episodeId": "S03E06",
+      "file": "ar-improved/S03E06_the_infinite_quest_animated_series.improved.ar.srt",
+      "cue": 712,
+      "start": "00:43:15,960",
+      "end": "00:43:20,440",
+      "before": "لقد مرت ثلاث سنوات، كما تعلم.\nثلاث سنوات؟\nحسناً، سنتان وثلاثة أرباع.",
+      "after": "لقد مرت ثلاث سنوات، كما تعلمين.\nثلاث سنوات؟\nحسناً، سنتان وثلاثة أرباع.",
+      "decision": "approved"
+    }
+  ]
+}

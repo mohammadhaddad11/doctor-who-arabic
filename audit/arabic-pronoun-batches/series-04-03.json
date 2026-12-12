@@ -1,0 +1,1136 @@
+{
+  "id": "series-04-03",
+  "date": "2026-12-05",
+  "type": "completed_targeted_correction",
+  "episodes": [
+    {
+      "episodeId": "S04E06",
+      "title": "The Doctor's Daughter",
+      "file": "ar-improved/S04E06_the_doctors_daughter.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E06_the_doctors_daughter.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/30-6.htm",
+      "transcriptAlignment": {
+        "low": 36,
+        "high": 346,
+        "medium": 195,
+        "unmatched": 28
+      },
+      "automaticCues": 605,
+      "contextualCues": 226,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          13
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          24,
+          40
+        ],
+        [
+          51,
+          52
+        ],
+        [
+          55,
+          58
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          70,
+          70
+        ],
+        [
+          81,
+          81
+        ],
+        [
+          88,
+          88
+        ],
+        [
+          109,
+          109
+        ],
+        [
+          113,
+          114
+        ],
+        [
+          143,
+          143
+        ],
+        [
+          146,
+          146
+        ],
+        [
+          149,
+          149
+        ],
+        [
+          163,
+          163
+        ],
+        [
+          177,
+          177
+        ],
+        [
+          188,
+          188
+        ],
+        [
+          193,
+          210
+        ],
+        [
+          217,
+          221
+        ],
+        [
+          226,
+          233
+        ],
+        [
+          239,
+          258
+        ],
+        [
+          267,
+          267
+        ],
+        [
+          270,
+          270
+        ],
+        [
+          284,
+          284
+        ],
+        [
+          289,
+          289
+        ],
+        [
+          304,
+          304
+        ],
+        [
+          309,
+          332
+        ],
+        [
+          337,
+          361
+        ],
+        [
+          369,
+          387
+        ],
+        [
+          393,
+          393
+        ],
+        [
+          401,
+          401
+        ],
+        [
+          404,
+          404
+        ],
+        [
+          415,
+          415
+        ],
+        [
+          455,
+          456
+        ],
+        [
+          473,
+          473
+        ],
+        [
+          483,
+          483
+        ],
+        [
+          490,
+          490
+        ],
+        [
+          509,
+          509
+        ],
+        [
+          531,
+          549
+        ],
+        [
+          554,
+          554
+        ],
+        [
+          571,
+          571
+        ],
+        [
+          578,
+          578
+        ],
+        [
+          585,
+          587
+        ],
+        [
+          590,
+          605
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 7,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "dfe313af0dcc41585d87e07e2b578abdfa2094843318e4f7e68179ec557f92c0",
+      "currentSha256": "b5136d7135b3d848423d4ff6410624f75a5630a6917aef7d7aba7f4bc7774c94"
+    },
+    {
+      "episodeId": "S04E07",
+      "title": "The Unicorn and the Wasp",
+      "file": "ar-improved/S04E07_the_unicorn_and_the_wasp.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E07_the_unicorn_and_the_wasp.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/30-7.htm",
+      "transcriptAlignment": {
+        "high": 433,
+        "low": 40,
+        "medium": 195,
+        "unmatched": 19
+      },
+      "automaticCues": 687,
+      "contextualCues": 202,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          12
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          36,
+          36
+        ],
+        [
+          54,
+          54
+        ],
+        [
+          74,
+          93
+        ],
+        [
+          97,
+          97
+        ],
+        [
+          121,
+          128
+        ],
+        [
+          146,
+          146
+        ],
+        [
+          150,
+          166
+        ],
+        [
+          171,
+          172
+        ],
+        [
+          179,
+          179
+        ],
+        [
+          185,
+          191
+        ],
+        [
+          195,
+          197
+        ],
+        [
+          201,
+          202
+        ],
+        [
+          216,
+          216
+        ],
+        [
+          220,
+          220
+        ],
+        [
+          240,
+          240
+        ],
+        [
+          242,
+          242
+        ],
+        [
+          248,
+          248
+        ],
+        [
+          251,
+          252
+        ],
+        [
+          255,
+          255
+        ],
+        [
+          280,
+          280
+        ],
+        [
+          286,
+          286
+        ],
+        [
+          288,
+          288
+        ],
+        [
+          292,
+          292
+        ],
+        [
+          295,
+          295
+        ],
+        [
+          299,
+          299
+        ],
+        [
+          304,
+          305
+        ],
+        [
+          312,
+          312
+        ],
+        [
+          314,
+          315
+        ],
+        [
+          321,
+          321
+        ],
+        [
+          345,
+          345
+        ],
+        [
+          359,
+          359
+        ],
+        [
+          369,
+          369
+        ],
+        [
+          392,
+          392
+        ],
+        [
+          407,
+          424
+        ],
+        [
+          431,
+          431
+        ],
+        [
+          433,
+          433
+        ],
+        [
+          444,
+          444
+        ],
+        [
+          447,
+          447
+        ],
+        [
+          451,
+          451
+        ],
+        [
+          457,
+          457
+        ],
+        [
+          468,
+          469
+        ],
+        [
+          483,
+          484
+        ],
+        [
+          486,
+          486
+        ],
+        [
+          494,
+          494
+        ],
+        [
+          506,
+          506
+        ],
+        [
+          521,
+          521
+        ],
+        [
+          528,
+          554
+        ],
+        [
+          557,
+          557
+        ],
+        [
+          593,
+          593
+        ],
+        [
+          595,
+          595
+        ],
+        [
+          610,
+          611
+        ],
+        [
+          622,
+          622
+        ],
+        [
+          652,
+          674
+        ],
+        [
+          676,
+          687
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 3,
+      "pendingVerificationIds": [
+        "S04E07-I-122"
+      ],
+      "preCorrectionSha256": "80f1f1ce293f70e243ef7acde13a8408cae06b708f22e1272f306718cd8f7be4",
+      "currentSha256": "a9b34c88d763fefef31940ebd9a578a488eaa8c72a607c814bce3a261058daec"
+    },
+    {
+      "episodeId": "S04E08",
+      "title": "Silence in the Library",
+      "file": "ar-improved/S04E08_silence_in_the_library.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E08_silence_in_the_library.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/30-8.htm",
+      "transcriptAlignment": {
+        "high": 356,
+        "medium": 227,
+        "unmatched": 17,
+        "low": 42
+      },
+      "automaticCues": 642,
+      "contextualCues": 258,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          12
+        ],
+        [
+          15,
+          26
+        ],
+        [
+          29,
+          29
+        ],
+        [
+          40,
+          40
+        ],
+        [
+          62,
+          62
+        ],
+        [
+          79,
+          79
+        ],
+        [
+          81,
+          81
+        ],
+        [
+          88,
+          88
+        ],
+        [
+          98,
+          126
+        ],
+        [
+          129,
+          129
+        ],
+        [
+          137,
+          138
+        ],
+        [
+          161,
+          162
+        ],
+        [
+          168,
+          168
+        ],
+        [
+          188,
+          215
+        ],
+        [
+          221,
+          221
+        ],
+        [
+          233,
+          234
+        ],
+        [
+          244,
+          244
+        ],
+        [
+          246,
+          271
+        ],
+        [
+          274,
+          274
+        ],
+        [
+          276,
+          276
+        ],
+        [
+          283,
+          284
+        ],
+        [
+          289,
+          289
+        ],
+        [
+          291,
+          291
+        ],
+        [
+          298,
+          298
+        ],
+        [
+          309,
+          310
+        ],
+        [
+          318,
+          318
+        ],
+        [
+          325,
+          325
+        ],
+        [
+          340,
+          340
+        ],
+        [
+          343,
+          343
+        ],
+        [
+          375,
+          402
+        ],
+        [
+          409,
+          409
+        ],
+        [
+          416,
+          416
+        ],
+        [
+          422,
+          423
+        ],
+        [
+          443,
+          443
+        ],
+        [
+          446,
+          446
+        ],
+        [
+          450,
+          450
+        ],
+        [
+          454,
+          454
+        ],
+        [
+          457,
+          458
+        ],
+        [
+          464,
+          464
+        ],
+        [
+          469,
+          469
+        ],
+        [
+          471,
+          471
+        ],
+        [
+          477,
+          480
+        ],
+        [
+          483,
+          483
+        ],
+        [
+          499,
+          520
+        ],
+        [
+          536,
+          552
+        ],
+        [
+          562,
+          562
+        ],
+        [
+          565,
+          566
+        ],
+        [
+          574,
+          574
+        ],
+        [
+          585,
+          605
+        ],
+        [
+          631,
+          642
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 6,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "dd74a9131a57527dcc7545c4b24df6597b889f3428795bbcd01c1503cc821d45",
+      "currentSha256": "32ac3e98b41228deb1ad4af51b7ca984caa8111fa1983581f7ddbef799d5bb5b"
+    }
+  ],
+  "approval": "audit/arabic-pronoun-batches/series-04-03-approval.json",
+  "backup": ".recovery-backups/2026-12-05-arabic-pronouns-series-04-03/original",
+  "reviewPacket": ".subtitle-audit-cache/pronoun-hybrid/project-008.json",
+  "targetedPacket": ".subtitle-audit-cache/pronoun-hybrid/project-008-targeted.json",
+  "expandedSceneCues": ".subtitle-audit-cache/pronoun-hybrid/project-008-scene-cues.json",
+  "findings": [
+    {
+      "id": "S04E06-I-231",
+      "episodeId": "S04E06",
+      "title": "The Doctor's Daughter",
+      "subtitleFile": "ar-improved/S04E06_the_doctors_daughter.improved.ar.srt",
+      "cue": 231,
+      "start": "00:15:51,826",
+      "end": "00:15:53,286",
+      "currentArabic": "-ماذا تريدني أن أفعل؟\n-ابق مكانك فقط.",
+      "proposedArabic": "-ماذا تريدني أن أفعل؟\n-ابقي مكانك فقط.",
+      "speaker": "The Doctor (second line)",
+      "recipientOrReferent": "Martha Jones",
+      "explanation": "Martha asks what to do over the phone. The Doctor tells her to stay with the Hath, then directly continues in cue 232.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_the_doctors_daughter.srt",
+        "cue": 257,
+        "text": "-What do you want me to do?\n-Just stay where you are.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-6.htm"
+      ]
+    },
+    {
+      "id": "S04E06-I-247",
+      "episodeId": "S04E06",
+      "title": "The Doctor's Daughter",
+      "subtitleFile": "ar-improved/S04E06_the_doctors_daughter.improved.ar.srt",
+      "cue": 247,
+      "start": "00:16:48,216",
+      "end": "00:16:50,801",
+      "currentArabic": "-ماذا تفعل؟\n-لا بأس.",
+      "proposedArabic": "-ماذا تفعلين؟\n-لا بأس.",
+      "speaker": "Jenny (first line)",
+      "recipientOrReferent": "Donna Noble",
+      "explanation": "Donna takes the stethoscope and starts listening to Jenny’s chest. Jenny asks Donna what she is doing.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_the_doctors_daughter.srt",
+        "cue": 274,
+        "text": "-What are you doing?\n-It's all right.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-6.htm"
+      ]
+    },
+    {
+      "id": "S04E06-I-249",
+      "episodeId": "S04E06",
+      "title": "The Doctor's Daughter",
+      "subtitleFile": "ar-improved/S04E06_the_doctors_daughter.improved.ar.srt",
+      "cue": 249,
+      "start": "00:17:00,978",
+      "end": "00:17:02,313",
+      "currentArabic": "تعالي إلى هنا.",
+      "proposedArabic": "تعال إلى هنا.",
+      "speaker": "Donna Noble",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "After listening to Jenny’s chest, Donna calls the Doctor over to listen for himself.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_the_doctors_daughter.srt",
+        "cue": 276,
+        "text": "Come here.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-6.htm"
+      ]
+    },
+    {
+      "id": "S04E06-I-250",
+      "episodeId": "S04E06",
+      "title": "The Doctor's Daughter",
+      "subtitleFile": "ar-improved/S04E06_the_doctors_daughter.improved.ar.srt",
+      "cue": 250,
+      "start": "00:17:02,688",
+      "end": "00:17:06,275",
+      "currentArabic": "استمعي، ثم أخبريني\nإلى أين تنتمي.",
+      "proposedArabic": "استمع، ثم أخبرني\nإلى أين تنتمي.",
+      "speaker": "Donna Noble",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Donna asks the Doctor where Jenny belongs after he listens. The Doctor answers that she has two hearts.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_the_doctors_daughter.srt",
+        "cue": 277,
+        "text": "Listen, and then tell me\nwhere she belongs.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-6.htm"
+      ]
+    },
+    {
+      "id": "S04E06-I-316",
+      "episodeId": "S04E06",
+      "title": "The Doctor's Daughter",
+      "subtitleFile": "ar-improved/S04E06_the_doctors_daughter.improved.ar.srt",
+      "cue": 316,
+      "start": "00:23:09,638",
+      "end": "00:23:12,266",
+      "currentArabic": "لأنك، هل ترين؟\nالأرقام تتناقص.",
+      "proposedArabic": "لأن الأرقام تتناقص،\nأترى؟",
+      "speaker": "Donna Noble",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "The Doctor suggests the numbers are catalogue markings. Donna responds and shows him they are counting down, while Jenny observes the exchange.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_the_doctors_daughter.srt",
+        "cue": 356,
+        "text": "'Cause, do you see?\nThe numbers are counting down.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-6.htm"
+      ]
+    },
+    {
+      "id": "S04E06-I-318",
+      "episodeId": "S04E06",
+      "title": "The Doctor's Daughter",
+      "subtitleFile": "ar-improved/S04E06_the_doctors_daughter.improved.ar.srt",
+      "cue": 318,
+      "start": "00:23:16,770",
+      "end": "00:23:19,315",
+      "currentArabic": "تفكران دائمًا، كلاكما.\nمن أنتم؟",
+      "proposedArabic": "تفكران دائمًا، كلاكما.\nمن أنتما؟",
+      "speaker": "Jenny",
+      "recipientOrReferent": "The Doctor and Donna Noble",
+      "explanation": "Jenny explicitly addresses both companions and asks who the two of them are.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_the_doctors_daughter.srt",
+        "cue": 358,
+        "text": "Always thinking, both of you.\nWho are you people?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-6.htm"
+      ]
+    },
+    {
+      "id": "S04E06-I-379",
+      "episodeId": "S04E06",
+      "title": "The Doctor's Daughter",
+      "subtitleFile": "ar-improved/S04E06_the_doctors_daughter.improved.ar.srt",
+      "cue": 379,
+      "start": "00:28:47,809",
+      "end": "00:28:51,647",
+      "currentArabic": "إذن أنتم تسافرون معًا،\nلكن لستم معًا.",
+      "proposedArabic": "إذن تسافران معًا،\nلكن لستما معًا.",
+      "speaker": "Jenny",
+      "recipientOrReferent": "The Doctor and Donna Noble",
+      "explanation": "Jenny asks about their travelling together without being a couple. Donna replies that the two are friends.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_the_doctors_daughter.srt",
+        "cue": 429,
+        "text": "So you travel together,\nbut you're not together.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-6.htm"
+      ]
+    },
+    {
+      "id": "S04E07-I-122",
+      "episodeId": "S04E07",
+      "title": "The Unicorn and the Wasp",
+      "subtitleFile": "ar-improved/S04E07_the_unicorn_and_the_wasp.improved.ar.srt",
+      "cue": 122,
+      "start": "00:08:07,862",
+      "end": "00:08:09,280",
+      "currentArabic": "دعيني أرى.\nابتعد عن طريقي.",
+      "proposedArabic": "دعوني أرى.\nابتعد عن طريقي.",
+      "speaker": "Lady Clemency Eddison (first line)",
+      "recipientOrReferent": "An individual at the doorway or the assembled guests",
+      "explanation": "The guests push into the library. The transcript does not establish whether Lady Eddison asks one person or the group to let her see.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E07_the_unicorn_and_the_wasp.srt",
+        "cue": 131,
+        "text": "EDDISON: Let me see.\nHUGH: Out of my way.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-7.htm"
+      ]
+    },
+    {
+      "id": "S04E07-I-187",
+      "episodeId": "S04E07",
+      "title": "The Unicorn and the Wasp",
+      "subtitleFile": "ar-improved/S04E07_the_unicorn_and_the_wasp.improved.ar.srt",
+      "cue": 187,
+      "start": "00:11:35,236",
+      "end": "00:11:39,073",
+      "currentArabic": "الرابعة والربع؟\nيا إلهي! دعيني أفكر.",
+      "proposedArabic": "الرابعة والربع؟\nيا إلهي! دعني أفكر.",
+      "speaker": "Colonel Curbishley",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "The Doctor asks the Colonel where he was at quarter past four. The Colonel asks the Doctor for a moment to think.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E07_the_unicorn_and_the_wasp.srt",
+        "cue": 197,
+        "text": "Quarter past four?\nDear me! Let me think.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-7.htm"
+      ]
+    },
+    {
+      "id": "S04E07-I-542",
+      "episodeId": "S04E07",
+      "title": "The Unicorn and the Wasp",
+      "subtitleFile": "ar-improved/S04E07_the_unicorn_and_the_wasp.improved.ar.srt",
+      "cue": 542,
+      "start": "00:35:49,397",
+      "end": "00:35:52,984",
+      "currentArabic": "لكن فكروا فقط. ليلة الخميس الماضي،\nماذا كنت تفعلين؟",
+      "proposedArabic": "لكن فكري فقط. ليلة الخميس الماضي،\nماذا كنت تفعلين؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Lady Clemency Eddison",
+      "explanation": "The question is directed to Lady Eddison. She tells him what she was doing in the library that night.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E07_the_unicorn_and_the_wasp.srt",
+        "cue": 571,
+        "text": "But just think. Last Thursday night,\nwhat were you doing?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-7.htm"
+      ]
+    },
+    {
+      "id": "S04E07-I-679",
+      "episodeId": "S04E07",
+      "title": "The Unicorn and the Wasp",
+      "subtitleFile": "ar-improved/S04E07_the_unicorn_and_the_wasp.improved.ar.srt",
+      "cue": 679,
+      "start": "00:45:41,781",
+      "end": "00:45:42,907",
+      "currentArabic": "اركضوا!",
+      "proposedArabic": "اركضي!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Donna Noble",
+      "explanation": "The preview uses the same standalone cry heard in Silence in the Library cue 113. Donna is the only person with the Doctor in the corridor.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E07_the_unicorn_and_the_wasp.srt",
+        "cue": 716,
+        "text": "Run!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-7.htm",
+        "https://www.chakoteya.net/DoctorWho/30-8.htm"
+      ]
+    },
+    {
+      "id": "S04E08-I-121",
+      "episodeId": "S04E08",
+      "title": "Silence in the Library",
+      "subtitleFile": "ar-improved/S04E08_silence_in_the_library.improved.ar.srt",
+      "cue": 121,
+      "start": "00:09:03,668",
+      "end": "00:09:08,131",
+      "currentArabic": "آه، مرحبًا!\nآسف لأننا اقتحمنا عليكم هكذا.",
+      "proposedArabic": "آه، مرحبًا!\nآسف لأننا اقتحمنا عليك هكذا.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "The unseen watcher behind the camera",
+      "explanation": "The episode repeats the exact opening intrusion and greeting from cue 19. The replay shows one girl watching through the camera.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_silence_in_the_library.srt",
+        "cue": 124,
+        "text": "Oh, hello!\nSorry to burst in on you like this.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-8.htm"
+      ]
+    },
+    {
+      "id": "S04E08-I-193",
+      "episodeId": "S04E08",
+      "title": "Silence in the Library",
+      "subtitleFile": "ar-improved/S04E08_silence_in_the_library.improved.ar.srt",
+      "cue": 193,
+      "start": "00:13:30,893",
+      "end": "00:13:33,062",
+      "currentArabic": "دخلتم من الباب الشمالي؟\nكيف كان؟ هل الضرر كبير؟",
+      "proposedArabic": "دخلتما من الباب الشمالي؟\nكيف كان؟ هل الضرر كبير؟",
+      "speaker": "River Song",
+      "recipientOrReferent": "The Doctor and Donna Noble",
+      "explanation": "River asks the two unexpected arrivals which door they used before asking about the damage.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_silence_in_the_library.srt",
+        "cue": 197,
+        "text": "You came through the north door?\nHow was that? Much damage?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-8.htm"
+      ]
+    },
+    {
+      "id": "S04E08-I-195",
+      "episodeId": "S04E08",
+      "title": "Silence in the Library",
+      "subtitleFile": "ar-improved/S04E08_silence_in_the_library.improved.ar.srt",
+      "cue": 195,
+      "start": "00:13:35,565",
+      "end": "00:13:37,859",
+      "currentArabic": "فقط... انتظري. هل قلت بعثة؟",
+      "proposedArabic": "فقط... انتظر. هل قلت بعثة؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Felman Lux",
+      "explanation": "Lux is the one who mentions an expedition. The Doctor interrupts to ask about it, and Lux immediately says he funded it.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_silence_in_the_library.srt",
+        "cue": 199,
+        "text": "Just...Hang on. Did you say expedition?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-8.htm"
+      ]
+    },
+    {
+      "id": "S04E08-I-266",
+      "episodeId": "S04E08",
+      "title": "Silence in the Library",
+      "subtitleFile": "ar-improved/S04E08_silence_in_the_library.improved.ar.srt",
+      "cue": 266,
+      "start": "00:17:27,463",
+      "end": "00:17:30,675",
+      "currentArabic": "ثق بي. أمضيت للتو أربعة أيام\nعلى سفينة مع تلك المرأة. إنها...",
+      "proposedArabic": "ثقي بي. أمضيت للتو أربعة أيام\nعلى سفينة مع تلك المرأة. إنها...",
+      "speaker": "Other Dave",
+      "recipientOrReferent": "Donna Noble",
+      "explanation": "Donna asks whether Evangelista can help. Other Dave replies directly to Donna before Anita joins in.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_silence_in_the_library.srt",
+        "cue": 271,
+        "text": "Trust me. I just spent four days\non a ship with that woman. She's a...",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-8.htm"
+      ]
+    },
+    {
+      "id": "S04E08-I-382",
+      "episodeId": "S04E08",
+      "title": "Silence in the Library",
+      "subtitleFile": "ar-improved/S04E08_silence_in_the_library.improved.ar.srt",
+      "cue": 382,
+      "start": "00:28:16,778",
+      "end": "00:28:20,032",
+      "currentArabic": "-مرحبًا؟\n-آه، أنا آسف للجميع.",
+      "proposedArabic": "-مرحبًا؟\n-آه، أنا آسفة للجميع.",
+      "speaker": "River Song (second line)",
+      "recipientOrReferent": "The assembled team",
+      "explanation": "River apologizes to the team as she explains that Evangelista’s communicator is echoing her final thoughts.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_silence_in_the_library.srt",
+        "cue": 396,
+        "text": "-EVANGELISTA: Hello?\n-Uh, I'm sorry, everyone.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-8.htm"
+      ]
+    },
+    {
+      "id": "S04E08-I-514",
+      "episodeId": "S04E08",
+      "title": "Silence in the Library",
+      "subtitleFile": "ar-improved/S04E08_silence_in_the_library.improved.ar.srt",
+      "cue": 514,
+      "start": "00:36:31,106",
+      "end": "00:36:34,067",
+      "currentArabic": "أنا آسفة. أنا آسفة جدًا جدًا.",
+      "proposedArabic": "أنا آسف. أنا آسف جدًا جدًا.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Proper Dave",
+      "explanation": "The Doctor apologizes to Proper Dave before telling him that he has two shadows.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_silence_in_the_library.srt",
+        "cue": 529,
+        "text": "I'm sorry. I'm so, so sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/30-8.htm"
+      ]
+    }
+  ],
+  "scanNote": "The regular scanner rejected the pre-existing start-time reversal between S04E06 cues 604 and 605. A batch-local read-only adapter used the existing byte parser for that file, asserted that this was the sole reversal, and retained the original cue order, text and timestamps. The timed English source remained on the strict parser. All three episodes still used the existing scanner and ranking functions.",
+  "validation": {
+    "syntax": "Passed.",
+    "productionCheck": "Passed with zero failures and warnings.",
+    "improvedArabic": "Passed with zero failures and warnings.",
+    "torrent": "Passed, eight accepted with zero warnings. Generated report saved under the batch backup.",
+    "scopedModeration": "1,934 cues. No new failures or warnings. The original and corrected S04E06 both report the same out-of-order start at cue 605. One pre-existing punctuation advisory cleared.",
+    "repositoryModeration": "52,672 Torchwood cues, zero failures and 44,402 existing advisories across 80 files.",
+    "gitWhitespace": "CRLF-aware full diff check passed. Default diff check flags pre-existing CRLF lines.",
+    "cueVerification": "Production bytes matched staged approvals for all 16 edits. Cue segmentation, numbering, timing, BOM, UTF-8, line endings and BiDi controls verified.",
+    "warningEvidence": "Exactly three Arabic source hashes refreshed, with all existing warning evidence preserved.",
+    "preservation": "Verified production hashes for all 51 previously completed files.",
+    "resume": "Three post-correction cache hits with no reviewed cue selected again."
+  }
+}

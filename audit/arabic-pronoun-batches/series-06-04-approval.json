@@ -1,0 +1,260 @@
+{
+  "backupId": "2026-12-06-arabic-pronouns-series-06-04",
+  "mappingHashes": {
+    "arabicImprovedSubtitles.json": "422124496b0f47e39f678bfd986834e9dbaf7a608b8cc33ff347ff3e8be2168e",
+    "arabicSubtitles.json": "31afd8d81275c26a5edb1d29ffbaae52efa54655c96ac8ec1c0b4a16e8e6341e",
+    "arabicSubtitleAlternatives.json": "8868a90489d8cb14080537e5902de586b452ef04aad1da4078f827345203b0da",
+    "contentLibrary.js": "03c5a907b0a075db3563017c99a77f33414bb06a8c51142467b99c3359499ce4",
+    "subtitleRegistry.js": "0b7b5da7136f48535b309b458b42143e979a1b4a678b474897aeddfa38c640ff",
+    "torchwoodArabicSubtitles.json": "57a69d5d0fa46748b7af93992bc38425c60b42ca8d7023d9d08b244f9395982f"
+  },
+  "originalHashes": {
+    "ar-improved/S06E11_the_god_complex.improved.ar.srt": "8d2297ea693d69b86c2d7d8ff66c4b6ea58fbe3224ddd18a0479dee7f37cc55d",
+    "ar-improved/S06E12_closing_time.improved.ar.srt": "c844ddc51b59a8df5d91188fd35876cba658a974884c6824258fa948f30506cc",
+    "ar-improved/S06E13_the_wedding_of_river_song.improved.ar.srt": "0a06bd4a50823adc4d75400ed65a2c9853ba46ca1d02d9ddb48a0748c7635698"
+  },
+  "approved": [
+    {
+      "id": "S06E21-I-20",
+      "episodeId": "S06E21",
+      "file": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 20,
+      "start": "00:03:08,760",
+      "end": "00:03:11,880",
+      "before": "الحرفية المستخدمة في ذلك.\nهل تتخيلين؟",
+      "after": "الحرفية المستخدمة في ذلك.\nهل تتخيلان؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E21-I-57",
+      "episodeId": "S06E21",
+      "file": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 57,
+      "start": "00:04:45,960",
+      "end": "00:04:48,560",
+      "before": "أفهم من نزعتكم المرضية\nإلى الاستسلام",
+      "after": "أفهم من نزعتك المرضية\nإلى الاستسلام",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E21-I-58",
+      "episodeId": "S06E21",
+      "file": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 58,
+      "start": "00:04:48,640",
+      "end": "00:04:49,760",
+      "before": "أنكم من تيفولي؟",
+      "after": "أنك من تيفولي؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E21-I-263",
+      "episodeId": "S06E21",
+      "file": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 263,
+      "start": "00:18:12,080",
+      "end": "00:18:14,640",
+      "before": "- آسفة.\n- حسنًا. سأضع ذلك تحت بند",
+      "after": "- آسف.\n- حسنًا. سأضع ذلك تحت بند",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E21-I-359",
+      "episodeId": "S06E21",
+      "file": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 359,
+      "start": "00:24:22,800",
+      "end": "00:24:26,080",
+      "before": "تأخذون أعمق مخاوف الناس\nوتضعونها في غرفة.",
+      "after": "تأخذ أعمق مخاوف الناس\nوتضعها في غرفة.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E21-I-398",
+      "episodeId": "S06E21",
+      "file": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 398,
+      "start": "00:27:20,600",
+      "end": "00:27:21,640",
+      "before": "ما كان ينبغي أن تفعل ذلك.",
+      "after": "ما كان ينبغي أن تفعلي ذلك.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E21-I-413",
+      "episodeId": "S06E21",
+      "file": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 413,
+      "start": "00:28:58,000",
+      "end": "00:29:00,600",
+      "before": "أتعرفين، كان هاوي يخضع لعلاج النطق.",
+      "after": "أتعرف، كان هاوي يخضع لعلاج النطق.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E21-I-415",
+      "episodeId": "S06E21",
+      "file": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 415,
+      "start": "00:29:04,920",
+      "end": "00:29:08,120",
+      "before": "يا له من إنجاز.\nأعني، هل تتخيلين؟",
+      "after": "يا له من إنجاز.\nأعني، هل تتخيل؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E21-I-454",
+      "episodeId": "S06E21",
+      "file": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 454,
+      "start": "00:32:26,040",
+      "end": "00:32:27,520",
+      "before": "وحينها ستضعين نفسك في طريقه.",
+      "after": "وحينها ستضع نفسك في طريقه.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E21-I-596",
+      "episodeId": "S06E21",
+      "file": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 596,
+      "start": "00:44:10,040",
+      "end": "00:44:13,200",
+      "before": "آه، أنت محق. لا يزال هناك\nالكثير من الأشياء في الخارج لنراها.",
+      "after": "آه، أنتِ محقة. لا يزال هناك\nالكثير من الأشياء في الخارج لنراها.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E21-I-597",
+      "episodeId": "S06E21",
+      "file": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 597,
+      "start": "00:44:13,280",
+      "end": "00:44:14,960",
+      "before": "أتعلم، هناك كوكب",
+      "after": "أتعلمين، هناك كوكب",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E21-I-607",
+      "episodeId": "S06E21",
+      "file": "ar-improved/S06E11_the_god_complex.improved.ar.srt",
+      "cue": 607,
+      "start": "00:45:27,520",
+      "end": "00:45:28,800",
+      "before": "اعتنِ به.",
+      "after": "اعتني به.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E23-I-301",
+      "episodeId": "S06E23",
+      "file": "ar-improved/S06E12_closing_time.improved.ar.srt",
+      "cue": 301,
+      "start": "00:14:43,200",
+      "end": "00:14:45,120",
+      "before": "هل تمانع إن سألتك بعض الأسئلة؟",
+      "after": "هل تمانعين إن سألتك بعض الأسئلة؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E23-I-352",
+      "episodeId": "S06E23",
+      "file": "ar-improved/S06E12_closing_time.improved.ar.srt",
+      "cue": 352,
+      "start": "00:16:43,200",
+      "end": "00:16:45,080",
+      "before": "آه! آسفة يا سيدتي.",
+      "after": "آه! آسف يا سيدتي.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E23-I-787",
+      "episodeId": "S06E23",
+      "file": "ar-improved/S06E12_closing_time.improved.ar.srt",
+      "cue": 787,
+      "start": "00:41:17,080",
+      "end": "00:41:21,000",
+      "before": "كنت مجرد طفلة، فظننت ربما\nأنه راعي بقر في طريقه إلى مبارزة.",
+      "after": "كنت مجرد طفل، فظننت ربما\nأنه راعي بقر في طريقه إلى مبارزة.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E25-I-231",
+      "episodeId": "S06E25",
+      "file": "ar-improved/S06E13_the_wedding_of_river_song.improved.ar.srt",
+      "cue": 231,
+      "start": "00:14:40,440",
+      "end": "00:14:42,520",
+      "before": "- مرحبًا؟\n- دكتور، أنا آسف جدًا.",
+      "after": "- مرحبًا؟\n- دكتور، أنا آسفة جدًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E25-I-373",
+      "episodeId": "S06E25",
+      "file": "ar-improved/S06E13_the_wedding_of_river_song.improved.ar.srt",
+      "cue": 373,
+      "start": "00:23:03,440",
+      "end": "00:23:06,320",
+      "before": "- لست متأكدة بشأن رقعة العين.\n- إنها ليست رقعة عين.",
+      "after": "- لست متأكدًا بشأن رقعة العين.\n- إنها ليست رقعة عين.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E25-I-447",
+      "episodeId": "S06E25",
+      "file": "ar-improved/S06E13_the_wedding_of_river_song.improved.ar.srt",
+      "cue": 447,
+      "start": "00:26:26,200",
+      "end": "00:26:28,240",
+      "before": "ثم الطوابق الأعلى.\nاجعلوا الجميع يفحصون.",
+      "after": "ثم الطوابق الأعلى.\nاجعلا الجميع يفحصون.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E25-I-499",
+      "episodeId": "S06E25",
+      "file": "ar-improved/S06E13_the_wedding_of_river_song.improved.ar.srt",
+      "cue": 499,
+      "start": "00:28:45,080",
+      "end": "00:28:46,880",
+      "before": "لا أحد يملك الوقت.\nلأنه ما دمت حية،",
+      "after": "لا أحد يملك الوقت.\nلأنني ما دمت حيًا،",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E25-I-503",
+      "episodeId": "S06E25",
+      "file": "ar-improved/S06E13_the_wedding_of_river_song.improved.ar.srt",
+      "cue": 503,
+      "start": "00:28:53,840",
+      "end": "00:28:55,840",
+      "before": "- أمسكوا به!\n- تعال هنا.",
+      "after": "- أمسكوا به!\n- تعالي هنا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E25-I-683",
+      "episodeId": "S06E25",
+      "file": "ar-improved/S06E13_the_wedding_of_river_song.improved.ar.srt",
+      "cue": 683,
+      "start": "00:40:05,520",
+      "end": "00:40:07,640",
+      "before": "كنت هناك. صغيرًا جدًا.",
+      "after": "كنت هناك. صغيرة جدًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S06E25-I-685",
+      "episodeId": "S06E25",
+      "file": "ar-improved/S06E13_the_wedding_of_river_song.improved.ar.srt",
+      "cue": 685,
+      "start": "00:40:10,800",
+      "end": "00:40:12,920",
+      "before": "- هم؟\n- أنت مضحك هكذا.",
+      "after": "- هم؟\n- أنتِ مضحكة هكذا.",
+      "decision": "approved"
+    }
+  ]
+}

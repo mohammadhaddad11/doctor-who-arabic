@@ -1,0 +1,1142 @@
+{
+  "id": "series-03-04",
+  "date": "2026-12-05",
+  "type": "completed_targeted_correction",
+  "episodes": [
+    {
+      "episodeId": "S03E10",
+      "title": "The Family of Blood",
+      "file": "ar-improved/S03E10_the_family_of_blood.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E10_the_family_of_blood.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/29-9.htm",
+      "transcriptAlignment": {
+        "unmatched": 38,
+        "low": 33,
+        "medium": 183,
+        "high": 381
+      },
+      "automaticCues": 635,
+      "contextualCues": 302,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          56
+        ],
+        [
+          68,
+          68
+        ],
+        [
+          70,
+          86
+        ],
+        [
+          96,
+          96
+        ],
+        [
+          107,
+          107
+        ],
+        [
+          117,
+          117
+        ],
+        [
+          121,
+          121
+        ],
+        [
+          124,
+          124
+        ],
+        [
+          131,
+          131
+        ],
+        [
+          136,
+          136
+        ],
+        [
+          138,
+          138
+        ],
+        [
+          144,
+          144
+        ],
+        [
+          180,
+          207
+        ],
+        [
+          214,
+          214
+        ],
+        [
+          218,
+          218
+        ],
+        [
+          223,
+          223
+        ],
+        [
+          229,
+          229
+        ],
+        [
+          231,
+          231
+        ],
+        [
+          235,
+          235
+        ],
+        [
+          241,
+          241
+        ],
+        [
+          245,
+          245
+        ],
+        [
+          249,
+          249
+        ],
+        [
+          252,
+          252
+        ],
+        [
+          258,
+          271
+        ],
+        [
+          284,
+          284
+        ],
+        [
+          288,
+          288
+        ],
+        [
+          295,
+          295
+        ],
+        [
+          306,
+          327
+        ],
+        [
+          329,
+          329
+        ],
+        [
+          333,
+          333
+        ],
+        [
+          337,
+          337
+        ],
+        [
+          356,
+          356
+        ],
+        [
+          377,
+          378
+        ],
+        [
+          394,
+          394
+        ],
+        [
+          396,
+          396
+        ],
+        [
+          404,
+          415
+        ],
+        [
+          425,
+          425
+        ],
+        [
+          428,
+          473
+        ],
+        [
+          484,
+          484
+        ],
+        [
+          489,
+          489
+        ],
+        [
+          514,
+          514
+        ],
+        [
+          527,
+          527
+        ],
+        [
+          530,
+          530
+        ],
+        [
+          540,
+          581
+        ],
+        [
+          598,
+          598
+        ],
+        [
+          600,
+          600
+        ],
+        [
+          605,
+          605
+        ],
+        [
+          611,
+          635
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 5,
+      "pendingVerificationIds": [
+        "S03E10-I-47"
+      ],
+      "preCorrectionSha256": "decf19f0d666d9c4d479006881e5eea64a07236276e992930e713f02f34feb7d",
+      "currentSha256": "75c67e13cf8a49ee839fca09e9616d51615565d401d91c03de385572811476a3"
+    },
+    {
+      "episodeId": "S03E11",
+      "title": "Blink",
+      "file": "ar-improved/S03E11_blink.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E11_blink.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/29-10.htm",
+      "transcriptAlignment": {
+        "medium": 183,
+        "high": 304,
+        "low": 36,
+        "unmatched": 23
+      },
+      "automaticCues": 546,
+      "contextualCues": 279,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          25
+        ],
+        [
+          29,
+          29
+        ],
+        [
+          34,
+          34
+        ],
+        [
+          39,
+          39
+        ],
+        [
+          44,
+          44
+        ],
+        [
+          48,
+          48
+        ],
+        [
+          53,
+          53
+        ],
+        [
+          58,
+          58
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          72,
+          72
+        ],
+        [
+          74,
+          74
+        ],
+        [
+          94,
+          94
+        ],
+        [
+          99,
+          99
+        ],
+        [
+          105,
+          105
+        ],
+        [
+          110,
+          110
+        ],
+        [
+          119,
+          119
+        ],
+        [
+          124,
+          146
+        ],
+        [
+          151,
+          151
+        ],
+        [
+          157,
+          157
+        ],
+        [
+          169,
+          169
+        ],
+        [
+          181,
+          181
+        ],
+        [
+          193,
+          193
+        ],
+        [
+          199,
+          199
+        ],
+        [
+          218,
+          218
+        ],
+        [
+          227,
+          227
+        ],
+        [
+          232,
+          235
+        ],
+        [
+          243,
+          243
+        ],
+        [
+          249,
+          249
+        ],
+        [
+          263,
+          264
+        ],
+        [
+          266,
+          266
+        ],
+        [
+          284,
+          285
+        ],
+        [
+          291,
+          291
+        ],
+        [
+          307,
+          308
+        ],
+        [
+          310,
+          342
+        ],
+        [
+          344,
+          344
+        ],
+        [
+          347,
+          347
+        ],
+        [
+          356,
+          356
+        ],
+        [
+          358,
+          358
+        ],
+        [
+          366,
+          366
+        ],
+        [
+          370,
+          388
+        ],
+        [
+          390,
+          391
+        ],
+        [
+          404,
+          454
+        ],
+        [
+          457,
+          499
+        ],
+        [
+          501,
+          501
+        ],
+        [
+          504,
+          518
+        ],
+        [
+          522,
+          546
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 7,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "3fe1e773a6cf1346832430076333a4d8961b95e3463377176b8b694f44c2bf68",
+      "currentSha256": "0f508516352348987982578631cb0a3a1eb68245965703444d8b73eb41934301"
+    },
+    {
+      "episodeId": "S03E12",
+      "title": "Utopia",
+      "file": "ar-improved/S03E12_utopia.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E12_utopia.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/29-11.htm",
+      "transcriptAlignment": {
+        "low": 40,
+        "high": 376,
+        "medium": 192,
+        "unmatched": 26
+      },
+      "automaticCues": 634,
+      "contextualCues": 311,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          22
+        ],
+        [
+          34,
+          34
+        ],
+        [
+          54,
+          54
+        ],
+        [
+          60,
+          60
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          67,
+          88
+        ],
+        [
+          110,
+          112
+        ],
+        [
+          125,
+          125
+        ],
+        [
+          131,
+          131
+        ],
+        [
+          149,
+          149
+        ],
+        [
+          155,
+          155
+        ],
+        [
+          162,
+          186
+        ],
+        [
+          193,
+          194
+        ],
+        [
+          196,
+          196
+        ],
+        [
+          217,
+          217
+        ],
+        [
+          226,
+          226
+        ],
+        [
+          228,
+          228
+        ],
+        [
+          237,
+          237
+        ],
+        [
+          239,
+          258
+        ],
+        [
+          261,
+          299
+        ],
+        [
+          304,
+          304
+        ],
+        [
+          308,
+          308
+        ],
+        [
+          324,
+          324
+        ],
+        [
+          331,
+          331
+        ],
+        [
+          359,
+          359
+        ],
+        [
+          367,
+          367
+        ],
+        [
+          370,
+          388
+        ],
+        [
+          398,
+          414
+        ],
+        [
+          423,
+          423
+        ],
+        [
+          432,
+          441
+        ],
+        [
+          450,
+          450
+        ],
+        [
+          476,
+          476
+        ],
+        [
+          481,
+          481
+        ],
+        [
+          483,
+          483
+        ],
+        [
+          489,
+          489
+        ],
+        [
+          497,
+          514
+        ],
+        [
+          516,
+          516
+        ],
+        [
+          526,
+          526
+        ],
+        [
+          533,
+          533
+        ],
+        [
+          548,
+          607
+        ],
+        [
+          609,
+          634
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 7,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "c6dcd96028db0f807b082e92f2722aecaa4d10b039c87ea1de3a5cc33a39d286",
+      "currentSha256": "cc13453f38f81b001822bd8ca4e2c646a94cd217e7e48acced0b2c6b4af0816e"
+    }
+  ],
+  "approval": "audit/arabic-pronoun-batches/series-03-04-approval.json",
+  "backup": ".recovery-backups/2026-12-05-arabic-pronouns-series-03-04/original",
+  "reviewPacket": ".subtitle-audit-cache/pronoun-hybrid/project-004.json",
+  "targetedPacket": ".subtitle-audit-cache/pronoun-hybrid/project-004-targeted.json",
+  "expandedSceneCues": ".subtitle-audit-cache/pronoun-hybrid/project-004-scene-cues.json",
+  "findings": [
+    {
+      "id": "S03E10-I-1",
+      "episodeId": "S03E10",
+      "title": "The Family of Blood",
+      "subtitleFile": "ar-improved/S03E10_the_family_of_blood.improved.ar.srt",
+      "cue": 1,
+      "start": "00:00:01,543",
+      "end": "00:00:03,295",
+      "currentArabic": "انبطحا!",
+      "proposedArabic": "انبطحي!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Martha Jones",
+      "explanation": "The recap repeats the opening command from Human Nature. Martha is the Doctor’s only companion as they come under fire.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E10_the_family_of_blood.srt",
+        "cue": 1,
+        "text": "DOCTOR: Get down!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-9.htm",
+        "https://www.chakoteya.net/DoctorWho/29-8.htm"
+      ]
+    },
+    {
+      "id": "S03E10-I-30",
+      "episodeId": "S03E10",
+      "title": "The Family of Blood",
+      "subtitleFile": "ar-improved/S03E10_the_family_of_blood.improved.ar.srt",
+      "cue": 30,
+      "start": "00:02:11,632",
+      "end": "00:02:13,925",
+      "currentArabic": "جربي. سنموت معاً.",
+      "proposedArabic": "جرّب. سنموت معاً.",
+      "speaker": "Martha Jones",
+      "recipientOrReferent": "Baines",
+      "explanation": "Martha is aiming at Baines and responds directly to his threat.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E10_the_family_of_blood.srt",
+        "cue": 32,
+        "text": "Try it. We'll die together.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-9.htm"
+      ]
+    },
+    {
+      "id": "S03E10-I-47",
+      "episodeId": "S03E10",
+      "title": "The Family of Blood",
+      "subtitleFile": "ar-improved/S03E10_the_family_of_blood.improved.ar.srt",
+      "cue": 47,
+      "start": "00:03:20,951",
+      "end": "00:03:24,538",
+      "currentArabic": "لا تحاولي شيئاً.\nأحذرك، وإلا أصيب الفتى.",
+      "proposedArabic": "لا تحاولوا شيئاً.\nأحذّركم، وإلا أصيب الفتى.",
+      "speaker": "Martha Jones",
+      "recipientOrReferent": "Jenny or the Family as a group",
+      "explanation": "Jenny has just slipped away from Martha to rejoin the others. The transcript describes the Family approaching but does not establish whom Martha singles out, if anyone.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E10_the_family_of_blood.srt",
+        "cue": 49,
+        "text": "Don't try anything.\nI'm warning you, or sonny boy gets it.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-9.htm"
+      ]
+    },
+    {
+      "id": "S03E10-I-259",
+      "episodeId": "S03E10",
+      "title": "The Family of Blood",
+      "subtitleFile": "ar-improved/S03E10_the_family_of_blood.improved.ar.srt",
+      "cue": 259,
+      "start": "00:16:20,396",
+      "end": "00:16:23,191",
+      "currentArabic": "- من أنتِ؟\n- رأيتك في الحفل.",
+      "proposedArabic": "- من أنتَ؟\n- رأيتك في الحفل.",
+      "speaker": "Lucy Cartwright (first line)",
+      "recipientOrReferent": "Timothy Latimer",
+      "explanation": "Lucy asks Timothy who he is after finding him in the corridor.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E10_the_family_of_blood.srt",
+        "cue": 264,
+        "text": "-Who are you?\n-I saw you at the dance.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-9.htm"
+      ]
+    },
+    {
+      "id": "S03E10-I-322",
+      "episodeId": "S03E10",
+      "title": "The Family of Blood",
+      "subtitleFile": "ar-improved/S03E10_the_family_of_blood.improved.ar.srt",
+      "cue": 322,
+      "start": "00:21:13,022",
+      "end": "00:21:14,857",
+      "currentArabic": "أصر، أنتما الاثنان، اذهبا فقط!",
+      "proposedArabic": "أصر، أنتما الاثنتان، اذهبا فقط!",
+      "speaker": "John Smith",
+      "recipientOrReferent": "Joan Redfern and Martha Jones",
+      "explanation": "Smith orders the two women from cue 310 to leave while he looks for the remaining boys.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E10_the_family_of_blood.srt",
+        "cue": 331,
+        "text": "I insist, the pair of you, just go!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-9.htm"
+      ]
+    },
+    {
+      "id": "S03E10-I-542",
+      "episodeId": "S03E10",
+      "title": "The Family of Blood",
+      "subtitleFile": "ar-improved/S03E10_the_family_of_blood.improved.ar.srt",
+      "cue": 542,
+      "start": "00:36:23,848",
+      "end": "00:36:25,975",
+      "currentArabic": "لست متأكداً مما أقول.",
+      "proposedArabic": "لست متأكدة مما أقول.",
+      "speaker": "Joan Redfern",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Joan says she does not know what to tell the parents about the attack.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E10_the_family_of_blood.srt",
+        "cue": 559,
+        "text": "I'm not sure what to say.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-9.htm"
+      ]
+    },
+    {
+      "id": "S03E11-I-17",
+      "episodeId": "S03E11",
+      "title": "Blink",
+      "subtitleFile": "ar-improved/S03E11_blink.improved.ar.srt",
+      "cue": 17,
+      "start": "00:04:18,675",
+      "end": "00:04:24,181",
+      "currentArabic": "لست متأكدة، لكنني آمل حقاً، حقاً...",
+      "proposedArabic": "لست متأكداً، لكنني آمل حقاً، حقاً...",
+      "speaker": "Larry Nightingale",
+      "recipientOrReferent": "Sally Sparrow",
+      "explanation": "Larry appears at the door and describes his own uncertainty before asking about his trousers.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_blink.srt",
+        "cue": 22,
+        "text": "Not sure, but really, really hoping...",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-10.htm"
+      ]
+    },
+    {
+      "id": "S03E11-I-127",
+      "episodeId": "S03E11",
+      "title": "Blink",
+      "subtitleFile": "ar-improved/S03E11_blink.improved.ar.srt",
+      "cue": 127,
+      "start": "00:14:47,178",
+      "end": "00:14:48,971",
+      "currentArabic": "ستتذكرين.",
+      "proposedArabic": "ستتذكر.",
+      "speaker": "Sally Sparrow",
+      "recipientOrReferent": "Larry Nightingale",
+      "explanation": "At the video shop, Sally tells Larry he will remember where they met.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_blink.srt",
+        "cue": 137,
+        "text": "It'll come to you.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-10.htm"
+      ]
+    },
+    {
+      "id": "S03E11-I-128",
+      "episodeId": "S03E11",
+      "title": "Blink",
+      "subtitleFile": "ar-improved/S03E11_blink.improved.ar.srt",
+      "cue": 128,
+      "start": "00:14:50,014",
+      "end": "00:14:52,517",
+      "currentArabic": "- يا إلهي.\n- ها قد تذكرتِ.",
+      "proposedArabic": "- يا إلهي.\n- ها قد تذكرتَ.",
+      "speaker": "Sally Sparrow (second line)",
+      "recipientOrReferent": "Larry Nightingale",
+      "explanation": "Larry recognizes Sally and reacts. She then confirms that he has remembered.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_blink.srt",
+        "cue": 138,
+        "text": "-Oh, my God.\n-There it is.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-10.htm"
+      ]
+    },
+    {
+      "id": "S03E11-I-129",
+      "episodeId": "S03E11",
+      "title": "Blink",
+      "subtitleFile": "ar-improved/S03E11_blink.improved.ar.srt",
+      "cue": 129,
+      "start": "00:14:52,642",
+      "end": "00:14:55,478",
+      "currentArabic": "آسفة. آسفة مرة أخرى بشأن كل...",
+      "proposedArabic": "آسف. آسف مرة أخرى بشأن كل...",
+      "speaker": "Larry Nightingale",
+      "recipientOrReferent": "Sally Sparrow",
+      "explanation": "Larry apologizes for their first encounter. Sally interrupts him with Kathy’s message.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_blink.srt",
+        "cue": 139,
+        "text": "Sorry. Sorry, again, about the whole...",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-10.htm"
+      ]
+    },
+    {
+      "id": "S03E11-I-409",
+      "episodeId": "S03E11",
+      "title": "Blink",
+      "subtitleFile": "ar-improved/S03E11_blink.improved.ar.srt",
+      "cue": 409,
+      "start": "00:33:32,636",
+      "end": "00:33:36,556",
+      "currentArabic": "- لا ترفعي عينيك عن ذلك.\n- لهذا يغطون عيونهم.",
+      "proposedArabic": "- لا ترفع عينيك عن ذلك.\n- لهذا يغطون عيونهم.",
+      "speaker": "Sally Sparrow (first line)",
+      "recipientOrReferent": "Larry Nightingale",
+      "explanation": "Sally tells Larry to keep watching the nearby statue. The Doctor’s recorded explanation resumes on the second line.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_blink.srt",
+        "cue": 421,
+        "text": "-Don't take your eyes off that.\n-That's why they cover their eyes.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-10.htm"
+      ]
+    },
+    {
+      "id": "S03E11-I-484",
+      "episodeId": "S03E11",
+      "title": "Blink",
+      "subtitleFile": "ar-improved/S03E11_blink.improved.ar.srt",
+      "cue": 484,
+      "start": "00:38:54,332",
+      "end": "00:38:57,252",
+      "currentArabic": "- إنهم يحاولون الدخول!\n- إذن أسرعي!",
+      "proposedArabic": "- إنهم يحاولون الدخول!\n- إذن أسرع!",
+      "speaker": "Sally Sparrow (second line)",
+      "recipientOrReferent": "Larry Nightingale",
+      "explanation": "Larry warns that the Angels are trying to get in. Sally tells him to hurry and he inserts the disc.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_blink.srt",
+        "cue": 497,
+        "text": "-They're trying to get in!\n-Well, hurry up, then!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-10.htm"
+      ]
+    },
+    {
+      "id": "S03E11-I-493",
+      "episodeId": "S03E11",
+      "title": "Blink",
+      "subtitleFile": "ar-improved/S03E11_blink.improved.ar.srt",
+      "cue": 493,
+      "start": "00:40:34,682",
+      "end": "00:40:36,309",
+      "currentArabic": "نعم، لا تقلقي.",
+      "proposedArabic": "نعم، لا تقلق.",
+      "speaker": "Sally Sparrow",
+      "recipientOrReferent": "Larry Nightingale",
+      "explanation": "Larry asks Sally to watch the shop while he buys milk. This is her reply.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E11_blink.srt",
+        "cue": 506,
+        "text": "Yeah, no worries.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-10.htm"
+      ]
+    },
+    {
+      "id": "S03E12-I-69",
+      "episodeId": "S03E12",
+      "title": "Utopia",
+      "subtitleFile": "ar-improved/S03E12_utopia.improved.ar.srt",
+      "cue": 69,
+      "start": "00:06:02,612",
+      "end": "00:06:08,535",
+      "currentArabic": "لكنه... أنا آسف، لا توجد\nنبضات قلب. لا شيء. إنه ميت.",
+      "proposedArabic": "لكنه... أنا آسفة، لا توجد\nنبضات قلب. لا شيء. إنه ميت.",
+      "speaker": "Martha Jones",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Martha, examining Jack, apologizes as she tells the Doctor that Jack has no heartbeat.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E12_utopia.srt",
+        "cue": 74,
+        "text": "But he's... I'm sorry, there's no\nheartbeat. There's nothing. He's dead.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-11.htm"
+      ]
+    },
+    {
+      "id": "S03E12-I-180",
+      "episodeId": "S03E12",
+      "title": "Utopia",
+      "subtitleFile": "ar-improved/S03E12_utopia.improved.ar.srt",
+      "cue": 180,
+      "start": "00:13:50,538",
+      "end": "00:13:54,500",
+      "currentArabic": "رائحته كريهة.\nآسفة. لا أقصد الإساءة. ليس أنت.",
+      "proposedArabic": "رائحته كريهة.\nآسف. لا أقصد الإساءة. ليس أنت.",
+      "speaker": "Jack Harkness",
+      "recipientOrReferent": "A person in the refugee camp",
+      "explanation": "Jack comments on the smell of the camp, then apologizes. The exact addressee does not affect the speaker’s agreement.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E12_utopia.srt",
+        "cue": 188,
+        "text": "It's stinking.\nSorry. No offence. Not you.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-11.htm"
+      ]
+    },
+    {
+      "id": "S03E12-I-250",
+      "episodeId": "S03E12",
+      "title": "Utopia",
+      "subtitleFile": "ar-improved/S03E12_utopia.improved.ar.srt",
+      "cue": 250,
+      "start": "00:17:47,525",
+      "end": "00:17:50,278",
+      "currentArabic": "- يفترض أن تقولي آسفة.\n- آه، نعم.",
+      "proposedArabic": "- يفترض أن تقول آسف.\n- آه، نعم.",
+      "speaker": "Jack Harkness (first line)",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Jack tells the Doctor he should apologize to Chantho.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E12_utopia.srt",
+        "cue": 258,
+        "text": "-You're supposed to say sorry.\n-Oh, yes.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-11.htm"
+      ]
+    },
+    {
+      "id": "S03E12-I-251",
+      "episodeId": "S03E12",
+      "title": "Utopia",
+      "subtitleFile": "ar-improved/S03E12_utopia.improved.ar.srt",
+      "cue": 251,
+      "start": "00:17:50,861",
+      "end": "00:17:53,948",
+      "currentArabic": "- آسفة.\n- تشان، ممتنة جداً، ثو.",
+      "proposedArabic": "- آسف.\n- تشان، ممتنة جداً، ثو.",
+      "speaker": "The Doctor (first line)",
+      "recipientOrReferent": "Chantho",
+      "explanation": "The Doctor gives the apology Jack prompted. Chantho’s reply follows in the second line.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E12_utopia.srt",
+        "cue": 259,
+        "text": "-Sorry.\n-Chan, most grateful, tho.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-11.htm"
+      ]
+    },
+    {
+      "id": "S03E12-I-253",
+      "episodeId": "S03E12",
+      "title": "Utopia",
+      "subtitleFile": "ar-improved/S03E12_utopia.improved.ar.srt",
+      "cue": 253,
+      "start": "00:17:56,993",
+      "end": "00:18:01,622",
+      "currentArabic": "مرحباً مجدداً. لا بأس.\nانظر، حقاً، إنه أنا.",
+      "proposedArabic": "مرحباً مجدداً. لا بأس.\nانظري، حقاً، إنه أنا.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Martha Jones",
+      "explanation": "The Doctor answers Martha immediately after she asks if he grew another hand.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E12_utopia.srt",
+        "cue": 261,
+        "text": "Hello again. It's fine.\nLook, really, it's me.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-11.htm"
+      ]
+    },
+    {
+      "id": "S03E12-I-408",
+      "episodeId": "S03E12",
+      "title": "Utopia",
+      "subtitleFile": "ar-improved/S03E12_utopia.improved.ar.srt",
+      "cue": 408,
+      "start": "00:29:34,898",
+      "end": "00:29:36,733",
+      "currentArabic": "أنا آسفة جداً.",
+      "proposedArabic": "أنا آسف جداً.",
+      "speaker": "Professor Yana",
+      "recipientOrReferent": "People in the laboratory",
+      "explanation": "Yana apologizes immediately after Jack is electrocuted.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E12_utopia.srt",
+        "cue": 423,
+        "text": "I'm so sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-11.htm"
+      ]
+    },
+    {
+      "id": "S03E12-I-437",
+      "episodeId": "S03E12",
+      "title": "Utopia",
+      "subtitleFile": "ar-improved/S03E12_utopia.improved.ar.srt",
+      "cue": 437,
+      "start": "00:31:20,087",
+      "end": "00:31:24,633",
+      "currentArabic": "- يسافر عبر الزمن؟\n- لا تطلبي مني تفسير ذلك.",
+      "proposedArabic": "- يسافر عبر الزمن؟\n- لا تطلب مني تفسير ذلك.",
+      "speaker": "Martha Jones (second line)",
+      "recipientOrReferent": "Professor Yana",
+      "explanation": "Yana asks whether the Doctor travels through time. Martha replies directly to Yana.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E12_utopia.srt",
+        "cue": 453,
+        "text": "-He travels in time?\n-Don't ask me to explain it.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-11.htm"
+      ]
+    }
+  ],
+  "validation": {
+    "syntax": "Passed.",
+    "productionCheck": "Passed with zero failures and warnings.",
+    "improvedArabic": "Passed with zero failures and warnings.",
+    "torrent": "Passed, eight accepted with zero warnings. Generated report saved under the batch backup.",
+    "scopedModeration": "1,815 cues, zero failures. Before/after warning lists are identical (1,776 existing advisories).",
+    "repositoryModeration": "52,672 Torchwood cues, zero failures and 44,402 existing advisories across 80 files.",
+    "gitWhitespace": "CRLF-aware full diff check passed. Default diff check flags pre-existing CRLF lines.",
+    "cueVerification": "Production bytes matched staged approvals for all 19 edits. Cue segmentation, numbering, timing, BOM, UTF-8, line endings and BiDi controls verified.",
+    "warningEvidence": "Exactly three Arabic source hashes refreshed, with all existing warning evidence preserved.",
+    "preservation": "Verified production hashes for all 39 previously completed files.",
+    "resume": "Three post-correction cache hits with no reviewed cue selected again."
+  }
+}

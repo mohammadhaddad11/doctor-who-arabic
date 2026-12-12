@@ -1,0 +1,2092 @@
+{
+  "id": "series-05-02",
+  "date": "2026-12-05",
+  "type": "completed_targeted_correction",
+  "episodes": [
+    {
+      "episodeId": "S05E05",
+      "title": "The Time of Angels",
+      "file": "ar-improved/S05E04_the_time_of_angels.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E05_the_time_of_angels.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/31-4.htm",
+      "transcriptAlignment": {
+        "high": 392,
+        "medium": 156,
+        "unmatched": 4,
+        "low": 31
+      },
+      "automaticCues": 583,
+      "contextualCues": 327,
+      "contextuallyReviewedCueRanges": [
+        [
+          3,
+          3
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          22,
+          22
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          28,
+          28
+        ],
+        [
+          32,
+          37
+        ],
+        [
+          39,
+          39
+        ],
+        [
+          41,
+          41
+        ],
+        [
+          45,
+          45
+        ],
+        [
+          47,
+          47
+        ],
+        [
+          59,
+          59
+        ],
+        [
+          66,
+          71
+        ],
+        [
+          73,
+          73
+        ],
+        [
+          75,
+          75
+        ],
+        [
+          78,
+          82
+        ],
+        [
+          84,
+          91
+        ],
+        [
+          93,
+          96
+        ],
+        [
+          98,
+          99
+        ],
+        [
+          104,
+          104
+        ],
+        [
+          108,
+          110
+        ],
+        [
+          113,
+          122
+        ],
+        [
+          124,
+          129
+        ],
+        [
+          131,
+          131
+        ],
+        [
+          133,
+          135
+        ],
+        [
+          137,
+          139
+        ],
+        [
+          143,
+          143
+        ],
+        [
+          150,
+          151
+        ],
+        [
+          153,
+          162
+        ],
+        [
+          164,
+          165
+        ],
+        [
+          167,
+          175
+        ],
+        [
+          177,
+          180
+        ],
+        [
+          182,
+          185
+        ],
+        [
+          188,
+          188
+        ],
+        [
+          190,
+          190
+        ],
+        [
+          192,
+          192
+        ],
+        [
+          198,
+          198
+        ],
+        [
+          208,
+          212
+        ],
+        [
+          215,
+          219
+        ],
+        [
+          221,
+          221
+        ],
+        [
+          223,
+          226
+        ],
+        [
+          228,
+          228
+        ],
+        [
+          238,
+          242
+        ],
+        [
+          244,
+          244
+        ],
+        [
+          246,
+          247
+        ],
+        [
+          249,
+          256
+        ],
+        [
+          259,
+          260
+        ],
+        [
+          263,
+          266
+        ],
+        [
+          268,
+          271
+        ],
+        [
+          273,
+          274
+        ],
+        [
+          278,
+          278
+        ],
+        [
+          280,
+          284
+        ],
+        [
+          297,
+          297
+        ],
+        [
+          309,
+          310
+        ],
+        [
+          312,
+          316
+        ],
+        [
+          318,
+          322
+        ],
+        [
+          324,
+          324
+        ],
+        [
+          326,
+          336
+        ],
+        [
+          338,
+          340
+        ],
+        [
+          342,
+          345
+        ],
+        [
+          355,
+          355
+        ],
+        [
+          363,
+          363
+        ],
+        [
+          367,
+          367
+        ],
+        [
+          369,
+          369
+        ],
+        [
+          377,
+          377
+        ],
+        [
+          391,
+          391
+        ],
+        [
+          393,
+          393
+        ],
+        [
+          396,
+          396
+        ],
+        [
+          405,
+          405
+        ],
+        [
+          409,
+          411
+        ],
+        [
+          413,
+          421
+        ],
+        [
+          423,
+          437
+        ],
+        [
+          444,
+          444
+        ],
+        [
+          450,
+          450
+        ],
+        [
+          454,
+          465
+        ],
+        [
+          467,
+          467
+        ],
+        [
+          469,
+          472
+        ],
+        [
+          475,
+          484
+        ],
+        [
+          486,
+          486
+        ],
+        [
+          489,
+          491
+        ],
+        [
+          493,
+          493
+        ],
+        [
+          496,
+          503
+        ],
+        [
+          505,
+          507
+        ],
+        [
+          509,
+          529
+        ],
+        [
+          533,
+          535
+        ],
+        [
+          537,
+          537
+        ],
+        [
+          539,
+          539
+        ],
+        [
+          542,
+          542
+        ],
+        [
+          546,
+          553
+        ],
+        [
+          555,
+          555
+        ],
+        [
+          557,
+          564
+        ],
+        [
+          567,
+          572
+        ],
+        [
+          574,
+          574
+        ],
+        [
+          577,
+          577
+        ],
+        [
+          579,
+          581
+        ],
+        [
+          583,
+          583
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 4,
+      "pendingVerificationIds": [
+        "S05E05-I-436"
+      ],
+      "preCorrectionSha256": "aa494b40c31978b717d33bf74324af1702fb4969d6683ffa57d2fa2abf475944",
+      "currentSha256": "6c2212212c72f8714ebd816121389742cf37786a7c2cb70a4fa45a2063bcf7d1"
+    },
+    {
+      "episodeId": "S05E06",
+      "title": "Flesh and Stone",
+      "file": "ar-improved/S05E05_flesh_and_stone.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E06_flesh_and_stone.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/31-5.htm",
+      "transcriptAlignment": {
+        "low": 42,
+        "unmatched": 21,
+        "medium": 215,
+        "high": 412
+      },
+      "automaticCues": 690,
+      "contextualCues": 399,
+      "contextuallyReviewedCueRanges": [
+        [
+          9,
+          9
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          17,
+          25
+        ],
+        [
+          29,
+          29
+        ],
+        [
+          31,
+          31
+        ],
+        [
+          34,
+          35
+        ],
+        [
+          37,
+          37
+        ],
+        [
+          39,
+          41
+        ],
+        [
+          43,
+          43
+        ],
+        [
+          50,
+          50
+        ],
+        [
+          52,
+          52
+        ],
+        [
+          56,
+          59
+        ],
+        [
+          61,
+          62
+        ],
+        [
+          64,
+          64
+        ],
+        [
+          66,
+          66
+        ],
+        [
+          70,
+          70
+        ],
+        [
+          73,
+          80
+        ],
+        [
+          82,
+          83
+        ],
+        [
+          89,
+          89
+        ],
+        [
+          100,
+          100
+        ],
+        [
+          103,
+          104
+        ],
+        [
+          106,
+          107
+        ],
+        [
+          111,
+          111
+        ],
+        [
+          118,
+          118
+        ],
+        [
+          124,
+          129
+        ],
+        [
+          131,
+          131
+        ],
+        [
+          133,
+          135
+        ],
+        [
+          141,
+          144
+        ],
+        [
+          146,
+          150
+        ],
+        [
+          153,
+          153
+        ],
+        [
+          157,
+          157
+        ],
+        [
+          159,
+          159
+        ],
+        [
+          161,
+          161
+        ],
+        [
+          164,
+          169
+        ],
+        [
+          172,
+          172
+        ],
+        [
+          175,
+          175
+        ],
+        [
+          178,
+          179
+        ],
+        [
+          181,
+          181
+        ],
+        [
+          183,
+          183
+        ],
+        [
+          186,
+          186
+        ],
+        [
+          190,
+          192
+        ],
+        [
+          194,
+          196
+        ],
+        [
+          207,
+          209
+        ],
+        [
+          211,
+          211
+        ],
+        [
+          220,
+          220
+        ],
+        [
+          222,
+          227
+        ],
+        [
+          229,
+          230
+        ],
+        [
+          233,
+          237
+        ],
+        [
+          240,
+          240
+        ],
+        [
+          242,
+          242
+        ],
+        [
+          245,
+          248
+        ],
+        [
+          253,
+          258
+        ],
+        [
+          260,
+          273
+        ],
+        [
+          275,
+          279
+        ],
+        [
+          283,
+          284
+        ],
+        [
+          286,
+          288
+        ],
+        [
+          290,
+          294
+        ],
+        [
+          297,
+          297
+        ],
+        [
+          300,
+          305
+        ],
+        [
+          307,
+          317
+        ],
+        [
+          319,
+          322
+        ],
+        [
+          324,
+          324
+        ],
+        [
+          327,
+          329
+        ],
+        [
+          331,
+          332
+        ],
+        [
+          343,
+          346
+        ],
+        [
+          348,
+          348
+        ],
+        [
+          350,
+          351
+        ],
+        [
+          353,
+          353
+        ],
+        [
+          355,
+          360
+        ],
+        [
+          364,
+          365
+        ],
+        [
+          367,
+          367
+        ],
+        [
+          369,
+          375
+        ],
+        [
+          377,
+          379
+        ],
+        [
+          384,
+          384
+        ],
+        [
+          388,
+          391
+        ],
+        [
+          393,
+          395
+        ],
+        [
+          397,
+          398
+        ],
+        [
+          401,
+          405
+        ],
+        [
+          407,
+          411
+        ],
+        [
+          413,
+          413
+        ],
+        [
+          415,
+          415
+        ],
+        [
+          419,
+          422
+        ],
+        [
+          424,
+          425
+        ],
+        [
+          432,
+          434
+        ],
+        [
+          436,
+          436
+        ],
+        [
+          438,
+          439
+        ],
+        [
+          441,
+          450
+        ],
+        [
+          452,
+          458
+        ],
+        [
+          460,
+          464
+        ],
+        [
+          466,
+          466
+        ],
+        [
+          469,
+          469
+        ],
+        [
+          473,
+          474
+        ],
+        [
+          476,
+          476
+        ],
+        [
+          479,
+          483
+        ],
+        [
+          485,
+          488
+        ],
+        [
+          494,
+          496
+        ],
+        [
+          498,
+          501
+        ],
+        [
+          503,
+          503
+        ],
+        [
+          505,
+          506
+        ],
+        [
+          508,
+          509
+        ],
+        [
+          511,
+          513
+        ],
+        [
+          515,
+          523
+        ],
+        [
+          525,
+          526
+        ],
+        [
+          528,
+          529
+        ],
+        [
+          531,
+          532
+        ],
+        [
+          541,
+          541
+        ],
+        [
+          543,
+          543
+        ],
+        [
+          545,
+          552
+        ],
+        [
+          555,
+          555
+        ],
+        [
+          559,
+          564
+        ],
+        [
+          568,
+          570
+        ],
+        [
+          572,
+          572
+        ],
+        [
+          575,
+          585
+        ],
+        [
+          587,
+          591
+        ],
+        [
+          593,
+          595
+        ],
+        [
+          597,
+          598
+        ],
+        [
+          600,
+          604
+        ],
+        [
+          616,
+          616
+        ],
+        [
+          620,
+          620
+        ],
+        [
+          622,
+          622
+        ],
+        [
+          625,
+          625
+        ],
+        [
+          627,
+          627
+        ],
+        [
+          629,
+          632
+        ],
+        [
+          634,
+          637
+        ],
+        [
+          639,
+          639
+        ],
+        [
+          641,
+          641
+        ],
+        [
+          644,
+          644
+        ],
+        [
+          646,
+          646
+        ],
+        [
+          648,
+          648
+        ],
+        [
+          651,
+          652
+        ],
+        [
+          655,
+          662
+        ],
+        [
+          664,
+          665
+        ],
+        [
+          667,
+          667
+        ],
+        [
+          669,
+          672
+        ],
+        [
+          674,
+          676
+        ],
+        [
+          678,
+          679
+        ],
+        [
+          681,
+          682
+        ],
+        [
+          685,
+          687
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 10,
+      "pendingVerificationIds": [
+        "S05E06-I-562"
+      ],
+      "preCorrectionSha256": "25549cb752eaac0fee35551f41cbb05a5f15b20e3730cc232f3bb3009ed4ca7c",
+      "currentSha256": "60ffa7bc8bbd9ff7d57041cc94fb749864b58362628557511872103f3256b30c"
+    },
+    {
+      "episodeId": "S05E08",
+      "title": "The Vampires of Venice",
+      "file": "ar-improved/S05E06_the_vampires_of_venice.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E08_the_vampires_of_venice.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/31-6.htm",
+      "transcriptAlignment": {
+        "high": 346,
+        "medium": 205,
+        "low": 52,
+        "unmatched": 18
+      },
+      "automaticCues": 621,
+      "contextualCues": 331,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          6
+        ],
+        [
+          8,
+          17
+        ],
+        [
+          19,
+          20
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          26,
+          29
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          35,
+          35
+        ],
+        [
+          37,
+          37
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          45,
+          45
+        ],
+        [
+          51,
+          51
+        ],
+        [
+          85,
+          85
+        ],
+        [
+          87,
+          89
+        ],
+        [
+          91,
+          92
+        ],
+        [
+          94,
+          97
+        ],
+        [
+          99,
+          99
+        ],
+        [
+          102,
+          104
+        ],
+        [
+          106,
+          114
+        ],
+        [
+          116,
+          120
+        ],
+        [
+          123,
+          123
+        ],
+        [
+          126,
+          126
+        ],
+        [
+          130,
+          130
+        ],
+        [
+          133,
+          133
+        ],
+        [
+          135,
+          135
+        ],
+        [
+          141,
+          142
+        ],
+        [
+          144,
+          144
+        ],
+        [
+          146,
+          152
+        ],
+        [
+          156,
+          157
+        ],
+        [
+          161,
+          168
+        ],
+        [
+          170,
+          177
+        ],
+        [
+          180,
+          180
+        ],
+        [
+          182,
+          186
+        ],
+        [
+          188,
+          189
+        ],
+        [
+          192,
+          192
+        ],
+        [
+          195,
+          195
+        ],
+        [
+          198,
+          198
+        ],
+        [
+          202,
+          202
+        ],
+        [
+          204,
+          206
+        ],
+        [
+          208,
+          210
+        ],
+        [
+          215,
+          217
+        ],
+        [
+          220,
+          221
+        ],
+        [
+          224,
+          232
+        ],
+        [
+          234,
+          235
+        ],
+        [
+          237,
+          241
+        ],
+        [
+          243,
+          247
+        ],
+        [
+          249,
+          249
+        ],
+        [
+          251,
+          254
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          263,
+          264
+        ],
+        [
+          266,
+          266
+        ],
+        [
+          268,
+          268
+        ],
+        [
+          275,
+          275
+        ],
+        [
+          279,
+          281
+        ],
+        [
+          283,
+          287
+        ],
+        [
+          289,
+          301
+        ],
+        [
+          303,
+          311
+        ],
+        [
+          313,
+          314
+        ],
+        [
+          320,
+          322
+        ],
+        [
+          331,
+          331
+        ],
+        [
+          339,
+          344
+        ],
+        [
+          348,
+          350
+        ],
+        [
+          359,
+          360
+        ],
+        [
+          362,
+          362
+        ],
+        [
+          365,
+          365
+        ],
+        [
+          367,
+          377
+        ],
+        [
+          380,
+          385
+        ],
+        [
+          388,
+          389
+        ],
+        [
+          391,
+          396
+        ],
+        [
+          398,
+          399
+        ],
+        [
+          404,
+          404
+        ],
+        [
+          407,
+          407
+        ],
+        [
+          422,
+          425
+        ],
+        [
+          427,
+          430
+        ],
+        [
+          433,
+          434
+        ],
+        [
+          436,
+          436
+        ],
+        [
+          438,
+          450
+        ],
+        [
+          473,
+          473
+        ],
+        [
+          476,
+          478
+        ],
+        [
+          480,
+          480
+        ],
+        [
+          483,
+          483
+        ],
+        [
+          485,
+          487
+        ],
+        [
+          490,
+          491
+        ],
+        [
+          494,
+          495
+        ],
+        [
+          497,
+          501
+        ],
+        [
+          503,
+          504
+        ],
+        [
+          506,
+          507
+        ],
+        [
+          511,
+          515
+        ],
+        [
+          517,
+          517
+        ],
+        [
+          519,
+          519
+        ],
+        [
+          526,
+          527
+        ],
+        [
+          529,
+          530
+        ],
+        [
+          532,
+          537
+        ],
+        [
+          540,
+          540
+        ],
+        [
+          542,
+          543
+        ],
+        [
+          546,
+          550
+        ],
+        [
+          555,
+          556
+        ],
+        [
+          561,
+          566
+        ],
+        [
+          571,
+          574
+        ],
+        [
+          576,
+          577
+        ],
+        [
+          579,
+          579
+        ],
+        [
+          581,
+          585
+        ],
+        [
+          587,
+          595
+        ],
+        [
+          598,
+          600
+        ],
+        [
+          602,
+          604
+        ],
+        [
+          606,
+          606
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 9,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "9574bdfcf3a8a1b48d8afae0b9caef67b083c6d46e29ef57bdfbda64232a68a9",
+      "currentSha256": "ed75fee04aa862d156e1903add15d216f4a0a43a398a28819cc7364fbf98a0e8"
+    }
+  ],
+  "approval": "audit/arabic-pronoun-batches/series-05-02-approval.json",
+  "backup": ".recovery-backups/2026-12-05-arabic-pronouns-series-05-02/original",
+  "reviewPacket": ".subtitle-audit-cache/pronoun-hybrid/project-014.json",
+  "targetedPacket": ".subtitle-audit-cache/pronoun-hybrid/project-014-targeted.json",
+  "expandedSceneCues": ".subtitle-audit-cache/pronoun-hybrid/project-014-scene-cues.json",
+  "findings": [
+    {
+      "id": "S05E05-I-210",
+      "episodeId": "S05E05",
+      "title": "The Time of Angels",
+      "subtitleFile": "ar-improved/S05E04_the_time_of_angels.improved.ar.srt",
+      "cue": 210,
+      "start": "00:15:15,280",
+      "end": "00:15:19,920",
+      "currentArabic": "أوه، هناك. بأسوأ ما يمكن.\nأيها الأسقف، جهزوا السلاح!",
+      "proposedArabic": "أوه، هناك. بأسوأ ما يمكن.\nأيها الأسقف، جهّز السلاح!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Bishop Octavian",
+      "explanation": "The Doctor is answering Octavian and names him when giving the command.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_the_time_of_angels.srt",
+        "cue": 217,
+        "text": "Oh, there is. Bad as it gets.\nBishop, lock and load!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-4.htm"
+      ]
+    },
+    {
+      "id": "S05E05-I-259",
+      "episodeId": "S05E05",
+      "title": "The Time of Angels",
+      "subtitleFile": "ar-improved/S05E04_the_time_of_angels.improved.ar.srt",
+      "cue": 259,
+      "start": "00:19:41,800",
+      "end": "00:19:43,160",
+      "currentArabic": "ماذا تفعل؟",
+      "proposedArabic": "ماذا تفعلين؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "River Song",
+      "explanation": "River answers that she is trying to cut through the door.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_the_time_of_angels.srt",
+        "cue": 267,
+        "text": "What are you doing?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-4.htm"
+      ]
+    },
+    {
+      "id": "S05E05-I-436",
+      "episodeId": "S05E05",
+      "title": "The Time of Angels",
+      "subtitleFile": "ar-improved/S05E04_the_time_of_angels.improved.ar.srt",
+      "cue": 436,
+      "start": "00:32:49,040",
+      "end": "00:32:50,280",
+      "currentArabic": "ماذا وجدتم؟",
+      "proposedArabic": null,
+      "speaker": "Bob",
+      "recipientOrReferent": "Angelo alone or Angelo and Christian",
+      "explanation": "Only Angelo speaks over the radio and he says we found it, but Bob receives no confirmation about who is with him.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_the_time_of_angels.srt",
+        "cue": 448,
+        "text": "What have you found?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-4.htm"
+      ]
+    },
+    {
+      "id": "S05E05-I-463",
+      "episodeId": "S05E05",
+      "title": "The Time of Angels",
+      "subtitleFile": "ar-improved/S05E04_the_time_of_angels.improved.ar.srt",
+      "cue": 463,
+      "start": "00:34:24,080",
+      "end": "00:34:25,800",
+      "currentArabic": "أصدقاؤك يا بوب،\nماذا فعل الملاك بهم؟",
+      "proposedArabic": "صديقاك يا بوب،\nماذا فعل الملاك بهما؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Bob, referring to Angelo and Christian",
+      "explanation": "The Doctor asks about the two clerics Bob has just identified as dead.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_the_time_of_angels.srt",
+        "cue": 475,
+        "text": "Your friends, Bob,\nwhat did the Angel do to them?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-4.htm"
+      ]
+    },
+    {
+      "id": "S05E05-I-464",
+      "episodeId": "S05E05",
+      "title": "The Time of Angels",
+      "subtitleFile": "ar-improved/S05E04_the_time_of_angels.improved.ar.srt",
+      "cue": 464,
+      "start": "00:34:25,880",
+      "end": "00:34:28,880",
+      "currentArabic": "- كسر أعناقهم يا سيدي.\n- هذا غريب.",
+      "proposedArabic": "- كسر عنقيهما يا سيدي.\n- هذا غريب.",
+      "speaker": "Angel Bob (first line)",
+      "recipientOrReferent": "The Doctor, referring to Angelo and Christian",
+      "explanation": "Bob replies about those same two clerics.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_the_time_of_angels.srt",
+        "cue": 476,
+        "text": "- Snapped their necks, sir.\n- That's odd.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-4.htm"
+      ]
+    },
+    {
+      "id": "S05E06-I-147",
+      "episodeId": "S05E06",
+      "title": "Flesh and Stone",
+      "subtitleFile": "ar-improved/S05E05_flesh_and_stone.improved.ar.srt",
+      "cue": 147,
+      "start": "00:08:38,240",
+      "end": "00:08:39,400",
+      "currentArabic": "بأسرع ما تستطيعين!",
+      "proposedArabic": "بأسرع ما تستطيع!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Bishop Octavian",
+      "explanation": "Octavian has just said that he is plotting the safe route.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_flesh_and_stone.srt",
+        "cue": 147,
+        "text": "Quick as you like!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-5.htm"
+      ]
+    },
+    {
+      "id": "S05E06-I-181",
+      "episodeId": "S05E06",
+      "title": "Flesh and Stone",
+      "subtitleFile": "ar-improved/S05E05_flesh_and_stone.improved.ar.srt",
+      "cue": 181,
+      "start": "00:10:11,040",
+      "end": "00:10:13,760",
+      "currentArabic": "يصعب شرح الأمر بمصطلحاتكم،\nيا دكتورة سونغ،",
+      "proposedArabic": "يصعب شرح الأمر بمصطلحاتكِ،\nيا دكتورة سونغ،",
+      "speaker": "Angel Bob",
+      "recipientOrReferent": "River Song",
+      "explanation": "Bob responds to River's question about the sound and addresses her by name.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_flesh_and_stone.srt",
+        "cue": 181,
+        "text": "It's hard to put it in your terms,\nDr Song,",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-5.htm"
+      ]
+    },
+    {
+      "id": "S05E06-I-195",
+      "episodeId": "S05E06",
+      "title": "Flesh and Stone",
+      "subtitleFile": "ar-improved/S05E05_flesh_and_stone.improved.ar.srt",
+      "cue": 195,
+      "start": "00:10:59,240",
+      "end": "00:11:03,760",
+      "currentArabic": "- لن نرحل من دونك!\n- بلى، سترحلون. أيها الأسقف؟",
+      "proposedArabic": "- لن نرحل من دونك!\n- بلى، سترحلان. أيها الأسقف؟",
+      "speaker": "The Doctor (second line)",
+      "recipientOrReferent": "River Song and Amy Pond",
+      "explanation": "The Doctor asks Octavian to move the two women along. Octavian immediately names both and orders them to go.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_flesh_and_stone.srt",
+        "cue": 195,
+        "text": "- We're not leaving without you!\n- Oh, yes, you are. Bishop?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-5.htm"
+      ]
+    },
+    {
+      "id": "S05E06-I-373",
+      "episodeId": "S05E06",
+      "title": "Flesh and Stone",
+      "subtitleFile": "ar-improved/S05E05_flesh_and_stone.improved.ar.srt",
+      "cue": 373,
+      "start": "00:20:48,000",
+      "end": "00:20:49,800",
+      "currentArabic": "حافظي على موقعكِ، وسيدتي،",
+      "proposedArabic": "حافظوا على مواقعكم، وسيدتي،",
+      "speaker": "Marco",
+      "recipientOrReferent": "The clerics first, then Amy Pond",
+      "explanation": "The order to hold position follows Marco's instructions to the clerics. The vocative ma’am marks the switch to his instruction for Amy in the next cue.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_flesh_and_stone.srt",
+        "cue": 376,
+        "text": "Keep your position and, ma'am,",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-5.htm"
+      ]
+    },
+    {
+      "id": "S05E06-I-444",
+      "episodeId": "S05E06",
+      "title": "Flesh and Stone",
+      "subtitleFile": "ar-improved/S05E05_flesh_and_stone.improved.ar.srt",
+      "cue": 444,
+      "start": "00:24:43,360",
+      "end": "00:24:44,440",
+      "currentArabic": "اسمع، اسمع،",
+      "proposedArabic": "اسمعي، اسمعي،",
+      "speaker": "Marco",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "Marco just said he and Amy are the only two there, and he is explaining his plan to her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_flesh_and_stone.srt",
+        "cue": 447,
+        "text": "Listen, listen,",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-5.htm"
+      ]
+    },
+    {
+      "id": "S05E06-I-446",
+      "episodeId": "S05E06",
+      "title": "Flesh and Stone",
+      "subtitleFile": "ar-improved/S05E05_flesh_and_stone.improved.ar.srt",
+      "cue": 446,
+      "start": "00:24:48,400",
+      "end": "00:24:50,520",
+      "currentArabic": "لا تقلق، لن أقترب كثيرًا.",
+      "proposedArabic": "لا تقلقي، لن أقترب كثيرًا.",
+      "speaker": "Marco",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "Marco reassures Amy during the same exchange before giving her the communicator.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_flesh_and_stone.srt",
+        "cue": 449,
+        "text": "Don't worry, I won't get too close.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-5.htm"
+      ]
+    },
+    {
+      "id": "S05E06-I-562",
+      "episodeId": "S05E06",
+      "title": "Flesh and Stone",
+      "subtitleFile": "ar-improved/S05E05_flesh_and_stone.improved.ar.srt",
+      "cue": 562,
+      "start": "00:32:30,000",
+      "end": "00:32:32,200",
+      "currentArabic": "قلت لكِ إنني أستطيع تشغيله.",
+      "proposedArabic": null,
+      "speaker": "River Song",
+      "recipientOrReferent": "Amy Pond or the Doctor",
+      "explanation": "River is speaking to Amy immediately before this line, but had discussed getting the teleport working with the Doctor. The transcript does not mark when she turns to him.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_flesh_and_stone.srt",
+        "cue": 576,
+        "text": "Told you I could get it working.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-5.htm"
+      ]
+    },
+    {
+      "id": "S05E06-I-564",
+      "episodeId": "S05E06",
+      "title": "Flesh and Stone",
+      "subtitleFile": "ar-improved/S05E05_flesh_and_stone.improved.ar.srt",
+      "cue": 564,
+      "start": "00:32:33,960",
+      "end": "00:32:36,840",
+      "currentArabic": "آه، حسنًا، ربما عندما تكبرين.",
+      "proposedArabic": "آه، حسنًا، ربما عندما تكبر.",
+      "speaker": "River Song",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "River responds to the Doctor after he tells her he could kiss her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_flesh_and_stone.srt",
+        "cue": 578,
+        "text": "Ah, well, maybe when you're older.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-5.htm"
+      ]
+    },
+    {
+      "id": "S05E06-I-594",
+      "episodeId": "S05E06",
+      "title": "Flesh and Stone",
+      "subtitleFile": "ar-improved/S05E05_flesh_and_stone.improved.ar.srt",
+      "cue": 594,
+      "start": "00:34:51,680",
+      "end": "00:34:54,240",
+      "currentArabic": "لم تكوني مضطرة إلى التسلق\nوعيناكِ مغمضتان.",
+      "proposedArabic": "لم تكن مضطرًا إلى التسلق\nوعيناك مغمضتان.",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Amy replies directly to the Doctor after he says he is also bruised.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_flesh_and_stone.srt",
+        "cue": 608,
+        "text": "You didn't have to climb out\nwith your eyes shut.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-5.htm"
+      ]
+    },
+    {
+      "id": "S05E06-I-595",
+      "episodeId": "S05E06",
+      "title": "Flesh and Stone",
+      "subtitleFile": "ar-improved/S05E05_flesh_and_stone.improved.ar.srt",
+      "cue": 595,
+      "start": "00:34:54,320",
+      "end": "00:34:56,720",
+      "currentArabic": "ولا أنت كنت مضطرًا،\nظللت أقول ذلك.",
+      "proposedArabic": "ولا أنتِ كنتِ مضطرة،\nظللت أقول ذلك.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The Doctor responds that Amy did not need to climb with her eyes shut either.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_flesh_and_stone.srt",
+        "cue": 609,
+        "text": "Neither did you, I kept saying.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-5.htm"
+      ]
+    },
+    {
+      "id": "S05E06-I-682",
+      "episodeId": "S05E06",
+      "title": "Flesh and Stone",
+      "subtitleFile": "ar-improved/S05E05_flesh_and_stone.improved.ar.srt",
+      "cue": 682,
+      "start": "00:40:37,320",
+      "end": "00:40:39,560",
+      "currentArabic": "احتفظي بتلك الفكرة!",
+      "proposedArabic": "احتفظ بتلك الفكرة!",
+      "speaker": "Amy Pond",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Amy interjects while the Doctor is explaining his realization about her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_flesh_and_stone.srt",
+        "cue": 698,
+        "text": "Hold that thought!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-5.htm"
+      ]
+    },
+    {
+      "id": "S05E08-I-135",
+      "episodeId": "S05E08",
+      "title": "The Vampires of Venice",
+      "subtitleFile": "ar-improved/S05E06_the_vampires_of_venice.improved.ar.srt",
+      "cue": 135,
+      "start": "00:09:14,000",
+      "end": "00:09:17,680",
+      "currentArabic": "ونحن لا نقاطع أمك أبدًا\nحين ترطب جسدها.",
+      "proposedArabic": "ونحن لا نقاطع أمي أبدًا\nحين ترطب جسدها.",
+      "speaker": "Francesco",
+      "recipientOrReferent": "Rosanna Calvierri",
+      "explanation": "Francesco echoes Rosanna's third-person reference to herself as Mummy. She is his mother.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_the_vampires_of_venice.srt",
+        "cue": 144,
+        "text": "And we never interrupt Mummy\nwhen she's hydrating.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-6.htm"
+      ]
+    },
+    {
+      "id": "S05E08-I-144",
+      "episodeId": "S05E08",
+      "title": "The Vampires of Venice",
+      "subtitleFile": "ar-improved/S05E06_the_vampires_of_venice.improved.ar.srt",
+      "cue": 144,
+      "start": "00:09:49,680",
+      "end": "00:09:51,720",
+      "currentArabic": "دعيهم يطرقون بابنا...",
+      "proposedArabic": "دعهم يطرقون بابنا...",
+      "speaker": "Rosanna Calvierri",
+      "recipientOrReferent": "Francesco",
+      "explanation": "Rosanna replies to her son that they should follow the original plan.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_the_vampires_of_venice.srt",
+        "cue": 153,
+        "text": "Let them hammer on our door...",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-6.htm"
+      ]
+    },
+    {
+      "id": "S05E08-I-322",
+      "episodeId": "S05E08",
+      "title": "The Vampires of Venice",
+      "subtitleFile": "ar-improved/S05E06_the_vampires_of_venice.improved.ar.srt",
+      "cue": 322,
+      "start": "00:22:59,280",
+      "end": "00:23:01,240",
+      "currentArabic": "أنا عطشى جدًا.",
+      "proposedArabic": "أنا عطشان جدًا.",
+      "speaker": "Francesco",
+      "recipientOrReferent": "Rosanna Calvierri",
+      "explanation": "Francesco asks his mother whether the others can share, then says he himself is thirsty.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_the_vampires_of_venice.srt",
+        "cue": 346,
+        "text": "I'm so thirsty.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-6.htm"
+      ]
+    },
+    {
+      "id": "S05E08-I-369",
+      "episodeId": "S05E08",
+      "title": "The Vampires of Venice",
+      "subtitleFile": "ar-improved/S05E06_the_vampires_of_venice.improved.ar.srt",
+      "cue": 369,
+      "start": "00:26:09,000",
+      "end": "00:26:12,200",
+      "currentArabic": "- هيا، اركضوا!",
+      "proposedArabic": "- هيا، اركضي!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Isabella",
+      "explanation": "Isabella recoils as she reaches sunlight. The Doctor urges her to flee and she answers that she cannot.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_the_vampires_of_venice.srt",
+        "cue": 397,
+        "text": "- (BELL TOLLS)\n- Come on, run!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-6.htm"
+      ]
+    },
+    {
+      "id": "S05E08-I-389",
+      "episodeId": "S05E08",
+      "title": "The Vampires of Venice",
+      "subtitleFile": "ar-improved/S05E06_the_vampires_of_venice.improved.ar.srt",
+      "cue": 389,
+      "start": "00:28:22,040",
+      "end": "00:28:24,480",
+      "currentArabic": "لا، دعيني أخمن.",
+      "proposedArabic": "لا، دعني أخمن.",
+      "speaker": "Rosanna Calvierri",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Rosanna speaks directly to the Doctor while trying to identify where he comes from.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_the_vampires_of_venice.srt",
+        "cue": 420,
+        "text": "No, let me guess.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-6.htm"
+      ]
+    },
+    {
+      "id": "S05E08-I-513",
+      "episodeId": "S05E08",
+      "title": "The Vampires of Venice",
+      "subtitleFile": "ar-improved/S05E06_the_vampires_of_venice.improved.ar.srt",
+      "cue": 513,
+      "start": "00:36:44,720",
+      "end": "00:36:46,920",
+      "currentArabic": "لا، لا. عودوا إلى التارديس.",
+      "proposedArabic": "لا، لا. عودي إلى التارديس.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond",
+      "explanation": "The Doctor rebuffs Amy's suggestion, then addresses her by name and insists she follow his instruction. She leaves.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_the_vampires_of_venice.srt",
+        "cue": 553,
+        "text": "No, no. Get back to the TARDIS.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-6.htm"
+      ]
+    },
+    {
+      "id": "S05E08-I-562",
+      "episodeId": "S05E08",
+      "title": "The Vampires of Venice",
+      "subtitleFile": "ar-improved/S05E06_the_vampires_of_venice.improved.ar.srt",
+      "cue": 562,
+      "start": "00:41:21,840",
+      "end": "00:41:23,480",
+      "currentArabic": "اخرجوا! عليّ تثبيت العاصفة.",
+      "proposedArabic": "اخرجا! عليّ تثبيت العاصفة.",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Amy Pond and Rory Williams",
+      "explanation": "The Doctor orders both companions out. Rory replies for both, and the Doctor next refers explicitly to either of the two.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_the_vampires_of_venice.srt",
+        "cue": 612,
+        "text": "Get out! I need to stabilise the storm.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-6.htm"
+      ]
+    },
+    {
+      "id": "S05E08-I-594",
+      "episodeId": "S05E08",
+      "title": "The Vampires of Venice",
+      "subtitleFile": "ar-improved/S05E06_the_vampires_of_venice.improved.ar.srt",
+      "cue": 594,
+      "start": "00:45:09,600",
+      "end": "00:45:11,880",
+      "currentArabic": "تذكرونا.",
+      "proposedArabic": "تذكرنا.",
+      "speaker": "Rosanna Calvierri",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Rosanna addresses the Doctor by name immediately before making her last request of him.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_the_vampires_of_venice.srt",
+        "cue": 655,
+        "text": "Remember us.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-6.htm"
+      ]
+    },
+    {
+      "id": "S05E08-I-595",
+      "episodeId": "S05E08",
+      "title": "The Vampires of Venice",
+      "subtitleFile": "ar-improved/S05E06_the_vampires_of_venice.improved.ar.srt",
+      "cue": 595,
+      "start": "00:45:14,920",
+      "end": "00:45:16,840",
+      "currentArabic": "احلموا بنا.",
+      "proposedArabic": "احلم بنا.",
+      "speaker": "Rosanna Calvierri",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "This is the second part of Rosanna's parting request to the Doctor.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E08_the_vampires_of_venice.srt",
+        "cue": 656,
+        "text": "Dream of us.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/31-6.htm"
+      ]
+    }
+  ],
+  "validation": {
+    "syntax": "Passed.",
+    "productionCheck": "Passed with zero failures and warnings.",
+    "improvedArabic": "Passed with zero failures and warnings.",
+    "torrent": "Passed, eight accepted with zero warnings. Generated report saved under the batch backup.",
+    "scopedModeration": "1,894 cues, zero failures. The 1,726 existing advisories were identical before and after.",
+    "repositoryModeration": "52,672 Torchwood cues, zero failures and 44,402 existing advisories across 80 files.",
+    "gitWhitespace": "The batch passed the default diff check. The full diff passed the CRLF-aware check. The default full diff flags pre-existing CRLF lines.",
+    "cueVerification": "Production bytes matched staged approvals for all 23 edits. Cue segmentation, numbering, timing, BOM, UTF-8, line endings and BiDi controls verified.",
+    "warningEvidence": "Exactly three Arabic source hashes refreshed, with all existing warning evidence preserved.",
+    "preservation": "Verified production hashes for all 69 previously completed files.",
+    "resume": "Three post-correction cache hits with no reviewed cue selected again."
+  }
+}

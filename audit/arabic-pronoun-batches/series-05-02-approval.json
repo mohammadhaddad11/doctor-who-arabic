@@ -1,0 +1,271 @@
+{
+  "backupId": "2026-12-05-arabic-pronouns-series-05-02",
+  "mappingHashes": {
+    "arabicImprovedSubtitles.json": "422124496b0f47e39f678bfd986834e9dbaf7a608b8cc33ff347ff3e8be2168e",
+    "arabicSubtitles.json": "31afd8d81275c26a5edb1d29ffbaae52efa54655c96ac8ec1c0b4a16e8e6341e",
+    "arabicSubtitleAlternatives.json": "8868a90489d8cb14080537e5902de586b452ef04aad1da4078f827345203b0da",
+    "contentLibrary.js": "03c5a907b0a075db3563017c99a77f33414bb06a8c51142467b99c3359499ce4",
+    "subtitleRegistry.js": "0b7b5da7136f48535b309b458b42143e979a1b4a678b474897aeddfa38c640ff",
+    "torchwoodArabicSubtitles.json": "57a69d5d0fa46748b7af93992bc38425c60b42ca8d7023d9d08b244f9395982f"
+  },
+  "originalHashes": {
+    "ar-improved/S05E04_the_time_of_angels.improved.ar.srt": "aa494b40c31978b717d33bf74324af1702fb4969d6683ffa57d2fa2abf475944",
+    "ar-improved/S05E05_flesh_and_stone.improved.ar.srt": "25549cb752eaac0fee35551f41cbb05a5f15b20e3730cc232f3bb3009ed4ca7c",
+    "ar-improved/S05E06_the_vampires_of_venice.improved.ar.srt": "9574bdfcf3a8a1b48d8afae0b9caef67b083c6d46e29ef57bdfbda64232a68a9"
+  },
+  "approved": [
+    {
+      "id": "S05E05-I-210",
+      "episodeId": "S05E05",
+      "file": "ar-improved/S05E04_the_time_of_angels.improved.ar.srt",
+      "cue": 210,
+      "start": "00:15:15,280",
+      "end": "00:15:19,920",
+      "before": "أوه، هناك. بأسوأ ما يمكن.\nأيها الأسقف، جهزوا السلاح!",
+      "after": "أوه، هناك. بأسوأ ما يمكن.\nأيها الأسقف، جهّز السلاح!",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E05-I-259",
+      "episodeId": "S05E05",
+      "file": "ar-improved/S05E04_the_time_of_angels.improved.ar.srt",
+      "cue": 259,
+      "start": "00:19:41,800",
+      "end": "00:19:43,160",
+      "before": "ماذا تفعل؟",
+      "after": "ماذا تفعلين؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E05-I-463",
+      "episodeId": "S05E05",
+      "file": "ar-improved/S05E04_the_time_of_angels.improved.ar.srt",
+      "cue": 463,
+      "start": "00:34:24,080",
+      "end": "00:34:25,800",
+      "before": "أصدقاؤك يا بوب،\nماذا فعل الملاك بهم؟",
+      "after": "صديقاك يا بوب،\nماذا فعل الملاك بهما؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E05-I-464",
+      "episodeId": "S05E05",
+      "file": "ar-improved/S05E04_the_time_of_angels.improved.ar.srt",
+      "cue": 464,
+      "start": "00:34:25,880",
+      "end": "00:34:28,880",
+      "before": "- كسر أعناقهم يا سيدي.\n- هذا غريب.",
+      "after": "- كسر عنقيهما يا سيدي.\n- هذا غريب.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E06-I-147",
+      "episodeId": "S05E06",
+      "file": "ar-improved/S05E05_flesh_and_stone.improved.ar.srt",
+      "cue": 147,
+      "start": "00:08:38,240",
+      "end": "00:08:39,400",
+      "before": "بأسرع ما تستطيعين!",
+      "after": "بأسرع ما تستطيع!",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E06-I-181",
+      "episodeId": "S05E06",
+      "file": "ar-improved/S05E05_flesh_and_stone.improved.ar.srt",
+      "cue": 181,
+      "start": "00:10:11,040",
+      "end": "00:10:13,760",
+      "before": "يصعب شرح الأمر بمصطلحاتكم،\nيا دكتورة سونغ،",
+      "after": "يصعب شرح الأمر بمصطلحاتكِ،\nيا دكتورة سونغ،",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E06-I-195",
+      "episodeId": "S05E06",
+      "file": "ar-improved/S05E05_flesh_and_stone.improved.ar.srt",
+      "cue": 195,
+      "start": "00:10:59,240",
+      "end": "00:11:03,760",
+      "before": "- لن نرحل من دونك!\n- بلى، سترحلون. أيها الأسقف؟",
+      "after": "- لن نرحل من دونك!\n- بلى، سترحلان. أيها الأسقف؟",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E06-I-373",
+      "episodeId": "S05E06",
+      "file": "ar-improved/S05E05_flesh_and_stone.improved.ar.srt",
+      "cue": 373,
+      "start": "00:20:48,000",
+      "end": "00:20:49,800",
+      "before": "حافظي على موقعكِ، وسيدتي،",
+      "after": "حافظوا على مواقعكم، وسيدتي،",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E06-I-444",
+      "episodeId": "S05E06",
+      "file": "ar-improved/S05E05_flesh_and_stone.improved.ar.srt",
+      "cue": 444,
+      "start": "00:24:43,360",
+      "end": "00:24:44,440",
+      "before": "اسمع، اسمع،",
+      "after": "اسمعي، اسمعي،",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E06-I-446",
+      "episodeId": "S05E06",
+      "file": "ar-improved/S05E05_flesh_and_stone.improved.ar.srt",
+      "cue": 446,
+      "start": "00:24:48,400",
+      "end": "00:24:50,520",
+      "before": "لا تقلق، لن أقترب كثيرًا.",
+      "after": "لا تقلقي، لن أقترب كثيرًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E06-I-564",
+      "episodeId": "S05E06",
+      "file": "ar-improved/S05E05_flesh_and_stone.improved.ar.srt",
+      "cue": 564,
+      "start": "00:32:33,960",
+      "end": "00:32:36,840",
+      "before": "آه، حسنًا، ربما عندما تكبرين.",
+      "after": "آه، حسنًا، ربما عندما تكبر.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E06-I-594",
+      "episodeId": "S05E06",
+      "file": "ar-improved/S05E05_flesh_and_stone.improved.ar.srt",
+      "cue": 594,
+      "start": "00:34:51,680",
+      "end": "00:34:54,240",
+      "before": "لم تكوني مضطرة إلى التسلق\nوعيناكِ مغمضتان.",
+      "after": "لم تكن مضطرًا إلى التسلق\nوعيناك مغمضتان.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E06-I-595",
+      "episodeId": "S05E06",
+      "file": "ar-improved/S05E05_flesh_and_stone.improved.ar.srt",
+      "cue": 595,
+      "start": "00:34:54,320",
+      "end": "00:34:56,720",
+      "before": "ولا أنت كنت مضطرًا،\nظللت أقول ذلك.",
+      "after": "ولا أنتِ كنتِ مضطرة،\nظللت أقول ذلك.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E06-I-682",
+      "episodeId": "S05E06",
+      "file": "ar-improved/S05E05_flesh_and_stone.improved.ar.srt",
+      "cue": 682,
+      "start": "00:40:37,320",
+      "end": "00:40:39,560",
+      "before": "احتفظي بتلك الفكرة!",
+      "after": "احتفظ بتلك الفكرة!",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E08-I-135",
+      "episodeId": "S05E08",
+      "file": "ar-improved/S05E06_the_vampires_of_venice.improved.ar.srt",
+      "cue": 135,
+      "start": "00:09:14,000",
+      "end": "00:09:17,680",
+      "before": "ونحن لا نقاطع أمك أبدًا\nحين ترطب جسدها.",
+      "after": "ونحن لا نقاطع أمي أبدًا\nحين ترطب جسدها.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E08-I-144",
+      "episodeId": "S05E08",
+      "file": "ar-improved/S05E06_the_vampires_of_venice.improved.ar.srt",
+      "cue": 144,
+      "start": "00:09:49,680",
+      "end": "00:09:51,720",
+      "before": "دعيهم يطرقون بابنا...",
+      "after": "دعهم يطرقون بابنا...",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E08-I-322",
+      "episodeId": "S05E08",
+      "file": "ar-improved/S05E06_the_vampires_of_venice.improved.ar.srt",
+      "cue": 322,
+      "start": "00:22:59,280",
+      "end": "00:23:01,240",
+      "before": "أنا عطشى جدًا.",
+      "after": "أنا عطشان جدًا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E08-I-369",
+      "episodeId": "S05E08",
+      "file": "ar-improved/S05E06_the_vampires_of_venice.improved.ar.srt",
+      "cue": 369,
+      "start": "00:26:09,000",
+      "end": "00:26:12,200",
+      "before": "- هيا، اركضوا!",
+      "after": "- هيا، اركضي!",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E08-I-389",
+      "episodeId": "S05E08",
+      "file": "ar-improved/S05E06_the_vampires_of_venice.improved.ar.srt",
+      "cue": 389,
+      "start": "00:28:22,040",
+      "end": "00:28:24,480",
+      "before": "لا، دعيني أخمن.",
+      "after": "لا، دعني أخمن.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E08-I-513",
+      "episodeId": "S05E08",
+      "file": "ar-improved/S05E06_the_vampires_of_venice.improved.ar.srt",
+      "cue": 513,
+      "start": "00:36:44,720",
+      "end": "00:36:46,920",
+      "before": "لا، لا. عودوا إلى التارديس.",
+      "after": "لا، لا. عودي إلى التارديس.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E08-I-562",
+      "episodeId": "S05E08",
+      "file": "ar-improved/S05E06_the_vampires_of_venice.improved.ar.srt",
+      "cue": 562,
+      "start": "00:41:21,840",
+      "end": "00:41:23,480",
+      "before": "اخرجوا! عليّ تثبيت العاصفة.",
+      "after": "اخرجا! عليّ تثبيت العاصفة.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E08-I-594",
+      "episodeId": "S05E08",
+      "file": "ar-improved/S05E06_the_vampires_of_venice.improved.ar.srt",
+      "cue": 594,
+      "start": "00:45:09,600",
+      "end": "00:45:11,880",
+      "before": "تذكرونا.",
+      "after": "تذكرنا.",
+      "decision": "approved"
+    },
+    {
+      "id": "S05E08-I-595",
+      "episodeId": "S05E08",
+      "file": "ar-improved/S05E06_the_vampires_of_venice.improved.ar.srt",
+      "cue": 595,
+      "start": "00:45:14,920",
+      "end": "00:45:16,840",
+      "before": "احلموا بنا.",
+      "after": "احلم بنا.",
+      "decision": "approved"
+    }
+  ]
+}

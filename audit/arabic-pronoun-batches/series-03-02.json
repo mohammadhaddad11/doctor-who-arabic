@@ -1,0 +1,897 @@
+{
+  "id": "series-03-02",
+  "date": "2026-12-05",
+  "type": "completed_targeted_correction",
+  "episodes": [
+    {
+      "episodeId": "S03E04",
+      "title": "Daleks in Manhattan",
+      "file": "ar-improved/S03E04_daleks_in_manhattan.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E04_daleks_in_manhattan.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/29-4.htm",
+      "transcriptAlignment": {
+        "low": 34,
+        "medium": 179,
+        "high": 354,
+        "unmatched": 47
+      },
+      "automaticCues": 614,
+      "contextualCues": 136,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          18
+        ],
+        [
+          34,
+          34
+        ],
+        [
+          44,
+          44
+        ],
+        [
+          47,
+          47
+        ],
+        [
+          79,
+          79
+        ],
+        [
+          87,
+          88
+        ],
+        [
+          95,
+          95
+        ],
+        [
+          103,
+          103
+        ],
+        [
+          121,
+          122
+        ],
+        [
+          128,
+          128
+        ],
+        [
+          146,
+          146
+        ],
+        [
+          153,
+          153
+        ],
+        [
+          180,
+          180
+        ],
+        [
+          188,
+          188
+        ],
+        [
+          195,
+          195
+        ],
+        [
+          202,
+          202
+        ],
+        [
+          259,
+          259
+        ],
+        [
+          265,
+          265
+        ],
+        [
+          269,
+          269
+        ],
+        [
+          297,
+          297
+        ],
+        [
+          318,
+          318
+        ],
+        [
+          327,
+          327
+        ],
+        [
+          349,
+          349
+        ],
+        [
+          351,
+          351
+        ],
+        [
+          364,
+          364
+        ],
+        [
+          379,
+          379
+        ],
+        [
+          382,
+          382
+        ],
+        [
+          398,
+          399
+        ],
+        [
+          409,
+          410
+        ],
+        [
+          427,
+          427
+        ],
+        [
+          434,
+          434
+        ],
+        [
+          436,
+          436
+        ],
+        [
+          464,
+          468
+        ],
+        [
+          473,
+          473
+        ],
+        [
+          484,
+          495
+        ],
+        [
+          505,
+          505
+        ],
+        [
+          507,
+          511
+        ],
+        [
+          525,
+          529
+        ],
+        [
+          534,
+          534
+        ],
+        [
+          536,
+          548
+        ],
+        [
+          574,
+          587
+        ],
+        [
+          589,
+          614
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 4,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "b8afff0608a86a2de775421c8c83d7407e4ff61bb159d81a5de0889c663fb3d4",
+      "currentSha256": "0fa8b6e1d800876191ead3cade9d1545dd7f0c04f72cf443d64b0d57598cfdf5"
+    },
+    {
+      "episodeId": "S03E05",
+      "title": "Evolution of the Daleks",
+      "file": "ar-improved/S03E05_evolution_of_the_daleks.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E05_evolution_of_the_daleks.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/29-5.htm",
+      "transcriptAlignment": {
+        "unmatched": 137,
+        "medium": 74,
+        "low": 352,
+        "high": 121
+      },
+      "automaticCues": 684,
+      "contextualCues": 123,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          10
+        ],
+        [
+          19,
+          19
+        ],
+        [
+          32,
+          32
+        ],
+        [
+          57,
+          72
+        ],
+        [
+          81,
+          81
+        ],
+        [
+          162,
+          162
+        ],
+        [
+          191,
+          191
+        ],
+        [
+          231,
+          231
+        ],
+        [
+          233,
+          233
+        ],
+        [
+          327,
+          331
+        ],
+        [
+          337,
+          337
+        ],
+        [
+          341,
+          341
+        ],
+        [
+          346,
+          351
+        ],
+        [
+          388,
+          388
+        ],
+        [
+          395,
+          395
+        ],
+        [
+          409,
+          409
+        ],
+        [
+          412,
+          412
+        ],
+        [
+          420,
+          420
+        ],
+        [
+          433,
+          433
+        ],
+        [
+          437,
+          438
+        ],
+        [
+          452,
+          453
+        ],
+        [
+          486,
+          499
+        ],
+        [
+          520,
+          542
+        ],
+        [
+          586,
+          586
+        ],
+        [
+          642,
+          642
+        ],
+        [
+          645,
+          646
+        ],
+        [
+          659,
+          684
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 1,
+      "pendingVerificationIds": [],
+      "preCorrectionSha256": "22f52f11e1c62295e1f34ffa283dc7a9ebc7cfd97e5bc286129ae61244971e89",
+      "currentSha256": "4a2f49467cc49b13817bc56aef5e81911f82cc3ea6eb769299630901e4e5712c"
+    },
+    {
+      "episodeId": "S03E06",
+      "title": "The Infinite Quest (Animated Series)",
+      "file": "ar-improved/S03E06_the_infinite_quest_animated_series.improved.ar.srt",
+      "englishSource": ".subtitle-audit-cache/english/E06_the_infinite_quest_animated_series.srt",
+      "transcriptSource": "https://www.chakoteya.net/DoctorWho/29-14.htm",
+      "transcriptAlignment": {
+        "high": 378,
+        "low": 88,
+        "medium": 228,
+        "unmatched": 59
+      },
+      "automaticCues": 753,
+      "contextualCues": 193,
+      "contextuallyReviewedCueRanges": [
+        [
+          1,
+          10
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          62,
+          62
+        ],
+        [
+          90,
+          90
+        ],
+        [
+          145,
+          153
+        ],
+        [
+          159,
+          159
+        ],
+        [
+          184,
+          184
+        ],
+        [
+          187,
+          187
+        ],
+        [
+          191,
+          191
+        ],
+        [
+          204,
+          204
+        ],
+        [
+          218,
+          218
+        ],
+        [
+          224,
+          252
+        ],
+        [
+          254,
+          254
+        ],
+        [
+          256,
+          256
+        ],
+        [
+          262,
+          262
+        ],
+        [
+          272,
+          272
+        ],
+        [
+          283,
+          283
+        ],
+        [
+          293,
+          297
+        ],
+        [
+          306,
+          320
+        ],
+        [
+          326,
+          326
+        ],
+        [
+          329,
+          329
+        ],
+        [
+          365,
+          366
+        ],
+        [
+          368,
+          368
+        ],
+        [
+          375,
+          375
+        ],
+        [
+          395,
+          395
+        ],
+        [
+          408,
+          408
+        ],
+        [
+          412,
+          417
+        ],
+        [
+          428,
+          428
+        ],
+        [
+          441,
+          469
+        ],
+        [
+          475,
+          475
+        ],
+        [
+          480,
+          484
+        ],
+        [
+          504,
+          504
+        ],
+        [
+          521,
+          521
+        ],
+        [
+          536,
+          536
+        ],
+        [
+          561,
+          565
+        ],
+        [
+          573,
+          577
+        ],
+        [
+          586,
+          586
+        ],
+        [
+          590,
+          590
+        ],
+        [
+          596,
+          596
+        ],
+        [
+          639,
+          639
+        ],
+        [
+          699,
+          715
+        ],
+        [
+          724,
+          724
+        ],
+        [
+          728,
+          753
+        ]
+      ],
+      "sampled": 8,
+      "sampleConfirmed": 0,
+      "fullyContextuallyReviewed": false,
+      "applied": 8,
+      "pendingVerificationIds": [
+        "S03E06-I-296"
+      ],
+      "preCorrectionSha256": "8fe552c35f57d8de441cc0581ab1ab93dc7ec41ce79eb4d61d1773c6f4c81555",
+      "currentSha256": "8c1efda0f2933d7334a3225159c1bb665bd6946519818a1235bf84598374e75f"
+    }
+  ],
+  "approval": "audit/arabic-pronoun-batches/series-03-02-approval.json",
+  "backup": ".recovery-backups/2026-12-05-arabic-pronouns-series-03-02/original",
+  "reviewPacket": ".subtitle-audit-cache/pronoun-hybrid/project-002.json",
+  "targetedPacket": ".subtitle-audit-cache/pronoun-hybrid/project-002-targeted.json",
+  "expandedSceneCues": ".subtitle-audit-cache/pronoun-hybrid/project-002-scene-cues.json",
+  "findings": [
+    {
+      "id": "S03E04-I-5",
+      "episodeId": "S03E04",
+      "title": "Daleks in Manhattan",
+      "subtitleFile": "ar-improved/S03E04_daleks_in_manhattan.improved.ar.srt",
+      "cue": 5,
+      "start": "00:00:29,488",
+      "end": "00:00:31,198",
+      "currentArabic": "عدني فقط\nبأن تأتي يوم الأحد، حسناً؟",
+      "proposedArabic": "عديني فقط\nبأن تأتي يوم الأحد، حسناً؟",
+      "speaker": "Laszlo",
+      "recipientOrReferent": "Tallulah",
+      "explanation": "Laszlo asks Tallulah to promise to come on Sunday. He repeats the request using feminine address later in the exchange.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E04_daleks_in_manhattan.srt",
+        "cue": 6,
+        "text": "Just promise me\nyou'll come on Sunday, okay?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-4.htm"
+      ]
+    },
+    {
+      "id": "S03E04-I-7",
+      "episodeId": "S03E04",
+      "title": "Daleks in Manhattan",
+      "subtitleFile": "ar-improved/S03E04_daleks_in_manhattan.improved.ar.srt",
+      "cue": 7,
+      "start": "00:00:33,575",
+      "end": "00:00:35,327",
+      "currentArabic": "ماذا لو لم تعجب بها؟",
+      "proposedArabic": "ماذا لو لم تعجب بي؟",
+      "speaker": "Tallulah",
+      "recipientOrReferent": "Laszlo; his mother is the third-person subject",
+      "explanation": "Tallulah asks whether Laszlo's mother will like her. Laszlo replies that his mother will love her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E04_daleks_in_manhattan.srt",
+        "cue": 8,
+        "text": "What if she doesn't like me?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-4.htm"
+      ]
+    },
+    {
+      "id": "S03E04-I-13",
+      "episodeId": "S03E04",
+      "title": "Daleks in Manhattan",
+      "subtitleFile": "ar-improved/S03E04_daleks_in_manhattan.improved.ar.srt",
+      "cue": 13,
+      "start": "00:00:57,140",
+      "end": "00:01:00,519",
+      "currentArabic": "- تالولا!\n- أنا قادمة! كف عن الصراخ!",
+      "proposedArabic": "- تالولا!\n- أنا قادمة! كفّي عن الصراخ!",
+      "speaker": "Tallulah (second line)",
+      "recipientOrReferent": "Lois",
+      "explanation": "Lois calls Tallulah from offscreen. Tallulah replies to Lois.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E04_daleks_in_manhattan.srt",
+        "cue": 15,
+        "text": "-Tallulah!\n-I'm coming! Quit yelling!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-4.htm"
+      ]
+    },
+    {
+      "id": "S03E04-I-509",
+      "episodeId": "S03E04",
+      "title": "Daleks in Manhattan",
+      "subtitleFile": "ar-improved/S03E04_daleks_in_manhattan.improved.ar.srt",
+      "cue": 509,
+      "start": "00:39:44,799",
+      "end": "00:39:48,553",
+      "currentArabic": "- هل تعرف أين هي؟\n- ابقَ بعيداً! لا تنظر إليّ.",
+      "proposedArabic": "- هل تعرف أين هي؟\n- ابقي بعيدةً! لا تنظري إليّ.",
+      "speaker": "Laszlo (second line)",
+      "recipientOrReferent": "Tallulah",
+      "explanation": "Tallulah asks Laszlo if he knows where Martha is. He answers Tallulah immediately, before the Doctor speaks again.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E04_daleks_in_manhattan.srt",
+        "cue": 541,
+        "text": "-Do you know where she is?\n-Stay back! Don't look at me.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-4.htm"
+      ]
+    },
+    {
+      "id": "S03E05-I-669",
+      "episodeId": "S03E05",
+      "title": "Evolution of the Daleks",
+      "subtitleFile": "ar-improved/S03E05_evolution_of_the_daleks.improved.ar.srt",
+      "cue": 669,
+      "start": "00:46:34,583",
+      "end": "00:46:37,044",
+      "currentArabic": "كنت أريد أن أقول إنني آسف.",
+      "proposedArabic": "كنت أريد أن أقول إنني آسفة.",
+      "speaker": "Martha Jones",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Martha apologizes for the Dalek getting away. The Doctor asks her what she is apologizing for.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E05_evolution_of_the_daleks.srt",
+        "cue": 690,
+        "text": "I meant to say, I'm sorry.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-5.htm"
+      ]
+    },
+    {
+      "id": "S03E06-I-149",
+      "episodeId": "S03E06",
+      "title": "The Infinite Quest (Animated Series)",
+      "subtitleFile": "ar-improved/S03E06_the_infinite_quest_animated_series.improved.ar.srt",
+      "cue": 149,
+      "start": "00:09:09,200",
+      "end": "00:09:13,360",
+      "currentArabic": "قد ترغبون أنتما الاثنان في التمسك جيداً.",
+      "proposedArabic": "قد ترغبان أنتما الاثنان في التمسك جيداً.",
+      "speaker": "Captain Kaliko",
+      "recipientOrReferent": "The Doctor and Martha Jones",
+      "explanation": "Kaliko warns the Doctor and Martha to hold on, explicitly addressing both.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_the_infinite_quest_animated_series.srt",
+        "cue": 149,
+        "text": "You two might want to hold on tight.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-14.htm"
+      ]
+    },
+    {
+      "id": "S03E06-I-227",
+      "episodeId": "S03E06",
+      "title": "The Infinite Quest (Animated Series)",
+      "subtitleFile": "ar-improved/S03E06_the_infinite_quest_animated_series.improved.ar.srt",
+      "cue": 227,
+      "start": "00:13:57,760",
+      "end": "00:14:00,560",
+      "currentArabic": "لا. لستم كذلك. لا!",
+      "proposedArabic": "لا. لستما كذلك؟ لا!",
+      "speaker": "Captain Kaliko (middle utterance)",
+      "recipientOrReferent": "The Doctor and Martha Jones",
+      "explanation": "Kaliko asks whether both travelers are with OilCorp. The Doctor and Martha give the surrounding short replies.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_the_infinite_quest_animated_series.srt",
+        "cue": 227,
+        "text": "No. You're not. No!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-14.htm"
+      ]
+    },
+    {
+      "id": "S03E06-I-461",
+      "episodeId": "S03E06",
+      "title": "The Infinite Quest (Animated Series)",
+      "subtitleFile": "ar-improved/S03E06_the_infinite_quest_animated_series.improved.ar.srt",
+      "cue": 461,
+      "start": "00:28:25,120",
+      "end": "00:28:27,320",
+      "currentArabic": "ظننت أنك لن تصل أبداً!",
+      "proposedArabic": "ظننت أنك لن تصلي أبداً!",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Martha Jones",
+      "explanation": "Martha follows the Doctor down into the prison. He greets her when she arrives.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_the_infinite_quest_animated_series.srt",
+        "cue": 464,
+        "text": "I thought you'd never get here!",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-14.htm"
+      ]
+    },
+    {
+      "id": "S03E06-I-705",
+      "episodeId": "S03E06",
+      "title": "The Infinite Quest (Animated Series)",
+      "subtitleFile": "ar-improved/S03E06_the_infinite_quest_animated_series.improved.ar.srt",
+      "cue": 705,
+      "start": "00:42:49,280",
+      "end": "00:42:53,320",
+      "currentArabic": "أمسكت بكِ! قلت\n\"لا أصدق هذا!\"",
+      "proposedArabic": "أمسكت بك! قلت\n\"لا أصدق هذا!\"",
+      "speaker": "Martha Jones",
+      "recipientOrReferent": "The Doctor's likeness",
+      "explanation": "Martha addresses the likeness she conjured. She has already identified it as a copy of the Doctor.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_the_infinite_quest_animated_series.srt",
+        "cue": 708,
+        "text": "Gotcha! I said\n\"I don't believe this!\"",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-14.htm"
+      ]
+    },
+    {
+      "id": "S03E06-I-708",
+      "episodeId": "S03E06",
+      "title": "The Infinite Quest (Animated Series)",
+      "subtitleFile": "ar-improved/S03E06_the_infinite_quest_animated_series.improved.ar.srt",
+      "cue": 708,
+      "start": "00:43:03,280",
+      "end": "00:43:05,360",
+      "currentArabic": "مرحباً بكِ.",
+      "proposedArabic": "مرحباً بك.",
+      "speaker": "Martha Jones",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "The likeness has vanished. Martha greets the real Doctor.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_the_infinite_quest_animated_series.srt",
+        "cue": 711,
+        "text": "Hello, you.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-14.htm"
+      ]
+    },
+    {
+      "id": "S03E06-I-709",
+      "episodeId": "S03E06",
+      "title": "The Infinite Quest (Animated Series)",
+      "subtitleFile": "ar-improved/S03E06_the_infinite_quest_animated_series.improved.ar.srt",
+      "cue": 709,
+      "start": "00:43:05,360",
+      "end": "00:43:08,120",
+      "currentArabic": "أنتِ الحقيقية.",
+      "proposedArabic": "أنت الحقيقي.",
+      "speaker": "Martha Jones",
+      "recipientOrReferent": "The Doctor",
+      "explanation": "Martha explicitly distinguishes the real Doctor from the likeness that just vanished.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_the_infinite_quest_animated_series.srt",
+        "cue": 712,
+        "text": "Proper you.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-14.htm"
+      ]
+    },
+    {
+      "id": "S03E06-I-710",
+      "episodeId": "S03E06",
+      "title": "The Infinite Quest (Animated Series)",
+      "subtitleFile": "ar-improved/S03E06_the_infinite_quest_animated_series.improved.ar.srt",
+      "cue": 710,
+      "start": "00:43:08,120",
+      "end": "00:43:11,840",
+      "currentArabic": "ألن تسأل كيف وصلت إلى هنا؟\nوعن مغامراتي في فولاغ نوك؟",
+      "proposedArabic": "ألن تسألي كيف وصلت إلى هنا؟\nوعن مغامراتي في فولاغ نوك؟",
+      "speaker": "The Doctor",
+      "recipientOrReferent": "Martha Jones",
+      "explanation": "The real Doctor asks Martha if she wants to know how he reached her.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_the_infinite_quest_animated_series.srt",
+        "cue": 713,
+        "text": "Aren't you gonna ask how I got here?\nAnd about my adventures on Volag-Noc?",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-14.htm"
+      ]
+    },
+    {
+      "id": "S03E06-I-712",
+      "episodeId": "S03E06",
+      "title": "The Infinite Quest (Animated Series)",
+      "subtitleFile": "ar-improved/S03E06_the_infinite_quest_animated_series.improved.ar.srt",
+      "cue": 712,
+      "start": "00:43:15,960",
+      "end": "00:43:20,440",
+      "currentArabic": "لقد مرت ثلاث سنوات، كما تعلم.\nثلاث سنوات؟\nحسناً، سنتان وثلاثة أرباع.",
+      "proposedArabic": "لقد مرت ثلاث سنوات، كما تعلمين.\nثلاث سنوات؟\nحسناً، سنتان وثلاثة أرباع.",
+      "speaker": "The Doctor (first line)",
+      "recipientOrReferent": "Martha Jones",
+      "explanation": "The Doctor tells Martha how long it has been. Martha repeats the number in surprise and he qualifies it.",
+      "confidence": "HIGH",
+      "status": "Applied",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_the_infinite_quest_animated_series.srt",
+        "cue": 715,
+        "text": "It's been three years, you know.\nThree years?\nWell, two and three-quarters.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-14.htm"
+      ]
+    },
+    {
+      "id": "S03E06-I-296",
+      "episodeId": "S03E06",
+      "title": "The Infinite Quest (Animated Series)",
+      "subtitleFile": "ar-improved/S03E06_the_infinite_quest_animated_series.improved.ar.srt",
+      "cue": 296,
+      "start": "00:19:31,160",
+      "end": "00:19:34,840",
+      "currentArabic": "احذر!\nلا تلمس ما ليس لك. بعد.",
+      "proposedArabic": "احذرا!\nلا تلمسا ما ليس لكما. بعد.",
+      "speaker": "Mergrass",
+      "recipientOrReferent": "One or both Mantasphid workers",
+      "explanation": "The animated scene shows two workers lowering the object. The English imperative and scene directions do not establish whether Mergrass singled one out.",
+      "confidence": "MEDIUM",
+      "status": "Pending verification",
+      "english": {
+        "source": ".subtitle-audit-cache/english/E06_the_infinite_quest_animated_series.srt",
+        "cue": 298,
+        "text": "Careful!\nDon't touch what isn't yours. Yet.",
+        "basis": "exact_time"
+      },
+      "sceneReferences": [
+        "https://www.chakoteya.net/DoctorWho/29-14.htm"
+      ]
+    }
+  ],
+  "validation": {
+    "productionCheck": "Passed with zero failures and warnings.",
+    "improvedArabic": "Passed with zero failures and warnings.",
+    "torrent": "Passed, eight accepted. Generated output saved under the batch backup.",
+    "scopedModeration": "2,051 cues, no failures or added warnings.",
+    "gitWhitespace": "CRLF-aware diff check passed.",
+    "cueVerification": "The complete three-file diff matched approved line changes. Byte-level verification confirmed all cue structure, timing, BOM, encoding, line endings and BiDi controls.",
+    "warningEvidence": "Exactly three Arabic source hashes refreshed, with all existing warning evidence preserved.",
+    "preservation": "Verified the production hashes of all 33 previously processed files.",
+    "resume": "Three post-correction cache hits and no previously adjudicated cue selected in the resume check."
+  }
+}
